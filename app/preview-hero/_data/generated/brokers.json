@@ -2,38 +2,6 @@
   "brokers": [
     {
       "type": "broker",
-      "slug": "city-traders",
-      "name": "City Traders Imperium",
-      "logo": "https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128",
-      "logoColor": "#22D3EE",
-      "rating": 9.4,
-      "minDeposit": 35,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 1,
-      "headquarters": "UK",
-      "founded": "2020",
-      "affiliateUrl": "https://www.citytradersimperium.com"
-    },
-    {
-      "type": "broker",
       "slug": "ig",
       "name": "IG",
       "logo": "/logos/ig.png",
@@ -146,43 +114,6 @@
     },
     {
       "type": "broker",
-      "slug": "etrade",
-      "name": "E*TRADE",
-      "logo": "/logos/etrade.png",
-      "logoColor": "#F87171",
-      "rating": 8.5,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "NFA"
-      ],
-      "jurisdictionIds": [
-        "us-nfa"
-      ],
-      "platforms": [
-        "E*TRADE Web",
-        "Power E*TRADE",
-        "E*TRADE Mobile"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 4,
-      "headquarters": "Arlington, Virginia, USA",
-      "founded": "1992",
-      "affiliateUrl": "https://us.etrade.com"
-    },
-    {
-      "type": "broker",
       "slug": "capital-com",
       "name": "Capital.com",
       "logo": "https://www.google.com/s2/favicons?domain=capital.com&sz=128",
@@ -241,41 +172,6 @@
     },
     {
       "type": "broker",
-      "slug": "revolut",
-      "name": "Revolut Trading",
-      "logo": "https://www.google.com/s2/favicons?domain=revolut.com&sz=128",
-      "logoColor": "#22D3EE",
-      "rating": 8.4,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "FCA"
-      ],
-      "jurisdictionIds": [
-        "gb-fca"
-      ],
-      "platforms": [
-        "Revolut App"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 6,
-      "headquarters": "UK",
-      "founded": "2015",
-      "affiliateUrl": "https://www.revolut.com"
-    },
-    {
-      "type": "broker",
       "slug": "tradu",
       "name": "Tradu",
       "logo": "/logos/tradu.png",
@@ -318,39 +214,6 @@
       "headquarters": "London, United Kingdom",
       "founded": "2022",
       "affiliateUrl": "https://www.tradu.com"
-    },
-    {
-      "type": "broker",
-      "slug": "zerodha",
-      "name": "Zerodha",
-      "logo": "https://www.google.com/s2/favicons?domain=zerodha.com&sz=128",
-      "logoColor": "#F87171",
-      "rating": 8.2,
-      "minDeposit": 0,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "Kite",
-        "Coin",
-        "Console"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 8,
-      "headquarters": "India",
-      "founded": "2010",
-      "affiliateUrl": "https://www.zerodha.com"
     },
     {
       "type": "broker",
@@ -400,48 +263,6 @@
       "headquarters": "Israel",
       "founded": "2007",
       "affiliateUrl": "https://www.etoro.com"
-    },
-    {
-      "type": "broker",
-      "slug": "tastytrade",
-      "name": "Tastytrade",
-      "logo": "/logos/tastytrade.png",
-      "logoColor": "#C084FC",
-      "rating": 8,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "NFA"
-      ],
-      "jurisdictionIds": [
-        "us-nfa"
-      ],
-      "platforms": [
-        "tastytrade Platform"
-      ],
-      "accountTypes": [
-        "Standard",
-        "Margin"
-      ],
-      "defaultAccountType": "Margin",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        },
-        {
-          "accountType": "Margin",
-          "instrumentClass": "forex",
-          "ratePerLot": 5,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 10,
-      "headquarters": "USA",
-      "founded": "2017",
-      "affiliateUrl": "https://www.tastytrade.com"
     },
     {
       "type": "broker",
@@ -642,38 +463,6 @@
       "headquarters": "Ebene, Mauritius",
       "founded": "2016",
       "affiliateUrl": "https://www.ultimamarkets.com"
-    },
-    {
-      "type": "broker",
-      "slug": "funded-trader",
-      "name": "Funded Trader",
-      "logo": "https://www.google.com/s2/favicons?domain=thefundedtrader.com&sz=128",
-      "logoColor": "#C084FC",
-      "rating": 7.6,
-      "minDeposit": 50,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 15,
-      "headquarters": "USA",
-      "founded": "2021",
-      "affiliateUrl": "https://www.thefundedtrader.com"
     },
     {
       "type": "broker",
@@ -3659,38 +3448,6 @@
     },
     {
       "type": "broker",
-      "slug": "olymp-trade",
-      "name": "Olymp Trade",
-      "logo": "https://www.google.com/s2/favicons?domain=olymptrade.com&sz=128",
-      "logoColor": "#FB923C",
-      "rating": 7.5,
-      "minDeposit": 10,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "Olymp Trade Platform",
-        "MT4"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 97,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2014",
-      "affiliateUrl": "https://olymptrade.com"
-    },
-    {
-      "type": "broker",
       "slug": "one-financial",
       "name": "One Financial Markets",
       "logo": "https://www.google.com/s2/favicons?domain=onefinancialmarkets.com&sz=128",
@@ -3938,44 +3695,6 @@
       "founded": "2009",
       "affiliateUrl": "https://www.renesourcecapital.com",
       "operationalStatus": "defunct"
-    },
-    {
-      "type": "broker",
-      "slug": "robinhood",
-      "name": "Robinhood",
-      "logo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128",
-      "logoColor": "#FBBF24",
-      "rating": 7.5,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "NFA",
-        "FCA"
-      ],
-      "jurisdictionIds": [
-        "us-nfa",
-        "gb-fca"
-      ],
-      "platforms": [
-        "Robinhood Platform",
-        "Robinhood Mobile"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 105,
-      "headquarters": "USA",
-      "founded": "2013",
-      "affiliateUrl": "https://www.robinhood.com"
     },
     {
       "type": "broker",
@@ -5530,35 +5249,6 @@
       "headquarters": "New Zealand",
       "founded": "2013",
       "affiliateUrl": "https://www.blackbullmarkets.com"
-    },
-    {
-      "type": "broker",
-      "slug": "city-credit-capital",
-      "name": "City Credit Capital",
-      "logo": "/logos/city-credit-capital.png",
-      "logoColor": "#FBBF24",
-      "rating": 6.5,
-      "minDeposit": 0,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 144,
-      "headquarters": null,
-      "founded": null,
-      "affiliateUrl": null
     },
     {
       "type": "broker",
@@ -10089,37 +9779,6 @@
     },
     {
       "type": "broker",
-      "slug": "binolla",
-      "name": "Binolla",
-      "logo": "https://www.google.com/s2/favicons?domain=binolla.com&sz=128",
-      "logoColor": "#C084FC",
-      "rating": 6.5,
-      "minDeposit": 10,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "Binolla Platform"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 257,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2022",
-      "affiliateUrl": "https://www.binolla.com"
-    },
-    {
-      "type": "broker",
       "slug": "bithoven",
       "name": "Bithoven",
       "logo": "https://www.google.com/s2/favicons?domain=bithoven.com&sz=128",
@@ -10297,46 +9956,6 @@
       "headquarters": "UK",
       "founded": "2013",
       "affiliateUrl": "https://www.bpprime.com"
-    },
-    {
-      "type": "broker",
-      "slug": "bybit",
-      "name": "Bybit",
-      "logo": "https://www.google.com/s2/favicons?domain=bybit.com&sz=128",
-      "logoColor": "#FB923C",
-      "rating": 6.5,
-      "minDeposit": 1,
-      "jurisdictions": [
-        "CySEC",
-        "SFC",
-        "JFSA"
-      ],
-      "jurisdictionIds": [
-        "cy-cysec",
-        "hk-sfc",
-        "jp-fsa"
-      ],
-      "platforms": [
-        "Bybit Platform",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 263,
-      "headquarters": "Dubai",
-      "founded": "2018",
-      "affiliateUrl": "https://www.bybit.com"
     },
     {
       "type": "broker",
@@ -13517,42 +13136,6 @@
     },
     {
       "type": "broker",
-      "slug": "fidelity",
-      "name": "Fidelity",
-      "logo": "https://www.google.com/s2/favicons?domain=fidelity.com&sz=128",
-      "logoColor": "#FB923C",
-      "rating": 5.6,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "NFA"
-      ],
-      "jurisdictionIds": [
-        "us-nfa"
-      ],
-      "platforms": [
-        "Fidelity Platform",
-        "Active Trader Pro"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 350,
-      "headquarters": "USA",
-      "founded": "1946",
-      "affiliateUrl": "https://www.fidelity.com"
-    },
-    {
-      "type": "broker",
       "slug": "fxgrow",
       "name": "FxGrow",
       "logo": "https://www.google.com/s2/favicons?domain=fxgrow.com&sz=128",
@@ -13624,41 +13207,6 @@
       "headquarters": "Vanuatu",
       "founded": "2010",
       "affiliateUrl": "https://www.fxpig.com"
-    },
-    {
-      "type": "broker",
-      "slug": "ally-invest",
-      "name": "Ally Invest",
-      "logo": "https://www.google.com/s2/favicons?domain=ally.com&sz=128",
-      "logoColor": "#4ADE80",
-      "rating": 5.4,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "NFA"
-      ],
-      "jurisdictionIds": [
-        "us-nfa"
-      ],
-      "platforms": [
-        "Ally Invest Platform"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 353,
-      "headquarters": "USA",
-      "founded": "2016",
-      "affiliateUrl": "https://www.ally.com/invest"
     },
     {
       "type": "broker",
@@ -13808,41 +13356,6 @@
     },
     {
       "type": "broker",
-      "slug": "merrill-edge",
-      "name": "Merrill Edge",
-      "logo": "https://www.google.com/s2/favicons?domain=merrilledge.com&sz=128",
-      "logoColor": "#F472B6",
-      "rating": 5,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "NFA"
-      ],
-      "jurisdictionIds": [
-        "us-nfa"
-      ],
-      "platforms": [
-        "Merrill Edge Platform"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 358,
-      "headquarters": "USA",
-      "founded": "2010",
-      "affiliateUrl": "https://www.merrilledge.com"
-    },
-    {
-      "type": "broker",
       "slug": "world-forex",
       "name": "World Forex",
       "logo": "/logos/worldforex.png",
@@ -13872,41 +13385,6 @@
       "headquarters": "Saint Lucia",
       "founded": "2007",
       "affiliateUrl": "https://www.wforex.com"
-    },
-    {
-      "type": "broker",
-      "slug": "webull",
-      "name": "Webull",
-      "logo": "https://www.google.com/s2/favicons?domain=webull.com&sz=128",
-      "logoColor": "#34D399",
-      "rating": 4.6,
-      "minDeposit": 0,
-      "jurisdictions": [
-        "NFA"
-      ],
-      "jurisdictionIds": [
-        "us-nfa"
-      ],
-      "platforms": [
-        "Webull Platform"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 360,
-      "headquarters": "USA",
-      "founded": "2017",
-      "affiliateUrl": "https://www.webull.com"
     },
     {
       "type": "broker",
@@ -14520,38 +13998,6 @@
     },
     {
       "type": "broker",
-      "slug": "algo-affiliates",
-      "name": "Algo Affiliates",
-      "logo": "https://www.google.com/s2/favicons?domain=algo-affiliates.com&sz=128",
-      "logoColor": "#A78BFA",
-      "rating": 3,
-      "minDeposit": 200,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 379,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2020",
-      "affiliateUrl": "https://www.algo-affiliates.com"
-    },
-    {
-      "type": "broker",
       "slug": "alpho",
       "name": "Alpho",
       "logo": "https://www.google.com/s2/favicons?domain=alpho.com&sz=128",
@@ -14844,69 +14290,6 @@
     },
     {
       "type": "broker",
-      "slug": "bitdelta",
-      "name": "BitDelta",
-      "logo": "https://www.google.com/s2/favicons?domain=bitdelta.com&sz=128",
-      "logoColor": "#22D3EE",
-      "rating": 3,
-      "minDeposit": 100,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 389,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2022",
-      "affiliateUrl": "https://www.bitdelta.com"
-    },
-    {
-      "type": "broker",
-      "slug": "blackridge",
-      "name": "Blackridge Capital Management",
-      "logo": "https://www.google.com/s2/favicons?domain=blackridgecm.com&sz=128",
-      "logoColor": "#60A5FA",
-      "rating": 3,
-      "minDeposit": 100,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 390,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2018",
-      "affiliateUrl": "https://www.blackridgecm.com"
-    },
-    {
-      "type": "broker",
       "slug": "blackwell-invest",
       "name": "Blackwell Invest",
       "logo": "https://www.google.com/s2/favicons?domain=blackwellinvest.com&sz=128",
@@ -15002,101 +14385,6 @@
       "founded": "2021",
       "affiliateUrl": "https://www.bloomx.com",
       "operationalStatus": "unregulated"
-    },
-    {
-      "type": "broker",
-      "slug": "boforex",
-      "name": "BoForex",
-      "logo": "https://www.google.com/s2/favicons?domain=boforex.com&sz=128",
-      "logoColor": "#22D3EE",
-      "rating": 3,
-      "minDeposit": 50,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 394,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2014",
-      "affiliateUrl": "https://www.boforex.com"
-    },
-    {
-      "type": "broker",
-      "slug": "bric-trade",
-      "name": "Bric Trade",
-      "logo": "https://www.google.com/s2/favicons?domain=brictade.com&sz=128",
-      "logoColor": "#22D3EE",
-      "rating": 3,
-      "minDeposit": 100,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 395,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2018",
-      "affiliateUrl": "https://www.brictade.com"
-    },
-    {
-      "type": "broker",
-      "slug": "brightwin",
-      "name": "BrightWin Securities",
-      "logo": "https://www.google.com/s2/favicons?domain=brightwinsecurities.com&sz=128",
-      "logoColor": "#60A5FA",
-      "rating": 3,
-      "minDeposit": 100,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 396,
-      "headquarters": "Mauritius",
-      "founded": "2014",
-      "affiliateUrl": "https://www.brightwinsecurities.com"
     },
     {
       "type": "broker",
@@ -15360,69 +14648,6 @@
       "founded": "2021",
       "affiliateUrl": "https://www.clawmarkets.com",
       "operationalStatus": "unregulated"
-    },
-    {
-      "type": "broker",
-      "slug": "cryptoaltum",
-      "name": "CryptoAltum",
-      "logo": "https://www.google.com/s2/favicons?domain=cryptoaltum.com&sz=128",
-      "logoColor": "#FB923C",
-      "rating": 3,
-      "minDeposit": 20,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 405,
-      "headquarters": "Marshall Islands",
-      "founded": "2020",
-      "affiliateUrl": "https://www.cryptoaltum.com"
-    },
-    {
-      "type": "broker",
-      "slug": "cryptoifx",
-      "name": "CryptoIFX",
-      "logo": "https://www.google.com/s2/favicons?domain=cryptoifx.com&sz=128",
-      "logoColor": "#4ADE80",
-      "rating": 3,
-      "minDeposit": 50,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 406,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2021",
-      "affiliateUrl": "https://www.cryptoifx.com"
     },
     {
       "type": "broker",
@@ -16509,38 +15734,6 @@
     },
     {
       "type": "broker",
-      "slug": "growthnext",
-      "name": "GrowthNext",
-      "logo": "https://www.google.com/s2/favicons?domain=growthnext.com&sz=128",
-      "logoColor": "#FBBF24",
-      "rating": 3,
-      "minDeposit": 10,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 441,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2021",
-      "affiliateUrl": "https://www.growthnext.com"
-    },
-    {
-      "type": "broker",
       "slug": "growthup",
       "name": "GrowthUP",
       "logo": "https://www.google.com/s2/favicons?domain=growthup.com&sz=128",
@@ -17581,37 +16774,6 @@
     },
     {
       "type": "broker",
-      "slug": "quotex",
-      "name": "Quotex",
-      "logo": "https://www.google.com/s2/favicons?domain=quotex.com&sz=128",
-      "logoColor": "#FB923C",
-      "rating": 3,
-      "minDeposit": 10,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "Quotex Platform"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 474,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2019",
-      "affiliateUrl": "https://www.quotex.com"
-    },
-    {
-      "type": "broker",
       "slug": "rebate-king-fx",
       "name": "Rebate King FX",
       "logo": "https://www.google.com/s2/favicons?domain=rebatekingfx.com&sz=128",
@@ -17809,37 +16971,6 @@
     },
     {
       "type": "broker",
-      "slug": "sabio-trade",
-      "name": "Sabio Trade",
-      "logo": "https://www.google.com/s2/favicons?domain=sabiotrade.com&sz=128",
-      "logoColor": "#F472B6",
-      "rating": 3,
-      "minDeposit": 50,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 481,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2021",
-      "affiliateUrl": "https://www.sabiotrade.com"
-    },
-    {
-      "type": "broker",
       "slug": "sage-fx",
       "name": "Sage FX",
       "logo": "https://www.google.com/s2/favicons?domain=sagefx.com&sz=128",
@@ -18002,37 +17133,6 @@
       "founded": "2020",
       "affiliateUrl": "https://www.spartantrade.com",
       "operationalStatus": "unregulated"
-    },
-    {
-      "type": "broker",
-      "slug": "spectre",
-      "name": "Spectre.ai",
-      "logo": "https://www.google.com/s2/favicons?domain=spectre.ai&sz=128",
-      "logoColor": "#A78BFA",
-      "rating": 3,
-      "minDeposit": 10,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "Spectre Platform"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 487,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2018",
-      "affiliateUrl": "https://www.spectre.ai"
     },
     {
       "type": "broker",
@@ -18592,37 +17692,6 @@
     },
     {
       "type": "broker",
-      "slug": "turbobxt",
-      "name": "TurboXBT",
-      "logo": "https://www.google.com/s2/favicons?domain=turbobxt.com&sz=128",
-      "logoColor": "#A78BFA",
-      "rating": 3,
-      "minDeposit": 10,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "TurboXBT Platform"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 505,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2020",
-      "affiliateUrl": "https://www.turbobxt.com"
-    },
-    {
-      "type": "broker",
       "slug": "uag-trade",
       "name": "UAG Trade",
       "logo": "https://www.google.com/s2/favicons?domain=uagtrade.com&sz=128",
@@ -19173,37 +18242,6 @@
       "founded": "2020",
       "affiliateUrl": "https://www.w7holdings.com",
       "operationalStatus": "unregulated"
-    },
-    {
-      "type": "broker",
-      "slug": "wbf-exchange",
-      "name": "WBF Exchange",
-      "logo": "https://www.google.com/s2/favicons?domain=wbfexchange.com&sz=128",
-      "logoColor": "#F472B6",
-      "rating": 3,
-      "minDeposit": 50,
-      "jurisdictions": [],
-      "jurisdictionIds": [],
-      "platforms": [
-        "MT5"
-      ],
-      "accountTypes": [
-        "Standard"
-      ],
-      "defaultAccountType": "Standard",
-      "rebateRates": [
-        {
-          "accountType": "Standard",
-          "instrumentClass": "forex",
-          "ratePerLot": 4.2,
-          "_synthesized": true
-        }
-      ],
-      "lastVerified": "2026-04-15",
-      "popularityRank": 523,
-      "headquarters": "Saint Vincent and the Grenadines",
-      "founded": "2019",
-      "affiliateUrl": "https://www.wbfexchange.com"
     },
     {
       "type": "broker",

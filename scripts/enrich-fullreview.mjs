@@ -208,12 +208,37 @@ function enrichBrokers() {
     const newContent = readBestContent(entry);
     const existing = data.fullReview || '';
 
-    if (newContent.length > existing.length) {
+    // EXTRACT OPERATIONAL STATUS AND DISCLAIMERS FROM MD
+    const statusMatch = newContent.match(/\*\*Operational Status:\*\*\s*(.*)/i);
+    const riskMatch = newContent.match(/## Risk Warning\n\n([\s\S]*?)(?=\n\n##|\n\n---|$)/i);
+    const findingMatch = newContent.match(/\*\*Finding:\*\*\s*(.*)/i);
+
+    let wasModified = false;
+
+    if (statusMatch) {
+      const newStatus = statusMatch[1].trim().toLowerCase();
+      if (data.operationalStatus !== newStatus) {
+        data.operationalStatus = newStatus;
+        wasModified = true;
+      }
+    }
+
+    if (riskMatch || findingMatch) {
+      const riskText = riskMatch ? riskMatch[1].trim() : '';
+      const findingText = findingMatch ? findingMatch[1].trim() : '';
+      const newDisclaimer = (findingText + ' ' + riskText).trim();
+      if (newDisclaimer && data.disclaimer !== newDisclaimer) {
+        data.disclaimer = newDisclaimer;
+        wasModified = true;
+      }
+    }
+
+    if (wasModified || newContent.length > existing.length) {
       data.fullReview = newContent;
       // Derive better pros/cons if they are placeholder-only
       fs.writeFileSync(filePath, JSON.stringify(data, null, 2));
       updated++;
-      console.log(`  [UPDATE] ${slug.padEnd(40)} ${existing.length.toString().padStart(6)} → ${newContent.length.toString().padStart(6)} chars  (+${newContent.length - existing.length})`);
+      console.log(`  [UPDATE] ${slug.padEnd(40)} ${existing.length.toString().padStart(6)} → ${newContent.length.toString().padStart(6)} chars  (Status: ${data.operationalStatus})`);
     } else {
       skipped++;
     }
