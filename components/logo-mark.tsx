@@ -19,11 +19,13 @@ export function LogoMark({
   const [failed, setFailed] = useState(false);
   const src = logo === '/logos/etoro.svg' ? '/logos/etoro.png' : logo;
   const showImage = !!src && !failed;
+  // Vector wordmarks are wide (about 3:1): a wider tile keeps the mark readable at icon size.
+  const wide = showImage && /\.svg$/.test(src!);
   return (
     <div
       className={`flex flex-shrink-0 items-center justify-center overflow-hidden ${className}`}
       style={{
-        width: size,
+        width: wide ? Math.round(size * 1.75) : size,
         height: size,
         borderRadius: radius,
         background: LOGO_TILE_BG[logoTileOf(src, logoTile)],

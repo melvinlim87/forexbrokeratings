@@ -142,7 +142,7 @@ function hydrateBroker(r: RawBroker): BrokerEntity {
       ? '/logos/etoro.png'
       : r.logo === ''
         ? '' // blank on purpose (logo audit): no official image, so the initials tile shows
-        : (r.logo && r.logo.endsWith('.svg') && r.slug ? `/logos/${r.slug}.png` : (r.logo || `/logos/${r.slug}.png`));
+        : (r.logo || `/logos/${r.slug}.png`);
 
   return {
     type: 'broker',
