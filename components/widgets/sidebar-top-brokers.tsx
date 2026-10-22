@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Star, DollarSign, ExternalLink } from 'lucide-react';
 import { getTopBrokers } from '@/lib/brokers';
+import { brokerPath } from '@/lib/routes';
 
 interface SidebarTopBrokersProps {
   /** Optional title override */
@@ -27,7 +28,7 @@ export default function SidebarTopBrokers({
           <Star className="h-4 w-4 fill-yellow-300 text-yellow-300" />
           {title}
         </h3>
-        <p className="text-[10px] text-blue-100 mt-0.5">Updated March 2026</p>
+        <p className="text-xs text-blue-100 mt-0.5">Updated March 2026</p>
       </div>
 
       {/* Broker List */}
@@ -35,7 +36,7 @@ export default function SidebarTopBrokers({
         {topBrokers.map((broker, idx) => (
           <Link
             key={broker.id}
-            href={`/broker/${broker.slug}`}
+            href={(brokerPath(broker.slug) ?? '/brokers/')}
             className="group flex items-center gap-3 px-4 py-3 hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors"
           >
             {/* Rank Badge */}

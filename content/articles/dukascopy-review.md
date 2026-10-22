@@ -3,7 +3,7 @@ title: "Dukascopy Review 2026: Swiss Bank Trading — The Ultimate ECN Broker?"
 description: "Dukascopy review 2026: FINMA-regulated Swiss bank, EUR/USD from 0.1 pips, JForex 4 platform, CHF 100K deposit protection. Triple-regulated. Full analysis."
 slug: "dukascopy-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["dukascopy", "forex", "CFD", "review"]
 ---

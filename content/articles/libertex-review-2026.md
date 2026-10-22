@@ -3,7 +3,7 @@ title: "Libertex Review 2026: 27 Years of Forex — Now with $0 Stock Investing"
 description: "Libertex 2026 review — CySEC 164/12 regulated CFD broker with $0 commission stocks, MT4/MT5, 300+ instruments, Cent accounts from $10. Full breakdown of fees, platforms, Libertex Invest, pros, cons."
 slug: "libertex-review-2026"
 date: "2026-04-01"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["libertex", "forex", "CFD", "review", "cysec", "stock investing"]
 featured: false

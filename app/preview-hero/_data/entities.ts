@@ -40,6 +40,7 @@ export type BrokerEntity = {
   headquarters: string | null;
   founded: string | null;
   affiliateUrl: string | null;
+  operationalStatus?: string;
 };
 
 export type PropFirmEntity = {
@@ -58,6 +59,10 @@ export type PropFirmEntity = {
   headquarters: string | null;
   founded: string | null;
   affiliateUrl: string | null;
+  operationalStatus?: string;
+  /** true only when prices were checked against the firm's own pricing page */
+  pricingVerified?: boolean;
+  pricingCurrency?: string;
 };
 
 export type Entity = BrokerEntity | PropFirmEntity;
@@ -85,6 +90,8 @@ type RawBroker = {
   headquarters: string | null;
   founded: string | null;
   affiliateUrl: string | null;
+  operationalStatus?: string;
+  notForex?: boolean;
 };
 
 type RawPropFirm = {
@@ -103,26 +110,45 @@ type RawPropFirm = {
   headquarters: string | null;
   founded: string | null;
   affiliateUrl: string | null;
+  operationalStatus?: string;
+  pricingVerified?: boolean;
+  pricingCurrency?: string;
 };
 
 /* ------------------------------------------------------------------
  * Hydration: turn the raw JSON records into the typed export shape.
  * ------------------------------------------------------------------ */
 
+// Entities we must never promote: closed, vanished, or flagged by a regulator.
+const INACTIVE_STATUSES = new Set(['defunct', 'ceased', 'not-found', 'flagged_scam', 'suspended', 'duplicate', 'not-a-prop-firm', 'unverified-listing', 'unverified-status']);
+
+export function isActiveStatus(status: string | undefined): boolean {
+  return !status || !INACTIVE_STATUSES.has(status);
+}
+
 function isValidBroker(r: RawBroker): boolean {
   // Drop brokers with no name, no logo we can render, or no account types.
   if (!r.name || !r.slug) return false;
+  if (!isActiveStatus(r.operationalStatus)) return false;
+  if (r.notForex) return false; // stock/ETF brokers: reviewable, but not in forex cashback tools
   if (!Array.isArray(r.accountTypes) || r.accountTypes.length === 0) return false;
   if (typeof r.rating !== 'number' || r.rating <= 0) return false;
   return true;
 }
 
 function hydrateBroker(r: RawBroker): BrokerEntity {
+  const normalizedLogo =
+    r.slug === 'etoro'
+      ? '/logos/etoro.png'
+      : r.logo === ''
+        ? '' // blank on purpose (logo audit): no official image, so the initials tile shows
+        : (r.logo && r.logo.endsWith('.svg') && r.slug ? `/logos/${r.slug}.png` : (r.logo || `/logos/${r.slug}.png`));
+
   return {
     type: 'broker',
     slug: r.slug,
     name: r.name,
-    logo: r.logo ?? '',
+    logo: normalizedLogo,
     logoColor: r.logoColor,
     jurisdictions: r.jurisdictions ?? [],
     jurisdictionIds: r.jurisdictionIds ?? [],
@@ -144,6 +170,7 @@ function hydrateBroker(r: RawBroker): BrokerEntity {
     headquarters: r.headquarters,
     founded: r.founded,
     affiliateUrl: r.affiliateUrl,
+    operationalStatus: r.operationalStatus,
   };
 }
 
@@ -155,11 +182,13 @@ function hydratePropFirm(r: RawPropFirm): PropFirmEntity {
     if (!Number.isNaN(nk)) pricing[nk] = v;
   }
 
+  const normalizedLogo = r.logo === '' ? '' : r.logo || `/logos/${r.slug}.png`;
+
   return {
     type: 'prop-firm',
     slug: r.slug,
     name: r.name,
-    logo: r.logo ?? '',
+    logo: normalizedLogo,
     logoColor: r.logoColor,
     evaluationModel: r.evaluationModel ?? '2-step',
     trustScore: r.rating,
@@ -171,6 +200,9 @@ function hydratePropFirm(r: RawPropFirm): PropFirmEntity {
     headquarters: r.headquarters,
     founded: r.founded,
     affiliateUrl: r.affiliateUrl,
+    operationalStatus: r.operationalStatus,
+    pricingVerified: r.pricingVerified === true,
+    pricingCurrency: r.pricingCurrency ?? 'USD',
   };
 }
 
@@ -178,8 +210,8 @@ function hydratePropFirm(r: RawPropFirm): PropFirmEntity {
  * Exports consumed by the hero components.
  * ------------------------------------------------------------------ */
 
-const rawBrokers = (generatedBrokersJson as { brokers: RawBroker[] }).brokers;
-const rawPropFirms = (generatedPropFirmsJson as { propFirms: RawPropFirm[] }).propFirms;
+const rawBrokers = (generatedBrokersJson as unknown as { brokers: RawBroker[] }).brokers;
+const rawPropFirms = (generatedPropFirmsJson as unknown as { propFirms: RawPropFirm[] }).propFirms;
 
 // Filter to valid brokers only, then sort by trust score descending so the
 // most reputable entities are pre-selected in the picker.
@@ -190,17 +222,24 @@ export const BROKERS: BrokerEntity[] = rawBrokers
 
 // Validity check for prop firms: non-empty name + at least one account size + rating > 0
 export const PROP_FIRMS: PropFirmEntity[] = rawPropFirms
-  .filter((r) => r.name && r.slug && (r.accountSizes?.length ?? 0) > 0 && r.rating > 0)
+  .filter((r) => r.name && r.slug && (r.accountSizes?.length ?? 0) > 0 && r.rating > 0 && isActiveStatus(r.operationalStatus))
   .map(hydratePropFirm)
   .sort((a, b) => b.trustScore - a.trustScore);
 
-export const LIVE_STATS = generatedLiveStatsJson as {
-  totalPaidOutUSD: number;
-  activeTradersRightNow: number;
-  brokerCount: number;
-  propFirmCount: number;
-  avgMonthlyCashback: number;
-  jurisdictionsCovered?: number;
+// Every headline number on the site is derived from the data itself — never
+// hand-typed — so the copy can't drift from what we actually track.
+const latestCheck = [...BROKERS, ...PROP_FIRMS]
+  .map((e) => e.lastVerified)
+  .filter(Boolean)
+  .sort()
+  .pop() ?? '';
+
+export const LIVE_STATS = {
+  ...(generatedLiveStatsJson as { avgMonthlyCashback?: number }),
+  brokerCount: BROKERS.length,
+  propFirmCount: PROP_FIRMS.length,
+  jurisdictionsCovered: new Set(BROKERS.flatMap((b) => b.jurisdictionIds)).size,
+  latestCheck,
 };
 
 /* ------------------------------------------------------------------

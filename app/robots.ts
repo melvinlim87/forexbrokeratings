@@ -1,10 +1,12 @@
-import { MetadataRoute } from 'next'
+import { MetadataRoute } from 'next';
+import { absoluteUrl } from '@/lib/site.mjs';
 
+// Retired paths (/broker/, /prop-firm/, /preview-hero/) are not disallowed: crawlers must fetch them to see the 301.
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: '*', allow: '/' },
+      { userAgent: '*', allow: '/', disallow: ['/api/'] },
     ],
-    sitemap: 'https://forexbrokeratings.com/sitemap.xml',
+    sitemap: absoluteUrl('/sitemap.xml'),
   }
 }

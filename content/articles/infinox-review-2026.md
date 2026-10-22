@@ -3,7 +3,7 @@ title: "Infinox Review 2026: FCA-Regulated STP/ECN Broker — Premium Execution,
 description: "Infinox 2026 review — FCA-regulated broker (501025) with pure STP/ECN execution, ECN spreads from 0.2 pips, MT4/MT5. Honest breakdown of fees, regulation, pros, cons, and whether the $1,000 minimum is worth it."
 slug: "infinox-review-2026"
 date: "2026-04-01"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["infinox", "forex", "CFD", "review", "fca", "ecn", "stp"]
 featured: false

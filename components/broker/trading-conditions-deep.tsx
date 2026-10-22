@@ -57,7 +57,7 @@ export function TradingConditionsDeep({
       <div className="flex items-center gap-2 mb-2">
         <TrendingDown className="h-4 w-4 text-emerald-400" />
         <h3 className="text-base font-semibold text-white">Trading Conditions</h3>
-        <span className="text-[10px] bg-gray-700/50 text-gray-400 px-1.5 py-0.5 rounded">{accountType}</span>
+        <span className="text-xs bg-gray-700/50 text-gray-400 px-1.5 py-0.5 rounded">{accountType}</span>
       </div>
 
       {/* Compact Quick Stats Row */}
@@ -122,7 +122,7 @@ export function TradingConditionsDeep({
         const displayFees = allFree ? hiddenFees : chargedFees;
         return (
         <div className={`mt-1.5 rounded px-2 py-1.5 ${allFree ? 'bg-emerald-500/5 border border-emerald-500/15' : 'bg-amber-500/5 border border-amber-500/15'}`}>
-          <div className={`flex items-center gap-1 text-[10px] font-semibold uppercase mb-1 ${allFree ? 'text-emerald-400' : 'text-amber-400'}`}>
+          <div className={`flex items-center gap-1 text-xs font-semibold uppercase mb-1 ${allFree ? 'text-emerald-400' : 'text-amber-400'}`}>
             {allFree ? <DollarSign className="h-3 w-3" /> : <AlertCircle className="h-3 w-3" />}
             {allFree ? 'Fee Summary' : 'Watch Out'}
           </div>
@@ -140,9 +140,9 @@ export function TradingConditionsDeep({
 
       {/* Platforms — inline badges */}
       <div className="mt-1.5 flex items-center gap-1.5 flex-wrap">
-        <span className="text-[10px] text-gray-500 uppercase">Platforms:</span>
+        <span className="text-xs text-gray-500 uppercase">Platforms:</span>
         {platforms.map((p, i) => (
-          <span key={i} className="text-[10px] bg-gray-700/50 text-gray-300 px-1.5 py-0.5 rounded">{p}</span>
+          <span key={i} className="text-xs bg-gray-700/50 text-gray-300 px-1.5 py-0.5 rounded">{p}</span>
         ))}
       </div>
     </div>

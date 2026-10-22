@@ -38,3 +38,26 @@ next-env.d.ts
 # Local Netlify folder
 .netlify
 lib/brokers.ts.bak
+
+.next-build
+.next-dev
+# Build folders of the other dev servers and isolated builds (.next-sitecheck, .next-agent-*, ...)
+/.next-*/
+
+# Build archives and deploy responses
+/*.zip
+/deploy_resp.json
+
+# Scratch artifacts from research sessions at the repo root (screenshots, favicons, page dumps)
+/*.png
+/*.jpg
+/*_html.txt
+/temp_test_logos/
+/zoomed_test/
+
+# Generated knowledge graph (rebuilt with `graphify update .`)
+/graphify-out/
+
+# market-news ingest: response cache and private (licensed) source modules
+/scripts/news/.cache/
+/scripts/news/private/

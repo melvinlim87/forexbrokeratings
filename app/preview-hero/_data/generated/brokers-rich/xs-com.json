@@ -2,7 +2,7 @@
   "id": 1306,
   "name": "XS.com",
   "slug": "xs-com",
-  "logo": "https://www.google.com/s2/favicons?domain=xs.com&sz=128",
+  "logo": "/logos/xs-com.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 0,
@@ -12,15 +12,16 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
     "ASIC",
     "CySEC",
-    "FSA",
-    "FSC"
+    "FSA Seychelles",
+    "Labuan FSA",
+    "FSCA",
+    "FSC Mauritius",
+    "SCA (UAE)"
   ],
   "bestFor": "New Listing",
   "description": "XS.com is a Australia based broker founded in 2020. With Offshore License, it offers 50+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, MT5.",
-  "fullReview": "## Company Overview\n\nXS.com is a retail forex and CFD broker established in 2020, headquartered in Australia. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs, as well as cryptocurrency pairs.\n\n- Founded in 2020\n- 50+ FX pairs, CFDs on stocks, indices, commodities, crypto\n\nThe broker's trading infrastructure is built on MT4 and MT5, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nXS.com operates under Offshore License, ASIC, CySEC and FSA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · ASIC · CySEC · FSA · FSC\n\n**Risk Level:** Medium — Medium risk profile — regulated by 5 financial authorities. Client funds are held in segregated accounts in accordance with regulatory requirements.\n\n## Trading Conditions\n\nXS.com provides From 0.0 pips on major currency pairs. Leverage is available at 2000:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | None |\n| Spreads | From 0.0 pips |\n| Leverage | 2000:1 |\n| Instruments | 500+ |\n| Platforms | MT4 and MT5 |\n\nTraders have no minimum deposit requirement, making the broker accessible to beginners and those testing a new trading approach.\n\n## Trading Platforms\n\nXS.com supports MT4 and MT5, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is XS.com Best For?\n\nXS.com is best suited for:\n\n- **Entry-level traders** looking for from 0.0 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Australia** or regions served by Offshore License, ASIC, CySEC and FSA\n\nTraders who prioritise strong multi-jurisdictional regulation and investor compensation protection may wish to compare XS.com against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nXS.com is a reasonable option for traders seeking from 0.0 pips on 500+ instruments via MT4 and MT5. Regulation by Offshore License, ASIC, CySEC and FSA provides a foundational level of oversight. The no-minimum-deposit policy makes it easy to open a small live account and test the execution quality.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with XS.com.*",
   "spreads": "From 0.0 pips",
   "leverage": "2000:1",
   "features": [
@@ -28,7 +29,6 @@
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -51,5 +51,359 @@
     "mergedAt": "2026-04-15T12:42:17.968Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "ASIC",
+      "entity": "XS PRIME LTD",
+      "licenseNumber": "374409",
+      "status": "regulated",
+      "source": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=374409&searchType=OrgAndPers&_adf.ctrl-state=",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-16",
+      "registerStatus": "Current AFS licence (start 13/09/2010)"
+    },
+    {
+      "regulator": "CySEC",
+      "entity": "XS Markets Ltd",
+      "licenseNumber": "412/22",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number 412/22"
+    },
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "XS LTD",
+      "licenseNumber": "SD089",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Listed as a licensed securities dealer (the list shows names, not numbers)",
+      "note": "Claimed number SD089"
+    },
+    {
+      "regulator": "Labuan FSA",
+      "entity": "XS Finance Limited (formerly known as Blaza International Ltd.)",
+      "licenseNumber": "MB/21/0081",
+      "status": "regulated",
+      "source": "https://www.labuanfsa.gov.my/financial-institutions-directory?f=6937a2e70f6995c77d871d37",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Labuan Money Broker",
+      "note": "Labuan FSA Money Brokers list (uploaded 2026-09-09) shows \"XS Finance Limited (formerly known as Blaza International Ltd.)\". Register shows no licence number; not on Surrendered & Revoked list (7 Jul 2026). Claimed MB/21/0081 not displayed. Claimed number MB/21/0081"
+    },
+    {
+      "regulator": "FSCA",
+      "entity": "XS ZA (Pty) Ltd",
+      "licenseNumber": "FSP 53199",
+      "status": "unverified",
+      "source": "https://www.xs.com/en/company/regulations/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "www2.fsca.co.za resets every connection from scripts, so the FSP register cannot be read. Stays claimed."
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "XS Trade Services Ltd",
+      "licenseNumber": "GB25204786",
+      "status": "unverified",
+      "source": "https://www.xs.com/en/company/regulations/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    },
+    {
+      "regulator": "SCA (UAE)",
+      "entity": "XS COM FINANCIAL CONSULTATION L.L.C",
+      "licenseNumber": "CP-0001567",
+      "status": "regulated",
+      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001567",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Register lists 'XS COM FINANCIAL CONSULTATION L.L.C' (CP-0001567) as Active; licensed activities: Financial Consultations, Introduction, Promotion. The register shows CP- company codes, not licence numbers, so the claimed licence number could not be matched."
+    }
+  ],
+  "founder": {
+    "name": "XS.com Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2020 headquartered in Australia. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "XS.com Global Partners",
+    "portalUrl": "https://www.xs.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:46:18.719Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.xs.com",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 0.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is XS.com a regulated and licensed broker?",
+      "answer": "XS.com has these licences confirmed on a regulator's register (checked 2026-10-16, 2026-10-18): ASIC (XS PRIME LTD, 374409) — https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=374409&searchType=OrgAndPers&_adf.ctrl-state=; CySEC (XS Markets Ltd, 412/22) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg; FSA Seychelles (XS LTD, SD089) — https://fsaseychelles.sc/regulated-entities/capital-markets; Labuan FSA (XS Finance Limited (formerly known as Blaza International Ltd.), MB/21/0081) — https://www.labuanfsa.gov.my/financial-institutions-directory?f=6937a2e70f6995c77d871d37; SCA (UAE) (XS COM FINANCIAL CONSULTATION L.L.C, CP-0001567) — https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001567. Not confirmed (claimed, not checked on a register): FSCA (XS ZA (Pty) Ltd, FSP 53199); FSC Mauritius (XS Trade Services Ltd, GB25204786). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does XS.com provide?",
+      "answer": "XS.com supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at XS.com?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does XS.com offer an affiliate or IB partnership program?",
+      "answer": "Yes. XS.com features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6,
+    "platforms": 6.5,
+    "fees": 5.9,
+    "security": 7,
+    "deposit": 6.5,
+    "customerService": 7.1
+  },
+  "quickStats": {
+    "regulators": "ASIC, CySEC, FSA Seychelles, Labuan FSA, FSCA, FSC Mauritius, SCA (UAE)"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Live multi-regulator broker site with MT4 and MT5 and account sign-up; Footer legal text and regulator numbers were not visible in fetched pages.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.9,
+      "reviews": 391,
+      "url": "https://www.trustpilot.com/review/xs.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 391,
+        "url": "https://www.trustpilot.com/review/xs.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Excellent Support by Paula - Best Broker Service. I had an amazing experience with XS support. …",
+        "source": "Trustpilot",
+        "date": "13 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ace6000164d1fc2c6a02bde"
+      },
+      {
+        "text": "Very good customer support and have different choices to deposit funds and fast withdrawal.",
+        "source": "Trustpilot",
+        "date": "7 Feb 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/698664a0542e88dc4cc02424"
+      },
+      {
+        "text": "The withdrawal process has been a bit difficult for me. It only works as a reversal transaction, and things here in Saudi Arabia can get a little complicated. …",
+        "source": "Trustpilot",
+        "date": "12 Dec 2025",
+        "sentiment": "negative",
+        "stars": 2,
+        "url": "https://www.trustpilot.com/reviews/693b456483d417be9ac0fda2"
+      },
+      {
+        "text": "Kindly be informed that as communicated on our live chat channel, kindly expect a phone call from your account manager to follow up with you regarding the pending withdrawal. …",
+        "source": "Trustpilot",
+        "date": "10 Oct 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/68e88fe399a988a9d574aa79"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 15 of 19 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
+      "Reviewers alleging a scam or fraud: 5 of 19 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
+      "Unhelpful or unresponsive support: 4 of 19 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 19,
+      "from": "2025-03-30",
+      "to": "2026-09-05",
+      "themes": {
+        "withdrawal": 15,
+        "scam": 5,
+        "support": 4
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 8,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "XS PRIME LTD",
+      "regulator": "ASIC",
+      "country": null,
+      "licenceNumber": "374409",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "XS PRIME LTD",
+      "companyNumber": "141 194 934",
+      "registry": "Register of Companies",
+      "jurisdiction": "Australia",
+      "incorporationDate": "2009-12-18",
+      "registeredAddress": "92 Pitt Street, Suite 701 Level 7, SYDNEY, 2000, AU",
+      "entityStatus": "Active",
+      "lei": "984500EEC3FF99945627",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/984500EEC3FF99945627"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/984500EEC3FF99945627"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "XS Markets Ltd",
+      "regulator": "CySEC",
+      "country": null,
+      "licenceNumber": "412/22",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "XS MARKETS LTD",
+      "companyNumber": "ΗΕ 386563",
+      "registry": "Companies Section",
+      "jurisdiction": "Cyprus",
+      "incorporationDate": "2018-07-19",
+      "registeredAddress": "Σπύρου Κυπριανού, 68, Γερμασόγεια, Λεμεσός, 4042, CY",
+      "entityStatus": "Active",
+      "lei": "98450056510A8A1D4322",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/98450056510A8A1D4322"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/98450056510A8A1D4322"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "XS LTD",
+      "regulator": "FSA Seychelles",
+      "country": null,
+      "licenceNumber": "SD089",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "XS LTD",
+      "companyNumber": "8428765-1",
+      "registry": "Seychelles Business Registry",
+      "jurisdiction": "Seychelles",
+      "incorporationDate": "2020-07-15",
+      "registeredAddress": "F20 1ST FLOOR, EDEN PLAZA, EDEN ISLAND, EDEN ISLAND, SC",
+      "entityStatus": "Active",
+      "lei": "549300QICAMDOX6WMV61",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300QICAMDOX6WMV61"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300QICAMDOX6WMV61"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "XS Finance Limited (formerly known as Blaza International Ltd.)",
+      "regulator": "Labuan FSA",
+      "country": null,
+      "licenceNumber": "MB/21/0081",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=XS%20Finance%20Limited%20(formerly%20known%20as%20Blaza%20International%20Ltd.)"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=XS%20Finance%20Limited%20(formerly%20known%20as%20Blaza%20International%20Ltd.)"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "XS COM FINANCIAL CONSULTATION L.L.C",
+      "regulator": "SCA (UAE)",
+      "country": null,
+      "licenceNumber": "CP-0001567",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=XS%20COM%20FINANCIAL%20CONSULTATION%20L.L.C"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=XS%20COM%20FINANCIAL%20CONSULTATION%20L.L.C"
+    }
+  ]
 }

@@ -4,50 +4,75 @@
       "type": "prop-firm",
       "slug": "surgetrader",
       "name": "SurgeTrader",
-      "logo": "https://www.google.com/s2/favicons?domain=surgetrader.com&sz=128",
+      "logo": "/logos/surgetrader.png",
       "logoColor": "#FBBF24",
-      "rating": 8.8,
-      "evaluationModel": "2-step",
+      "rating": 1,
+      "evaluationModel": "1-step",
       "accountSizes": [
-        10000,
         25000,
         50000,
         100000,
-        200000
+        250000,
+        500000,
+        1000000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 250,
+          "discounted": 250,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 400,
+          "discounted": 400,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 700,
+          "discounted": 700,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "250000": {
+          "standard": 1800,
+          "discounted": 1800,
+          "additionalRebate": 0
+        },
+        "500000": {
+          "standard": 3500,
+          "discounted": 3500,
+          "additionalRebate": 0
+        },
+        "1000000": {
+          "standard": 6500,
+          "discounted": 6500,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "75% standard, up to 90% with add-on",
+      "lastVerified": "2026-10-15",
       "popularityRank": 26,
       "headquarters": "USA",
       "founded": "2021",
-      "affiliateUrl": "https://www.surgetrader.com"
+      "affiliateUrl": "https://www.surgetrader.com",
+      "operationalStatus": "defunct",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "1 Phase Audition (final pricing, 2024)",
+      "trustpilot": {
+        "rating": 3.8,
+        "count": 1245,
+        "url": "https://www.trustpilot.com/review/www.surgetrader.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2024-05-24",
+          "issuer": "SurgeTrader (self)",
+          "summary": "Announced closure and cessation of all operations after Match Trade Technologies terminated its platform.",
+          "source": "https://web.archive.org/web/20240526140942/https://surgetrader.com/"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -56,47 +81,53 @@
       "logo": "/logos/earn2trade.png",
       "logoColor": "#A78BFA",
       "rating": 8.3,
-      "evaluationModel": "1-step",
+      "evaluationModel": "subscription",
       "accountSizes": [
         25000,
         50000,
-        100000,
-        150000,
-        200000
+        100000
       ],
       "pricing": {
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 150,
+          "discounted": 150,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 190,
+          "discounted": 190,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "150000": {
-          "standard": 499,
-          "discounted": 424,
-          "additionalRebate": 50
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 350,
+          "discounted": 350,
+          "additionalRebate": 0
         }
       },
       "profitSplit": "80% → 80%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 1,
       "headquarters": "Sheridan, Wyoming, USA",
       "founded": 2017,
-      "affiliateUrl": "https://earn2trade.com"
+      "affiliateUrl": "https://earn2trade.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Trader Career Path (TCP)",
+      "promotions": [
+        {
+          "code": "BOTH50",
+          "discount": "50% off Evaluations and resets",
+          "validUntil": "No end date stated",
+          "source": "https://earn2trade.com"
+        }
+      ],
+      "warnings": [],
+      "trustpilot": {
+        "rating": 4.5,
+        "count": 5018,
+        "url": "https://www.trustpilot.com/review/www.earn2trade.com",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -105,53 +136,83 @@
       "logo": "/logos/fundingpips.png",
       "logoColor": "#34D399",
       "rating": 8.3,
-      "evaluationModel": "1-step",
+      "evaluationModel": "2-step",
       "accountSizes": [
         5000,
         10000,
         25000,
         50000,
-        100000,
-        200000
+        100000
       ],
       "pricing": {
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 36,
+          "discounted": 36,
+          "additionalRebate": 0
         },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 66,
+          "discounted": 66,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 177,
+          "discounted": 177,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 299,
+          "discounted": 299,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 522,
+          "discounted": 522,
+          "additionalRebate": 0
         }
       },
       "profitSplit": "80% → 100%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 2,
       "headquarters": "Dubai, UAE (IFZA Business Park, Premises NO. 19948-001)",
       "founded": 2022,
-      "affiliateUrl": "https://fundingpips.com"
+      "affiliateUrl": "https://fundingpips.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "2-Step Standard",
+      "promotions": [
+        {
+          "code": "FP",
+          "discount": "25% off all challenges (review-site claim)",
+          "validUntil": "unknown",
+          "source": "https://propfirmsfinder.com/prop-firm/fundingpips/challenges/"
+        },
+        {
+          "code": "HELLO",
+          "discount": "20% off first challenge (review-site claim)",
+          "validUntil": "unknown",
+          "source": "https://propfirmsfinder.com/prop-firm/fundingpips/challenges/"
+        },
+        {
+          "code": "2C14A034",
+          "discount": "20% off all challenges (review-site claim)",
+          "validUntil": "unknown",
+          "source": "https://propfirmsfinder.com/prop-firm/fundingpips/challenges/"
+        },
+        {
+          "code": "GET20",
+          "discount": "20% (dated Feb 2026, likely stale)",
+          "validUntil": "unknown",
+          "source": "https://propfirmmap.com/blog/fundingpips-review-2026-trustpilot-rating-safety-grade-challenge-prices"
+        }
+      ],
+      "warnings": [],
+      "trustpilot": {
+        "rating": 4.5,
+        "count": 70613,
+        "url": "https://www.trustpilot.com/review/fundingpips.com",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -165,48 +226,54 @@
         25000,
         50000,
         100000,
-        150000,
-        250000,
-        300000
+        150000
       ],
       "pricing": {
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 177,
+          "discounted": 177,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 197,
+          "discounted": 197,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
+          "standard": 297,
           "discounted": 297,
-          "additionalRebate": 35
+          "additionalRebate": 0
         },
         "150000": {
-          "standard": 499,
-          "discounted": 424,
-          "additionalRebate": 50
-        },
-        "250000": {
-          "standard": 799,
-          "discounted": 679,
-          "additionalRebate": 80
-        },
-        "300000": {
-          "standard": 949,
-          "discounted": 807,
-          "additionalRebate": 95
+          "standard": 397,
+          "discounted": 397,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "100% (first $25K) → 90% (after $25K)",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "100% of first $25,000 cumulative withdrawals, then 90%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 3,
-      "headquarters": "Austin, Texas, USA",
+      "headquarters": "Austin, Texas, USA (single third-party source)",
       "founded": 2021,
-      "affiliateUrl": "https://apextraderfunding.com"
+      "affiliateUrl": "https://apextraderfunding.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Apex EOD Evaluation (4.0)",
+      "trustpilot": {
+        "rating": 4.2,
+        "count": 21345,
+        "url": "https://www.trustpilot.com/review/apextraderfunding.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "APEX90",
+          "discount": "90% off evaluation fee (not PA activation fee); PropFirmMap says live on Apex deals page as of its 2026-04-18 check; ProPTradingVibes says Apex runs recurring public 80-90% promos",
+          "validUntil": "unknown - confirm at checkout",
+          "source": "https://propfirmmap.com/blog/apex-trader-funding-review-2026-payouts-profit-split-otp"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -217,63 +284,88 @@
       "rating": 8,
       "evaluationModel": "multi",
       "accountSizes": [
-        26000,
+        5000,
+        10000,
+        25000,
         50000,
         100000,
-        200000,
-        400000,
-        1000000,
-        2000000,
-        4000000
+        200000
       ],
       "pricing": {
-        "26000": {
-          "standard": 127,
-          "discounted": 108,
-          "additionalRebate": 13
+        "5000": {
+          "standard": 48,
+          "discounted": 48,
+          "additionalRebate": 0
+        },
+        "10000": {
+          "standard": 88,
+          "discounted": 88,
+          "additionalRebate": 0
+        },
+        "25000": {
+          "standard": 188,
+          "discounted": 188,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 288,
+          "discounted": 288,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 488,
+          "discounted": 488,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
-        },
-        "400000": {
-          "standard": 1249,
-          "discounted": 1062,
-          "additionalRebate": 125
-        },
-        "1000000": {
-          "standard": 3049,
-          "discounted": 2592,
-          "additionalRebate": 305
-        },
-        "2000000": {
-          "standard": 6049,
-          "discounted": 5142,
-          "additionalRebate": 605
-        },
-        "4000000": {
-          "standard": 12049,
-          "discounted": 10242,
-          "additionalRebate": 1205
+          "standard": 798,
+          "discounted": 798,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 100%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% standard config; customizable (higher payout/drawdown raises price)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 4,
       "headquarters": "Dallas, Texas, United States",
       "founded": 2021,
-      "affiliateUrl": "https://www.e8markets.com"
+      "affiliateUrl": "https://e8markets.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "E8 One",
+      "promotions": [
+        {
+          "code": "E8",
+          "discount": "First-order discount, about 30% (homepage shows E8 One 100K $488 -> $342)",
+          "validUntil": "unknown",
+          "source": "https://e8markets.com/"
+        },
+        {
+          "code": "E8PATH",
+          "discount": "20% coupon advertised on E8 evaluation page (applies to a different/legacy plan layout; unclear)",
+          "validUntil": "unknown",
+          "source": "https://evaluation.e8markets.com/"
+        },
+        {
+          "code": "VIBES",
+          "discount": "10% (affiliate code of PropTradingVibes)",
+          "validUntil": "unknown",
+          "source": "https://proptradingvibes.com/blog/e8-markets-pricing"
+        },
+        {
+          "code": "SK10 / CHUN",
+          "discount": "10% / 5% - unconfirmed (audio-listing/SEO pages only)",
+          "validUntil": "unknown",
+          "source": ""
+        }
+      ],
+      "warnings": [],
+      "trustpilot": {
+        "rating": null,
+        "count": 3307,
+        "url": "https://www.trustpilot.com/review/e8markets.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      }
     },
     {
       "type": "prop-firm",
@@ -284,7 +376,6 @@
       "rating": 7.8,
       "evaluationModel": "2-step",
       "accountSizes": [
-        5000,
         10000,
         25000,
         50000,
@@ -292,55 +383,69 @@
         200000
       ],
       "pricing": {
-        "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
-        },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 97,
+          "discounted": 97,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 197,
+          "discounted": 197,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 297,
+          "discounted": 297,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 497,
+          "discounted": 497,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 997,
+          "discounted": 997,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → Up to 100%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "up to 90% (product page); 'up to 100%' on homepage",
+      "lastVerified": "2026-10-15",
       "popularityRank": 5,
       "headquarters": "Dubai, UAE",
       "founded": 2023,
-      "affiliateUrl": "https://brightfunded.com/"
+      "affiliateUrl": "https://brightfunded.com",
+      "pricingVerified": true,
+      "pricingCurrency": "EUR",
+      "pricingProgram": "2-Step Classic",
+      "promotions": [
+        {
+          "code": "DOUBLE25",
+          "discount": "25% off + 15% Evaluation Profit Reward + free account on payout ('Double Up Offer') Checkout",
+          "validUntil": "2026-10-19",
+          "source": "https://brightfunded.com"
+        }
+      ],
+      "warnings": [],
+      "trustpilot": {
+        "rating": null,
+        "count": 573,
+        "url": "https://www.trustpilot.com/review/brightfunded.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      }
     },
     {
       "type": "prop-firm",
       "slug": "fundednext",
       "name": "FundedNext",
-      "logo": "https://www.google.com/s2/favicons?domain=fundednext.com&sz=128",
+      "logo": "/logos/fundednext.png",
       "logoColor": "#34D399",
       "rating": 7.8,
       "evaluationModel": "2-step",
       "accountSizes": [
         6000,
-        10000,
+        15000,
         25000,
         50000,
         100000,
@@ -348,42 +453,72 @@
       ],
       "pricing": {
         "6000": {
-          "standard": 67,
-          "discounted": 57,
-          "additionalRebate": 7
+          "standard": 59.99,
+          "discounted": 60,
+          "additionalRebate": 0
         },
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+        "15000": {
+          "standard": 119.99,
+          "discounted": 120,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 199.99,
+          "discounted": 200,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 299.99,
+          "discounted": 300,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 549.99,
+          "discounted": 550,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 1099.99,
+          "discounted": 1100,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80-85% → 95%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% standard; 90% on-demand option (40% best-day rule); 95% with Lifetime add-on",
+      "lastVerified": "2026-10-15",
       "popularityRank": 6,
       "headquarters": "Saint Vincent and the Grenadines",
       "founded": 2022,
-      "affiliateUrl": "https://www.fundednext.com"
+      "affiliateUrl": "https://www.fundednext.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Stellar 2-Step (CFD)",
+      "promotions": [
+        {
+          "code": "STOCT",
+          "discount": "Up to 40% off globally / up to 30% USA (October Starter Offer) Only Stellar 2-Step $6K, Stellar 1-Step $6K, Stellar Lite $5K, Stellar Instant $2K",
+          "validUntil": "No end date stated",
+          "source": "https://help.fundednext.com/en/articles/17277162-what-is-the-fundednext-stellar-october-starter-offer"
+        },
+        {
+          "code": "INSTANT30",
+          "discount": "30% off Stellar Instant",
+          "validUntil": "No end date stated",
+          "source": "https://help.fundednext.com/en/articles/16843936"
+        },
+        {
+          "code": "START6K",
+          "discount": "Up to 50% off Stellar 2-Step $6K challenge",
+          "validUntil": "No end date stated",
+          "source": "https://propfirmmap.com/deals/fundednext"
+        }
+      ],
+      "warnings": [],
+      "trustpilot": {
+        "rating": 4.5,
+        "count": 81770,
+        "url": "https://www.trustpilot.com/review/fundednext.com",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -392,7 +527,7 @@
       "logo": "/logos/blueguardian.png",
       "logoColor": "#34D399",
       "rating": 7.5,
-      "evaluationModel": "1-step",
+      "evaluationModel": "instant",
       "accountSizes": [
         5000,
         10000,
@@ -400,51 +535,95 @@
         50000,
         100000,
         200000,
+        300000,
         400000
       ],
       "pricing": {
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 72,
+          "discounted": 47,
+          "additionalRebate": 0
         },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 100,
+          "discounted": 65,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 208,
+          "discounted": 135,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 324,
+          "discounted": 211,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 623,
+          "discounted": 405,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 954,
+          "discounted": 620,
+          "additionalRebate": 0
+        },
+        "300000": {
+          "standard": 1712,
+          "discounted": 1113,
+          "additionalRebate": 0
         },
         "400000": {
-          "standard": 1249,
-          "discounted": 1062,
-          "additionalRebate": 125
+          "standard": 2200,
+          "discounted": 1430,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% default, 90% with add-on",
+      "lastVerified": "2026-10-15",
       "popularityRank": 7,
       "headquarters": "Dubai Silicon Oasis, UAE (operations); Saint Lucia (legal registration)",
       "founded": 2021,
-      "affiliateUrl": "https://www.blueguardian.com"
+      "affiliateUrl": "https://www.blueguardian.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Instant Standard (CFD, no evaluation)",
+      "promoCode": {
+        "code": "HALLOWEEN",
+        "discount": "35% off All accounts, CFDs and Futures",
+        "validUntil": "No end date stated",
+        "source": "https://www.blueguardian.com"
+      },
+      "trustpilot": {
+        "rating": null,
+        "count": 2114,
+        "url": "https://www.trustpilot.com/review/blueguardian.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "HALLOWEEN",
+          "discount": "35% off All accounts, CFDs and Futures",
+          "validUntil": "No end date stated",
+          "source": "https://www.blueguardian.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "Rating unavailable due to breach of Trustpilot guidelines; profile restricted; fake reviews removed. 63% 5-star, 23% 1-star of 2,112 reviews.",
+          "source": "https://www.trustpilot.com/review/blueguardian.com"
+        },
+        {
+          "date": "2025-11",
+          "issuer": "Blue Guardian rules",
+          "summary": "News trading fully banned on Instant Standard accounts bought after 13 Nov 2025; Guardian Shield auto-closes trades at 2% floating loss (1% Instant), first breach cuts split to 50% permanently.",
+          "source": "https://propfirmmap.com/firms/blueguardian"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -463,37 +642,61 @@
       ],
       "pricing": {
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 89,
+          "discounted": 89,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 250,
+          "discounted": 250,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 345,
+          "discounted": 345,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 540,
+          "discounted": 540,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 1080,
+          "discounted": 1080,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% scaling to 90%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 8,
       "headquarters": "Prague, Czech Republic",
-      "founded": 2015,
-      "affiliateUrl": "https://ftmo.com/en/"
+      "founded": "2015",
+      "affiliateUrl": "https://ftmo.com/en",
+      "pricingVerified": true,
+      "pricingCurrency": "EUR",
+      "pricingProgram": "FTMO Challenge (2-Step)",
+      "trustpilot": {
+        "rating": 4.8,
+        "count": 54573,
+        "url": "https://www.trustpilot.com/review/ftmo.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "(none - no code needed)",
+          "discount": "20% off $100K 1-Step Challenge (100K 1-Step 399 EUR from 499; 2-Step 100K 439 EUR from 540 per PropFirmMap)",
+          "validUntil": "unknown (banner still live on official site 2026-10-15; PropFirmMap listed 31 Aug 2026)",
+          "source": "https://ftmo.com/en/"
+        },
+        {
+          "code": "none",
+          "discount": "FTMO does not publish standard discount codes",
+          "validUntil": "",
+          "source": "https://propfirmmap.com/firms/ftmo"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -502,53 +705,90 @@
       "logo": "/logos/the5ers.png",
       "logoColor": "#60A5FA",
       "rating": 7.5,
-      "evaluationModel": "1-step",
+      "evaluationModel": "2-step",
       "accountSizes": [
+        2500,
         5000,
-        20000,
-        40000,
-        60000,
-        100000,
-        250000
+        10000,
+        25000,
+        50000,
+        100000
       ],
       "pricing": {
+        "2500": {
+          "standard": 19,
+          "discounted": 19,
+          "additionalRebate": 0
+        },
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 35,
+          "discounted": 35,
+          "additionalRebate": 0
         },
-        "20000": {
-          "standard": 109,
-          "discounted": 93,
-          "additionalRebate": 11
+        "10000": {
+          "standard": 69,
+          "discounted": 69,
+          "additionalRebate": 0
         },
-        "40000": {
-          "standard": 169,
-          "discounted": 144,
-          "additionalRebate": 17
+        "25000": {
+          "standard": 176,
+          "discounted": 176,
+          "additionalRebate": 0
         },
-        "60000": {
-          "standard": 229,
-          "discounted": 195,
-          "additionalRebate": 23
+        "50000": {
+          "standard": 249,
+          "discounted": 249,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "250000": {
-          "standard": 799,
-          "discounted": 679,
-          "additionalRebate": 80
+          "standard": 405,
+          "discounted": 405,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "50-80% (varies by program) → 100%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% scaling to 100%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 9,
       "headquarters": "Ra'anana, Israel (with additional office in London, UK)",
-      "founded": 2016,
-      "affiliateUrl": "https://www.the5ers.com/"
+      "founded": "2016",
+      "affiliateUrl": "https://www.the5ers.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "High Stakes (2-Step)",
+      "trustpilot": {
+        "rating": 4.7,
+        "count": 39946,
+        "url": "https://www.trustpilot.com/review/the5ers.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "(no code)",
+          "discount": "Summer Plan: $100K 2-Step for $149 (10/5) or $179 (8/5); 100K 1-Step $249; 200K 2-Step $249/$279 - 'limited time', no end date stated",
+          "validUntil": "not stated",
+          "source": "https://www.the5ers.com/summer-plan"
+        },
+        {
+          "code": "GODFUNDED",
+          "discount": "10% off (affiliate listing)",
+          "validUntil": "unverified",
+          "source": "https://thegodfunded.com/en/firms/the5ers"
+        },
+        {
+          "code": "FTR10",
+          "discount": "10% off (affiliate listing)",
+          "validUntil": "unverified",
+          "source": "https://curvedtrading.com/articles/en/reviews/the5ers-review/"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-09",
+          "issuer": "PropFirmMap",
+          "summary": "Drawdown rules changed ~1 month earlier to Summer Plan terms; one verified review alleges undisclosed overnight P/L counting against daily loss.",
+          "source": "https://propfirmmap.com/firms/the5ers"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -557,7 +797,7 @@
       "logo": "/logos/topstep.png",
       "logoColor": "#F87171",
       "rating": 7.5,
-      "evaluationModel": "1-step",
+      "evaluationModel": "subscription",
       "accountSizes": [
         50000,
         100000,
@@ -565,27 +805,59 @@
       ],
       "pricing": {
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 49,
+          "discounted": 49,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 99,
+          "discounted": 99,
+          "additionalRebate": 0
         },
         "150000": {
-          "standard": 499,
-          "discounted": 424,
-          "additionalRebate": 50
+          "standard": 199,
+          "discounted": 199,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "100% of first $10K in profits → 90% thereafter",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "90%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 10,
       "headquarters": "Chicago, Illinois, United States",
       "founded": 2012,
-      "affiliateUrl": "https://www.topstep.com/"
+      "affiliateUrl": "https://www.topstep.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingPeriod": "month",
+      "pricingProgram": "Trading Combine - Standard path",
+      "trustpilot": {
+        "rating": 3.7,
+        "count": 14946,
+        "url": "https://www.trustpilot.com/review/topstep.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "(automatic)",
+          "discount": "Promotional monthly pricing applied at checkout (list $165/$325/$375 for 50K/100K/150K per propfirmsfinder; shown $49-$199); Responsible Trading Advantage discount -$10/-$20/-$30 per month",
+          "validUntil": "rolling",
+          "source": "https://www.topstep.com/topstep-prop/"
+        },
+        {
+          "code": "none confirmed",
+          "discount": "No public discount code confirmed",
+          "validUntil": "",
+          "source": "https://propfirmmap.com/firms/topstep"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-04",
+          "issuer": "Topstep rule changes",
+          "summary": "Payout caps reduced for new $50K/$100K No Activation Fee Combines from 28 Apr 2026 (single-source: tradecovex)",
+          "source": "https://tradecovex.com/guides/topstep-rule-changes-2026"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -594,61 +866,86 @@
       "logo": "/logos/ftuk.png",
       "logoColor": "#A78BFA",
       "rating": 7.3,
-      "evaluationModel": "2-step",
+      "evaluationModel": "1-step",
       "accountSizes": [
         5000,
         10000,
         25000,
         50000,
         100000,
-        150000
+        200000
       ],
       "pricing": {
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 65,
+          "discounted": 65,
+          "additionalRebate": 0
         },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 107,
+          "discounted": 107,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 213,
+          "discounted": 213,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 383,
+          "discounted": 383,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 681,
+          "discounted": 681,
+          "additionalRebate": 0
         },
-        "150000": {
-          "standard": 499,
-          "discounted": 424,
-          "additionalRebate": 50
+        "200000": {
+          "standard": 1209,
+          "discounted": 1209,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "70-80% (varies by program) → up to 80%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "up to 80% (starts 60-65%)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 11,
       "headquarters": "London, United Kingdom",
       "founded": 2021,
-      "affiliateUrl": "https://ftuk.com/affiliate-register"
+      "affiliateUrl": "https://ftuk.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Flex Challenge (pay after you pass)",
+      "trustpilot": {
+        "rating": 3.9,
+        "count": 786,
+        "url": "https://www.trustpilot.com/review/ftuk.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "FTUK30",
+          "discount": "30% off Instant Funding plans",
+          "validUntil": "No end date stated",
+          "source": "https://ftuk.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-09",
+          "issuer": "PropFirmMap",
+          "summary": "Recent rule changes affecting profit split, payout frequency, drawdown; TradingFunds acquisition migration problems reported by Trustpilot reviewers.",
+          "source": "https://propfirmmap.com/firms/ftuk"
+        }
+      ]
     },
     {
       "type": "prop-firm",
       "slug": "true-forex-funds",
       "name": "True Forex Funds",
-      "logo": "https://www.google.com/s2/favicons?domain=trueforexfunds.com&sz=128",
+      "logo": "/logos/true-forex-funds.png",
       "logoColor": "#FBBF24",
-      "rating": 7.3,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -685,11 +982,28 @@
         }
       },
       "profitSplit": "80% → 80%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 12,
       "headquarters": "Győr, Hungary",
-      "founded": 2021,
-      "affiliateUrl": "https://www.trueforexfunds.com"
+      "founded": "2021",
+      "affiliateUrl": "https://www.trueforexfunds.com",
+      "operationalStatus": "defunct",
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2024-05",
+          "issuer": "Company / Finance Magnates",
+          "summary": "Firm announced it ceased all operations due to financial insolvency; payouts blocked, no receiver appointed. Also on CFTC Registration Deficient list since June 2023 (single secondary source).",
+          "source": "https://www.financemagnates.com/forex/prop-trading-true-forex-funds-shuts-down/"
+        }
+      ],
+      "trustpilot": {
+        "rating": null,
+        "count": 2948,
+        "url": "https://www.trustpilot.com/review/trueforexfunds.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      }
     },
     {
       "type": "prop-firm",
@@ -700,51 +1014,75 @@
       "rating": 7.2,
       "evaluationModel": "1-step",
       "accountSizes": [
+        2500,
         5000,
         10000,
-        30000,
+        25000,
         50000,
-        100000,
-        200000
+        100000
       ],
       "pricing": {
+        "2500": {
+          "standard": 29,
+          "discounted": 29,
+          "additionalRebate": 0
+        },
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 49,
+          "discounted": 49,
+          "additionalRebate": 0
         },
         "10000": {
           "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "discounted": 79,
+          "additionalRebate": 0
         },
-        "30000": {
-          "standard": 139,
-          "discounted": 118,
-          "additionalRebate": 14
+        "25000": {
+          "standard": 159,
+          "discounted": 159,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 299,
+          "discounted": 299,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 449,
+          "discounted": 449,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% up to 100% (VIP tiers)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 13,
       "headquarters": "Dubai Silicon Oasis, DDP, Building A1, Dubai, UAE (CTI FZCO); registered in Comoros (License L15969)",
-      "founded": 2020,
-      "affiliateUrl": "https://citytradersimperium.com"
+      "founded": "2018",
+      "affiliateUrl": "https://citytradersimperium.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "1-Step Challenge",
+      "trustpilot": {
+        "rating": 4.2,
+        "count": 1631,
+        "url": "https://www.trustpilot.com/review/citytradersimperium.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "PROOF10",
+          "discount": "10% off Direct Funding",
+          "validUntil": "no end date listed; unverified",
+          "source": "https://propfirmmap.com/firms/citytradersimperium"
+        },
+        {
+          "code": "(no code)",
+          "discount": "Halloween promotion opening 23 Oct 2026",
+          "validUntil": "upcoming",
+          "source": "https://citytradersimperium.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -753,59 +1091,83 @@
       "logo": "/logos/fxify.png",
       "logoColor": "#4ADE80",
       "rating": 7,
-      "evaluationModel": "multi",
+      "evaluationModel": "2-step",
       "accountSizes": [
         5000,
         10000,
+        15000,
         25000,
         50000,
-        100000,
-        200000,
-        400000
+        100000
       ],
       "pricing": {
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 59,
+          "discounted": 44,
+          "additionalRebate": 0
         },
         "10000": {
-          "standard": 79,
+          "standard": 89,
           "discounted": 67,
-          "additionalRebate": 8
+          "additionalRebate": 0
+        },
+        "15000": {
+          "standard": 119,
+          "discounted": 89,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 199,
+          "discounted": 149,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 379,
+          "discounted": 284,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
-        },
-        "400000": {
-          "standard": 1249,
-          "discounted": 1062,
-          "additionalRebate": 125
+          "standard": 549,
+          "discounted": 412,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "Up to 90% → Up to 90% (from day 1 with add-ons)",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "up to 100% (card says up to 100%; headline elsewhere says up to 90%)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 14,
       "headquarters": "London, United Kingdom",
       "founded": 2023,
-      "affiliateUrl": "https://fxify.com"
+      "affiliateUrl": "https://fxify.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Two Phase - Classic (static)",
+      "promoCode": {
+        "code": "REWARD25",
+        "discount": "25% off 'This month's offer': all programmes except Instant Funding Lite",
+        "validUntil": "2026-11-01",
+        "source": "https://fxify.com"
+      },
+      "trustpilot": {
+        "rating": 4.3,
+        "count": 6445,
+        "url": "https://www.trustpilot.com/review/fxify.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "REWARD25",
+          "discount": "25% off 'This month's offer': all programmes except Instant Funding Lite",
+          "validUntil": "2026-11-01",
+          "source": "https://fxify.com"
+        },
+        {
+          "code": "ONESTEP35",
+          "discount": "35% off One Phase, new traders only",
+          "validUntil": "2026-12-31",
+          "source": "https://fxify.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -814,41 +1176,65 @@
       "logo": "/logos/leeloo-trading.png",
       "logoColor": "#FB923C",
       "rating": 7,
-      "evaluationModel": "1-step",
+      "evaluationModel": "subscription",
       "accountSizes": [
         25000,
         50000,
         100000,
-        150000
+        150000,
+        250000,
+        300000
       ],
       "pricing": {
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 250,
+          "discounted": 250,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 280,
+          "discounted": 280,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 320,
+          "discounted": 320,
+          "additionalRebate": 0
         },
         "150000": {
-          "standard": 499,
-          "discounted": 424,
-          "additionalRebate": 50
+          "standard": 405,
+          "discounted": 405,
+          "additionalRebate": 0
+        },
+        "250000": {
+          "standard": 725,
+          "discounted": 725,
+          "additionalRebate": 0
+        },
+        "300000": {
+          "standard": 850,
+          "discounted": 850,
+          "additionalRebate": 0
         }
       },
       "profitSplit": "100% (first $12,500) → 90% (above $12,500)",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 15,
-      "headquarters": "Montana, USA",
+      "headquarters": "Montana, USA (per site 'Montana USA')",
       "founded": 2018,
-      "affiliateUrl": "https://leelootrading.com"
+      "affiliateUrl": "https://leelootrading.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingPeriod": "month",
+      "pricingProgram": "Practice Accounts (monthly recurring)",
+      "trustpilot": {
+        "rating": 3.1,
+        "count": 608,
+        "url": "https://www.trustpilot.com/review/leelootrading.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -893,11 +1279,27 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 27,
-      "headquarters": null,
-      "founded": null,
-      "affiliateUrl": null
+      "headquarters": "United Kingdom (registered office: Harpenden, England)",
+      "founded": "2021",
+      "affiliateUrl": "https://alphacapitalgroup.uk",
+      "trustpilot": {
+        "rating": null,
+        "count": 21973,
+        "url": "https://www.trustpilot.com/review/alphacapitalgroup.uk",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "NIGERIA",
+          "discount": "40% off all accounts (region-targeted code shown on checkout page)",
+          "validUntil": "no expiry shown",
+          "source": "https://alphacapitalgroup.uk"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -905,7 +1307,7 @@
       "name": "Alpha Funded Trader",
       "logo": "/logos/alpha-funded-trader.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -942,11 +1344,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 28,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -955,47 +1360,66 @@
       "logo": "/logos/alpha-funded-trading.png",
       "logoColor": "#F472B6",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "1-step",
       "accountSizes": [
+        5000,
         10000,
         25000,
         50000,
         100000,
-        200000
+        250000
       ],
       "pricing": {
+        "5000": {
+          "standard": 55,
+          "discounted": 55,
+          "additionalRebate": 0
+        },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 100,
+          "discounted": 100,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 200,
+          "discounted": 200,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 350,
+          "discounted": 350,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 500,
+          "discounted": 500,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "250000": {
+          "standard": 800,
+          "discounted": 800,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "90%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 29,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://alphafundedtrading.com",
+      "operationalStatus": "unverified-listing",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "1 Phase (page headings are inconsistent; a separate 2 Phase and an Instant program are also listed)",
+      "promotions": [
+        {
+          "code": "ALPHA",
+          "discount": "10% off Newcomers",
+          "validUntil": "No end date stated",
+          "source": "https://alphafundedtrading.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1040,11 +1464,19 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 30,
-      "headquarters": null,
-      "founded": null,
-      "affiliateUrl": null
+      "headquarters": "United Kingdom (UK-registered, Companies House no. 15655643 per propfirmmap)",
+      "founded": "2024",
+      "affiliateUrl": "https://alpha-futures.com",
+      "trustpilot": {
+        "rating": 4.4,
+        "count": 6171,
+        "url": "https://www.trustpilot.com/review/alpha-futures.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1052,7 +1484,7 @@
       "name": "Alpha Pro",
       "logo": "/logos/alpha-pro.png",
       "logoColor": "#FB923C",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1089,11 +1521,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 31,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1101,7 +1536,7 @@
       "name": "Alpha Trading Fund",
       "logo": "/logos/alpha-trading-fund.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1138,11 +1573,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 32,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1187,11 +1625,27 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 33,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.aquafunded.com",
+      "trustpilot": {
+        "rating": null,
+        "count": 1207,
+        "url": "https://www.trustpilot.com/review/aquafunded.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "SPOOKY",
+          "discount": "25% off, labelled \"Limited Time\" (Halloween banner, also mentions +150% refund)",
+          "validUntil": "no expiry shown",
+          "source": "https://www.aquafunded.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1199,7 +1653,7 @@
       "name": "Bespoke Funding",
       "logo": "/logos/bespoke-funding.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1236,11 +1690,40 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 34,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://bespokefundingprogram.com",
+      "operationalStatus": "defunct",
+      "trustpilot": {
+        "rating": null,
+        "count": 1185,
+        "url": "https://www.trustpilot.com/review/bespokefundingprogram.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "TheTrustedProp",
+          "summary": "Marked CLOSED: \"no longer operating, proceed with caution, do not send funds\" (trust score 39/100).",
+          "source": "https://thetrustedprop.com/prop-firms/bespoke-funding-program/challenges"
+        },
+        {
+          "date": "",
+          "issuer": "Prop Firm Match",
+          "summary": "Delisted citing multiple reports of payout delays and denials.",
+          "source": "https://propfirmmatch.com/futures/unlisted-prop-firms/bespoke-funding-program"
+        },
+        {
+          "date": "",
+          "issuer": "Trustpilot",
+          "summary": "Profile carries a \"company has received regulatory attention\" notice.",
+          "source": "https://www.trustpilot.com/review/bespokefundingprogram.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -1289,7 +1772,9 @@
       "popularityRank": 35,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "blueberryfunded"
     },
     {
       "type": "prop-firm",
@@ -1334,11 +1819,26 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 36,
-      "headquarters": null,
+      "headquarters": "Nicosia, Cyprus (Agias Elenis 4, Michaelides Building, Office 104)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://boutiquefunded.com",
+      "operationalStatus": "unverified-listing",
+      "trustpilot": {
+        "rating": null,
+        "count": 0,
+        "url": "https://www.trustpilot.com/review/boutiquefunded.com"
+      },
+      "promotions": [
+        {
+          "code": "",
+          "discount": "45% off every plan, applied automatically (no code needed)",
+          "validUntil": "2026-10-31",
+          "source": "https://boutiquefunded.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1346,7 +1846,7 @@
       "name": "Capital Funded Trader",
       "logo": "/logos/capital-funded-trader.png",
       "logoColor": "#FB923C",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1383,11 +1883,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 37,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1395,7 +1898,7 @@
       "name": "Capital Prop Trading",
       "logo": "/logos/capital-prop-trading.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1432,11 +1935,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 38,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1444,7 +1950,7 @@
       "name": "Capital Traders Fund",
       "logo": "/logos/capital-traders-fund.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1481,11 +1987,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 39,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1493,7 +2002,7 @@
       "name": "Capital Trading Fund",
       "logo": "/logos/capital-trading-fund.png",
       "logoColor": "#4ADE80",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1530,11 +2039,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 40,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1583,7 +2095,9 @@
       "popularityRank": 41,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "citytradersimperium"
     },
     {
       "type": "prop-firm",
@@ -1591,7 +2105,7 @@
       "name": "Crypto Funded Trader",
       "logo": "/logos/crypto-funded-trader.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1628,11 +2142,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 42,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1640,7 +2157,7 @@
       "name": "Cryptofundy",
       "logo": "/logos/cryptofundy.png",
       "logoColor": "#34D399",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1677,11 +2194,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 43,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1726,11 +2246,19 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 44,
-      "headquarters": null,
-      "founded": null,
-      "affiliateUrl": null
+      "headquarters": "Las Vegas, Nevada, USA",
+      "founded": "2023",
+      "affiliateUrl": "https://daytraders.com",
+      "trustpilot": {
+        "rating": 4.6,
+        "count": 504,
+        "url": "https://www.trustpilot.com/review/daytraders.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1775,11 +2303,19 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 45,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://dnafunded.com",
+      "trustpilot": {
+        "rating": 3.2,
+        "count": 86,
+        "url": "https://www.trustpilot.com/review/dnafunded.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1828,7 +2364,9 @@
       "popularityRank": 46,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "e8-markets"
     },
     {
       "type": "prop-firm",
@@ -1836,7 +2374,7 @@
       "name": "Ecko Funding",
       "logo": "/logos/ecko-funding.png",
       "logoColor": "#A78BFA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1873,11 +2411,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 47,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1885,7 +2426,7 @@
       "name": "Elite Capital Trading",
       "logo": "/logos/elite-capital-trading.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1922,11 +2463,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 48,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1934,7 +2478,7 @@
       "name": "Elite Funded Trader",
       "logo": "/logos/elite-funded-trader.png",
       "logoColor": "#C084FC",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -1971,11 +2515,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 49,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -1983,7 +2530,7 @@
       "name": "Elite Prop Trader",
       "logo": "/logos/elite-prop-trader.png",
       "logoColor": "#A78BFA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2020,11 +2567,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 50,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2069,11 +2619,19 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 51,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://elitetraderfunding.com",
+      "trustpilot": {
+        "rating": 3.8,
+        "count": 1164,
+        "url": "https://www.trustpilot.com/review/elitetraderfunding.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2118,11 +2676,21 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 52,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://elitetradingfund.com",
+      "operationalStatus": "unverified-listing",
+      "promotions": [
+        {
+          "code": "",
+          "discount": "10% off first purchase when signing up to the newsletter (not a code)",
+          "validUntil": "no expiry shown",
+          "source": "https://elitetradingfund.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2167,11 +2735,45 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 53,
-      "headquarters": null,
-      "founded": null,
-      "affiliateUrl": null
+      "headquarters": "Dubai, UAE (Innovation One Building, Level 2, DIFC)",
+      "founded": "2021",
+      "affiliateUrl": "https://finotivefunding.com",
+      "trustpilot": {
+        "rating": null,
+        "count": 1073,
+        "url": "https://www.trustpilot.com/review/finotivefunding.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "OCT50",
+          "discount": "50% off Instant Funding, Challenges and Pro, every size",
+          "validUntil": "2026-10-18",
+          "source": "https://finotivefunding.com"
+        },
+        {
+          "code": "FIRST25",
+          "discount": "25% off First purchase, new customers",
+          "validUntil": "No end date stated",
+          "source": "https://finotivefunding.com"
+        },
+        {
+          "code": "FINOTIVEPAY",
+          "discount": "25% off + 5% extra capital Purchases paid from Finotive Pay balance",
+          "validUntil": "No end date stated",
+          "source": "https://finotivefunding.com"
+        },
+        {
+          "code": "FINCRYPTO",
+          "discount": "15% off Bitcoin or Ethereum payments",
+          "validUntil": "No end date stated",
+          "source": "https://finotivefunding.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2179,7 +2781,7 @@
       "name": "Forex Capital Fund",
       "logo": "/logos/forex-capital-fund.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2216,11 +2818,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 54,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2228,7 +2833,7 @@
       "name": "Forex Funded Trader",
       "logo": "/logos/forex-funded-trader.png",
       "logoColor": "#4ADE80",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2265,11 +2870,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 55,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2277,7 +2885,7 @@
       "name": "Forex Prop Funded",
       "logo": "/logos/forex-prop-funded.png",
       "logoColor": "#34D399",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2314,11 +2922,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 56,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2326,7 +2937,7 @@
       "name": "Forex Prop Trader",
       "logo": "/logos/forex-prop-trader.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2363,11 +2974,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 57,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2378,6 +2992,7 @@
       "rating": 7,
       "evaluationModel": "2-step",
       "accountSizes": [
+        5000,
         10000,
         25000,
         50000,
@@ -2385,38 +3000,54 @@
         200000
       ],
       "pricing": {
+        "5000": {
+          "standard": 49.99,
+          "discounted": 50,
+          "additionalRebate": 0
+        },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 89.99,
+          "discounted": 90,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 209.99,
+          "discounted": 210,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 289.99,
+          "discounted": 290,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 566.99,
+          "discounted": 567,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 1080.99,
+          "discounted": 1081,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% up to 95%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 58,
-      "headquarters": null,
+      "headquarters": "Ajman, United Arab Emirates (operations); legal entity in Gros Islet, Saint Lucia",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://fundedacademy.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "2-Step Standard",
+      "trustpilot": {
+        "rating": 4.3,
+        "count": 17,
+        "url": "https://www.trustpilot.com/review/fundedacademy.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2424,7 +3055,7 @@
       "name": "Funded Engineer",
       "logo": "/logos/funded-engineer.png",
       "logoColor": "#A78BFA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2461,11 +3092,33 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 59,
-      "headquarters": null,
+      "headquarters": "Dubai, UAE (per news coverage)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.fundedengineer.com",
+      "operationalStatus": "defunct",
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2024-02",
+          "issuer": "FPFX Technologies (tech provider)",
+          "summary": "Provider terminated the licence alleging a months-long scheme to inflate payout figures, fake trading accounts, AML/KYC bypass and wash trading. Firm relaunched with Blueberry Markets, then closed in July 2024.",
+          "source": "https://financefeeds.com/funded-engineer-to-relaunch-this-week-despite-fraud-allegations/"
+        },
+        {
+          "date": "2024-07",
+          "issuer": "Firm announcement",
+          "summary": "Permanent closure with immediate effect; bankruptcy to be filed.",
+          "source": "https://fxnewsgroup.com/forex-news/retail-forex/exclusive-prop-firm-funded-engineer-closes-files-for-bankruptcy/"
+        }
+      ],
+      "trustpilot": {
+        "rating": 3.8,
+        "count": 1217,
+        "url": "https://www.trustpilot.com/review/fundedengineer.com",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -2473,7 +3126,7 @@
       "name": "Funded Forex Club",
       "logo": "/logos/funded-forex-club.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2510,11 +3163,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 60,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2522,7 +3178,7 @@
       "name": "Funded Globally",
       "logo": "/logos/funded-globally.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2559,11 +3215,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 61,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2571,7 +3230,7 @@
       "name": "Funded Knight",
       "logo": "/logos/funded-knight.png",
       "logoColor": "#A78BFA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2608,11 +3267,27 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 62,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://fundedknight.com",
+      "operationalStatus": "defunct",
+      "trustpilot": {
+        "rating": 3.7,
+        "count": 78,
+        "url": "https://www.trustpilot.com/review/fundedknight.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-06",
+          "issuer": "Trustpilot / customer review",
+          "summary": "Website reported closed and firm reported ceasing all operations effective 2026-06-15; no firm statement found.",
+          "source": "https://www.trustpilot.com/review/fundedknight.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -2620,7 +3295,7 @@
       "name": "Funded Market Trader",
       "logo": "/logos/funded-market-trader.png",
       "logoColor": "#4ADE80",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2657,11 +3332,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 63,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2669,7 +3347,7 @@
       "name": "Funded Next Gen",
       "logo": "/logos/funded-next-gen.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2706,11 +3384,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 64,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2718,7 +3399,7 @@
       "name": "Funded Planet",
       "logo": "/logos/funded-planet.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2755,11 +3436,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 65,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2767,7 +3451,7 @@
       "name": "Funded Trade Global",
       "logo": "/logos/funded-trade-global.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2804,11 +3488,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 66,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2816,7 +3503,7 @@
       "name": "Funded Trade Pro",
       "logo": "/logos/funded-trade-pro.png",
       "logoColor": "#C084FC",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2853,11 +3540,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 67,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2865,7 +3555,7 @@
       "name": "Funded Trader Academy",
       "logo": "/logos/funded-trader-academy.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2902,11 +3592,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 68,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2914,7 +3607,7 @@
       "name": "Funded Trader Pro",
       "logo": "/logos/funded-trader-pro.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -2951,11 +3644,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 69,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -2963,7 +3659,7 @@
       "name": "Funded Traders Club",
       "logo": "/logos/funded-traders-club.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3000,11 +3696,19 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 70,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://fundedtradersclub.io",
+      "operationalStatus": "not-a-prop-firm",
+      "trustpilot": {
+        "rating": 4,
+        "count": 27,
+        "url": "https://www.trustpilot.com/review/fundedtradersclub.io"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3012,7 +3716,7 @@
       "name": "Funded Trading Academy",
       "logo": "/logos/funded-trading-academy.png",
       "logoColor": "#34D399",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3049,11 +3753,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 71,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3064,45 +3771,40 @@
       "rating": 7,
       "evaluationModel": "2-step",
       "accountSizes": [
-        10000,
-        25000,
-        50000,
-        100000,
-        200000
+        100000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
-        "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
-        },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 549,
+          "discounted": 549,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% (up to 100% with paid add-ons)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 72,
-      "headquarters": null,
+      "headquarters": "London, United Kingdom (Acello Ltd, 30 Old Bailey)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.fundedtradingplus.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "2-Step Classic",
+      "trustpilot": {
+        "rating": null,
+        "count": 2675,
+        "url": "https://www.trustpilot.com/review/fundedtradingplus.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore suppressed 'due to a breach of our guidelines'; fake reviews were removed. 5-star 89%, 1-star 4% of 2,674 reviews.",
+          "source": "https://www.trustpilot.com/review/fundedtradingplus.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -3110,7 +3812,7 @@
       "name": "Funded World",
       "logo": "/logos/funded-world.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3147,11 +3849,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 73,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3159,7 +3864,7 @@
       "name": "Fundedfx Pro",
       "logo": "/logos/fundedfx-pro.png",
       "logoColor": "#4ADE80",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3196,11 +3901,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 74,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3208,7 +3916,7 @@
       "name": "Fundednext Elite",
       "logo": "/logos/fundednext-elite.png",
       "logoColor": "#C084FC",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3245,11 +3953,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 75,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3260,45 +3971,40 @@
       "rating": 7,
       "evaluationModel": "2-step",
       "accountSizes": [
-        10000,
-        25000,
-        50000,
-        100000,
-        200000
+        100000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
-        "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
-        },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 539,
+          "discounted": 539,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% (up to 90%)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 76,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://funderpro.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Classic 2-Phase",
+      "trustpilot": {
+        "rating": null,
+        "count": 1564,
+        "url": "https://www.trustpilot.com/review/funderpro.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore suppressed 'due to a breach of our guidelines'; fake reviews removed. Of 1,562 reviews, 54% are 5-star and 35% are 1-star.",
+          "source": "https://www.trustpilot.com/review/funderpro.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -3309,45 +4015,53 @@
       "rating": 7,
       "evaluationModel": "2-step",
       "accountSizes": [
-        10000,
-        25000,
-        50000,
-        100000,
+        5000,
         200000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
-        "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
-        },
-        "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+        "5000": {
+          "standard": 45,
+          "discounted": 45,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 625,
+          "discounted": 625,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% up to 100% with add-ons",
+      "lastVerified": "2026-10-15",
       "popularityRank": 77,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.fundingtraders.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "2-Step PRO10",
+      "trustpilot": {
+        "rating": null,
+        "count": 3284,
+        "url": "https://www.trustpilot.com/review/fundingtraders.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "TRYFT",
+          "discount": "50% off first challenge First funded challenge",
+          "validUntil": "No end date stated",
+          "source": "https://www.fundingtraders.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore suppressed 'due to a breach of our guidelines'; fake reviews removed. Of 3,282 reviews, 68% are 5-star and 24% are 1-star.",
+          "source": "https://www.trustpilot.com/review/fundingtraders.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -3355,7 +4069,7 @@
       "name": "Futures Funded",
       "logo": "/logos/futures-funded.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3392,11 +4106,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 78,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3404,7 +4121,7 @@
       "name": "Fx Replay",
       "logo": "/logos/fx-replay.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3441,11 +4158,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 79,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://fxreplay.com",
+      "operationalStatus": "not-a-prop-firm",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3453,7 +4173,7 @@
       "name": "Fxreplay",
       "logo": "/logos/fxreplay.png",
       "logoColor": "#C084FC",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3490,11 +4210,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 80,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://fxreplay.com",
+      "operationalStatus": "not-a-prop-firm",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3502,7 +4225,7 @@
       "name": "Global Funded Trading",
       "logo": "/logos/global-funded-trading.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3539,11 +4262,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 81,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3551,7 +4277,7 @@
       "name": "Global Prop Funded",
       "logo": "/logos/global-prop-funded.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3588,11 +4314,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 82,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3600,7 +4329,7 @@
       "name": "Global Prop Trading",
       "logo": "/logos/global-prop-trading.png",
       "logoColor": "#34D399",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3637,11 +4366,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 83,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3649,7 +4381,7 @@
       "name": "Global Trading Fund",
       "logo": "/logos/global-trading-fund.png",
       "logoColor": "#34D399",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3686,11 +4418,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 84,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3735,11 +4470,52 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 85,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.goatfundedtrader.com",
+      "trustpilot": {
+        "rating": null,
+        "count": 4347,
+        "url": "https://www.trustpilot.com/review/goatfundedtrader.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "FIRST",
+          "discount": "50% off new customers Account purchases",
+          "validUntil": "No end date stated",
+          "source": "https://www.goatfundedtrader.com"
+        },
+        {
+          "code": "FIRSTGFT",
+          "discount": "50% off first account First account",
+          "validUntil": "No end date stated",
+          "source": "https://www.goatfundedtrader.com"
+        },
+        {
+          "code": "GFT45",
+          "discount": "45% off All accounts",
+          "validUntil": "No end date stated",
+          "source": "https://www.goatfundedtrader.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore withheld due to guideline breach; fake reviews removed; 40% 1-star of 4,345 reviews.",
+          "source": "https://www.trustpilot.com/review/goatfundedtrader.com"
+        },
+        {
+          "date": "2026-04",
+          "issuer": "PropFirmMap (third party)",
+          "summary": "Reported Trustpilot rating drop from 3.4 to 2.8 (about 3,846 reviews) and recurring payout disputes.",
+          "source": "https://propfirmmap.com/blog/goat-funded-trader-review-2026"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -3784,11 +4560,33 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 86,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://kortanafx.com",
+      "operationalStatus": "suspended",
+      "trustpilot": {
+        "rating": 2.4,
+        "count": 3402,
+        "url": "https://www.trustpilot.com/review/kortanafx.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-08",
+          "issuer": "The Trusted Prop (third party)",
+          "summary": "Marked CLOSED, trust score 37/100, 'do not send funds'.",
+          "source": "https://thetrustedprop.com/prop-firms/kortana-fx"
+        },
+        {
+          "date": "",
+          "issuer": "Prop Firm Match",
+          "summary": "Unlisted; receives daily complaints about payout denials; 40%+ of recent Trustpilot reviews are 1-star.",
+          "source": "https://propfirmmatch.com/futures/unlisted-prop-firms/kortana"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -3833,11 +4631,33 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 87,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://larkfunding.com",
+      "trustpilot": {
+        "rating": 4.3,
+        "count": 520,
+        "url": "https://www.trustpilot.com/review/larkfunding.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "",
+          "discount": "Challenge fee refunded with first eligible payout for enrolling by October 31 (1-Step, 1-Step Max, 3-Step)",
+          "validUntil": "Oct 31 (year not shown on page)",
+          "source": "https://larkfunding.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "",
+          "issuer": "TradeInformer (third party)",
+          "summary": "Described as unregulated (normal for prop firms).",
+          "source": "https://www.tradeinformer.com/broker-news/prop-firm-lark-funding-announces-monthly-salary-for-consistent-users"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -3846,47 +4666,46 @@
       "logo": "/logos/lux-trading-firm.png",
       "logoColor": "#A78BFA",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "1-step",
       "accountSizes": [
-        10000,
-        25000,
-        50000,
         100000,
-        200000
+        400000,
+        1000000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
-        "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
-        },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 199,
+          "discounted": 199,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "400000": {
+          "standard": 449,
+          "discounted": 449,
+          "additionalRebate": 0
+        },
+        "1000000": {
+          "standard": 999,
+          "discounted": 999,
+          "additionalRebate": 0
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 88,
-      "headquarters": null,
+      "headquarters": "London, UK (registered office); Dubai, UAE (second registered office)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://luxtradingfirm.com",
+      "pricingVerified": true,
+      "pricingCurrency": "GBP",
+      "pricingProgram": "Lux 1-Step Evaluation",
+      "trustpilot": {
+        "rating": 4,
+        "count": 627,
+        "url": "https://www.trustpilot.com/review/luxtradingfirm.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3894,7 +4713,7 @@
       "name": "Myflashfunding",
       "logo": "/logos/myflashfunding.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3931,11 +4750,27 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 89,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://myflashfunding.com",
+      "operationalStatus": "defunct",
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2024-05",
+          "issuer": "FX News Group / Finance Magnates",
+          "summary": "Confirmed two-week delayed payouts; trader funds suspended Apr-May 2024 and overdue for months before the Sway Funded takeover.",
+          "source": "https://fxnewsgroup.com/forex-news/retail-forex/prop-firm-myflashfunding-confirms-two-week-delayed-payouts-to-traders/"
+        },
+        {
+          "date": "2024-07",
+          "issuer": "Finance Magnates",
+          "summary": "MetaQuotes license suspension (Feb 2024) triggered platform problems; firm sold to Sway Funded.",
+          "source": "https://www.financemagnates.com/forex/struggling-prop-firm-myflashfunding-acquired-by-sway-funded/"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -3943,7 +4778,7 @@
       "name": "Next Funded Trader",
       "logo": "/logos/next-funded-trader.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -3980,11 +4815,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 90,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -3992,7 +4830,7 @@
       "name": "Next Gen Trading",
       "logo": "/logos/next-gen-trading.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4029,11 +4867,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 91,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4041,48 +4882,61 @@
       "name": "Next Level Funding",
       "logo": "/logos/next-level-funding.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
-      "evaluationModel": "2-step",
+      "rating": 1,
+      "evaluationModel": "1-step",
       "accountSizes": [
         10000,
         25000,
         50000,
-        100000,
-        200000
+        100000
       ],
       "pricing": {
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 71,
+          "discounted": 71,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 157,
+          "discounted": 157,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 282,
+          "discounted": 282,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 456,
+          "discounted": 456,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "70% first month then 90% (per TTP review)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 92,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.nextlevelfunding.co.uk",
+      "operationalStatus": "defunct",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "One-Step Evaluation (last known)",
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "The Trusted Prop (third party)",
+          "summary": "Marked closed; trust score 39/100; 'do not send funds'.",
+          "source": "https://thetrustedprop.com/prop-firms/next-level-funding"
+        }
+      ],
+      "trustpilot": {
+        "rating": 3.3,
+        "count": 47,
+        "url": "https://www.trustpilot.com/review/nextlevelfunding.co.uk",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -4091,47 +4945,71 @@
       "logo": "/logos/next-prop-trader.png",
       "logoColor": "#4ADE80",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "1-step",
       "accountSizes": [
         10000,
         25000,
         50000,
         100000,
-        200000
+        150000,
+        250000
       ],
       "pricing": {
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 109,
+          "discounted": 109,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 139,
+          "discounted": 139,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
+          "standard": 169,
           "discounted": 169,
-          "additionalRebate": 20
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 239,
+          "discounted": 239,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "150000": {
+          "standard": 299,
+          "discounted": 299,
+          "additionalRebate": 0
+        },
+        "250000": {
+          "standard": 499,
+          "discounted": 499,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "100% claimed (firm replicates profitable trades on larger size)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 93,
-      "headquarters": null,
+      "headquarters": "Business Center 1, M Floor, Meydan Grand Stand, Dubai, UAE",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://nextproptrader.com",
+      "pricingVerified": true,
+      "pricingCurrency": "EUR",
+      "pricingProgram": "NextPropTrader evaluation (Beginner to Extreme tiers)",
+      "trustpilot": {
+        "rating": 2.8,
+        "count": 11,
+        "url": "https://www.trustpilot.com/review/nextproptrader.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "",
+          "issuer": "Trustpilot reviewer (unverified)",
+          "summary": "A review alleges an upfront 'activation fee' demanded before releasing a large withdrawal. Only 11 reviews, unverified.",
+          "source": "https://www.trustpilot.com/review/nextproptrader.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -4139,48 +5017,55 @@
       "name": "Next Step Funded",
       "logo": "/logos/next-step-funded.png",
       "logoColor": "#F472B6",
-      "rating": 7,
-      "evaluationModel": "2-step",
+      "rating": 1,
+      "evaluationModel": "1-step",
       "accountSizes": [
-        10000,
-        25000,
         50000,
         100000,
-        200000
+        300000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 440,
+          "discounted": 440,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 890,
+          "discounted": 890,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "300000": {
+          "standard": 2150,
+          "discounted": 2150,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "up to 80%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 94,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://nextstepfunded.com",
+      "operationalStatus": "defunct",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Next Step Funded challenge (last known)",
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026",
+          "issuer": "The Trusted Prop (third party)",
+          "summary": "Marked closed; trust score 39/100; not verified.",
+          "source": "https://thetrustedprop.com/prop-firms/next-step-funded"
+        }
+      ],
+      "trustpilot": {
+        "rating": 1.6,
+        "count": 860,
+        "url": "https://www.trustpilot.com/review/nextstepfunded.com",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -4188,7 +5073,7 @@
       "name": "Nextrader",
       "logo": "/logos/nextrader.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4225,11 +5110,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 95,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4237,7 +5125,7 @@
       "name": "Nova Funding",
       "logo": "/logos/nova-funding.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4274,11 +5162,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 96,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4323,11 +5214,27 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 97,
-      "headquarters": null,
+      "headquarters": "London, UK (NexusFi / TradeLocker Hub listings)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://ofpfunding.com",
+      "trustpilot": {
+        "rating": null,
+        "count": 4413,
+        "url": "https://www.trustpilot.com/review/ofpfunding.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore withheld due to guideline breach; 37% 1-star of 4,413 reviews.",
+          "source": "https://www.trustpilot.com/review/ofpfunding.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -4336,47 +5243,49 @@
       "logo": "/logos/phidias.png",
       "logoColor": "#60A5FA",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "subscription",
       "accountSizes": [
-        10000,
-        25000,
-        50000,
-        100000,
-        200000
+        25000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
-        "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
-        },
-        "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 277,
+          "discounted": 277,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80/20 fixed (Express to Live, Fundamental); Premium 75% rising to 100% after 5 payouts",
+      "lastVerified": "2026-10-15",
       "popularityRank": 98,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://phidiaspropfirm.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Express to Live (25K tier shown; Fundamental and Premium also offered)",
+      "trustpilot": {
+        "rating": null,
+        "count": 340,
+        "url": "https://www.trustpilot.com/review/www.phidiaspropfirm.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "PHIDIAS80",
+          "discount": "Up to 80% off Pricing section lists 25K Express to Live $55 vs $277",
+          "validUntil": "No end date stated",
+          "source": "https://phidiaspropfirm.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore withheld due to guideline breach; fake reviews removed; 34% 1-star of 340 reviews.",
+          "source": "https://www.trustpilot.com/review/phidiaspropfirm.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -4384,7 +5293,7 @@
       "name": "Pip Hunter",
       "logo": "/logos/pip-hunter.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4421,11 +5330,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 99,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4474,7 +5386,9 @@
       "popularityRank": 100,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "pippenguin"
     },
     {
       "type": "prop-firm",
@@ -4482,7 +5396,7 @@
       "name": "Pippenguin",
       "logo": "/logos/pippenguin.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4519,11 +5433,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 101,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://pippenguin.net",
+      "operationalStatus": "not-a-prop-firm",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4531,7 +5448,7 @@
       "name": "Prop Capital Fund",
       "logo": "/logos/prop-capital-fund.png",
       "logoColor": "#A78BFA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4568,11 +5485,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 102,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4580,7 +5500,7 @@
       "name": "Prop Firm Industry Analysis Summary",
       "logo": "/logos/prop-firm-industry-analysis-summary.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4617,11 +5537,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 103,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-a-prop-firm",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4629,7 +5552,7 @@
       "name": "Prop Firm Match",
       "logo": "/logos/prop-firm-match.png",
       "logoColor": "#4ADE80",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4666,11 +5589,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 104,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://propfirmmatch.com",
+      "operationalStatus": "not-a-prop-firm",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4678,7 +5604,7 @@
       "name": "Prop Funded Trader",
       "logo": "/logos/prop-funded-trader.png",
       "logoColor": "#C084FC",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4715,11 +5641,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 105,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4727,7 +5656,7 @@
       "name": "Prop Traders United",
       "logo": "/logos/prop-traders-united.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4764,11 +5693,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 106,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4776,7 +5708,7 @@
       "name": "Prop Trading Academy",
       "logo": "/logos/prop-trading-academy.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4813,11 +5745,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 107,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4825,7 +5760,7 @@
       "name": "Prop Trading Hub",
       "logo": "/logos/prop-trading-hub.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4862,11 +5797,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 108,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4874,7 +5812,7 @@
       "name": "Proptraders Elite",
       "logo": "/logos/proptraders-elite.png",
       "logoColor": "#A78BFA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4911,11 +5849,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 109,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -4923,7 +5864,7 @@
       "name": "Rise Funding",
       "logo": "/logos/rise-funding.png",
       "logoColor": "#F87171",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -4960,11 +5901,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 110,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5013,7 +5957,9 @@
       "popularityRank": 111,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "sabio-trade"
     },
     {
       "type": "prop-firm",
@@ -5021,7 +5967,7 @@
       "name": "Smart Funded Trader",
       "logo": "/logos/smart-funded-trader.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5058,11 +6004,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 112,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5070,7 +6019,7 @@
       "name": "Smart Prop Traders",
       "logo": "/logos/smart-prop-traders.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5107,11 +6056,27 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 113,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://smartproptrader.com",
+      "operationalStatus": "defunct",
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2024-11",
+          "issuer": "Finance Magnates",
+          "summary": "Closure announced as part of a wave of prop-firm shutdowns (50+ in 2024).",
+          "source": "https://financemagnates.com/forex/another-prop-firm-announces-closure-in-year-that-saw-50-companies-shutter"
+        }
+      ],
+      "trustpilot": {
+        "rating": 4.3,
+        "count": 2506,
+        "url": "https://www.trustpilot.com/review/smartproptrader.com",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -5156,11 +6121,26 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 114,
-      "headquarters": null,
+      "headquarters": "Dubai, UAE (registered, per Finance Magnates)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://theforexfunder.com",
+      "operationalStatus": "unverified-listing",
+      "trustpilot": {
+        "rating": 2.4,
+        "count": 1561,
+        "url": "https://www.trustpilot.com/review/theforexfunder.com"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-07",
+          "issuer": "TheTrustedProp.com (directory)",
+          "summary": "Listed as CLOSED: \"no longer operating; do not send funds\". Trust score 39/100. Community-sourced, not an official notice.",
+          "source": "https://thetrustedprop.com/prop-firms/theforexfunder/news"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -5209,7 +6189,9 @@
       "popularityRank": 115,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "thefundedtrader"
     },
     {
       "type": "prop-firm",
@@ -5217,7 +6199,7 @@
       "name": "The Prop Trading",
       "logo": "/logos/the-prop-trading.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5254,11 +6236,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 116,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5266,7 +6251,7 @@
       "name": "The Trading Floor",
       "logo": "/logos/the-trading-floor.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5303,11 +6288,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 117,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5315,7 +6303,7 @@
       "name": "The Trading Geek",
       "logo": "/logos/the-trading-geek.png",
       "logoColor": "#FBBF24",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5352,11 +6340,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 118,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5365,47 +6356,61 @@
       "logo": "/logos/the-trading-pit.png",
       "logoColor": "#F87171",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "1-step",
       "accountSizes": [
-        10000,
-        25000,
         50000,
         100000,
-        200000
+        150000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 99,
+          "discounted": 99,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 189,
+          "discounted": 189,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "150000": {
+          "standard": 289,
+          "discounted": 289,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80% (50-70% on Classic scaling)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 119,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.thetradingpit.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "TTP Challenge (CFD Prime / Futures Prime)",
+      "trustpilot": {
+        "rating": null,
+        "count": 1085,
+        "url": "https://www.trustpilot.com/review/thetradingpit.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "OCT35",
+          "discount": "35% off + free $5K Instant account after first reward 'Selected accounts'",
+          "validUntil": "No end date stated",
+          "source": "https://www.thetradingpit.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "Trustpilot rating unavailable due to guideline breach; fake reviews removed (21% one-star, 69% five-star among 1,083 reviews).",
+          "source": "https://www.trustpilot.com/review/thetradingpit.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -5450,11 +6455,26 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 120,
-      "headquarters": null,
+      "headquarters": "United Arab Emirates (Dubai)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://www.tx3funding.com",
+      "trustpilot": {
+        "rating": 3.1,
+        "count": 4323,
+        "url": "https://www.trustpilot.com/review/www.tx3funding.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "PropFirmMap",
+          "summary": "Not registered with a financial regulator; futures challenges temporarily disabled (ProjectX no longer working with prop firms); long restricted-country lists.",
+          "source": "https://propfirmmap.com/firms/tx3funding"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -5462,7 +6482,7 @@
       "name": "Trade Capital Fund",
       "logo": "/logos/trade-capital-fund.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5499,11 +6519,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 121,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5511,7 +6534,7 @@
       "name": "Trade Funded Pro",
       "logo": "/logos/trade-funded-pro.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5548,11 +6571,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 122,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5597,11 +6623,19 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 123,
-      "headquarters": null,
+      "headquarters": "United Kingdom (UK branch at Enstar House, 168 Praed Street, London per firm site)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://tradethepool.com",
+      "trustpilot": {
+        "rating": 4.5,
+        "count": 909,
+        "url": "https://www.trustpilot.com/review/tradethepool.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5610,47 +6644,59 @@
       "logo": "/logos/tradeday.png",
       "logoColor": "#FBBF24",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "subscription",
       "accountSizes": [
-        10000,
         25000,
         50000,
         100000,
-        200000
+        150000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 45,
+          "discounted": 45,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 59,
+          "discounted": 59,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 108,
+          "discounted": 108,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "150000": {
+          "standard": 162,
+          "discounted": 162,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "50/50 below $4k net profit, 80/20 above, 90/10 in Funded Live",
+      "lastVerified": "2026-10-15",
       "popularityRank": 124,
-      "headquarters": null,
-      "founded": null,
-      "affiliateUrl": null
+      "headquarters": "Chicago, Illinois, USA (2nd Floor, 412 S. Wells)",
+      "founded": "2020",
+      "affiliateUrl": "https://www.tradeday.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Quick Pay (Intraday / EOD)",
+      "trustpilot": {
+        "rating": 4.6,
+        "count": 1446,
+        "url": "https://www.trustpilot.com/review/tradeday.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "TDNEW",
+          "discount": "Up to 55% off Quick Pay Intraday/EOD 55% off",
+          "validUntil": "No end date stated",
+          "source": "https://www.tradeday.com"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5659,47 +6705,41 @@
       "logo": "/logos/tradefundr.png",
       "logoColor": "#34D399",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "instant",
       "accountSizes": [
-        10000,
-        25000,
-        50000,
-        100000,
-        200000
+        100000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
-        },
-        "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
-        },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 399,
+          "discounted": 399,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 125,
-      "headquarters": null,
+      "headquarters": "88 Pine St, 23rd Floor, New York, NY 10005, USA",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://tradefundrr.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Stocks Growth 100K (also Options, Futures, Crypto Growth/Express lines)",
+      "trustpilot": {
+        "rating": 4.2,
+        "count": 83,
+        "url": "https://www.trustpilot.com/review/tradefundrr.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026",
+          "issuer": "PropFirmMap",
+          "summary": "Funded accounts are simulated; firm is not a broker-dealer; no refunds except fraud; lifetime payout caps ($15K-$25K).",
+          "source": "https://propfirmmap.com/blog/tradefundrr-review"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -5708,47 +6748,52 @@
       "logo": "/logos/tradeify.png",
       "logoColor": "#FBBF24",
       "rating": 7,
-      "evaluationModel": "2-step",
+      "evaluationModel": "instant",
       "accountSizes": [
-        10000,
         25000,
         50000,
         100000,
-        200000
+        150000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 109,
+          "discounted": 109,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 165,
+          "discounted": 165,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 265,
+          "discounted": 265,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "150000": {
+          "standard": 369,
+          "discounted": 369,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "90% (100% on first $15K for Growth/Lightning per PropFirmMap)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 126,
-      "headquarters": null,
+      "headquarters": "1700 S. Dixie Highway, Suite 305, Boca Raton, FL 33432, USA",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://tradeify.co",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Select (also Growth and Lightning instant funding)",
+      "trustpilot": {
+        "rating": 4.5,
+        "count": 5495,
+        "url": "https://www.trustpilot.com/review/tradeify.co",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5756,7 +6801,7 @@
       "name": "Trader Edge Pro",
       "logo": "/logos/trader-edge-pro.png",
       "logoColor": "#FB923C",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5793,11 +6838,19 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 127,
-      "headquarters": null,
+      "headquarters": "India (per Trustpilot contact details)",
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://traderedgepro.com",
+      "operationalStatus": "not-a-prop-firm",
+      "trustpilot": {
+        "rating": null,
+        "count": 0,
+        "url": "https://www.trustpilot.com/review/traderedgepro.com"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5805,7 +6858,7 @@
       "name": "Trader Funding Pro",
       "logo": "/logos/trader-funding-pro.png",
       "logoColor": "#FB923C",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5842,11 +6895,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 128,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5895,7 +6951,9 @@
       "popularityRank": 129,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "trader-edge-pro"
     },
     {
       "type": "prop-firm",
@@ -5903,7 +6961,7 @@
       "name": "Traders Edge Fund",
       "logo": "/logos/traders-edge-fund.png",
       "logoColor": "#22D3EE",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5940,11 +6998,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 130,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -5952,7 +7013,7 @@
       "name": "Traders Way Funded",
       "logo": "/logos/traders-way-funded.png",
       "logoColor": "#A78BFA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -5989,11 +7050,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 131,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6001,7 +7065,7 @@
       "name": "Traderseed",
       "logo": "/logos/traderseed.png",
       "logoColor": "#F472B6",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -6038,11 +7102,20 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 132,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": "https://traderseed.io",
+      "operationalStatus": "defunct",
+      "trustpilot": {
+        "rating": 4.8,
+        "count": 150,
+        "url": "https://www.trustpilot.com/review/traderseed.io",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6050,7 +7123,7 @@
       "name": "Trading Capital Elite",
       "logo": "/logos/trading-capital-elite.png",
       "logoColor": "#4ADE80",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -6087,11 +7160,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 133,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6099,7 +7175,7 @@
       "name": "Trading Capital Pro",
       "logo": "/logos/trading-capital-pro.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -6136,11 +7212,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 134,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6148,7 +7227,7 @@
       "name": "Trading Funded Elite",
       "logo": "/logos/trading-funded-elite.png",
       "logoColor": "#60A5FA",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -6185,11 +7264,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 135,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6197,7 +7279,7 @@
       "name": "Trading Funded",
       "logo": "/logos/trading-funded.png",
       "logoColor": "#4ADE80",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -6234,11 +7316,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 136,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6287,7 +7372,9 @@
       "popularityRank": 137,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "duplicate",
+      "duplicateOf": "ftuk"
     },
     {
       "type": "prop-firm",
@@ -6295,7 +7382,7 @@
       "name": "True Trader Fund",
       "logo": "/logos/true-trader-fund.png",
       "logoColor": "#C084FC",
-      "rating": 7,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -6332,11 +7419,14 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 138,
       "headquarters": null,
       "founded": null,
-      "affiliateUrl": null
+      "affiliateUrl": null,
+      "operationalStatus": "not-found",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6345,53 +7435,59 @@
       "logo": "/logos/bulenox.png",
       "logoColor": "#C084FC",
       "rating": 6.8,
-      "evaluationModel": "2-step",
+      "evaluationModel": "1-step",
       "accountSizes": [
-        10000,
         25000,
         50000,
         100000,
-        150000,
-        250000
+        150000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
-        },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 145,
+          "discounted": 145,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 175,
+          "discounted": 175,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 215,
+          "discounted": 215,
+          "additionalRebate": 0
         },
         "150000": {
-          "standard": 499,
-          "discounted": 424,
-          "additionalRebate": 50
-        },
-        "250000": {
-          "standard": 799,
-          "discounted": 679,
-          "additionalRebate": 80
+          "standard": 325,
+          "discounted": 325,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "Up to 90% → Up to 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "90% trader / 10% Bulenox on Master payouts",
+      "lastVerified": "2026-10-15",
       "popularityRank": 16,
       "headquarters": "Wilmington, Delaware, USA",
       "founded": 2022,
-      "affiliateUrl": "https://bulenox.com/"
+      "affiliateUrl": "https://bulenox.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Qualification Account (Option 1 trailing / Option 2 EOD scaling)",
+      "trustpilot": {
+        "rating": 4.7,
+        "count": 1814,
+        "url": "https://www.trustpilot.com/review/bulenox.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "BULENOX",
+          "discount": "'best available discount' on Qualification, Fast Track and Momentum Qualification accounts; site says it never expires (exact % not stated)",
+          "validUntil": "no expiry stated",
+          "source": "https://bulenox.com/accounts-pricing"
+        }
+      ],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6399,7 +7495,7 @@
       "name": "MyFundedFX",
       "logo": "/logos/myfundedfx.png",
       "logoColor": "#A78BFA",
-      "rating": 6.8,
+      "rating": 1,
       "evaluationModel": "multi",
       "accountSizes": [
         5000,
@@ -6448,11 +7544,34 @@
         }
       },
       "profitSplit": "80% → 92.75% via VIP program",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 17,
       "headquarters": "Saint Vincent and the Grenadines",
       "founded": 2022,
-      "affiliateUrl": "https://www.myfundedfx.com"
+      "affiliateUrl": "https://myfundedfx.com",
+      "operationalStatus": "defunct",
+      "trustpilot": {
+        "rating": null,
+        "count": 2821,
+        "url": "https://www.trustpilot.com/review/myfundedfx.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-02",
+          "issuer": "Trustpilot reviewers / company replies",
+          "summary": "Prop-firm closure and prop-to-broker transfer; refunds processed chronologically via refund form; payouts-received accounts ineligible for refund. Trustpilot score hidden due to guideline breach (fake reviews removed).",
+          "source": "https://www.trustpilot.com/review/myfundedfx.com"
+        },
+        {
+          "date": "2026 (exact date unverified)",
+          "issuer": "Seacrest Markets",
+          "summary": "Seacrest Markets states it is no longer operating",
+          "source": "https://seacrestmarkets.io/closed"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -6463,45 +7582,70 @@
       "rating": 6.8,
       "evaluationModel": "1-step",
       "accountSizes": [
+        5000,
         10000,
-        25000,
+        20000,
         50000,
         100000,
-        200000
+        150000
       ],
       "pricing": {
-        "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+        "5000": {
+          "standard": 25,
+          "discounted": 25,
+          "additionalRebate": 0
         },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+        "10000": {
+          "standard": 40,
+          "discounted": 40,
+          "additionalRebate": 0
+        },
+        "20000": {
+          "standard": 75,
+          "discounted": 75,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 180,
+          "discounted": 180,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 320,
+          "discounted": 320,
+          "additionalRebate": 0
         },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+        "150000": {
+          "standard": 420,
+          "discounted": 420,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → Up to 90% via XP tiers",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "70% at Rank 0 rising to 99% at Rank 6 (loyalty ranks); weekly payouts",
+      "lastVerified": "2026-10-15",
       "popularityRank": 18,
       "headquarters": "Cyprus",
       "founded": 2018,
-      "affiliateUrl": "https://pipfarm.com"
+      "affiliateUrl": "https://pipfarm.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "One-Stage (models Light / Consistency / Endurance / Classic; Static or Trailing max loss)",
+      "trustpilot": {
+        "rating": null,
+        "count": 344,
+        "url": "https://www.trustpilot.com/review/pipfarm.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore shown as unavailable due to a breach of guidelines; fake reviews removed (80% 5-star, 14% 1-star)",
+          "source": "https://www.trustpilot.com/review/pipfarm.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -6509,7 +7653,7 @@
       "name": "BluFX",
       "logo": "/logos/blufx.png",
       "logoColor": "#34D399",
-      "rating": 6.3,
+      "rating": 1,
       "evaluationModel": "subscription",
       "accountSizes": [
         50000,
@@ -6540,11 +7684,19 @@
         }
       },
       "profitSplit": "50% → 50%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 19,
       "headquarters": "London, United Kingdom",
       "founded": 2016,
-      "affiliateUrl": "https://blufx.com"
+      "affiliateUrl": "https://blufx.com",
+      "operationalStatus": "not-found",
+      "trustpilot": {
+        "rating": 3.7,
+        "count": 1,
+        "url": "https://www.trustpilot.com/review/blufx.com"
+      },
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
@@ -6553,47 +7705,91 @@
       "logo": "/logos/audacitycapital.png",
       "logoColor": "#60A5FA",
       "rating": 6.2,
-      "evaluationModel": "1-step",
+      "evaluationModel": "2-step",
       "accountSizes": [
-        7500,
-        15000,
-        30000,
-        60000,
-        150000
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
       ],
       "pricing": {
-        "7500": {
-          "standard": 73,
-          "discounted": 62,
-          "additionalRebate": 7
+        "5000": {
+          "standard": 49,
+          "discounted": 37,
+          "additionalRebate": 0
         },
-        "15000": {
-          "standard": 94,
-          "discounted": 80,
-          "additionalRebate": 9
+        "10000": {
+          "standard": 79,
+          "discounted": 59,
+          "additionalRebate": 0
         },
-        "30000": {
-          "standard": 139,
-          "discounted": 118,
-          "additionalRebate": 14
+        "25000": {
+          "standard": 195,
+          "discounted": 146,
+          "additionalRebate": 0
         },
-        "60000": {
-          "standard": 229,
-          "discounted": 195,
-          "additionalRebate": 23
+        "50000": {
+          "standard": 329,
+          "discounted": 247,
+          "additionalRebate": 0
         },
-        "150000": {
-          "standard": 499,
-          "discounted": 424,
-          "additionalRebate": 50
+        "100000": {
+          "standard": 549,
+          "discounted": 412,
+          "additionalRebate": 0
+        },
+        "200000": {
+          "standard": 1049,
+          "discounted": 787,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "70% → 80%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "75% up to 90% (live)",
+      "lastVerified": "2026-10-15",
       "popularityRank": 20,
       "headquarters": "London, United Kingdom",
       "founded": 2012,
-      "affiliateUrl": "https://audacitycapital.co.uk"
+      "affiliateUrl": "https://audacity.capital",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Ability Challenge",
+      "promoCode": {
+        "code": "START25",
+        "discount": "25% off Ability Challenge",
+        "validUntil": "No end date stated",
+        "source": "https://audacity.capital"
+      },
+      "trustpilot": {
+        "rating": null,
+        "count": 285,
+        "url": "https://www.trustpilot.com/review/audacity.capital",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "START25",
+          "discount": "25% off Ability Challenge",
+          "validUntil": "No end date stated",
+          "source": "https://audacity.capital"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "Rating withheld on both audacity.capital and audacitycapital.co.uk profiles for guideline breach; fake reviews removed; old profile carries a 'Warning' label.",
+          "source": "https://www.trustpilot.com/review/audacity.capital"
+        },
+        {
+          "date": "2026",
+          "issuer": "Audacity Capital (self)",
+          "summary": "Firm publishes a Scam Alert: only audacity.capital and trade.audacitycapital.co.uk are genuine; other domains/social profiles are impersonators.",
+          "source": "https://audacity.capital/"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -6602,75 +7798,96 @@
       "logo": "/logos/maven-trading.png",
       "logoColor": "#34D399",
       "rating": 6.2,
-      "evaluationModel": "multi",
+      "evaluationModel": "1-step",
       "accountSizes": [
         2000,
         5000,
         10000,
-        25000,
+        20000,
         50000,
-        100000,
-        200000,
-        300000
+        100000
       ],
       "pricing": {
         "2000": {
-          "standard": 55,
-          "discounted": 47,
-          "additionalRebate": 6
+          "standard": 15,
+          "discounted": 15,
+          "additionalRebate": 0
         },
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 19,
+          "discounted": 19,
+          "additionalRebate": 0
         },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 37,
+          "discounted": 37,
+          "additionalRebate": 0
         },
-        "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+        "20000": {
+          "standard": 68,
+          "discounted": 68,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 170,
+          "discounted": 170,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
-        },
-        "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
-        },
-        "300000": {
-          "standard": 949,
-          "discounted": 807,
-          "additionalRebate": 95
+          "standard": 380,
+          "discounted": 380,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → Up to 85%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "80%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 21,
       "headquarters": "Dubai, United Arab Emirates",
       "founded": 2022,
-      "affiliateUrl": "https://maventrading.com"
+      "affiliateUrl": "https://maventrading.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Standard 1-Step",
+      "trustpilot": {
+        "rating": null,
+        "count": 5215,
+        "url": "https://www.trustpilot.com/review/maventrading.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "ETERNAL",
+          "discount": "10% banner (about 5-10% by plan) Standard, Instant, Mini, 1 Step, Elite 1-Step challenge checkout links",
+          "validUntil": "No end date stated",
+          "source": "https://maventrading.com"
+        },
+        {
+          "code": "OMO",
+          "discount": "40% off Omo challenges (cards: $2K $10 off, $5K $17 off, $10K-$100K 40%) Omo 2-Step",
+          "validUntil": "No end date stated",
+          "source": "https://maventrading.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore withheld for guideline breach; fake reviews removed.",
+          "source": "https://www.trustpilot.com/review/maventrading.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
       "slug": "blueberryfunded",
       "name": "Blueberry Funded",
-      "logo": "https://www.google.com/s2/favicons?domain=blueberryfunded.com&sz=128",
+      "logo": "/logos/blueberryfunded.png",
       "logoColor": "#FBBF24",
       "rating": 4.8,
-      "evaluationModel": "evaluation",
+      "evaluationModel": "1-step",
       "accountSizes": [
+        5000,
         10000,
         25000,
         50000,
@@ -6678,38 +7895,81 @@
         200000
       ],
       "pricing": {
+        "5000": {
+          "standard": 105,
+          "discounted": 105,
+          "additionalRebate": 0
+        },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 155,
+          "discounted": 155,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 330,
+          "discounted": 330,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 490,
+          "discounted": 490,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 835,
+          "discounted": 835,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 1600,
+          "discounted": 1600,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "80% → Up to 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "85%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 22,
       "headquarters": "Sydney, Australia",
       "founded": 2024,
-      "affiliateUrl": "https://blueberryfunded.com/"
+      "affiliateUrl": "https://blueberryfunded.com",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Flex 1-Step",
+      "trustpilot": {
+        "rating": null,
+        "count": 1758,
+        "url": "https://www.trustpilot.com/review/blueberryfunded.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [
+        {
+          "code": "PRIME30",
+          "discount": "30% off Prime 2-Step Elite",
+          "validUntil": "No end date stated",
+          "source": "https://blueberryfunded.com"
+        },
+        {
+          "code": "INSTANT30",
+          "discount": "30% off (banner) Instant",
+          "validUntil": "No end date stated",
+          "source": "https://blueberryfunded.com"
+        },
+        {
+          "code": "SYN15",
+          "discount": "15% off Synthetic 1-Step, Synthetic 2-Step, Instant",
+          "validUntil": "2026-10-20",
+          "source": "https://blueberryfunded.com"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore withheld for guideline breach; fake reviews removed.",
+          "source": "https://www.trustpilot.com/review/blueberryfunded.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -6765,12 +8025,41 @@
           "additionalRebate": 125
         }
       },
-      "profitSplit": "70-80% → 90%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "up to 95% (VIP); anytime payouts claimed",
+      "lastVerified": "2026-10-15",
       "popularityRank": 23,
       "headquarters": "Not publicly disclosed",
       "founded": 2022,
-      "affiliateUrl": "https://thefundedtrader.com"
+      "affiliateUrl": "https://www.thefundedtraderprogram.com",
+      "operationalStatus": "suspended",
+      "trustpilot": {
+        "rating": 2.9,
+        "count": 21928,
+        "url": "https://www.trustpilot.com/review/thefundedtraderprogram.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [
+        {
+          "code": "BACKTOBASICS15",
+          "discount": "appeared on 2026-06-15 archived site; not confirmable now - site offline",
+          "validUntil": "unknown",
+          "source": "https://web.archive.org/web/20260615114059/https://www.thefundedtraderprogram.com/"
+        }
+      ],
+      "warnings": [
+        {
+          "date": "2026-10-14",
+          "issuer": "Vercel hosting (observed)",
+          "summary": "All official hostnames return HTTP 402 DEPLOYMENT_DISABLED - sites deliberately disabled/suspended.",
+          "source": "https://thefundedtrader.com"
+        },
+        {
+          "date": "2026-04 to 2026-10",
+          "issuer": "Trustpilot reviewers",
+          "summary": "Payout non-payment complaints and platform migration lockouts; no company response.",
+          "source": "https://www.trustpilot.com/review/thefundedtraderprogram.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
@@ -6779,7 +8068,7 @@
       "logo": "/logos/fundyourfx.png",
       "logoColor": "#A78BFA",
       "rating": 3,
-      "evaluationModel": "2-step",
+      "evaluationModel": "instant",
       "accountSizes": [
         5000,
         10000,
@@ -6790,50 +8079,69 @@
       ],
       "pricing": {
         "5000": {
-          "standard": 64,
-          "discounted": 54,
-          "additionalRebate": 6
+          "standard": 99,
+          "discounted": 99,
+          "additionalRebate": 0
         },
         "10000": {
-          "standard": 79,
-          "discounted": 67,
-          "additionalRebate": 8
+          "standard": 179,
+          "discounted": 179,
+          "additionalRebate": 0
         },
         "25000": {
-          "standard": 124,
-          "discounted": 105,
-          "additionalRebate": 12
+          "standard": 329,
+          "discounted": 329,
+          "additionalRebate": 0
         },
         "50000": {
-          "standard": 199,
-          "discounted": 169,
-          "additionalRebate": 20
+          "standard": 829,
+          "discounted": 829,
+          "additionalRebate": 0
         },
         "100000": {
-          "standard": 349,
-          "discounted": 297,
-          "additionalRebate": 35
+          "standard": 1599,
+          "discounted": 1599,
+          "additionalRebate": 0
         },
         "200000": {
-          "standard": 649,
-          "discounted": 552,
-          "additionalRebate": 65
+          "standard": 2499,
+          "discounted": 2499,
+          "additionalRebate": 0
         }
       },
-      "profitSplit": "70-80% (varies by program) → up to 95%",
-      "lastVerified": "2026-04-15",
+      "profitSplit": "50-95%",
+      "lastVerified": "2026-10-15",
       "popularityRank": 24,
-      "headquarters": "Unknown — jurisdiction not clearly disclosed on public-facing pages",
+      "headquarters": "Hong Kong (operator FYFX Capital Limited)",
       "founded": 2021,
-      "affiliateUrl": "https://fundyourfx.io/affiliate"
+      "affiliateUrl": "https://fundyourfx.io",
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "Instant Funding (Classic / Pro)",
+      "trustpilot": {
+        "rating": null,
+        "count": 221,
+        "url": "https://www.trustpilot.com/review/fundyourfx.io",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "TrustScore withheld on fundyourfx.io profile; 57% of reviews are 1-star.",
+          "source": "https://www.trustpilot.com/review/fundyourfx.io"
+        }
+      ]
     },
     {
       "type": "prop-firm",
       "slug": "ospreyfx",
       "name": "OspreyFX",
-      "logo": "https://www.google.com/s2/favicons?domain=ospreyfx.com&sz=128",
+      "logo": "/logos/ospreyfx.png",
       "logoColor": "#4ADE80",
-      "rating": 3,
+      "rating": 1,
       "evaluationModel": "2-step",
       "accountSizes": [
         10000,
@@ -6870,11 +8178,27 @@
         }
       },
       "profitSplit": "80% → 90%",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 139,
       "headquarters": "Saint Vincent and the Grenadines",
       "founded": "2019",
-      "affiliateUrl": "https://www.ospreyfx.com"
+      "affiliateUrl": "https://www.ospreyfx.com",
+      "operationalStatus": "defunct",
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2025-06",
+          "issuer": "Finance Magnates / WikiFX",
+          "summary": "Broker and funded-trading business shut down; clients were urged to withdraw funds immediately; firm said it would not be liable for funds not withdrawn in time.",
+          "source": "https://www.financemagnates.com/forex/3-offshore-cfds-brokers-appear-to-shut-services"
+        }
+      ],
+      "trustpilot": {
+        "rating": 2.4,
+        "count": 181,
+        "url": "https://www.trustpilot.com/review/ospreyfx.com",
+        "checkedAt": "2026-10-16"
+      }
     },
     {
       "type": "prop-firm",
@@ -6882,7 +8206,7 @@
       "name": "Fidelcrest",
       "logo": "/logos/fidelcrest.png",
       "logoColor": "#22D3EE",
-      "rating": 2,
+      "rating": 1,
       "evaluationModel": "proprietary",
       "accountSizes": [
         10000,
@@ -6925,17 +8249,33 @@
         }
       },
       "profitSplit": "Unknown — not consistently documented → Unknown",
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 25,
       "headquarters": "Unknown — no clear physical headquarters disclosed during operations",
       "founded": 2020,
-      "affiliateUrl": ""
+      "affiliateUrl": "https://fidelcrest.com",
+      "operationalStatus": "defunct",
+      "trustpilot": {
+        "rating": 3.9,
+        "count": 1762,
+        "url": "https://www.trustpilot.com/review/fidelcrest.com",
+        "checkedAt": "2026-10-16"
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2024-07",
+          "issuer": "Trustpilot reviewers",
+          "summary": "Reports that Fidelcrest website is no longer reachable and trading stopped (MetaQuotes licence / liquidity provider loss).",
+          "source": "https://www.trustpilot.com/review/fidelcrest.com"
+        }
+      ]
     },
     {
       "type": "prop-firm",
       "slug": "city-traders",
       "name": "City Traders Imperium",
-      "logo": "https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128",
+      "logo": "/logos/city-traders.png",
       "logoColor": "#22D3EE",
       "rating": 9.4,
       "minDeposit": 35,
@@ -6961,13 +8301,15 @@
       "popularityRank": 1,
       "headquarters": "UK",
       "founded": "2020",
-      "affiliateUrl": "https://www.citytradersimperium.com"
+      "affiliateUrl": "https://www.citytradersimperium.com",
+      "operationalStatus": "duplicate",
+      "duplicateOf": "citytradersimperium"
     },
     {
       "type": "prop-firm",
       "slug": "funded-trader",
       "name": "Funded Trader",
-      "logo": "https://www.google.com/s2/favicons?domain=thefundedtrader.com&sz=128",
+      "logo": "/logos/funded-trader.png",
       "logoColor": "#C084FC",
       "rating": 7.6,
       "minDeposit": 50,
@@ -6993,15 +8335,17 @@
       "popularityRank": 15,
       "headquarters": "USA",
       "founded": "2021",
-      "affiliateUrl": "https://www.thefundedtrader.com"
+      "affiliateUrl": "https://www.thefundedtrader.com",
+      "operationalStatus": "duplicate",
+      "duplicateOf": "thefundedtrader"
     },
     {
       "type": "prop-firm",
       "slug": "growthnext",
       "name": "GrowthNext",
-      "logo": "https://www.google.com/s2/favicons?domain=growthnext.com&sz=128",
+      "logo": "/logos/growthnext.png",
       "logoColor": "#FBBF24",
-      "rating": 3,
+      "rating": 1,
       "minDeposit": 10,
       "jurisdictions": [],
       "jurisdictionIds": [],
@@ -7021,17 +8365,20 @@
           "_synthesized": true
         }
       ],
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 441,
-      "headquarters": "Saint Vincent and the Grenadines",
+      "headquarters": "AI Robotics Hub, Executive Office-7, Ajman Free Zone, Ajman, UAE",
       "founded": "2021",
-      "affiliateUrl": "https://www.growthnext.com"
+      "affiliateUrl": "https://growthnext.com",
+      "operationalStatus": "not-a-prop-firm",
+      "promotions": [],
+      "warnings": []
     },
     {
       "type": "prop-firm",
       "slug": "sabio-trade",
       "name": "Sabio Trade",
-      "logo": "https://www.google.com/s2/favicons?domain=sabiotrade.com&sz=128",
+      "logo": "/logos/sabio-trade.png",
       "logoColor": "#F472B6",
       "rating": 3,
       "minDeposit": 50,
@@ -7052,11 +8399,72 @@
           "_synthesized": true
         }
       ],
-      "lastVerified": "2026-04-15",
+      "lastVerified": "2026-10-15",
       "popularityRank": 481,
-      "headquarters": "Saint Vincent and the Grenadines",
+      "headquarters": "Dublin, Ireland (per PropFirmMap)",
       "founded": "2021",
-      "affiliateUrl": "https://www.sabiotrade.com"
+      "affiliateUrl": "https://sabiotrade.com",
+      "accountSizes": [
+        20000,
+        50000,
+        100000,
+        200000,
+        650000
+      ],
+      "pricing": {
+        "20000": {
+          "standard": 119,
+          "discounted": 119,
+          "additionalRebate": 0
+        },
+        "50000": {
+          "standard": 289,
+          "discounted": 289,
+          "additionalRebate": 0
+        },
+        "100000": {
+          "standard": 479,
+          "discounted": 479,
+          "additionalRebate": 0
+        },
+        "200000": {
+          "standard": 939,
+          "discounted": 939,
+          "additionalRebate": 0
+        },
+        "650000": {
+          "standard": 2989,
+          "discounted": 2989,
+          "additionalRebate": 0
+        }
+      },
+      "pricingVerified": true,
+      "pricingCurrency": "USD",
+      "pricingProgram": "One-step assessment (Essential / Plus / Advanced / Ultimate / Prime)",
+      "evaluationModel": "1-step",
+      "profitSplit": "80% (Essential, Plus); 90% (Advanced, Ultimate, Prime)",
+      "trustpilot": {
+        "rating": null,
+        "count": 701,
+        "url": "https://www.trustpilot.com/review/sabiotrade.com",
+        "checkedAt": "2026-10-16",
+        "ratingHidden": true
+      },
+      "promotions": [],
+      "warnings": [
+        {
+          "date": "2026-10",
+          "issuer": "Trustpilot",
+          "summary": "Rating unavailable due to guideline breach; fake reviews removed.",
+          "source": "https://www.trustpilot.com/review/sabiotrade.com"
+        },
+        {
+          "date": "2026-02",
+          "issuer": "PropFirmMap",
+          "summary": "For accounts bought on/after 2 Feb 2026, any funded-account breach forfeits all remaining profits; US citizens excluded.",
+          "source": "https://propfirmmap.com/firms/sabiotrade"
+        }
+      ]
     }
   ]
 }

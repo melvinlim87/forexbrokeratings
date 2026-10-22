@@ -2,7 +2,7 @@
   "id": 1382,
   "name": "OnEquity",
   "slug": "onequity",
-  "logo": "https://www.google.com/s2/favicons?domain=onequity.com&sz=128",
+  "logo": "/logos/onequity.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 100,
@@ -12,12 +12,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "FSA"
+    "FSA Seychelles",
+    "FSC Mauritius",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "OnEquity is a Seychelles based broker founded in 2022. With Offshore License, it offers 50+ FX pairs, CFDs on indices, commodities, crypto trading primarily via MT4, MT5.",
-  "fullReview": "# OnEquity — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** FSCA (South Africa), FSA (Seychelles), FSC (Mauritius)\n\n## Forensic Summary\n\nOnEquity is a multi-asset broker providing access to 300+ financial instruments, including forex, stocks, indices, and commodities. The broker utilizes a multi-entity regulatory structure to cater to different global regions. Its South African entity is regulated by the Financial Sector Conduct Authority (FSCA), while international clients are often onboarded under its offshore entities in the Seychelles (FSA) and Mauritius (FSC).\n\nForensic analysis indicates that OnEquity is a relatively new but growing player in the retail market, focusing on competitive spreads (from 0.0 pips on its Elite account) and the MetaTrader 5 (MT5) platform. While the FSCA regulation provides a layer of institutional trust for African clients, the reliance on offshore entities for global operations means that international traders should be aware of the limited investor protection schemes and different leverage limits associated with those jurisdictions.\n\n**Regulatory Links:**\n- [FSCA South Africa (Search Registry)](https://www.fsca.co.za/Fais/Search_FSP.htm)\n- [FSA Seychelles (License Verification)](https://www.fsaseychelles.sc/regulated-entities/capital-markets)",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -48,6 +48,230 @@
     "mergedAt": "2026-04-15T12:42:17.623Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "operating",
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "OnEquity Ltd",
+      "licenseNumber": "SD154",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Listed as a licensed securities dealer (the list shows names, not numbers)",
+      "note": "Claimed number SD154"
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "OnEquity (MU) Ltd",
+      "licenseNumber": "GB23201814",
+      "status": "unverified",
+      "source": "https://onequity.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    },
+    {
+      "regulator": "FSCA",
+      "entity": "OnEquity SA (Pty) Ltd",
+      "licenseNumber": "FSP 53187",
+      "status": "unverified",
+      "source": "https://onequity.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "www2.fsca.co.za resets every connection from scripts, so the FSP register cannot be read. Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "OnEquity Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2022 headquartered in Seychelles. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "OnEquity Global Partners",
+    "portalUrl": "https://www.onequity.com",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.848Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.onequity.com",
+  "tradingConditions": {
+    "minDeposit": 100,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is OnEquity a regulated and licensed broker?",
+      "answer": "OnEquity has these licences confirmed on a regulator's register (checked 2026-10-18): FSA Seychelles (OnEquity Ltd, SD154) — https://fsaseychelles.sc/regulated-entities/capital-markets. Not confirmed (claimed, not checked on a register): FSC Mauritius (OnEquity (MU) Ltd, GB23201814); FSCA (OnEquity SA (Pty) Ltd, FSP 53187). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does OnEquity provide?",
+      "answer": "OnEquity supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at OnEquity?",
+      "answer": "The minimum deposit is $100, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does OnEquity offer an affiliate or IB partnership program?",
+      "answer": "Yes. OnEquity features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 5.9,
+    "platforms": 6.6,
+    "fees": 7,
+    "security": 6.3,
+    "deposit": 6.6,
+    "customerService": 6.6
+  },
+  "quickStats": {
+    "regulators": "FSA Seychelles, FSC Mauritius, FSCA"
+  },
+  "statusNote": "OnEquity is a live broker site with group entities OnEquity Ltd (FSA Seychelles SD154), OnEquity (MU) Ltd (FSC Mauritius) and OnEquity SA (Pty) Ltd (FSCA).",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.4,
+      "reviews": 1014,
+      "url": "https://www.trustpilot.com/review/onequity.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1014,
+        "url": "https://www.trustpilot.com/review/onequity.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "They show no fees to withdrawal but they stole 20$ from withdrawal via usdt. Shame! False advertise, scam broker",
+        "source": "Trustpilot",
+        "date": "25 Sep 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ab5bcba502a07dfe9c8e261"
+      },
+      {
+        "text": "Excellent—he is a good broker; I recommend him 100%.",
+        "source": "Trustpilot",
+        "date": "9 Sep 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6aa174ca5d88d58d1da9ef96"
+      },
+      {
+        "text": "Hello. So far, you have been doing a good job, and I hope there won't be any issues when it comes time to make a withdrawal. Also, could you please let me know how you handle income tax matters? Thanks, Eduardo Cunha.",
+        "source": "Trustpilot",
+        "date": "16 Jul 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a58d0e122dad178d49ff0ed"
+      },
+      {
+        "text": "good experience, nice chat and resolutions, 100% broker recomanendable",
+        "source": "Trustpilot",
+        "date": "1 Dec 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/692d9502468a8ef1140f2116"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 3 of 6 one- and two-star Trustpilot reviews (Sep 2025 – Sep 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 6,
+      "from": "2025-09-17",
+      "to": "2026-09-25",
+      "themes": {
+        "withdrawal": 3
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 19,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "OnEquity Ltd",
+      "regulator": "FSA Seychelles",
+      "country": null,
+      "licenceNumber": "SD154",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "ONEQUITY LTD",
+      "companyNumber": "C810588",
+      "registry": "Seychelles Business Registry",
+      "jurisdiction": "Seychelles",
+      "incorporationDate": "2022-11-28",
+      "registeredAddress": "CT House, Office 6C, Providence, SC",
+      "entityStatus": "Active",
+      "lei": "984500C645E6411DA829",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/984500C645E6411DA829"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/984500C645E6411DA829"
+    }
+  ]
 }

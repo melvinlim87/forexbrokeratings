@@ -1,5 +1,6 @@
 "use client";
 
+import siteStats from '@/lib/site-stats.json';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -54,7 +55,7 @@ export default function Header() {
     >
       {/* Trust strip — inspired by forexbrokers.com & BrokerChooser editorial transparency */}
       <div className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-white">
-        <div className="container mx-auto px-4 flex items-center justify-center gap-4 py-1.5 text-[11px] font-medium">
+        <div className="container mx-auto px-4 flex items-center justify-center gap-4 py-1.5 text-xs font-medium">
           <span className="flex items-center gap-1">
             <Shield className="h-3 w-3 text-emerald-400" />
             Independent Reviews
@@ -62,15 +63,12 @@ export default function Header() {
           <span className="text-slate-600">|</span>
           <span className="flex items-center gap-1">
             <Award className="h-3 w-3 text-amber-400" />
-            50+ Brokers Tested
+            {siteStats.activeBrokerCount}+ Brokers Reviewed
           </span>
           <span className="text-slate-600">|</span>
           <span className="flex items-center gap-1">
             <Zap className="h-3 w-3 text-blue-400" />
-            Updated March 2026
-          </span>
-          <span className="hidden sm:flex items-center gap-1 text-slate-400">
-            · Trusted by 9M+ visitors
+            Licences re-checked {siteStats.checkedLabel}
           </span>
         </div>
       </div>
@@ -81,7 +79,7 @@ export default function Header() {
               <Globe className="h-6 w-6 text-white" />
             </div>
             <span className="text-2xl font-bold bg-gradient-to-br from-gray-700 to-gray-900 bg-clip-text text-transparent ml-3">
-              ForexBrokerRatings
+              Forex Broker Ratings
             </span>
           </Link>
         </div>
@@ -122,7 +120,7 @@ export default function Header() {
                 <div className="flex justify-between items-center mb-6 mt-2">
                   <div className="flex items-center">
                     <Globe className="h-6 w-6 text-primary mr-2" />
-                    <span className="text-lg font-bold">ForexBrokerRatings</span>
+                    <span className="text-lg font-bold">Forex Broker Ratings</span>
                   </div>
                 </div>
                 <nav className="flex flex-col space-y-6">
@@ -188,32 +186,41 @@ function NavLinks() {
       </DropdownMenu>
 
       <Link
+        href="/prop-firms"
+        className="text-base font-semibold px-3 py-1.5 rounded-lg bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/30 hover:border-amber-500/60 transition-all duration-300 hover:shadow-md hover:shadow-amber-500/10 flex items-center gap-1.5"
+      >
+        <span>Prop Firms</span>
+        <span className="text-xs font-bold px-1.5 py-0.5 rounded bg-amber-500 text-white leading-none">
+          {siteStats.activePropFirmCount}
+        </span>
+      </Link>
+      <Link
         href="/compare"
-        className="text-lg font-medium text-gray-700 dark:text-gray-300 transition-all duration-300 hover:text-gray-900 dark:hover:text-white relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-gradient-to-r after:from-gray-700 after:to-gray-900 after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 whitespace-nowrap"
+        className="text-base font-medium text-gray-700 dark:text-gray-200 transition-all duration-300 hover:text-blue-600 dark:hover:text-blue-400 whitespace-nowrap"
       >
         Compare
       </Link>
       <Link
         href="/rankings"
-        className="text-lg font-medium text-gray-700 dark:text-gray-300 transition-all duration-300 hover:text-gray-900 dark:hover:text-white relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-gradient-to-r after:from-gray-700 after:to-gray-900 after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 whitespace-nowrap"
+        className="text-base font-medium text-gray-700 dark:text-gray-200 transition-all duration-300 hover:text-blue-600 dark:hover:text-blue-400 whitespace-nowrap"
       >
         Rankings
       </Link>
       <Link
         href="/ai-tools"
-        className="text-lg font-medium text-gray-700 dark:text-gray-300 transition-all duration-300 hover:text-gray-900 dark:hover:text-white relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-gradient-to-r after:from-gray-700 after:to-gray-900 after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 whitespace-nowrap"
+        className="text-base font-medium text-gray-700 dark:text-gray-200 transition-all duration-300 hover:text-blue-600 dark:hover:text-blue-400 whitespace-nowrap"
       >
         AI Tools
       </Link>
       <Link
         href="/blog"
-        className="text-lg font-medium text-gray-700 dark:text-gray-300 transition-all duration-300 hover:text-gray-900 dark:hover:text-white relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-gradient-to-r after:from-gray-700 after:to-gray-900 after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 whitespace-nowrap"
+        className="text-base font-medium text-gray-700 dark:text-gray-200 transition-all duration-300 hover:text-blue-600 dark:hover:text-blue-400 whitespace-nowrap"
       >
         Blog
       </Link>
       <Link
         href="/methodology"
-        className="text-lg font-medium text-emerald-600 dark:text-emerald-400 transition-all duration-300 hover:text-emerald-700 dark:hover:text-emerald-300 relative after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-gradient-to-r after:from-emerald-600 after:to-emerald-400 after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 whitespace-nowrap flex items-center gap-1"
+        className="text-base font-medium text-emerald-600 dark:text-emerald-400 transition-all duration-300 hover:text-emerald-700 dark:hover:text-emerald-300 whitespace-nowrap flex items-center gap-1"
       >
         <FlaskConical className="h-4 w-4" />
         How We Test
@@ -237,7 +244,8 @@ function MobileNavLinks() {
   ];
 
   const links = [
-    { title: 'All Brokers', href: '/brokers', icon: <Award className="h-5 w-5 mr-3" /> },
+    { title: `Prop Trading Firms (${siteStats.activePropFirmCount})`, href: '/prop-firms', icon: <Award className="h-5 w-5 mr-3 text-amber-500" /> },
+    { title: 'All Forex Brokers (280+)', href: '/brokers', icon: <Award className="h-5 w-5 mr-3 text-blue-500" /> },
     { title: 'Compare', href: '/compare-tool', icon: <BarChart className="h-5 w-5 mr-3" /> },
     { title: 'Rankings', href: '/rankings', icon: <Award className="h-5 w-5 mr-3" /> },
     { title: 'AI Tools', href: '/ai-tools', icon: <Globe className="h-5 w-5 mr-3" /> },

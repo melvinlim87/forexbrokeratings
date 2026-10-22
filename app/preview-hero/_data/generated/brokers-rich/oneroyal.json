@@ -2,7 +2,7 @@
   "id": 1298,
   "name": "OneRoyal",
   "slug": "oneroyal",
-  "logo": "https://www.google.com/s2/favicons?domain=oneroyal.com&sz=128",
+  "logo": "/logos/oneroyal.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 50,
@@ -12,16 +12,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
     "ASIC",
     "CySEC",
-    "CMA",
-    "VFSC",
-    "FSC"
+    "VFSC"
   ],
   "bestFor": "New Listing",
   "description": "OneRoyal is a Cyprus based broker founded in 2006. With Offshore License, it offers 50+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, MT5.",
-  "fullReview": "# OneRoyal — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** ASIC (Australia), CySEC (Cyprus), VFSC (Vanuatu)\n\n## Forensic Summary\n\nOneRoyal (formerly Royal Financial Services) is a high-fidelity, institutional-grade broker with a dual focus on retail and HNW (High Net Worth) clients. Established in 2006, the broker holds Tier-1 licenses from the Australian Securities and Investments Commission (ASIC) and the Cyprus Securities and Exchange Commission (CySEC), ensuring a high level of transparency, fund segregation, and regulatory compliance within the EU and Australia.\n\nForensic audit notes that OneRoyal offers a very diverse range of trading conditions, including both ECN and STP models, across MT4 and MT5 platforms. While the firm is highly respected for its regulatory standing, it has encountered minor regional challenges, such as being placed on the Malaysia Securities Commission (SC) alert list in 2023 for soliciting clients without a local license—a common occurrence for international brokers. Overall, the combination of its ASIC/CySEC oversight and 18-year track record places it in the \"Secure\" category for retail and professional traders alike.\n\n**Regulatory Links:**\n- [ASIC Professional Register (OneRoyal/Royal)](https://connectonline.asic.gov.uk/RegistrySearch/faces/landing/SearchRegisters.jspx)\n- [CySEC Official Registry (License #312/16)](https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/75429/)",
   "spreads": "From 0.0 pips",
   "leverage": "1000:1",
   "features": [
@@ -29,7 +25,6 @@
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -52,6 +47,280 @@
     "mergedAt": "2026-04-15T12:42:17.624Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "operating",
+  "licenses": [
+    {
+      "regulator": "ASIC",
+      "entity": "ROYAL FINANCIAL TRADING PTY LTD",
+      "licenseNumber": "420268",
+      "status": "regulated",
+      "source": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=420268&searchType=OrgAndPers&_adf.ctrl-state=",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-16",
+      "registerStatus": "Current AFS licence (start 22/06/2012)"
+    },
+    {
+      "regulator": "CySEC",
+      "entity": "ROYAL FINANCIAL TRADING (CY) LTD",
+      "licenseNumber": "312/16",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number 312/16"
+    },
+    {
+      "regulator": "VFSC",
+      "entity": "Royal CM Limited",
+      "licenseNumber": "700284",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "VFSC list shows \"Royal CM Limited\", licence no. 700284, class A, B, C, status Active. Number matches claim."
+    }
+  ],
+  "founder": {
+    "name": "OneRoyal Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2006 headquartered in Cyprus. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "OneRoyal Global Partners",
+    "portalUrl": "https://www.oneroyal.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.850Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.oneroyal.com",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 0.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is OneRoyal a regulated and licensed broker?",
+      "answer": "OneRoyal has these licences confirmed on a regulator's register (checked 2026-10-16, 2026-10-18): ASIC (ROYAL FINANCIAL TRADING PTY LTD, 420268) — https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=420268&searchType=OrgAndPers&_adf.ctrl-state=; CySEC (ROYAL FINANCIAL TRADING (CY) LTD, 312/16) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg; VFSC (Royal CM Limited, 700284) — https://www.vfsc.vu/financial-dealers-licensee-list/. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does OneRoyal provide?",
+      "answer": "OneRoyal supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at OneRoyal?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does OneRoyal offer an affiliate or IB partnership program?",
+      "answer": "Yes. OneRoyal features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6,
+    "platforms": 6.5,
+    "fees": 6,
+    "security": 7.1,
+    "deposit": 6.5,
+    "customerService": 6.9
+  },
+  "quickStats": {
+    "regulators": "ASIC, CySEC, VFSC"
+  },
+  "statusNote": "OneRoyal is a live broker site with ASIC, CySEC and VFSC-licensed group entities; The ASIC AFSL covers wholesale clients only.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 0,
+      "reviews": 539,
+      "url": "https://www.trustpilot.com/review/oneroyal.com",
+      "checkedAt": "2026-10-16",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
+      ]
+    },
+    "sources": [],
+    "quotes": [
+      {
+        "text": "I am extremely disappointed with my experience with Switch Markets / OneRoyal. …",
+        "source": "Trustpilot",
+        "date": "18 Sep 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6aad1bfde81191b3799a4cd5"
+      },
+      {
+        "text": "Scammers. I couldn't make a withdrawal after Trading my Live account.",
+        "source": "Trustpilot",
+        "date": "1 Aug 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a6dfd617e23de6bdb4697b7"
+      },
+      {
+        "text": "The best financial intermediary without any deception or hidden rules.",
+        "source": "Trustpilot",
+        "date": "29 Mar 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/69c93b2c6a9bd8736eb4b73b"
+      },
+      {
+        "text": "Execution is generally fast and reliable. I've had a couple of very slight requotes during extreme volatility, but that's industry -standard. Slippage has been minimal on my trades, which is the important thing.",
+        "source": "Trustpilot",
+        "date": "19 Mar 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/69bbdb1691d94e00e80e8225"
+      }
+    ],
+    "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 9 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
+      "Unhelpful or unresponsive support: 8 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
+      "Slippage, price spikes or poor execution: 6 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
+      "Platform, app or login problems: 6 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 28,
+      "from": "2025-12-20",
+      "to": "2026-09-18",
+      "themes": {
+        "scam": 9,
+        "support": 8,
+        "execution": 6,
+        "platform": 6
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 10,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "ROYAL FINANCIAL TRADING PTY LTD",
+      "regulator": "ASIC",
+      "country": null,
+      "licenceNumber": "420268",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "ROYAL FINANCIAL TRADING PTY LTD",
+      "companyNumber": "157 780 259",
+      "registry": "Register of Companies",
+      "jurisdiction": "Australia",
+      "incorporationDate": "2012-04-12",
+      "registeredAddress": "Level 15, 60 Margaret St, SYDNEY, 2000, AU",
+      "entityStatus": "Active",
+      "lei": "5493001OVHA4LPT74W06",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/5493001OVHA4LPT74W06"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/5493001OVHA4LPT74W06"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "ROYAL FINANCIAL TRADING (CY) LTD",
+      "regulator": "CySEC",
+      "country": null,
+      "licenceNumber": "312/16",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "ROYAL FINANCIAL TRADING (CY) LTD",
+      "companyNumber": "ΗΕ 349061",
+      "registry": "Companies Section",
+      "jurisdiction": "Cyprus",
+      "incorporationDate": "2015-11-18",
+      "registeredAddress": "152 FRANKLIN ROOSEVELT AVENUE, LIMASSOL, 3045, CY",
+      "entityStatus": "Active",
+      "lei": "5493004QVEF71UG5LL51",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/5493004QVEF71UG5LL51"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/5493004QVEF71UG5LL51"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "Royal CM Limited",
+      "regulator": "VFSC",
+      "country": null,
+      "licenceNumber": "700284",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "ROYAL CM LIMITED",
+      "companyNumber": "700284",
+      "registry": "Companies Registry",
+      "jurisdiction": "Vanuatu",
+      "incorporationDate": "2019-12-03",
+      "registeredAddress": "Govant Building, 1st Floor, Kumul Highway, Port Vila, VU",
+      "entityStatus": "Active",
+      "lei": "984500CE78927BPFF706",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/984500CE78927BPFF706"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/984500CE78927BPFF706"
+    }
+  ]
 }

@@ -3,7 +3,7 @@ title: "VT Markets Review 2026: ⚠️ ASIC-Regulated Broker with Deteriorating 
 description: "VT Markets review 2026: ASIC (AFSL 517071) regulated, but rapid trust decline in 2026. Account deletion & withdrawal complaints. Read before trading."
 slug: "vt-markets-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["vt markets", "forex", "CFD", "review"]
 ---

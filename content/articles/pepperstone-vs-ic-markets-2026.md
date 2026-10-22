@@ -4,7 +4,7 @@ title_tag: "Pepperstone vs IC Markets 2026 | Head-to-Head ECN Broker Battle"
 meta_description: "Pepperstone vs IC Markets: Which ECN broker wins in 2026? Compare razor-thin spreads, execution speed, platforms, regulation & EA support."
 slug: pepperstone-vs-ic-markets-2026
 date: 2026-04-01
-author: ForexBrokerRatings Team
+author: Forex Broker Ratings Team
 category: Broker Comparisons
 tags: [pepperstone, ic markets, ecn broker, razor spreads, broker comparison]
 ---

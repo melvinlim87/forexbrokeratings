@@ -10,6 +10,32 @@ import remarkGfm from 'remark-gfm';
 import SidebarTopBrokers from '@/components/widgets/sidebar-top-brokers';
 import BlogSchema from '@/components/seo/blog-schema';
 import Breadcrumbs from '@/components/breadcrumbs';
+import siteStats from '@/lib/site-stats.json';
+
+// UTC so a build in any timezone prints the same day.
+const checkedDate = new Date(`${siteStats.checkedAt}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+const FAQS = [
+  {
+    q: 'How can I check that a broker is regulated?',
+    a: 'Find the licence number on the broker’s website, then search for it on the regulator’s own register and check that the company name and website match. Our how-to-choose guide walks through the steps.',
+  },
+  {
+    q: 'How up to date are these reviews?',
+    a: `Articles carry the date they were published, and prices and spreads change. Our broker data was last verified on ${checkedDate}, and each broker review page shows the licences and entities we have confirmed. Check the review page for the latest figures.`,
+  },
+  {
+    q: 'Do you earn commissions from broker referrals?',
+    a: 'Yes, we may earn affiliate commissions when you open an account through our links. However, our editorial team maintains full independence. Affiliate relationships never influence our ratings or recommendations.',
+  },
+];
+
+// Article category (lib/articles.ts) to the slug of its page under /blog/category/ (app/blog/category/[category]).
+const CATEGORY_SLUG: Record<string, string> = {
+  'Broker Reviews': 'reviews',
+  Comparison: 'comparisons',
+  Rankings: 'guides',
+};
 
 interface ArticlePageProps {
   params: { slug: string };
@@ -23,11 +49,13 @@ export async function generateMetadata({ params }: ArticlePageProps) {
   try {
     const article = await getArticleBySlug(params.slug);
     return {
-      title: `${article.title} — ForexBrokerRatings`,
+      title: `${article.title} | Forex Broker Ratings`,
       description: article.excerpt,
       alternates: {
-        canonical: `/blog/${params.slug}`,
+        canonical: `/blog/${params.slug}/`,
       },
+      // Drafts only exist on the dev server; keep them out of any index if one is ever shown.
+      ...(article.draft ? { robots: { index: false, follow: false } } : {}),
     };
   } catch {
     return { title: 'Article Not Found' };
@@ -43,6 +71,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   }
 
   const related = getRelatedArticles(params.slug, article.category);
+  const faqs = FAQS;
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20">
@@ -54,10 +83,16 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         category={article.category}
       />
       <article className="container mx-auto px-4 py-12 max-w-4xl">
+        {article.draft && (
+          <p role="note" className="mb-6 rounded-lg border border-amber-500/50 bg-amber-500/10 px-4 py-3 text-sm">
+            <strong>Draft, not published.</strong> This article is hidden from the production site, the sitemap and the blog index until someone approves it and sets <code>draft: false</code> in its file.
+          </p>
+        )}
+
         {/* Breadcrumbs for SEO + navigation */}
         <Breadcrumbs items={[
           { label: 'Blog', href: '/blog' },
-          { label: article.category, href: `/blog/category/${article.category.toLowerCase().replace(/\s+/g, '-')}` },
+          { label: article.category, href: CATEGORY_SLUG[article.category] ? `/blog/category/${CATEGORY_SLUG[article.category]}/` : undefined },
           { label: article.title },
         ]} />
 
@@ -99,8 +134,10 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
             components={{
+              // The article header above already holds the page's only <h1>, so a "# " heading
+              // in the markdown body is rendered as an <h2> with the same look.
               h1: ({ children }) => (
-                <h1 className="text-3xl font-bold mt-8 mb-4 text-foreground">{children}</h1>
+                <h2 className="text-3xl font-bold mt-8 mb-4 text-foreground">{children}</h2>
               ),
               h2: ({ children }) => (
                 <h2 className="text-2xl font-bold mt-10 mb-4 text-foreground border-b border-border pb-2">
@@ -164,20 +201,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             <span>❓</span> Frequently Asked Questions
           </h2>
           <div className="space-y-4">
-            {[
-              {
-                q: `Is ${article.title.split(' ')[0]} a regulated broker?`,
-                a: 'Yes. We verify regulatory status directly with each regulator before including brokers in our reviews. Check the full review for specific license numbers and jurisdictions.',
-              },
-              {
-                q: 'How accurate are these forex broker reviews?',
-                a: 'Our reviews are based on 200+ data points per broker, verified against regulatory databases, live trading tests, and aggregated user reviews from TrustPilot and Forex Peace Army. We update ratings quarterly.',
-              },
-              {
-                q: 'Do you earn commissions from broker referrals?',
-                a: 'Yes, we may earn affiliate commissions when you open an account through our links. However, our editorial team maintains full independence — affiliate relationships never influence our ratings or recommendations.',
-              },
-            ].map((faq, i) => (
+            {faqs.map((faq, i) => (
               <details key={i} className="group bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 overflow-hidden">
                 <summary className="flex items-center justify-between cursor-pointer p-5 font-medium text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-750 transition-colors">
                   {faq.q}
@@ -196,32 +220,11 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               __html: JSON.stringify({
                 '@context': 'https://schema.org',
                 '@type': 'FAQPage',
-                mainEntity: [
-                  {
-                    '@type': 'Question',
-                    name: `Is ${article.title.split(' ')[0]} a regulated broker?`,
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'Yes. We verify regulatory status directly with each regulator before including brokers in our reviews. Check the full review for specific license numbers and jurisdictions.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'How accurate are these forex broker reviews?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'Our reviews are based on 200+ data points per broker, verified against regulatory databases, live trading tests, and aggregated user reviews from TrustPilot and Forex Peace Army. We update ratings quarterly.',
-                    },
-                  },
-                  {
-                    '@type': 'Question',
-                    name: 'Do you earn commissions from broker referrals?',
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: 'Yes, we may earn affiliate commissions when you open an account through our links. However, our editorial team maintains full independence — affiliate relationships never influence our ratings or recommendations.',
-                    },
-                  },
-                ],
+                mainEntity: faqs.map((faq) => ({
+                  '@type': 'Question',
+                  name: faq.q,
+                  acceptedAnswer: { '@type': 'Answer', text: faq.a },
+                })),
               }),
             }}
           />

@@ -3,7 +3,7 @@ title: "ATFX Review 2026: FCA & CySEC Regulated Broker with Strong African Expan
 description: "ATFX review 2026: FCA (760555) & CySEC (285/15) regulated, Edge account from 0.2 pips, $50 min deposit, MT4/MT5. 1M+ clients. Full spread data & analysis."
 slug: "atfx-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["atfx", "forex", "CFD", "review"]
 ---

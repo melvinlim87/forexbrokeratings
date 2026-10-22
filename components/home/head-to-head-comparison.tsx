@@ -129,13 +129,13 @@ function BrokerCard({ broker }: { broker: ComparisonPair['brokerA'] }) {
             {broker.regulations.slice(0, 4).map((reg) => (
               <span
                 key={reg}
-                className="rounded bg-slate-700 px-1.5 py-0.5 text-[10px] text-slate-300"
+                className="rounded bg-slate-700 px-1.5 py-0.5 text-xs text-slate-300"
               >
                 {reg}
               </span>
             ))}
             {broker.regulations.length > 4 && (
-              <span className="text-[10px] text-slate-500">
+              <span className="text-xs text-slate-500">
                 +{broker.regulations.length - 4}
               </span>
             )}

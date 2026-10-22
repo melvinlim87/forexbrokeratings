@@ -39,10 +39,10 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <div className="flex items-center mb-4">
               <Globe className="h-6 w-6 text-primary mr-2" />
-              <span className="text-xl font-bold">ForexBrokerRatings</span>
+              <span className="text-xl font-bold">Forex Broker Ratings</span>
             </div>
             <p className="text-gray-600 dark:text-gray-400 mb-4 max-w-md">
-              ForexBrokerRatings.com provides unbiased forex broker reviews and comparisons to help traders find the most trusted brokers. Our data-driven ratings are built on 200+ verified data points per broker.
+              Forex Broker Ratings provides unbiased forex broker reviews and comparisons to help traders find the most trusted brokers. Our data-driven ratings are built on 200+ verified data points per broker.
             </p>
             {/* Editorial Independence Statement */}
             <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-3 mb-4 max-w-md">
@@ -204,7 +204,7 @@ export default function Footer() {
             </p>
           </div>
           <p className="text-sm text-gray-500 dark:text-gray-400 text-center">
-            &copy; {new Date().getFullYear()} ForexBrokerRatings.com. All rights reserved.
+            &copy; {new Date().getFullYear()} Forex Broker Ratings. All rights reserved.
           </p>
         </div>
       </div>

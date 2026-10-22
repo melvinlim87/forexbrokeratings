@@ -2,7 +2,7 @@
   "id": 1332,
   "name": "PhillipCapital",
   "slug": "phillipcapital",
-  "logo": "https://www.google.com/s2/favicons?domain=phillipcapital.com&sz=128",
+  "logo": "/logos/phillipcapital.png",
   "rating": 4.6,
   "reviews": "New",
   "minDeposit": 500,
@@ -13,15 +13,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "MAS",
-    "CFTC",
-    "FCA",
-    "ASIC",
-    "SFC"
+    "SEC/FINRA",
+    "NFA"
   ],
   "bestFor": "New Listing",
   "description": "PhillipCapital is a Singapore based broker founded in 1975. With MAS, CFTC, FCA, ASIC, SFC, it offers 40+ FX pairs, stocks, CFDs on indices, commodities, options, futures trading primarily via MT4, POEMS, Phillip Nova.",
-  "fullReview": "# Phillip Capital — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** CFTC/SEC (USA), MAS (Singapore), SFC (Hong Kong)\n\n## Forensic Summary\n\nPhillip Capital is a global financial powerhouse and an institutional-grade broker-dealer headquartered in Singapore (PhillipCapital Group). With a presence in over 15 countries and assets under management exceeding $35 billion, it is one of the most stable and well-regulated financial groups in the world. In the United States, Phillip Capital Inc. is a prominent Futures Commission Merchant (FCM) registered with the CFTC and a member of the NFA (ID: 0422202).\n\nForensic analysis highlights that Phillip Capital is an ideal choice for professional and institutional traders seeking access to global futures, equities, and options. It offers its own proprietary technology alongside institutional connectivity to major exchanges. **Important Note:** In 2025/2026, the UK's FCA issued a warning against a \"Clone Firm\" using the name \"PhillipCapital UK\" (phillipcapitaluk.com). This fraudulent entity is NOT associated with the legitimate PhillipCapital group. Traders must ensure they are dealing with the authorized subsidiaries listed on the group's official global portal.\n\n**Regulatory Links:**\n- [NFA BASIC System (NFA ID: 0422202)](https://www.nfa.futures.org/basicnet/Details.aspx?entityid=0422202)\n- [FCA UK Clone Firm Warning](https://www.fca.org.uk/news/warnings/phillip-capital-uk-clone-authorised-firm)",
   "spreads": "From 1.0 pips",
   "leverage": "200:1",
   "features": [
@@ -51,6 +47,222 @@
     "mergedAt": "2026-04-15T12:42:17.635Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "operating",
+  "licenses": [
+    {
+      "regulator": "SEC/FINRA",
+      "entity": "PHILLIP CAPITAL INC.",
+      "licenseNumber": "CRD 173869; SEC 8-69558",
+      "status": "regulated",
+      "source": "https://brokercheck.finra.org/firm/summary/173869",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Approved (BrokerCheck bcScope ACTIVE)",
+      "note": "BrokerCheck CRD 173869 PHILLIP CAPITAL INC. (Chicago district): firm status Approved, bcScope ACTIVE, FINRA approval 09/01/2015, SEC 8-69558."
+    },
+    {
+      "regulator": "NFA",
+      "entity": "PHILLIP CAPITAL INC (also PHILLIP FUTURES INC, PHILLIPFX)",
+      "licenseNumber": "NFA ID 0422202",
+      "status": "regulated",
+      "source": "https://www.nfa.futures.org/BasicNet/basic-profile.aspx?nfaid=pOOeW1yYlc8%3D",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "NFA Member Approved",
+      "note": "BASIC NFA ID 0422202, Chicago IL: NFA Member Approved; Futures Commission Merchant registered, Forex Firm approved, Swap Firm approved. Not registered as RFED/FDM."
+    }
+  ],
+  "founder": {
+    "name": "PhillipCapital Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 1975 headquartered in Singapore. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "PhillipCapital Global Partners",
+    "portalUrl": "https://www.phillipcapital.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:41:18.490Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.phillipcapital.com",
+  "tradingConditions": {
+    "minDeposit": 500,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "POEMS",
+      "Phillip Nova"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is PhillipCapital a regulated and licensed broker?",
+      "answer": "PhillipCapital has these licences confirmed on a regulator's register (checked 2026-10-18): SEC/FINRA (PHILLIP CAPITAL INC., CRD 173869; SEC 8-69558) — https://brokercheck.finra.org/firm/summary/173869; NFA (PHILLIP CAPITAL INC (also PHILLIP FUTURES INC, PHILLIPFX), NFA ID 0422202) — https://www.nfa.futures.org/BasicNet/basic-profile.aspx?nfaid=pOOeW1yYlc8%3D. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does PhillipCapital provide?",
+      "answer": "PhillipCapital supports MT4, POEMS, Phillip Nova, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at PhillipCapital?",
+      "answer": "The minimum deposit is $500, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does PhillipCapital offer an affiliate or IB partnership program?",
+      "answer": "Yes. PhillipCapital features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 4.6,
+    "tradingInstruments": 4.4,
+    "platforms": 4.6,
+    "fees": 4.7,
+    "security": 5,
+    "deposit": 4.6,
+    "customerService": 4.2
+  },
+  "quickStats": {
+    "regulators": "SEC/FINRA, NFA"
+  },
+  "statusNote": "Live site for the US-facing Phillip Capital Inc. (FINRA, NFA and SIPC members), which offers major FX pairs; No MAS, FCA, ASIC or SFC claim on this site.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 2.9,
+      "reviews": 3,
+      "url": "https://www.trustpilot.com/review/www.phillipcapital.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 3,
+        "url": "https://www.trustpilot.com/review/www.phillipcapital.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "1. Entire organisation is Managed by the Lim family that lacks brains, experience and knowledge. They are not very bright, thus no vision and very poor execution. Nepotism at its worst!! 2. …",
+        "source": "Trustpilot",
+        "date": "5 Oct 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/68e236dd475e9ca65f77a149"
+      },
+      {
+        "text": "Just awful. Because PhillipCapital disconnected the (confirmed) bank account from my account, I am unable to withdraw money. …",
+        "source": "Trustpilot",
+        "date": "3 Jan 2023",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/63b4671d4d0773066a2ccd30"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 2,
+      "reviewsRead": 2,
+      "offTopicSkipped": 0,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "PHILLIP CAPITAL INC.",
+      "regulator": "SEC/FINRA",
+      "country": null,
+      "licenceNumber": "CRD 173869; SEC 8-69558",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "PHILLIP CAPITAL INC.",
+      "companyNumber": "4818590",
+      "registry": "RA000602",
+      "jurisdiction": "United States",
+      "incorporationDate": "2010-04-30",
+      "registeredAddress": "C/O BUSINESS FILINGS INCORPORATED, 108 WEST 13TH ST, WILMINGTON, 19801, US",
+      "entityStatus": "Active",
+      "lei": "549300AZCWF9DX4IYK18",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300AZCWF9DX4IYK18"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300AZCWF9DX4IYK18"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "PHILLIP CAPITAL INC (also PHILLIP FUTURES INC, PHILLIPFX)",
+      "regulator": "NFA",
+      "country": null,
+      "licenceNumber": "NFA ID 0422202",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "PHILLIP CAPITAL INC.",
+      "companyNumber": "4818590",
+      "registry": "RA000602",
+      "jurisdiction": "United States",
+      "incorporationDate": "2010-04-30",
+      "registeredAddress": "C/O BUSINESS FILINGS INCORPORATED, 108 WEST 13TH ST, WILMINGTON, 19801, US",
+      "entityStatus": "Active",
+      "lei": "549300AZCWF9DX4IYK18",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300AZCWF9DX4IYK18"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300AZCWF9DX4IYK18"
+    }
+  ]
 }

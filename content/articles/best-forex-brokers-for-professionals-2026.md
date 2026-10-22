@@ -9,7 +9,7 @@ keywords:
   - DMA forex brokers
   - forex API trading
   - professional forex accounts
-author: "ForexBrokerRatings Team"
+author: "Forex Broker Ratings Team"
 ---
 
 # Best Forex Brokers for Professional Traders in 2026

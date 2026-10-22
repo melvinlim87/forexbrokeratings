@@ -16,8 +16,7 @@ import { Canvas, useFrame, useLoader } from '@react-three/fiber';
 // the full drei index, which drags `Text` + `troika-three-text` +
 // `webgl-sdf-generator` + `bidi-js` (the latter two have broken
 // esm/cjs interop and fail to compile in Next.js).
-import { OrbitControls } from '@react-three/drei/core/OrbitControls';
-import { Stars } from '@react-three/drei/core/Stars';
+import { OrbitControls, Stars } from '@react-three/drei';
 import * as THREE from 'three';
 import { JURISDICTIONS, GLOBE_ARCS, type GlobeArc as GlobeArcData } from '../_data/jurisdictions';
 
@@ -34,7 +33,7 @@ export default function GlobeB({ width, height }: Props) {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            'radial-gradient(circle at 50% 50%, rgba(167,139,250,0.10) 0%, rgba(34,211,238,0.06) 30%, transparent 60%)',
+            'radial-gradient(circle at 50% 50%, rgba(142, 164, 255,0.10) 0%, rgba(34,211,238,0.06) 30%, transparent 60%)',
         }}
       />
 
@@ -47,8 +46,8 @@ export default function GlobeB({ width, height }: Props) {
         <Suspense fallback={null}>
           <ambientLight intensity={0.35} />
           <directionalLight position={[250, 200, 200]} intensity={0.7} color="#FFFFFF" />
-          <pointLight position={[-200, -150, 100]} intensity={0.6} color="#22D3EE" />
-          <pointLight position={[200, -150, -100]} intensity={0.5} color="#A78BFA" />
+          <pointLight position={[-200, -150, 100]} intensity={0.6} color="#64C8FF" />
+          <pointLight position={[200, -150, -100]} intensity={0.5} color="#8EA4FF" />
 
           <Stars radius={600} depth={80} count={3500} factor={4} saturation={0} fade speed={0.4} />
 

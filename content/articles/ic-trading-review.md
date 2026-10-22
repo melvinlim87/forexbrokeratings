@@ -3,7 +3,7 @@ title: "IC Trading Review 2026: The IC Markets Spin-Off with FCA, CySEC & ASIC R
 description: "IC Trading review 2026: FCA (682232), CySEC (426/22) & ASIC regulated, EUR/USD from 0.0 pips, cTrader available, $200 min deposit. Scalper-friendly ECN broker."
 slug: "ic-trading-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["ic trading", "forex", "CFD", "review"]
 ---

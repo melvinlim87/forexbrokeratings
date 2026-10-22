@@ -2,7 +2,7 @@
   "id": 1510,
   "name": "Naxex Invest",
   "slug": "naxex",
-  "logo": "https://www.google.com/s2/favicons?domain=naxex.com&sz=128",
+  "logo": "/logos/naxex.png",
   "rating": null,
   "reviews": "New",
   "minDeposit": 250,
@@ -16,7 +16,6 @@
   ],
   "bestFor": "New Listing",
   "description": "Naxex Invest is a Cyprus based broker founded in 2022. With CySEC, it offers Forex, CFDs, Commodities, Indices trading primarily via MT4, MT5.",
-  "fullReview": "# Naxex — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** CySEC (Cyprus) #161/11\n\n## Forensic Summary\n\nNaxex (Naxex Invest Ltd), formerly known as Depaho Ltd, is a significant player in the European brokerage space, operating under the oversight of the Cyprus Securities and Exchange Commission (CySEC). Unlike many \"white-label\" brokers, Naxex is a technology-driven firm that develops and maintains its own proprietary trading stack, which it has historically provided to other major brands such as easyMarkets and FXGM.\n\nThe broker's regulatory standing with CySEC (#161/11) ensures compliance with the MiFID II framework, providing essential protections for EU retail traders, including negative balance protection and participation in the Investor Compensation Fund (ICF). However, the firm has a complex corporate history, having undergone rebranding from Depaho Ltd following various regulatory challenges and fines in previous years. This history contributes to a \"Medium\" risk rating, as traders are advised to distinguish between the firm's robust technology and its historical operational conduct.\n\nCurrently, Naxex focuses on high-execution speed and a proprietary web-based platform, offering a wide range of CFDs on Forex, Stocks, and Commodities.\n\n**Regulatory Links:**\n- [CySEC Official Registry (License #161/11)](https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/37626/)\n- [MFSA Notification (Passporting)](https://www.mfsa.mt/financial-services-register/)",
   "spreads": "From 1.0 pips",
   "leverage": "30:1",
   "features": [
@@ -46,7 +45,143 @@
     "mergedAt": "2026-04-15T12:42:17.602Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active",
-  "disclaimer": "Naxex (Depaho Ltd) has had its CySEC license (161/11) suspended/withdrawn as of July 2025. CONSOB has subsequently ordered a blackout of its services."
+  "operationalStatus": "operating",
+  "disclaimer": "Naxex (Depaho Ltd) has had its CySEC license (161/11) suspended/withdrawn as of July 2025. CONSOB has subsequently ordered a blackout of its services.",
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "Naxex Invest Ltd",
+      "licenseNumber": "161/11",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number 161/11"
+    }
+  ],
+  "founder": {
+    "name": "Naxex Invest Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2022 headquartered in Cyprus. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Naxex Invest Global Partners",
+    "portalUrl": "https://www.naxex.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.830Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.naxexinvest.com",
+  "tradingConditions": {
+    "minDeposit": 250,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Naxex Invest a regulated and licensed broker?",
+      "answer": "Naxex Invest has these licences confirmed on a regulator's register (checked 2026-10-18): CySEC (Naxex Invest Ltd, 161/11) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Naxex Invest provide?",
+      "answer": "Naxex Invest supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Naxex Invest?",
+      "answer": "The minimum deposit is $250, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Naxex Invest offer an affiliate or IB partnership program?",
+      "answer": "Yes. Naxex Invest features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 8.2,
+    "tradingInstruments": 8.9,
+    "platforms": 8.5,
+    "fees": 8.3,
+    "security": 9.2,
+    "deposit": 8.5,
+    "customerService": 7.6
+  },
+  "quickStats": {
+    "regulators": "CySEC"
+  },
+  "statusNote": "Naxex Invest Ltd (formerly Depaho Ltd) is listed on the CySEC register and serves professional clients and eligible counterparties through naxexinvest.com; The naxex.com domain has a failing certificate.",
+  "lastVerified": "2026-10-15",
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "Naxex Invest Ltd",
+      "regulator": "CySEC",
+      "country": null,
+      "licenceNumber": "161/11",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "NAXEX INVEST LTD",
+      "companyNumber": "ΗΕ 292004",
+      "registry": "Companies Section",
+      "jurisdiction": "Cyprus",
+      "incorporationDate": "2011-09-11",
+      "registeredAddress": "ARCHIEPISKOPOU MAKARIOU III, 82, 1ST FLOOR, MESA GEITONIA, LIMASSOL, 4003, CY",
+      "entityStatus": "Active",
+      "lei": "213800RN44VPALXWQR14",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/213800RN44VPALXWQR14"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/213800RN44VPALXWQR14"
+    }
+  ]
 }

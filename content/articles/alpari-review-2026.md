@@ -3,7 +3,7 @@ title: "Alpari Review 2026: Is This Fallen Giant Still Worth Trading With?"
 description: "Alpari 2026 review — Former FCA-regulated broker now operating offshore from Comoros (MISA T2023236). Spreads from 0.0 pips, leverage up to 1:3000, MT4/MT5. Honest risk assessment."
 slug: "alpari-review-2026"
 date: "2026-04-15"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["alpari", "forex", "CFD", "review", "offshore broker", "high leverage"]
 featured: false

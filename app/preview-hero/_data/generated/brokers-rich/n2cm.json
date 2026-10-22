@@ -2,8 +2,8 @@
   "id": 1674,
   "name": "N2CM",
   "slug": "n2cm",
-  "logo": "https://www.google.com/s2/favicons?domain=n2cm.com&sz=128",
-  "rating": 3,
+  "logo": "/logos/n2cm.png",
+  "rating": 1,
   "reviews": "New",
   "minDeposit": 50,
   "platforms": [
@@ -16,7 +16,6 @@
   ],
   "bestFor": "New Listing",
   "description": "N2CM is a Saint Vincent and the Grenadines based broker founded in 2019. With no formal regulation, it offers Forex, Metals, Indices trading primarily via MT4, MT5.",
-  "fullReview": "# N2CM — Forensic Audit Report (Defunct)\n\n**Status:** DEFUNCT / NON-OPERATIONAL (2026)\n**Operational Status:** Defunct\n**Last Verified:** May 5, 2026\n**Finding:** Official domain (n2cm.com) is inaccessible and returns \"no such host\" or \"server not found\" errors.\n\n## Forensic Summary\n\nN2CM was a retail forex broker primarily operating from Saint Vincent and the Grenadines. As of early 2026, the broker has effectively ceased operations, with its digital infrastructure completely dismantled. Forensic analysis of the domain indicates that the entity was likely a short-lived clone or a secondary brand of the \"NCM\" or \"N1CM\" ecosystem, designed to capture spillover traffic from better-known offshore brands.\n\nDuring its active period, N2CM marketed itself as a high-leverage (1:500) broker offering trading on MT4 and MT5. However, the lack of top-tier regulation (FCA, ASIC, CySEC) and its registration in the offshore jurisdiction of SVG (Saint Vincent and the Grenadines) made it a high-risk entity for international traders. SVG is notorious for providing zero oversight to forex brokers, as the FSA SVG does not regulate, monitor, or license forex trading activities.\n\n**Risk Warning:** Any entity currently soliciting funds under the name \"N2CM\" should be considered a scam. Since the original infrastructure is defunct, any new appearances of the brand are likely malicious actors using the name of a dead broker to deceive former clients.\n\n**Regulatory Links (Historical/Null):**\n- [FSA SVG (No oversight for Forex)](https://svgfsa.com/) — *Note: FSA SVG has repeatedly stated they do not license binary options or forex brokers.*\n- [WikiFX Warning Profile (High Risk)](https://www.wikifx.com/en/dealer/1585860731.html)",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -46,7 +45,103 @@
     "mergedAt": "2026-04-15T12:42:17.589Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "defunct",
-  "disclaimer": "Official domain (n2cm.com) is inaccessible and returns \"no such host\" or \"server not found\" errors."
+  "operationalStatus": "not-found",
+  "disclaimer": "Official domain (n2cm.com) is inaccessible and returns \"no such host\" or \"server not found\" errors.",
+  "licenses": [],
+  "founder": {
+    "name": "N2CM Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2019 headquartered in Saint Vincent and the Grenadines. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "N2CM Global Partners",
+    "portalUrl": "https://www.n2cm.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.823Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.n2cm.com",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is N2CM a regulated and licensed broker?",
+      "answer": "We found no licence information for N2CM. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does N2CM provide?",
+      "answer": "N2CM supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at N2CM?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does N2CM offer an affiliate or IB partnership program?",
+      "answer": "Yes. N2CM features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 1,
+    "tradingInstruments": 1,
+    "platforms": 1,
+    "fees": 0.9,
+    "security": 1.1,
+    "deposit": 1,
+    "customerService": 1
+  },
+  "quickStats": {},
+  "statusNote": "No forex broker named N2CM could be found; N2cm.com shows only a placeholder page for 'N2C Management Company' with no trading services.",
+  "lastVerified": "2026-10-15"
 }

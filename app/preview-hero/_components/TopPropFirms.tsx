@@ -9,11 +9,13 @@
  * navigate to the prop firm dossier.
  */
 
+import { LogoMark } from '@/components/logo-mark';
 import Link from 'next/link';
 import { useMemo, useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { ArrowRight, Shield, Star, Sparkles, Target, Trophy } from 'lucide-react';
 import { PROP_FIRMS, initialsOf, isImageLogo, type PropFirmEntity } from '../_data/entities';
+import { firmPath } from '@/lib/routes';
 
 type TopFirmPick = {
   firm: PropFirmEntity;
@@ -21,6 +23,10 @@ type TopFirmPick = {
   biggestSaving: number;
   biggestDiscountedPrice: number;
 };
+
+const CURRENCY_SYMBOL: Record<string, string> = { USD: '$', EUR: '€', GBP: '£' };
+const sym = (firm: PropFirmEntity) => CURRENCY_SYMBOL[firm.pricingCurrency ?? 'USD'] ?? '$';
+const sizeLabel = (n: number) => (n >= 1_000_000 ? `${(n / 1_000_000).toFixed(n % 1_000_000 ? 1 : 0)}M` : `${(n / 1000).toFixed(0)}K`);
 
 function computePick(firm: PropFirmEntity): TopFirmPick | null {
   const sizes = firm.accountSizes ?? [];
@@ -79,17 +85,17 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
       className="relative flex-shrink-0"
     >
       <Link
-        href={`/preview-hero/firms/${firm.slug}/`}
-        className="ph-focus-ring group relative block h-[320px] w-[240px] overflow-hidden rounded-3xl ph-glass-strong p-5 transition-all sm:h-[340px] sm:w-[280px]"
+        href={(firmPath(firm.slug) ?? '/prop-firms/')}
+        className="ph-focus-ring group relative block h-[385px] w-[260px] overflow-hidden rounded-3xl ph-glass-strong p-5 transition-all sm:h-[395px] sm:w-[285px]"
         style={{ transformStyle: 'preserve-3d' }}
       >
         {/* Rank badge */}
         <div
-          className="absolute left-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[10px] font-semibold uppercase tracking-[0.12em]"
+          className="absolute left-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[13px] font-semibold uppercase tracking-[0.12em]"
           style={{
-            background: 'rgba(167, 139, 250, 0.14)',
+            background: 'rgba(142, 164, 255, 0.14)',
             color: 'var(--ph-violet)',
-            border: '1px solid rgba(167, 139, 250, 0.3)',
+            border: '1px solid rgba(142, 164, 255, 0.3)',
           }}
         >
           <Trophy className="h-3 w-3" />#{index + 1}
@@ -97,7 +103,7 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
 
         {/* Rating pill */}
         <div
-          className="absolute right-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[10px] font-semibold"
+          className="absolute right-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[13px] font-semibold"
           style={{
             background: 'rgba(255, 255, 255, 0.05)',
             border: '1px solid rgba(255, 255, 255, 0.1)',
@@ -110,27 +116,12 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
 
         {/* Logo + name */}
         <div className="mt-8 flex items-center gap-3" style={{ transform: 'translateZ(18px)' }}>
-          <div
-            className="flex h-12 w-12 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl"
-            style={{
-              background: `linear-gradient(135deg, ${firm.logoColor}33 0%, ${firm.logoColor}11 100%)`,
-              border: `1px solid ${firm.logoColor}55`,
-              padding: isImageLogo(firm.logo) ? 6 : 0,
-              color: firm.logoColor,
-            }}
-          >
-            {isImageLogo(firm.logo) ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={firm.logo} alt="" className="h-full w-full object-contain" loading="lazy" />
-            ) : (
-              <span className="text-sm font-bold">{initialsOf(firm.name)}</span>
-            )}
-          </div>
+          <LogoMark logo={firm.logo} name={firm.name} logoColor={firm.logoColor} size={48} />
           <div className="min-w-0">
             <div className="truncate text-base font-bold" style={{ color: 'var(--ph-text-1)' }}>
               {firm.name}
             </div>
-            <div className="flex items-center gap-1 text-[11px]" style={{ color: 'var(--ph-text-3)' }}>
+            <div className="flex items-center gap-1 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
               <Target className="h-3 w-3" style={{ color: 'var(--ph-violet)' }} />
               <span>{firm.evaluationModel} evaluation</span>
             </div>
@@ -139,7 +130,7 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
 
         {/* Savings block */}
         <div className="mt-5" style={{ transform: 'translateZ(22px)' }}>
-          <div className="text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
+          <div className="text-[13px] uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
             Saving on biggest tier
           </div>
           <div className="mt-0.5 flex items-baseline gap-1.5">
@@ -153,10 +144,10 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
                 WebkitTextFillColor: 'transparent',
               }}
             >
-              ${biggestSaving}
+              {sym(pick.firm)}{biggestSaving}
             </span>
-            <span className="text-xs" style={{ color: 'var(--ph-text-3)' }}>
-              on ${(biggestSize / 1000).toFixed(0)}K
+            <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
+              on {sym(pick.firm)}{sizeLabel(biggestSize)}
             </span>
           </div>
         </div>
@@ -165,23 +156,23 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
         <div
           className="mt-4 flex items-center justify-between rounded-xl px-3 py-2"
           style={{
-            background: 'rgba(167, 139, 250, 0.08)',
-            border: '1px solid rgba(167, 139, 250, 0.2)',
+            background: 'rgba(142, 164, 255, 0.08)',
+            border: '1px solid rgba(142, 164, 255, 0.2)',
             transform: 'translateZ(18px)',
           }}
         >
-          <div className="text-[10px]" style={{ color: 'var(--ph-text-2)' }}>
+          <div className="text-[13px]" style={{ color: 'var(--ph-text-2)' }}>
             Your price
           </div>
           <div className="ph-money text-sm font-bold" style={{ color: 'var(--ph-violet)' }}>
-            ${biggestDiscountedPrice}
+            {sym(pick.firm)}{biggestDiscountedPrice}
           </div>
         </div>
 
         {/* Profit split row */}
         <div className="mt-4 flex flex-wrap items-center gap-1" style={{ transform: 'translateZ(15px)' }}>
           <span
-            className="rounded-full px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider"
+            className="rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider"
             style={{
               background: 'rgba(74, 222, 128, 0.1)',
               border: '1px solid rgba(74, 222, 128, 0.2)',
@@ -191,7 +182,7 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
             {firm.profitSplit}
           </span>
           <span
-            className="rounded-full px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider"
+            className="rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider"
             style={{
               background: 'rgba(34, 211, 238, 0.1)',
               border: '1px solid rgba(34, 211, 238, 0.2)',
@@ -207,8 +198,8 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
           className="absolute bottom-4 left-5 right-5 flex items-center justify-between"
           style={{ transform: 'translateZ(12px)' }}
         >
-          <span className="text-[10px]" style={{ color: 'var(--ph-text-3)' }}>
-            Verified {firm.lastVerified}
+          <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
+            {firm.pricingVerified ? `Price checked ${firm.lastVerified}` : 'Indicative pricing'}
           </span>
           <div
             className="flex items-center gap-1 text-[13px] font-semibold transition-transform group-hover:translate-x-0.5"
@@ -238,7 +229,10 @@ function FirmCard({ pick, index }: { pick: TopFirmPick; index: number }) {
 export default function TopPropFirms() {
   const picks = useMemo(() => {
     const candidates: TopFirmPick[] = [];
-    for (const firm of PROP_FIRMS) {
+    // Only firms whose prices were checked against their own pricing page
+    // compete; fall back to everything only if none are verified yet.
+    const verified = PROP_FIRMS.filter((f) => f.pricingVerified);
+    for (const firm of verified.length >= 4 ? verified : PROP_FIRMS) {
       const pick = computePick(firm);
       if (pick) candidates.push(pick);
     }
@@ -250,7 +244,7 @@ export default function TopPropFirms() {
       <div className="mb-8 flex items-end justify-between">
         <div>
           <div
-            className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[10px] uppercase tracking-[0.14em] ph-glass"
+            className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] uppercase tracking-[0.14em] ph-glass"
             style={{ color: 'var(--ph-text-2)' }}
           >
             <Sparkles className="h-3 w-3" style={{ color: 'var(--ph-violet)' }} />
@@ -267,15 +261,15 @@ export default function TopPropFirms() {
         </div>
 
         <div
-          className="hidden flex-col items-end text-right text-[10px] uppercase tracking-[0.12em] md:flex"
+          className="hidden flex-col items-end text-right text-[13px] uppercase tracking-[0.12em] md:flex"
           style={{ color: 'var(--ph-text-3)' }}
         >
           <div className="flex items-center gap-1.5">
             <span className="ph-live-dot" aria-hidden />
-            <span>{picks.length} top picks · live</span>
+            <span>{picks.length} top picks</span>
           </div>
           <div className="mt-0.5" style={{ color: 'var(--ph-text-4)' }}>
-            Based on verified firm research
+            Prices checked on each firm&apos;s own site
           </div>
         </div>
       </div>
@@ -291,10 +285,10 @@ export default function TopPropFirms() {
         ))}
       </div>
 
-      <div className="mt-4 flex items-center justify-between text-xs" style={{ color: 'var(--ph-text-3)' }}>
+      <div className="mt-4 flex items-center justify-between text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
         <span>← scroll to see more firms</span>
         <Link
-          href="/preview-hero/firms/ftmo/"
+          href="/prop-firms/ftmo/"
           className="inline-flex items-center gap-1 font-semibold"
           style={{ color: 'var(--ph-violet)' }}
         >

@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, X, Star, ArrowRight, TrendingUp, BarChart2 } from 'lucide-react';
 import { brokers } from '@/lib/brokers';
+import { brokerPath } from '@/lib/routes';
 
 interface SearchOverlayProps {
   isOpen: boolean;
@@ -99,7 +100,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                   className="flex-1 bg-transparent text-gray-900 dark:text-white placeholder:text-gray-400 outline-none text-base"
                   autoComplete="off"
                 />
-                <kbd className="hidden sm:inline-flex items-center gap-1 px-2 py-1 text-[10px] font-medium text-gray-500 bg-gray-100 dark:bg-gray-800 dark:text-gray-400 rounded border border-gray-200 dark:border-gray-700">
+                <kbd className="hidden sm:inline-flex items-center gap-1 px-2 py-1 text-xs font-medium text-gray-500 bg-gray-100 dark:bg-gray-800 dark:text-gray-400 rounded border border-gray-200 dark:border-gray-700">
                   ESC
                 </kbd>
                 <button
@@ -115,7 +116,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                 {/* No query — show popular searches */}
                 {query.length < 2 && (
                   <div className="p-4">
-                    <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mb-3">
+                    <div className="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-3">
                       Quick Links
                     </div>
                     <div className="space-y-1">
@@ -137,14 +138,14 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                       ))}
                     </div>
 
-                    <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mb-3 mt-5">
+                    <div className="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-3 mt-5">
                       Popular Brokers
                     </div>
                     <div className="space-y-1">
                       {brokers.slice(0, 4).map(broker => (
                         <Link
                           key={broker.id}
-                          href={`/broker/${broker.slug}`}
+                          href={(brokerPath(broker.slug) ?? '/brokers/')}
                           onClick={onClose}
                           className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors group"
                         >
@@ -191,13 +192,13 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                       </div>
                     ) : (
                       <>
-                        <div className="px-3 py-1.5 text-[10px] uppercase tracking-wider text-gray-400 font-semibold">
+                        <div className="px-3 py-1.5 text-xs uppercase tracking-wider text-gray-400 font-semibold">
                           {filteredBrokers.length} result{filteredBrokers.length !== 1 ? 's' : ''}
                         </div>
                         {filteredBrokers.slice(0, 8).map((broker, i) => (
                           <Link
                             key={broker.id}
-                            href={`/broker/${broker.slug}`}
+                            href={(brokerPath(broker.slug) ?? '/brokers/')}
                             onClick={onClose}
                             className={`flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors group ${
                               i === selectedIndex
@@ -238,7 +239,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
 
               {/* Footer */}
               <div className="px-4 py-2.5 border-t border-gray-200 dark:border-gray-700 flex items-center justify-between">
-                <div className="flex items-center gap-3 text-[10px] text-gray-400">
+                <div className="flex items-center gap-3 text-xs text-gray-400">
                   <span className="flex items-center gap-1">
                     <kbd className="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-800 rounded border border-gray-200 dark:border-gray-700">↑↓</kbd>
                     Navigate

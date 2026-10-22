@@ -3,7 +3,7 @@ title: "Best ECN Brokers for Singapore Traders in 2026"
 description: "Compare the best ECN brokers available to Singapore traders with MAS regulation, SGD accounts, raw spreads from 0.0 pips, and true ECN execution."
 category: "Brokers by Region"
 date: "2026-04-01"
-author: "ForexBrokerRatings Team"
+author: "Forex Broker Ratings Team"
 ---
 
 # Best ECN Brokers for Singapore Traders in 2026
@@ -383,4 +383,4 @@ Singapore's position as a global financial hub means local traders have access t
 
 *Last updated: April 1, 2026. MAS license numbers verified against MAS Financial Institutions Directory.*
 
-> **Next:** Compare [Best Forex Brokers Singapore](/articles/best-forex-brokers-singapore-2026) or [Best ECN Brokers Overall](/articles/best-ecn-brokers-2026).
+> **Next:** Compare [Best Forex Brokers Singapore](/blog/best-forex-brokers-singapore-2026/) or [Best ECN Brokers Overall](/blog/best-ecn-brokers-2026/).

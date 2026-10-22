@@ -9,6 +9,7 @@
  * the left (sticky) matching every slot's field.
  */
 
+import { LogoMark } from '@/components/logo-mark';
 import Link from 'next/link';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -34,6 +35,7 @@ import {
   type BrokerEntity,
   type PropFirmEntity,
 } from '../_data/entities';
+import { brokerPath, firmPath } from '@/lib/routes';
 
 type Slot = (BrokerEntity | PropFirmEntity) | null;
 
@@ -94,7 +96,7 @@ const FIELDS: FieldRow[] = [
     get: (e) =>
       e.type === 'broker'
         ? e.jurisdictions.length > 0
-          ? e.jurisdictions.join(' · ')
+          ? e.jurisdictions.join(', ')
           : '—'
         : '—',
   },
@@ -107,12 +109,12 @@ const FIELDS: FieldRow[] = [
   {
     label: 'Account types',
     group: 'terms',
-    get: (e) => (e.type === 'broker' ? e.accountTypes.join(' · ') : '—'),
+    get: (e) => (e.type === 'broker' ? e.accountTypes.join(', ') : '—'),
   },
   {
     label: 'Platforms',
     group: 'terms',
-    get: (e) => (e.type === 'broker' ? (e.platforms.length > 0 ? e.platforms.join(' · ') : '—') : '—'),
+    get: (e) => (e.type === 'broker' ? (e.platforms.length > 0 ? e.platforms.join(', ') : '—') : '—'),
   },
   {
     label: 'Evaluation',
@@ -128,7 +130,7 @@ const FIELDS: FieldRow[] = [
     label: 'Account sizes',
     group: 'terms',
     get: (e) =>
-      e.type === 'prop-firm' ? e.accountSizes.map((s) => `$${(s / 1000).toFixed(0)}K`).join(' · ') : '—',
+      e.type === 'prop-firm' ? e.accountSizes.map((s) => `$${(s / 1000).toFixed(0)}K`).join(', ') : '—',
   },
   // Cashback group
   {
@@ -145,9 +147,9 @@ const FIELDS: FieldRow[] = [
 ];
 
 const GROUP_LABELS: Record<FieldRow['group'], { label: string; color: string }> = {
-  trust: { label: 'Trust & Identity', color: '#4ADE80' },
-  terms: { label: 'Terms & Conditions', color: '#22D3EE' },
-  cashback: { label: 'Cashback', color: '#A78BFA' },
+  trust: { label: 'Trust and identity', color: '#7FA8FF' },
+  terms: { label: 'Terms and conditions', color: '#64C8FF' },
+  cashback: { label: 'Cashback', color: '#8EA4FF' },
   access: { label: 'Access', color: '#FBBF24' },
 };
 
@@ -160,6 +162,17 @@ export default function CompareClient() {
   const [pickerForSlot, setPickerForSlot] = useState<number | null>(null);
   const [query, setQuery] = useState('');
   const pickerRef = useRef<HTMLInputElement>(null);
+
+  // Start with something to compare: ?a=&b=&c= slugs from the link (or ?brokers=a,b from the retired
+  // /compare-tool/, which 301s here with its query string), else three popular brokers.
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search);
+    const listed = ['a', 'b', 'c'].map((k) => p.get(k)).filter(Boolean) as string[];
+    const wanted = listed.length ? listed : (p.get('brokers') ?? '').split(',').filter(Boolean).slice(0, 3);
+    const all: Array<BrokerEntity | PropFirmEntity> = [...BROKERS, ...PROP_FIRMS];
+    const pick = (wanted.length ? wanted : ['pepperstone', 'ic-markets', 'ig']).map((s) => all.find((e) => e.slug === s) ?? null);
+    if (pick.some(Boolean)) setSlots([pick[0] ?? null, pick[1] ?? null, pick[2] ?? null]);
+  }, []);
 
   useEffect(() => {
     if (pickerForSlot !== null) {
@@ -227,7 +240,6 @@ export default function CompareClient() {
   return (
     <div className="preview-hero-root relative isolate min-h-screen overflow-hidden">
       <div className="ph-mesh-bg" />
-      <div className="absolute inset-0 ph-grid-bg opacity-30" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-6 pb-24 pt-8 lg:px-10 lg:pt-10">
         {/* Breadcrumb + title */}
@@ -235,17 +247,17 @@ export default function CompareClient() {
           initial={{ opacity: 0, y: -8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="mb-6 flex items-center gap-3 text-xs"
+          className="mb-6 flex items-center gap-3 text-[13px]"
           style={{ color: 'var(--ph-text-3)' }}
         >
           <Link
-            href="/preview-hero/"
+            href='/'
             className="ph-focus-ring inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 ph-glass transition-colors hover:text-white"
           >
             <ArrowLeft className="h-3 w-3" />
-            Back to hero
+            Home
           </Link>
-          <span className="opacity-50">·</span>
+          <span className="opacity-50">/</span>
           <span style={{ color: 'var(--ph-text-1)' }}>Compare</span>
         </motion.div>
 
@@ -255,17 +267,17 @@ export default function CompareClient() {
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="mb-10 text-center"
         >
-          <div className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[10px] uppercase tracking-[0.14em] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
-            <Sparkles className="h-3 w-3" style={{ color: 'var(--ph-cyan)' }} />
-            3-way compare
-          </div>
+          <p className="mb-3 inline-flex items-center gap-1.5 text-[14px]" style={{ color: 'var(--ph-text-2)' }}>
+            <Sparkles className="h-3.5 w-3.5" style={{ color: 'var(--ph-cyan)' }} />
+            Compare up to three
+          </p>
           <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
-            <span className="ph-gradient-text">Side by side, </span>
-            <span className="ph-gradient-text-brand">truth by truth.</span>
+            <span className="ph-gradient-text">Compare forex brokers </span>
+            <span className="ph-gradient-text-brand">and prop firms</span>
           </h1>
           <p className="mx-auto mt-3 max-w-2xl text-sm md:text-base" style={{ color: 'var(--ph-text-2)' }}>
-            Pick up to three entities. Brokers and prop firms can be mixed. Best-in-row fields get
-            highlighted in emerald so the winner is obvious.
+            Pick up to three. Brokers and prop firms can be mixed, and the best value in each row is
+            highlighted in green. Every value comes from the same record as the review.
           </p>
         </motion.header>
 
@@ -284,16 +296,18 @@ export default function CompareClient() {
         </div>
 
         {/* Comparison grid */}
-        <div className="rounded-3xl ph-glass-strong p-5">
+        <div className="overflow-x-auto rounded-3xl ph-glass-strong p-3 md:p-5"><div className="min-w-[680px]">
           {(['trust', 'terms', 'cashback'] as const).map((group, groupIdx) => {
             const groupMeta = GROUP_LABELS[group];
+            // Hide rows that are empty for every pick (e.g. broker-only rows when comparing prop firms).
             const groupFields = FIELDS.map((f, idx) => ({ ...f, idx })).filter(
-              (f) => f.group === group
+              (f) => f.group === group && (activeSlots.length === 0 || activeSlots.some((s) => f.get(s) !== '—'))
             );
+            if (groupFields.length === 0) return null;
             return (
               <div key={group} className={groupIdx > 0 ? 'mt-6' : ''}>
                 <div
-                  className="mb-2 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em]"
+                  className="mb-2 flex items-center gap-2 text-[15px] font-semibold"
                   style={{ color: groupMeta.color }}
                 >
                   <div className="h-1 w-6 rounded-full" style={{ background: groupMeta.color }} />
@@ -306,13 +320,13 @@ export default function CompareClient() {
                   {groupFields.map((field, fieldIdx) => (
                     <div
                       key={field.idx}
-                      className={`grid grid-cols-[220px_1fr_1fr_1fr] items-stretch text-sm ${
+                      className={`grid grid-cols-[150px_repeat(3,minmax(0,1fr))] md:grid-cols-[220px_repeat(3,minmax(0,1fr))] items-stretch text-sm ${
                         fieldIdx !== groupFields.length - 1 ? 'border-b' : ''
                       }`}
                       style={{ borderColor: 'var(--ph-border-subtle)' }}
                     >
                       <div
-                        className="px-4 py-3 text-[11px] uppercase tracking-[0.1em]"
+                        className="px-4 py-3 text-[14px]"
                         style={{ color: 'var(--ph-text-3)' }}
                       >
                         {field.label}
@@ -352,7 +366,7 @@ export default function CompareClient() {
               </div>
             );
           })}
-        </div>
+        </div></div>
 
         {/* Action CTAs per populated slot */}
         {activeSlots.length > 0 && (
@@ -364,14 +378,14 @@ export default function CompareClient() {
                   <Link
                     href={
                       slot.type === 'broker'
-                        ? `/preview-hero/brokers/${slot.slug}/`
-                        : `/preview-hero/firms/${slot.slug}/`
+                        ? (brokerPath(slot.slug) ?? '/brokers/')
+                        : (firmPath(slot.slug) ?? '/prop-firms/')
                     }
                     className="ph-focus-ring group flex items-center justify-center gap-2 rounded-2xl py-3 text-sm font-semibold transition-transform hover:scale-[1.02]"
                     style={{
-                      background: 'linear-gradient(135deg, #4ADE80 0%, #22D3EE 100%)',
-                      color: '#05070E',
-                      boxShadow: '0 0 32px rgba(74,222,128,0.3)',
+                      background: 'linear-gradient(135deg, #7FA8FF 0%, #64C8FF 100%)',
+                      color: '#02050A',
+                      boxShadow: '0 0 32px rgba(100, 160, 255,0.3)',
                     }}
                   >
                     Open {slot.name} dossier
@@ -379,7 +393,7 @@ export default function CompareClient() {
                   </Link>
                 ) : (
                   <div
-                    className="flex items-center justify-center rounded-2xl py-3 text-xs"
+                    className="flex items-center justify-center rounded-2xl py-3 text-[13px]"
                     style={{
                       background: 'rgba(255,255,255,0.02)',
                       border: '1px dashed var(--ph-border-subtle)',
@@ -443,38 +457,23 @@ export default function CompareClient() {
                     onClick={() => setSlot(pickerForSlot, e)}
                     className="flex w-full items-center gap-3 rounded-xl p-2.5 text-left transition-colors hover:bg-white/5"
                   >
-                    <div
-                      className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-lg"
-                      style={{
-                        background: `linear-gradient(135deg, ${e.logoColor}33 0%, ${e.logoColor}11 100%)`,
-                        border: `1px solid ${e.logoColor}55`,
-                        padding: isImageLogo(e.logo) ? 4 : 0,
-                        color: e.logoColor,
-                      }}
-                    >
-                      {isImageLogo(e.logo) ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={e.logo} alt="" className="h-full w-full object-contain" loading="lazy" />
-                      ) : (
-                        <span className="text-xs font-bold">{initialsOf(e.name)}</span>
-                      )}
-                    </div>
+                    <LogoMark logo={e.logo} name={e.name} logoColor={e.logoColor} size={40} />
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-2">
                         <span className="truncate text-sm font-medium" style={{ color: 'var(--ph-text-1)' }}>
                           {e.name}
                         </span>
                         <span
-                          className="rounded-full px-1.5 py-0.5 text-[8px] font-semibold uppercase tracking-wider"
+                          className="rounded-full px-1.5 py-0.5 text-[12px] font-semibold"
                           style={{
-                            background: e.type === 'broker' ? 'rgba(74,222,128,0.1)' : 'rgba(167,139,250,0.1)',
+                            background: e.type === 'broker' ? 'rgba(100, 160, 255,0.1)' : 'rgba(142, 164, 255,0.1)',
                             color: e.type === 'broker' ? 'var(--ph-emerald)' : 'var(--ph-violet)',
                           }}
                         >
                           {e.type === 'broker' ? 'Broker' : 'Firm'}
                         </span>
                       </div>
-                      <div className="truncate text-[11px]" style={{ color: 'var(--ph-text-3)' }}>
+                      <div className="truncate text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                         Trust {e.trustScore.toFixed(1)}
                       </div>
                     </div>
@@ -522,7 +521,7 @@ function SlotHeader({
         >
           <Plus className="h-5 w-5" />
         </div>
-        <span className="font-medium">Add entity #{slotIdx + 1}</span>
+        <span className="font-medium">Add a broker or firm</span>
       </button>
     );
   }
@@ -539,22 +538,7 @@ function SlotHeader({
       </button>
 
       <div className="flex items-center gap-3">
-        <div
-          className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl"
-          style={{
-            background: `linear-gradient(135deg, ${slot.logoColor}33 0%, ${slot.logoColor}11 100%)`,
-            border: `1px solid ${slot.logoColor}55`,
-            padding: isImageLogo(slot.logo) ? 5 : 0,
-            color: slot.logoColor,
-          }}
-        >
-          {isImageLogo(slot.logo) ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={slot.logo} alt="" className="h-full w-full object-contain" loading="lazy" />
-          ) : (
-            <span className="text-sm font-bold">{initialsOf(slot.name)}</span>
-          )}
-        </div>
+        <LogoMark logo={slot.logo} name={slot.name} logoColor={slot.logoColor} size={48} />
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-1.5">
             <span className="truncate text-sm font-bold" style={{ color: 'var(--ph-text-1)' }}>
@@ -566,10 +550,10 @@ function SlotHeader({
               <Target className="h-3 w-3 flex-shrink-0" style={{ color: 'var(--ph-violet)' }} />
             )}
           </div>
-          <div className="flex items-center gap-1 text-[11px]" style={{ color: 'var(--ph-text-3)' }}>
+          <div className="flex items-center gap-1 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
             <Star className="h-2.5 w-2.5" style={{ color: '#FBBF24' }} fill="#FBBF24" />
             <span className="ph-money">{slot.trustScore.toFixed(1)}</span>
-            <span className="opacity-40">·</span>
+            <span className="opacity-40">/</span>
             <span>{slot.type === 'broker' ? 'Broker' : 'Prop firm'}</span>
           </div>
         </div>

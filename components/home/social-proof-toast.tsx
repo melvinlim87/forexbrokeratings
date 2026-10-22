@@ -27,7 +27,7 @@ const socialSignals: SocialSignal[] = [
   { id: 3, icon: Eye, iconColor: 'text-blue-500', message: 'Most-read: Pepperstone review' },
   { id: 4, icon: BookOpen, iconColor: 'text-emerald-500', message: 'Top pick: Broker Finder quiz' },
   { id: 5, icon: Star, iconColor: 'text-amber-500', message: 'Highest rated: IC Markets & Pepperstone' },
-  { id: 6, icon: ShieldCheck, iconColor: 'text-emerald-500', message: 'Trusted by 50,000+ traders monthly' },
+  { id: 6, icon: ShieldCheck, iconColor: 'text-emerald-500', message: 'Licences re-checked October 2026' },
   { id: 7, icon: Zap, iconColor: 'text-yellow-500', message: 'Save up to $500/yr on trading costs' },
   { id: 8, icon: ArrowLeftRight, iconColor: 'text-indigo-500', message: 'Compare 30+ regulated brokers' },
 ];

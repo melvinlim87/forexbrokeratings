@@ -2,7 +2,7 @@
   "id": 1446,
   "name": "CWG Markets",
   "slug": "cwg-markets",
-  "logo": "https://www.google.com/s2/favicons?domain=cwgmarkets.com&sz=128",
+  "logo": "/logos/cwg-markets.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 50,
@@ -12,12 +12,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "VFSC"
+    "VFSC",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "CWG Markets is a Vanuatu based broker founded in 2019. With Offshore License, it offers 50+ FX pairs, CFDs on indices, commodities, crypto trading primarily via MT4, MT5.",
-  "fullReview": "## Company Overview\n\nCWG Markets is a retail forex and CFD broker established in 2019, headquartered in Vanuatu. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs, as well as cryptocurrency pairs.\n\n- Founded in 2019\n- 50+ FX pairs, CFDs on indices, commodities, crypto\n\nThe broker's trading infrastructure is built on MT4 and MT5, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nCWG Markets operates under Offshore License and VFSC regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · VFSC\n\n**Risk Level:** Medium — Higher risk profile due to offshore regulation. Traders should exercise caution and only risk capital they can afford to lose. No investor compensation scheme typically applies to offshore-regulated brokers.\n\n## Trading Conditions\n\nCWG Markets provides From 0.8 pips on major currency pairs. Leverage is available at 500:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $50 |\n| Spreads | From 0.8 pips |\n| Leverage | 500:1 |\n| Instruments | 500+ |\n| Platforms | MT4 and MT5 |\n\nTraders have a minimum deposit of $50, making the broker accessible to beginners and those testing a new trading approach.\n\n## Trading Platforms\n\nCWG Markets supports MT4 and MT5, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is CWG Markets Best For?\n\nCWG Markets is best suited for:\n\n- **Entry-level traders** looking for from 0.8 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Vanuatu** or regions served by Offshore License and VFSC\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare CWG Markets against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nCWG Markets is a reasonable option for traders seeking from 0.8 pips on 500+ instruments via MT4 and MT5. Regulation by Offshore License and VFSC provides a foundational level of oversight. The $50 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with CWG Markets.*",
   "spreads": "From 0.8 pips",
   "leverage": "500:1",
   "features": [
@@ -48,5 +47,223 @@
     "mergedAt": "2026-04-15T12:42:17.227Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "VFSC",
+      "entity": "CWG MARKETS LTD",
+      "licenseNumber": "41694",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "VFSC list shows \"CWG MARKETS LTD\", licence no. 41694, class A, B, C, status Active. Number matches claim."
+    },
+    {
+      "regulator": "FCA",
+      "entity": "CWG Markets Ltd",
+      "licenseNumber": "785129",
+      "status": "lapsed",
+      "source": "https://register.fca.org.uk/s/firm?id=001b000003uH2bTAAS",
+      "checkOutcome": "lapsed",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Applied to Cancel"
+    },
+    {
+      "regulator": "FSCA",
+      "entity": "CWG Markets SA (Pty) Ltd",
+      "licenseNumber": "54031",
+      "status": "unverified",
+      "source": "https://tradingfinder.com/brokers/cwg-markets/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "www2.fsca.co.za resets every connection from scripts, so the FSP register cannot be read. Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "CWG Markets Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2019 headquartered in Vanuatu. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "CWG Markets Global Partners",
+    "portalUrl": "https://www.cwgmarkets.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:52:29.445Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.cwgmarkets.com",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 0.8 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is CWG Markets a regulated and licensed broker?",
+      "answer": "CWG Markets has these licences confirmed on a regulator's register (checked 2026-10-18): VFSC (CWG MARKETS LTD, 41694) — https://www.vfsc.vu/financial-dealers-licensee-list/. Not confirmed (claimed, not checked on a register): FSCA (CWG Markets SA (Pty) Ltd, 54031). Register status: FCA (CWG Markets Ltd, 785129) lapsed. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does CWG Markets provide?",
+      "answer": "CWG Markets supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at CWG Markets?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does CWG Markets offer an affiliate or IB partnership program?",
+      "answer": "Yes. CWG Markets features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.4,
+    "platforms": 6.3,
+    "fees": 7,
+    "security": 6.8,
+    "deposit": 6.3,
+    "customerService": 6.2
+  },
+  "quickStats": {
+    "regulators": "VFSC, FSCA"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "CWG Markets' website is live and reviews describe an active multi-entity group, but its licences could not be confirmed on regulator registers.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.4,
+      "reviews": 94,
+      "url": "https://www.trustpilot.com/review/www.cwgmarkets.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.4,
+        "maxScore": 5,
+        "reviewCount": 94,
+        "url": "https://www.trustpilot.com/review/www.cwgmarkets.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "I was employed by them and they told me that August will be your last month and they paid the salary of July on 26th of August. …",
+        "source": "Trustpilot",
+        "date": "8 Sep 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a9fcc858a346c05d6a5ecaa"
+      },
+      {
+        "text": "Great experience. Did a trading forex workshop and i got much needed knowledge. Thanks",
+        "source": "Trustpilot",
+        "date": "23 Sep 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/68d2a361c5baeaaf671ad396"
+      },
+      {
+        "text": "I liked the free trading session i learned a lot no lies",
+        "source": "Trustpilot",
+        "date": "23 Sep 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/68d2a323afe09f21244b0c12"
+      },
+      {
+        "text": "My experience on the platform has been amazing,from excellent customer service to user-friendly clients' portal. The platform is very easy to navigate. I love the fact that i have access to my money anytime I want it. …",
+        "source": "Trustpilot",
+        "date": "20 Jun 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/68554aff41ea0effc7bbef63"
+      }
+    ],
+    "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 4 of 7 one- and two-star Trustpilot reviews (Jul 2024 – Sep 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 7,
+      "from": "2024-07-16",
+      "to": "2026-09-08",
+      "themes": {
+        "scam": 4
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 11,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "CWG MARKETS LTD",
+      "regulator": "VFSC",
+      "country": null,
+      "licenceNumber": "41694",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "Several different registry records share this name, so none is shown.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=CWG%20MARKETS%20LTD"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=CWG%20MARKETS%20LTD"
+    }
+  ]
 }

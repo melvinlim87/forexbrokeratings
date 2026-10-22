@@ -1,6 +1,7 @@
 import { Broker } from '@/lib/brokers';
 import { Star, Shield, TrendingUp, Monitor } from 'lucide-react';
 import Link from 'next/link';
+import { brokerPath } from '@/lib/routes';
 
 interface ComparisonTableProps {
   currentBroker: Broker;
@@ -57,7 +58,7 @@ export default function ComparisonTable({ currentBroker, competitors }: Comparis
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-2">
                       <Link
-                        href={`/broker/${broker.slug}`}
+                        href={(brokerPath(broker.slug) ?? '/brokers/')}
                         className={`hover:underline ${isCurrent ? 'text-primary font-semibold' : ''}`}
                       >
                         {broker.name}
@@ -136,7 +137,7 @@ export default function ComparisonTable({ currentBroker, competitors }: Comparis
             >
               <div className="flex items-center justify-between mb-3">
                 <Link
-                  href={`/broker/${broker.slug}`}
+                  href={(brokerPath(broker.slug) ?? '/brokers/')}
                   className={`font-semibold hover:underline ${isCurrent ? 'text-primary' : ''}`}
                 >
                   {broker.name}

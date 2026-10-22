@@ -1,42 +1,26 @@
 "use client";
 
-import { Shield, Users, FileCheck, RefreshCw, Clock, BadgeCheck } from 'lucide-react';
+import { Shield, FileCheck, RefreshCw, Clock, BadgeCheck } from 'lucide-react';
 
 /**
- * Trust credibility bar shown on broker review pages.
- * Inspired by ForexBrokers.com ("Over 9 million visitors served") 
- * and NerdWallet's trust indicators.
- * Shows date of last review verification prominently.
+ * Review date and the basis of the review, shown on broker review pages.
+ * Every figure comes from the broker's verification record (brokers-data.json `verification`):
+ * the date its licences were last checked against regulator registers, and how many were confirmed.
  */
-export default function ReviewTrustBar({ brokerName }: { brokerName: string }) {
-  // Dynamic "last verified" date — always shows current month
-  const now = new Date();
-  const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const lastVerified = `${monthNames[now.getMonth()]} ${now.getFullYear()}`;
+type Verification = { checkedAt: string; confirmedLicences: number; unverifiedLicences: number; corrections: number };
+
+const fmtDate = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+export default function ReviewTrustBar({ brokerName, verification }: { brokerName: string; verification?: Verification | null }) {
+  if (!verification?.checkedAt) return null;
+  const lastVerified = fmtDate(verification.checkedAt);
 
   const stats = [
-    {
-      icon: FileCheck,
-      value: '200+',
-      label: 'data points reviewed',
-    },
-    {
-      icon: Shield,
-      value: '3-tier',
-      label: 'regulation check',
-    },
-    {
-      icon: Users,
-      value: '47K+',
-      label: 'traders helped',
-    },
-    {
-      icon: RefreshCw,
-      value: lastVerified,
-      label: 'last verified',
-    },
+    { icon: FileCheck, value: String(verification.confirmedLicences), label: verification.confirmedLicences === 1 ? 'licence confirmed on a register' : 'licences confirmed on a register' },
+    ...(verification.unverifiedLicences > 0 ? [{ icon: Shield, value: String(verification.unverifiedLicences), label: 'claimed, not confirmed' }] : []),
+    { icon: RefreshCw, value: lastVerified, label: 'last checked' },
   ];
-
   return (
     <div className="space-y-2 py-2">
       {/* Prominent review date — NerdWallet-style */}
@@ -50,13 +34,10 @@ export default function ReviewTrustBar({ brokerName }: { brokerName: string }) {
           <div className="flex items-center gap-1.5">
             <Clock className="h-3 w-3 text-emerald-400/70" />
             <span className="text-base text-emerald-400/80">
-              Last reviewed and verified: <strong className="text-emerald-300">{lastVerified}</strong>
+              Licences last checked: <strong className="text-emerald-300">{lastVerified}</strong>
             </span>
           </div>
         </div>
-        <span className="text-[10px] text-emerald-500/60 font-medium bg-emerald-900/30 px-2 py-0.5 rounded-full">
-          200+ data points per broker
-        </span>
       </div>
 
       {/* Trust stats row */}

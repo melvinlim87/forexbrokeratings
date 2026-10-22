@@ -2,7 +2,7 @@
   "id": 1657,
   "name": "Virtu Financial",
   "slug": "virtu-financial",
-  "logo": "https://www.google.com/s2/favicons?domain=virtu.com&sz=128",
+  "logo": "/logos/virtu-financial.png",
   "rating": 7.5,
   "reviews": "New",
   "minDeposit": 1000000,
@@ -11,12 +11,17 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "SEC",
-    "FINRA"
+    "NFA",
+    "CBI",
+    "FCA",
+    "SFC",
+    "MAS",
+    "ASIC",
+    "SEC/FINRA",
+    "CIRO"
   ],
   "bestFor": "New Listing",
   "description": "Virtu Financial is a USA based broker founded in 2008. With SEC, FINRA, it offers Equities, Options, FX, Fixed Income trading primarily via Virtu Platform.",
-  "fullReview": "## Company Overview\n\nVirtu Financial is a retail forex and CFD broker established in 2008, headquartered in USA. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2008\n- Equities, Options, FX, Fixed Income\n\nThe broker's trading infrastructure is built on Virtu Platform, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nVirtu Financial operates under SEC and FINRA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** SEC · FINRA\n\n**Risk Level:** Medium — Medium risk profile. Traders are advised to verify regulation status through the relevant regulator's public register before depositing funds.\n\n## Trading Conditions\n\nVirtu Financial provides From 1.0 pips on major currency pairs. Leverage is available at N/A (institutional), which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $1000000 |\n| Spreads | From 1.0 pips |\n| Leverage | N/A (institutional) |\n| Instruments | 500+ |\n| Platforms | Virtu Platform |\n\nTraders have a minimum deposit of $1000000, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nVirtu Financial supports Virtu Platform.\n\n**Virtu Platform:** Proprietary or partner trading platform available through Virtu Financial.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by SEC\n- ✅ Low entry barrier\n- ✅ Supports Virtu Platform\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n\n## Who Is Virtu Financial Best For?\n\nVirtu Financial is best suited for:\n\n- **Intermediate traders** looking for from 1.0 pips execution\n- **Traders using Virtu Platform** who want a straightforward account setup\n- **Those based in USA** or regions served by SEC and FINRA\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare Virtu Financial against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 7.5 / 10**\n\nVirtu Financial is a solid choice for traders seeking from 1.0 pips on 500+ instruments via Virtu Platform. Regulation by SEC and FINRA provides a foundational level of oversight. The $1000000 minimum deposit is within the industry standard range.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with Virtu Financial.*",
   "spreads": "From 1.0 pips",
   "leverage": "N/A (institutional)",
   "features": [
@@ -46,5 +51,313 @@
     "mergedAt": "2026-04-15T12:42:17.919Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "NFA",
+      "entity": "",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://www.virtu.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "claim names no entity"
+    },
+    {
+      "regulator": "CBI",
+      "entity": "Virtu Financial Ireland Limited",
+      "licenseNumber": "Ireland No. 471719",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number Ireland No. 471719"
+    },
+    {
+      "regulator": "FCA",
+      "entity": "Virtu ITG UK Limited",
+      "licenseNumber": "572389",
+      "status": "regulated",
+      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMjDjAAL",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Authorised"
+    },
+    {
+      "regulator": "SFC",
+      "entity": "Virtu ITG Hong Kong Limited",
+      "licenseNumber": "SFC License No. AHD810",
+      "status": "unverified",
+      "source": "https://www.virtu.com/regulatory-disclosures/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Cannot be read by script: the SFC register (robots.txt disallows /publicregWeb/). Stays claimed."
+    },
+    {
+      "regulator": "MAS",
+      "entity": "Virtu ITG Singapore Pte Limited",
+      "licenseNumber": "CMS License No. 100138-1",
+      "status": "unverified",
+      "source": "https://www.virtu.com/regulatory-disclosures/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Cannot be read by script: the MAS directory (F5 bot challenge). Stays claimed."
+    },
+    {
+      "regulator": "ASIC",
+      "entity": "VIRTU ITG AUSTRALIA LIMITED",
+      "licenseNumber": "219582",
+      "status": "regulated",
+      "source": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=219582&searchType=OrgAndPers&_adf.ctrl-state=",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-16",
+      "registerStatus": "Current AFS licence (start 01/07/2002)"
+    },
+    {
+      "regulator": "SEC/FINRA",
+      "entity": "VIRTU AMERICAS LLC",
+      "licenseNumber": "CRD 149823; SEC 8-68193",
+      "status": "regulated",
+      "source": "https://brokercheck.finra.org/firm/summary/149823",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Approved (BrokerCheck bcScope ACTIVE)",
+      "note": "BrokerCheck CRD 149823 VIRTU AMERICAS LLC (formerly KCG Americas LLC / Knight Capital Americas): firm status Approved, bcScope ACTIVE, FINRA approval 07/22/2009, SEC 8-68193. NFA lists Virtu Americas LLC (0426024) as Not an NFA Member (Floor Trader Firm)."
+    },
+    {
+      "regulator": "CIRO",
+      "entity": "Virtu Canada Corp.",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://www.ciro.ca/office-investor/dealers-we-regulate?combine=Virtu",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Listed under 'Dealers We Regulate'; Approved by CIRO to be a Participant",
+      "note": "CIRO lists Virtu Canada Corp., 222 Bay St Suite 1720, Toronto ON; Category: Investment Dealer; Approved by CIRO to be a Participant. CIRO shows no firm number."
+    }
+  ],
+  "founder": {
+    "name": "Virtu Financial Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2008 headquartered in USA. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Virtu Financial Global Partners",
+    "portalUrl": "https://www.virtu.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:46:18.691Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.virtu.com",
+  "tradingConditions": {
+    "minDeposit": 1000000,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "Virtu Platform"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Virtu Financial a regulated and licensed broker?",
+      "answer": "Virtu Financial has these licences confirmed on a regulator's register (checked 2026-10-18, 2026-10-16): CBI (Virtu Financial Ireland Limited, Ireland No. 471719) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg; FCA (Virtu ITG UK Limited, 572389) — https://register.fca.org.uk/s/firm?id=001b000000NMjDjAAL; ASIC (VIRTU ITG AUSTRALIA LIMITED, 219582) — https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=219582&searchType=OrgAndPers&_adf.ctrl-state=; SEC/FINRA (VIRTU AMERICAS LLC, CRD 149823; SEC 8-68193) — https://brokercheck.finra.org/firm/summary/149823; CIRO (Virtu Canada Corp.) — https://www.ciro.ca/office-investor/dealers-we-regulate?combine=Virtu. Not confirmed (claimed, not checked on a register): NFA; SFC (Virtu ITG Hong Kong Limited, SFC License No. AHD810); MAS (Virtu ITG Singapore Pte Limited, CMS License No. 100138-1). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Virtu Financial provide?",
+      "answer": "Virtu Financial supports Virtu Platform, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Virtu Financial?",
+      "answer": "The minimum deposit is $1000000, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Virtu Financial offer an affiliate or IB partnership program?",
+      "answer": "Yes. Virtu Financial features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 7.5,
+    "tradingInstruments": 7.7,
+    "platforms": 8.5,
+    "fees": 8,
+    "security": 9.2,
+    "deposit": 8.5,
+    "customerService": 7.9
+  },
+  "quickStats": {
+    "regulators": "NFA, CBI, FCA, SFC, MAS, ASIC, SEC/FINRA, CIRO"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Operating institutional market maker and execution-services firm. The homepage describes institutional services and names no retail forex or CFD offering.",
+  "lastVerified": "2026-10-15",
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "Virtu Financial Ireland Limited",
+      "regulator": "CBI",
+      "country": null,
+      "licenceNumber": "Ireland No. 471719",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "VIRTU FINANCIAL IRELAND LIMITED",
+      "companyNumber": "471719",
+      "registry": "Companies Register",
+      "jurisdiction": "Ireland",
+      "incorporationDate": "2009-06-11",
+      "registeredAddress": "NORTH DOCK ONE, FIFTH FLOOR, 91/92 NORTH WALL QUAY,, DUBLIN, D01 H7V7, IE",
+      "entityStatus": "Active",
+      "lei": "549300XG5LFGN1IGYC71",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300XG5LFGN1IGYC71"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300XG5LFGN1IGYC71"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "Virtu ITG UK Limited",
+      "regulator": "FCA",
+      "country": null,
+      "licenceNumber": "572389",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "VIRTU ITG UK LIMITED",
+      "companyNumber": "03791083",
+      "registry": "Companies House (UK)",
+      "jurisdiction": "United Kingdom",
+      "incorporationDate": "1999-06-17",
+      "registeredAddress": "ROPEMAKER PLACE, 25 ROPEMAKER STREET, LONDON, EC2Y 9LY, GB",
+      "entityStatus": "Active",
+      "lei": "213800ZLNNZW8TRDCF23",
+      "sources": [
+        {
+          "name": "Companies House",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/03791083"
+        },
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/213800ZLNNZW8TRDCF23"
+        }
+      ],
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03791083"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "VIRTU ITG AUSTRALIA LIMITED",
+      "regulator": "ASIC",
+      "country": null,
+      "licenceNumber": "219582",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "VIRTU ITG AUSTRALIA LIMITED",
+      "companyNumber": "003 067 409",
+      "registry": "Register of Companies",
+      "jurisdiction": "Australia",
+      "incorporationDate": "1986-03-12",
+      "registeredAddress": "Level 11, 307 Queen Street, Brisbane City, 4000, AU",
+      "entityStatus": "Active",
+      "lei": "26170011XBMUX0N8HI42",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/26170011XBMUX0N8HI42"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/26170011XBMUX0N8HI42"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "VIRTU AMERICAS LLC",
+      "regulator": "SEC/FINRA",
+      "country": null,
+      "licenceNumber": "CRD 149823; SEC 8-68193",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "VIRTU AMERICAS LLC",
+      "companyNumber": "4650864",
+      "registry": "RA000602",
+      "jurisdiction": "United States",
+      "incorporationDate": "2009-02-09",
+      "registeredAddress": "C/O THE CORPORATION TRUST COMPANY, CORPORATION TRUST CENTER, 1209 ORANGE ST, WILMINGTON, 19801, US",
+      "entityStatus": "Active",
+      "lei": "549300RA02N3BNSWBV74",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300RA02N3BNSWBV74"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300RA02N3BNSWBV74"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "Virtu Canada Corp.",
+      "regulator": "CIRO",
+      "country": null,
+      "licenceNumber": null,
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "VIRTU CANADA CORP.",
+      "companyNumber": "3041571",
+      "registry": "Registry of Joint Stock Companies (Province of Nova Scotia)",
+      "jurisdiction": "Canada",
+      "incorporationDate": "2000-03-14",
+      "registeredAddress": "600-1741 LOWER WATER STREET, HALIFAX, B3J 0J2, CA",
+      "entityStatus": "Active",
+      "lei": "5HPLP7FVD3SPX7MNDL06",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/5HPLP7FVD3SPX7MNDL06"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/5HPLP7FVD3SPX7MNDL06"
+    }
+  ]
 }

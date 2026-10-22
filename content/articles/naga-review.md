@@ -3,7 +3,7 @@ title: "NAGA Review 2026: Publicly Listed Social Trading Broker with CySEC Regul
 description: "NAGA review 2026: Frankfurt-listed (A161NR), CySEC (#204/13) regulated, 1,000+ stock CFDs, social trading, $200 min deposit. Fintech broker analysis."
 slug: "naga-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["naga", "forex", "CFD", "review"]
 ---

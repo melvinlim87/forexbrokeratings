@@ -304,7 +304,7 @@ export default function ComparisonSection() {
                               <div className="flex items-center gap-1.5">
                                 <TotalCostBar spread={spread} commission={comm} />
                                 {isCheapest && (
-                                  <Badge className="bg-emerald-600 text-white text-[10px] px-1.5 py-0 h-4 whitespace-nowrap">
+                                  <Badge className="bg-emerald-600 text-white text-xs px-1.5 py-0 h-4 whitespace-nowrap">
                                     <Award className="h-2.5 w-2.5 mr-0.5" /> Best
                                   </Badge>
                                 )}

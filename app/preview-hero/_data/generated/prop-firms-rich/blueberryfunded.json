@@ -194,7 +194,6 @@
       "url": "https://thetrustedprop.com"
     }
   ],
-  "review_content": "Blueberry Funded entered the prop trading space in mid-2024 with a compelling proposition: a prop firm backed by an established broker. Blueberry Markets, the parent company, is an Australian-based forex and CFD broker that provides the technology infrastructure, execution systems, and operational backbone for the prop firm. This broker-backed model gives Blueberry Funded a structural advantage over standalone prop firms that must build their own technology stacks from scratch.\n\nThe firm offers two paths to funded trading: a standard evaluation model with multiple plan options, and an 'Instant Funding' path that bypasses the evaluation entirely. Evaluation accounts come with no time limits — a welcome feature that removes the artificial time pressure many traders struggle with. Account sizes range from $10K to $200K, and through the scaling plan, traders can grow their allocation up to $2 million over time.\n\nThe scaling plan is genuinely impressive. Every 3 months, traders who achieve 10% net profit with at least 4 payouts receive a 25% capital increase. Starting from $200K, a consistently profitable trader could reach $600K within 24 months. The profit split increases to up to 90% as accounts scale. This is one of the most detailed and generous scaling programs available.\n\nPlatform selection is excellent: MT4, MT5, cTrader, and DXtrade are all supported, giving traders flexibility regardless of their preferred trading environment. The firm claims the smallest spreads on XAU/USD in the industry, though independent verification of this claim would be valuable.\n\nHowever, Blueberry Funded's execution has been marred by serious operational concerns. Trustpilot reviews reveal a disturbing pattern: traders who become profitable on funded accounts receive emails citing 'Clause 12.2 Restrictions and 12.3 Contraventions' and have their accounts closed for 'toxic trading' or 'not trading in good faith.' These allegations are applied without specific evidence, and support agents reportedly close chat windows without resolution.\n\nMultiple reviewers report the same sequence: pass the challenge, start making profits, receive vague breach notification, lose account and any pending payouts. Some traders report that a 30% consistency rule was added to their accounts after they had already purchased evaluations. Couples who both purchased accounts report having both accounts terminated for 'group trading.'\n\nClause 12.2(viii) of the terms contains particularly concerning language: the company can breach accounts for 'using any other strategy, software or technique that the company considers in its exclusive option to not represent individual trading in good faith.' This gives the firm essentially unlimited discretion to close any account at any time.\n\nThe disconnect between Blueberry Funded's marketing claims (15,000+ funded traders, $7M+ in payouts) and the volume of payout-denial complaints is difficult to reconcile. Either the claims are inflated, or the firm funds many traders but selectively denies payouts to the most profitable ones — both scenarios are concerning.\n\nFor traders considering Blueberry Funded, the broker backing provides legitimate infrastructure advantages, and the scaling plan is excellent. But the arbitrary rule enforcement, vague terms, and payout-denial pattern represent serious red flags. If you do proceed, start with the smallest evaluation, test the payout process thoroughly before scaling up, document all trades meticulously, and read Clause 12.2 in full before purchasing. Consider established alternatives like FTMO or FundedNext if payout reliability is your priority.",
   "type": "prop-firm",
   "_provenance": {
     "sources": [
@@ -206,5 +205,353 @@
     "mergedAt": "2026-04-15T12:42:26.435Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "statusNote": "Operating; Broker-backed (Blueberry Markets family). Product line reshuffled on 2026-08-17: 2-Step retired (legacy accounts only), new Flex 1-Step and Instant Lite launched, Prime now needs 3 active days, standalone 1-Step kept. Synthetic plans reworked from 2026-10-08. MT4/DXTrade accounts being migrated to MT5.",
+  "lastVerified": "2026-10-15",
+  "pricing": {
+    "5000": {
+      "standard": 105,
+      "discounted": 105,
+      "additionalRebate": 0
+    },
+    "10000": {
+      "standard": 155,
+      "discounted": 155,
+      "additionalRebate": 0
+    },
+    "25000": {
+      "standard": 330,
+      "discounted": 330,
+      "additionalRebate": 0
+    },
+    "50000": {
+      "standard": 490,
+      "discounted": 490,
+      "additionalRebate": 0
+    },
+    "100000": {
+      "standard": 835,
+      "discounted": 835,
+      "additionalRebate": 0
+    },
+    "200000": {
+      "standard": 1600,
+      "discounted": 1600,
+      "additionalRebate": 0
+    }
+  },
+  "accountSizes": [
+    5000,
+    10000,
+    25000,
+    50000,
+    100000,
+    200000
+  ],
+  "pricingCurrency": "USD",
+  "pricingVerified": true,
+  "trustpilot": {
+    "rating": null,
+    "count": 1758,
+    "url": "https://www.trustpilot.com/review/blueberryfunded.com",
+    "checkedAt": "2026-10-16",
+    "ratingHidden": true
+  },
+  "promotions": [
+    {
+      "code": "PRIME30",
+      "discount": "30% off Prime 2-Step Elite",
+      "validUntil": "No end date stated",
+      "source": "https://blueberryfunded.com"
+    },
+    {
+      "code": "INSTANT30",
+      "discount": "30% off (banner) Instant",
+      "validUntil": "No end date stated",
+      "source": "https://blueberryfunded.com"
+    },
+    {
+      "code": "SYN15",
+      "discount": "15% off Synthetic 1-Step, Synthetic 2-Step, Instant",
+      "validUntil": "2026-10-20",
+      "source": "https://blueberryfunded.com"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Flex 1-Step",
+      "model": "1-step",
+      "accountSizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "prices": {
+        "5000": 105,
+        "10000": 155,
+        "25000": 330,
+        "50000": 490,
+        "100000": 835,
+        "200000": 1600
+      },
+      "currency": "USD",
+      "profitTarget": "12%",
+      "dailyDrawdown": "3%",
+      "maxDrawdown": "12%",
+      "drawdownType": "static",
+      "profitSplit": "85%",
+      "minTradingDays": "none",
+      "leverage": "1:30 FX, 1:10 indices/metals, 1:2 crypto",
+      "promo": "FLEX30 = 30% off"
+    },
+    {
+      "name": "Prime 2-Step (Elite)",
+      "model": "2-step",
+      "accountSizes": [
+        2500,
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "prices": {
+        "2500": 37,
+        "5000": 69,
+        "10000": 112,
+        "25000": 206,
+        "50000": 406,
+        "100000": 812,
+        "200000": 1462
+      },
+      "currency": "USD",
+      "profitTarget": "8% / 6%",
+      "dailyDrawdown": "4%",
+      "maxDrawdown": "10%",
+      "drawdownType": "static",
+      "profitSplit": "80%",
+      "minTradingDays": "3 per phase",
+      "leverage": "1:30 FX, 1:10 indices/metals, 1:2 crypto",
+      "promo": "PRIME30 = 30% off"
+    },
+    {
+      "name": "1-Step Challenge",
+      "model": "1-step",
+      "accountSizes": [
+        5000,
+        10000,
+        25000,
+        50000,
+        100000,
+        200000
+      ],
+      "prices": {
+        "5000": 44,
+        "10000": 82.5,
+        "25000": 165,
+        "50000": 302.5,
+        "100000": 605,
+        "200000": 1210
+      },
+      "currency": "USD",
+      "profitTarget": "10%",
+      "dailyDrawdown": "4%",
+      "maxDrawdown": "6%",
+      "drawdownType": "static",
+      "profitSplit": "80%",
+      "minTradingDays": "3 per phase",
+      "leverage": "1:30 FX, 1:10 indices/metals, 1:2 crypto"
+    },
+    {
+      "name": "Instant Elite",
+      "model": "instant",
+      "accountSizes": [
+        2500,
+        5000,
+        10000,
+        25000,
+        50000
+      ],
+      "prices": {
+        "2500": 100,
+        "5000": 200,
+        "10000": 400,
+        "25000": 800,
+        "50000": 1500
+      },
+      "currency": "USD",
+      "profitTarget": "none",
+      "dailyDrawdown": "none",
+      "maxDrawdown": "10%",
+      "drawdownType": "trailing lock",
+      "profitSplit": "80%",
+      "minTradingDays": "5",
+      "leverage": "1:30 FX, 1:10 indices/metals, 1:2 crypto"
+    },
+    {
+      "name": "Instant Lite",
+      "model": "instant",
+      "accountSizes": [
+        1250,
+        2500,
+        5000,
+        10000,
+        25000,
+        50000,
+        100000
+      ],
+      "prices": {
+        "1250": 42.5,
+        "2500": 65,
+        "5000": 95,
+        "10000": 139,
+        "25000": 349,
+        "50000": 449,
+        "100000": 785
+      },
+      "currency": "USD",
+      "profitTarget": "none",
+      "dailyDrawdown": "2%",
+      "maxDrawdown": "4%",
+      "drawdownType": "trailing lock",
+      "profitSplit": "80%",
+      "minTradingDays": "none (15% consistency check on payouts)",
+      "leverage": "1:30 FX, 1:10 indices/metals, 1:2 crypto"
+    },
+    {
+      "name": "Synthetic 1-Step / 2-Step / Instant",
+      "model": "synthetic indices (1-step, 2-step, instant)",
+      "accountSizes": [
+        2500,
+        5000,
+        10000,
+        25000,
+        50000,
+        100000
+      ],
+      "prices": {
+        "synthetic1Step": {
+          "2500": 39,
+          "5000": 71,
+          "10000": 143,
+          "25000": 246,
+          "50000": 520,
+          "100000": 800
+        },
+        "synthetic2Step": {
+          "2500": 34,
+          "5000": 62,
+          "10000": 125,
+          "25000": 216,
+          "50000": 455,
+          "100000": 700
+        },
+        "syntheticInstant": {
+          "2500": 47,
+          "5000": 95,
+          "10000": 175,
+          "25000": 308,
+          "50000": 640,
+          "100000": 1000
+        }
+      },
+      "currency": "USD",
+      "profitTarget": "8% (1-step) / 10%+5% (2-step) / none (instant)",
+      "dailyDrawdown": "4% / 4% / 3%",
+      "maxDrawdown": "8% / 10% / 10%",
+      "drawdownType": "unverified",
+      "profitSplit": "80%",
+      "minTradingDays": "5 / 3 / 5 (min 0.5% return each)",
+      "leverage": "1:30",
+      "promo": "SYN15 = 15% off"
+    },
+    {
+      "name": "2-Step Challenge [Legacy] / 3-Step Challenge",
+      "model": "legacy 2-step (no longer sold since 2026-08-17); 3-step exists in help center",
+      "accountSizes": "unverified",
+      "prices": "unverified",
+      "currency": "USD"
+    }
+  ],
+  "warnings": [
+    {
+      "date": "2026-10",
+      "issuer": "Trustpilot",
+      "summary": "TrustScore withheld for guideline breach; fake reviews removed.",
+      "source": "https://www.trustpilot.com/review/blueberryfunded.com"
+    }
+  ],
+  "rating": 4.8,
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 0,
+      "reviews": 1758,
+      "url": "https://www.trustpilot.com/review/blueberryfunded.com",
+      "checkedAt": "2026-10-16",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
+      ]
+    },
+    "sources": [],
+    "quotes": [
+      {
+        "text": "I am very disappointed with my experience with Blueberry Funded. Two of my payouts have been approved, but I still have not received the money in my wallet. …",
+        "source": "Trustpilot",
+        "date": "16 Oct 2026",
+        "sentiment": "negative",
+        "stars": 2,
+        "url": "https://www.trustpilot.com/reviews/6ad191bd330b36e1e871adab"
+      },
+      {
+        "text": "The service is excellent and quick especially the customer service team Juan and Rigbaby. They try to resolve issues efficiently to your satisfaction. I would recommend this propfirm",
+        "source": "Trustpilot",
+        "date": "14 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6acf396b1dafc2de7af7b2ce"
+      },
+      {
+        "text": "i had an issue with risk limiter guideline and reached the support and i grateful to say the customer support clarified to my satisfaction and special thanks to Andrés whose is one of the support staff",
+        "source": "Trustpilot",
+        "date": "13 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6acd92920d7445529b223b6b"
+      },
+      {
+        "text": "my experencie with blueberry funded has been very good. the process was easy and everything worked well. I am satisfied wiht the service",
+        "source": "Trustpilot",
+        "date": "7 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ac61b9eca5b60db60726108"
+      }
+    ],
+    "commonComplaints": [
+      "Payout delays or refusals: 9 of 11 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
+      "Rules cited to deny payouts or fail accounts: 4 of 11 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
+      "Unhelpful or unresponsive support: 4 of 11 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
+      "Accounts breached or terminated, profits voided: 3 of 11 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 11,
+      "from": "2026-09-08",
+      "to": "2026-10-16",
+      "themes": {
+        "withdrawal": 9,
+        "rules": 4,
+        "support": 4,
+        "account": 3
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 16,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  }
 }

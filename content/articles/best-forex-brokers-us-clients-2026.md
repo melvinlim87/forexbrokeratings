@@ -9,7 +9,7 @@ keywords:
   - CFTC regulated forex brokers
   - NFA registered forex brokers
   - forex trading USA legal
-author: "ForexBrokerRatings Team"
+author: "Forex Broker Ratings Team"
 ---
 
 # Best Forex Brokers for US Clients in 2026

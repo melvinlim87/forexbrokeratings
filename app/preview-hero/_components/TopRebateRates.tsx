@@ -8,11 +8,13 @@
  * in _data/generated/brokers.json.
  */
 
+import { LogoMark } from '@/components/logo-mark';
 import Link from 'next/link';
 import { useMemo, useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { ArrowRight, Shield, Star, Sparkles, TrendingUp } from 'lucide-react';
 import { BROKERS, initialsOf, isImageLogo, type BrokerEntity, type RebateRate } from '../_data/entities';
+import { brokerPath } from '@/lib/routes';
 
 type TopPick = {
   broker: BrokerEntity;
@@ -75,13 +77,13 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
       className="relative flex-shrink-0"
     >
       <Link
-        href={`/preview-hero/brokers/${broker.slug}/`}
-        className="ph-focus-ring group relative block h-[320px] w-[240px] overflow-hidden rounded-3xl ph-glass-strong p-5 transition-all sm:h-[340px] sm:w-[280px]"
+        href={(brokerPath(broker.slug) ?? '/brokers/')}
+        className="ph-focus-ring group relative block h-[385px] w-[260px] overflow-hidden rounded-3xl ph-glass-strong p-5 transition-all sm:h-[395px] sm:w-[285px]"
         style={{ transformStyle: 'preserve-3d' }}
       >
         {/* Rank badge */}
         <div
-          className="absolute left-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[10px] font-semibold uppercase tracking-[0.12em]"
+          className="absolute left-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[13px] font-semibold uppercase tracking-[0.12em]"
           style={{
             background: 'rgba(74, 222, 128, 0.14)',
             color: 'var(--ph-emerald)',
@@ -93,7 +95,7 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
 
         {/* Rating pill */}
         <div
-          className="absolute right-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[10px] font-semibold"
+          className="absolute right-4 top-4 flex h-6 items-center gap-1 rounded-full px-2 text-[13px] font-semibold"
           style={{
             background: 'rgba(255, 255, 255, 0.05)',
             border: '1px solid rgba(255, 255, 255, 0.1)',
@@ -106,27 +108,12 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
 
         {/* Logo + name */}
         <div className="mt-8 flex items-center gap-3" style={{ transform: 'translateZ(18px)' }}>
-          <div
-            className="flex h-12 w-12 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl"
-            style={{
-              background: `linear-gradient(135deg, ${broker.logoColor}33 0%, ${broker.logoColor}11 100%)`,
-              border: `1px solid ${broker.logoColor}55`,
-              padding: isImageLogo(broker.logo) ? 6 : 0,
-              color: broker.logoColor,
-            }}
-          >
-            {isImageLogo(broker.logo) ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={broker.logo} alt="" className="h-full w-full object-contain" loading="lazy" />
-            ) : (
-              <span className="text-sm font-bold">{initialsOf(broker.name)}</span>
-            )}
-          </div>
+          <LogoMark logo={broker.logo} name={broker.name} logoColor={broker.logoColor} size={48} />
           <div className="min-w-0">
             <div className="truncate text-base font-bold" style={{ color: 'var(--ph-text-1)' }}>
               {broker.name}
             </div>
-            <div className="flex items-center gap-1 text-[11px]" style={{ color: 'var(--ph-text-3)' }}>
+            <div className="flex items-center gap-1 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
               <Shield className="h-3 w-3" style={{ color: 'var(--ph-emerald)' }} />
               <span>{bestRate.accountType} account</span>
             </div>
@@ -135,7 +122,7 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
 
         {/* Rate block */}
         <div className="mt-5" style={{ transform: 'translateZ(22px)' }}>
-          <div className="text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
+          <div className="text-[13px] uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
             Rebate per lot
           </div>
           <div className="mt-0.5 flex items-baseline gap-1.5">
@@ -151,7 +138,7 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
             >
               ${bestRate.ratePerLot.toFixed(2)}
             </span>
-            <span className="text-xs" style={{ color: 'var(--ph-text-3)' }}>
+            <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
               /lot
             </span>
           </div>
@@ -166,7 +153,7 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
             transform: 'translateZ(18px)',
           }}
         >
-          <div className="text-[10px]" style={{ color: 'var(--ph-text-2)' }}>
+          <div className="text-[13px]" style={{ color: 'var(--ph-text-2)' }}>
             At {PREVIEW_MONTHLY_LOTS} lots/mo
           </div>
           <div
@@ -183,7 +170,7 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
             {jurisdictions.map((j) => (
               <span
                 key={j}
-                className="rounded-full px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider"
+                className="rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider"
                 style={{
                   background: 'rgba(34, 211, 238, 0.1)',
                   border: '1px solid rgba(34, 211, 238, 0.2)',
@@ -194,7 +181,7 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
               </span>
             ))}
             {hasMore && (
-              <span className="text-[9px]" style={{ color: 'var(--ph-text-3)' }}>
+              <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                 +{broker.jurisdictions.length - 3}
               </span>
             )}
@@ -206,8 +193,8 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
           className="absolute bottom-4 left-5 right-5 flex items-center justify-between"
           style={{ transform: 'translateZ(12px)' }}
         >
-          <span className="text-[10px]" style={{ color: 'var(--ph-text-3)' }}>
-            Verified {broker.lastVerified}
+          <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
+            Status checked {broker.lastVerified}
           </span>
           <div
             className="flex items-center gap-1 text-[13px] font-semibold transition-transform group-hover:translate-x-0.5"
@@ -234,11 +221,14 @@ function RebateCard({ pick, index }: { pick: TopPick; index: number }) {
  * Section wrapper
  * ------------------------------------------------------------------ */
 
+const TIER1 = new Set(['gb-fca', 'au-asic', 'cy-cysec', 'us-nfa', 'ch-finma', 'de-bafin', 'sg-mas', 'jp-fsa', 'ca-ciro', 'ae-dfsa', 'ie-cbi', 'nz-fma']);
+
 export default function TopRebateRates() {
   const picks = useMemo(() => {
     const candidates: TopPick[] = [];
     for (const broker of BROKERS) {
-      if (broker.jurisdictions.length === 0) continue; // only show brokers with verified jurisdictions
+      // Rates are still indicative, so trust leads: only brokers with a top-tier licence compete.
+      if (!broker.jurisdictionIds.some((j) => TIER1.has(j))) continue;
       const bestRate = pickBestRate(broker);
       if (!bestRate) continue;
       candidates.push({
@@ -248,7 +238,7 @@ export default function TopRebateRates() {
       });
     }
     return candidates
-      .sort((a, b) => b.bestRate.ratePerLot - a.bestRate.ratePerLot)
+      .sort((a, b) => b.broker.trustScore - a.broker.trustScore || b.bestRate.ratePerLot - a.bestRate.ratePerLot)
       .slice(0, 12);
   }, []);
 
@@ -256,27 +246,27 @@ export default function TopRebateRates() {
     <section className="relative z-10 mx-auto mt-24 w-full max-w-[1400px] px-6 lg:px-10">
       <div className="mb-8 flex items-end justify-between">
         <div>
-          <div className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[10px] uppercase tracking-[0.14em] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
+          <div className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] uppercase tracking-[0.14em] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
             <Sparkles className="h-3 w-3" style={{ color: 'var(--ph-emerald)' }} />
-            Live rebate leaderboard
+            Rebate leaderboard
           </div>
           <h2 className="text-3xl font-bold tracking-tight md:text-5xl">
-            <span className="ph-gradient-text">Top rebate rates </span>
-            <span className="ph-gradient-text-brand">right now.</span>
+            <span className="ph-gradient-text">Top-rated brokers </span>
+            <span className="ph-gradient-text-brand">with cashback.</span>
           </h2>
           <p className="mt-3 max-w-xl text-sm md:text-base" style={{ color: 'var(--ph-text-2)' }}>
-            Ranked by highest cashback per round-turn lot. All {BROKERS.length} brokers in our database
+            Top-tier regulated brokers ranked by our trust rating, with an indicative cashback rate per round-turn lot. All {BROKERS.length} active brokers in our database
             compete for these spots — hover a card to see it tilt in 3D.
           </p>
         </div>
 
-        <div className="hidden flex-col items-end text-right text-[10px] uppercase tracking-[0.12em] md:flex" style={{ color: 'var(--ph-text-3)' }}>
+        <div className="hidden flex-col items-end text-right text-[13px] uppercase tracking-[0.12em] md:flex" style={{ color: 'var(--ph-text-3)' }}>
           <div className="flex items-center gap-1.5">
             <span className="ph-live-dot" aria-hidden />
-            <span>{picks.length} top picks · refreshed live</span>
+            <span>{picks.length} top picks · indicative rates</span>
           </div>
           <div className="mt-0.5" style={{ color: 'var(--ph-text-4)' }}>
-            Based on verified broker research
+            Closed &amp; regulator-flagged brokers excluded
           </div>
         </div>
       </div>
@@ -294,7 +284,7 @@ export default function TopRebateRates() {
       </div>
 
       {/* Footer row */}
-      <div className="mt-4 flex items-center justify-between text-xs" style={{ color: 'var(--ph-text-3)' }}>
+      <div className="mt-4 flex items-center justify-between text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
         <span>← scroll to see more brokers</span>
         <a
           href="#"

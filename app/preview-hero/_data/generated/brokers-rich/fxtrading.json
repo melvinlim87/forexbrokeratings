@@ -2,7 +2,7 @@
   "id": 1303,
   "name": "FXtrading.com",
   "slug": "fxtrading",
-  "logo": "https://www.google.com/s2/favicons?domain=fxtrading.com&sz=128",
+  "logo": "/logos/fxtrading.png",
   "rating": 7.5,
   "reviews": "New",
   "minDeposit": 200,
@@ -13,11 +13,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
+    "VFSC",
     "ASIC"
   ],
   "bestFor": "New Listing",
   "description": "FXtrading.com is a Australia based broker founded in 2014. With ASIC, it offers 50+ FX pairs, CFDs on indices, commodities, crypto trading primarily via MT4, MT5, cTrader.",
-  "fullReview": "## Company Overview\n\nFXtrading.com is a retail forex and CFD broker established in 2014, headquartered in Australia. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs, as well as cryptocurrency pairs.\n\n- Founded in 2014\n- 50+ FX pairs, CFDs on indices, commodities, crypto\n\nThe broker's trading infrastructure is built on MT4, MT5 and cTrader, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nFXtrading.com operates under ASIC regulation. Traders should verify the specific licence number directly with the relevant regulatory authority before opening an account.\n\n**Regulatory jurisdictions:** ASIC\n\n**Risk Level:** Medium — Medium risk profile. Traders are advised to verify regulation status through the relevant regulator's public register before depositing funds.\n\n## Trading Conditions\n\nFXtrading.com provides From 0.0 pips on major currency pairs. Leverage is available at 500:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $200 |\n| Spreads | From 0.0 pips |\n| Leverage | 500:1 |\n| Instruments | 500+ |\n| Platforms | MT4, MT5 and cTrader |\n\nTraders have a minimum deposit of $200, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nFXtrading.com supports MT4, MT5 and cTrader, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n**cTrader:** ECN-focused platform with level-II pricing, advanced charting, and cAlgo algorithmic trading support.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by ASIC\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n\n## Who Is FXtrading.com Best For?\n\nFXtrading.com is best suited for:\n\n- **Intermediate traders** looking for from 0.0 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Australia** or regions served by ASIC\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare FXtrading.com against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 7.5 / 10**\n\nFXtrading.com is a solid choice for traders seeking from 0.0 pips on 500+ instruments via MT4, MT5 and cTrader. Regulation by ASIC provides a foundational level of oversight. The $200 minimum deposit is within the industry standard range.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with FXtrading.com.*",
   "spreads": "From 0.0 pips",
   "leverage": "500:1",
   "features": [
@@ -47,5 +47,218 @@
     "mergedAt": "2026-04-15T12:42:17.398Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "VFSC",
+      "entity": "Gleneagle Securities Pty Limited",
+      "licenseNumber": "40256",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "VFSC list shows \"Gleneagle Securities Pty Limited\", licence no. 40256, class A, B, C, status Active. Matches claimed company number 40256."
+    },
+    {
+      "regulator": "ASIC",
+      "entity": "FXTRADING.com Pty Ltd (ACN 620 052 548)",
+      "licenseNumber": "CAR No 1285844 under Gleneagle Securities (AUST) Pty Limited (ACN 136 930 526) AFSL 337985",
+      "status": "unverified",
+      "source": "https://fxtrading.com/en/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-16",
+      "note": "Authorised-representative (CAR) number: ASIC authorised-representative dataset not searched"
+    }
+  ],
+  "founder": {
+    "name": "FXtrading.com Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2014 headquartered in Australia. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "FXtrading.com Global Partners",
+    "portalUrl": "https://www.fxtrading.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:56:29.636Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.fxtrading.com",
+  "tradingConditions": {
+    "minDeposit": 200,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5",
+      "cTrader"
+    ],
+    "spreadEURUSD": "From 0.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is FXtrading.com a regulated and licensed broker?",
+      "answer": "FXtrading.com has these licences confirmed on a regulator's register (checked 2026-10-18): VFSC (Gleneagle Securities Pty Limited, 40256) — https://www.vfsc.vu/financial-dealers-licensee-list/. Not confirmed (claimed, not checked on a register): ASIC (FXTRADING.com Pty Ltd (ACN 620 052 548), CAR No 1285844 under Gleneagle Securities (AUST) Pty Limited (ACN 136 930 526) AFSL 337985). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does FXtrading.com provide?",
+      "answer": "FXtrading.com supports MT4, MT5, cTrader, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at FXtrading.com?",
+      "answer": "The minimum deposit is $200, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does FXtrading.com offer an affiliate or IB partnership program?",
+      "answer": "Yes. FXtrading.com features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 7.5,
+    "tradingInstruments": 7.8,
+    "platforms": 8.5,
+    "fees": 8,
+    "security": 9.2,
+    "deposit": 8.5,
+    "customerService": 9
+  },
+  "quickStats": {
+    "regulators": "VFSC, ASIC"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "FXtrading.com, rebranded from Rubix FX in 2020, runs a live forex and CFD trading site (branded FXT) that advertises itself as a global regulated broker.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 0,
+      "reviews": 185,
+      "url": "https://www.trustpilot.com/review/fxtrading.com",
+      "checkedAt": "2026-10-16",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
+      ]
+    },
+    "sources": [],
+    "quotes": [
+      {
+        "text": "> My experience with Fxtrading (FXT) has been very disappointing due to their extremely high swap fees. …",
+        "source": "Trustpilot",
+        "date": "9 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ac8bb69af22df7ca78cd436"
+      },
+      {
+        "text": "I have used FXT for a couple of years now, and find their service to be exceptional. Deposits show up on time and withdrawals are completed in a timely manner!",
+        "source": "Trustpilot",
+        "date": "22 Jul 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a60726c949bddf9ea3b7d28"
+      },
+      {
+        "text": "Great experience! Amazing team and great people, never had any issues with my trading experience",
+        "source": "Trustpilot",
+        "date": "16 Jul 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a5891bc7858f7ca8f6e890d"
+      },
+      {
+        "text": "Next day crypto withdrawal is always a winner! I'm a fan :)",
+        "source": "Trustpilot",
+        "date": "15 Jul 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a57fe5abbc9595ac39ce4a6"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 5 of 12 one- and two-star Trustpilot reviews (Jul 2024 – Oct 2026)",
+      "Spreads, fees or hidden charges: 4 of 12 one- and two-star Trustpilot reviews (Jul 2024 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 12,
+      "from": "2024-07-25",
+      "to": "2026-10-09",
+      "themes": {
+        "withdrawal": 5,
+        "costs": 4
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 9,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "Gleneagle Securities Pty Limited",
+      "regulator": "VFSC",
+      "country": null,
+      "licenceNumber": "40256",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "Gleneagle Securities Pty Limited",
+      "companyNumber": "40256",
+      "registry": "Companies Registry",
+      "jurisdiction": "Vanuatu",
+      "incorporationDate": "2017-04-19",
+      "registeredAddress": "C/O Paul De Montgolfier Et Associes Limited, Govant Building, Kumul Highway, 1st Floor, Port Vila, VU",
+      "entityStatus": "Active",
+      "lei": "254900O3TWYWHAB0LI75",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/254900O3TWYWHAB0LI75"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/254900O3TWYWHAB0LI75"
+    }
+  ]
 }

@@ -8,7 +8,8 @@ import { Globe, ChevronRight, Shield, Search, MapPin } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { brokers, getTopBrokers } from '@/lib/brokers';
+import { brokers, activeBrokers } from '@/lib/brokers';
+import { brokerPath } from '@/lib/routes';
 
 interface CountryGuide {
   country: string;
@@ -17,23 +18,33 @@ interface CountryGuide {
   regulator: string;
   slug: string;
   topBroker: string;
-  brokerCount: number;
 }
 
 const countryGuides: CountryGuide[] = [
-  { country: 'Singapore', flag: '🇸🇬', code: 'SG', regulator: 'MAS', slug: 'singapore', topBroker: 'IG', brokerCount: 25 },
-  { country: 'United Kingdom', flag: '🇬🇧', code: 'GB', regulator: 'FCA', slug: 'united-kingdom', topBroker: 'IG', brokerCount: 38 },
-  { country: 'Australia', flag: '🇦🇺', code: 'AU', regulator: 'ASIC', slug: 'australia', topBroker: 'Pepperstone', brokerCount: 30 },
-  { country: 'United States', flag: '🇺🇸', code: 'US', regulator: 'CFTC/NFA', slug: 'united-states', topBroker: 'FOREX.com', brokerCount: 5 },
-  { country: 'Canada', flag: '🇨🇦', code: 'CA', regulator: 'IIROC', slug: 'canada', topBroker: 'OANDA', brokerCount: 8 },
-  { country: 'South Africa', flag: '🇿🇦', code: 'ZA', regulator: 'FSCA', slug: 'south-africa', topBroker: 'CMC Markets', brokerCount: 18 },
-  { country: 'India', flag: '🇮🇳', code: 'IN', regulator: 'SEBI', slug: 'india', topBroker: 'IC Markets', brokerCount: 15 },
-  { country: 'Germany', flag: '🇩🇪', code: 'DE', regulator: 'BaFin', slug: 'germany', topBroker: 'eToro', brokerCount: 28 },
-  { country: 'UAE', flag: '🇦🇪', code: 'AE', regulator: 'DFSA', slug: 'uae', topBroker: 'AvaTrade', brokerCount: 20 },
-  { country: 'Japan', flag: '🇯🇵', code: 'JP', regulator: 'FSA', slug: 'japan', topBroker: 'SBI FX', brokerCount: 12 },
-  { country: 'Nigeria', flag: '🇳🇬', code: 'NG', regulator: 'SEC', slug: 'nigeria', topBroker: 'Exness', brokerCount: 22 },
-  { country: 'Kenya', flag: '🇰🇪', code: 'KE', regulator: 'CMA', slug: 'kenya', topBroker: 'Exness', brokerCount: 14 },
+  { country: 'Singapore', flag: '🇸🇬', code: 'SG', regulator: 'MAS', slug: 'singapore', topBroker: 'IG' },
+  { country: 'United Kingdom', flag: '🇬🇧', code: 'GB', regulator: 'FCA', slug: 'united-kingdom', topBroker: 'IG' },
+  { country: 'Australia', flag: '🇦🇺', code: 'AU', regulator: 'ASIC', slug: 'australia', topBroker: 'Pepperstone' },
+  { country: 'United States', flag: '🇺🇸', code: 'US', regulator: 'CFTC/NFA', slug: 'united-states', topBroker: 'FOREX.com' },
+  { country: 'Canada', flag: '🇨🇦', code: 'CA', regulator: 'IIROC', slug: 'canada', topBroker: 'OANDA' },
+  { country: 'South Africa', flag: '🇿🇦', code: 'ZA', regulator: 'FSCA', slug: 'south-africa', topBroker: 'CMC Markets' },
+  { country: 'India', flag: '🇮🇳', code: 'IN', regulator: 'SEBI', slug: 'india', topBroker: 'IC Markets' },
+  { country: 'Germany', flag: '🇩🇪', code: 'DE', regulator: 'BaFin', slug: 'germany', topBroker: 'eToro' },
+  { country: 'UAE', flag: '🇦🇪', code: 'AE', regulator: 'DFSA', slug: 'uae', topBroker: 'AvaTrade' },
+  { country: 'Japan', flag: '🇯🇵', code: 'JP', regulator: 'FSA', slug: 'japan', topBroker: 'SBI FX' },
+  { country: 'Nigeria', flag: '🇳🇬', code: 'NG', regulator: 'SEC', slug: 'nigeria', topBroker: 'Exness' },
+  { country: 'Kenya', flag: '🇰🇪', code: 'KE', regulator: 'CMA', slug: 'kenya', topBroker: 'Exness' },
 ];
+
+// Regulator labels used here that are named differently in lib/brokers-data.json.
+const DATA_REGULATOR: Record<string, string | null> = { 'CFTC/NFA': 'NFA', IIROC: 'CIRO', FSA: 'JFSA', CMA: 'CMA Kenya', SEC: null };
+
+/** Active brokers with a confirmed licence at this regulator (entityRegulations status "regulated"). Null if we do not track it. */
+function confirmedCount(regulator: string): number | null {
+  const name = regulator in DATA_REGULATOR ? DATA_REGULATOR[regulator] : regulator;
+  if (!name) return null;
+  const n = activeBrokers.filter((b) => (b.entityRegulations ?? []).some((e) => e.regulator === name && e.status === 'regulated')).length;
+  return n > 0 ? n : null;
+}
 
 export default function CountrySelector() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -101,9 +112,11 @@ export default function CountrySelector() {
               </span>
               <div className="flex items-center gap-1">
                 <Shield className="h-2.5 w-2.5 text-blue-500" />
-                <span className="text-[10px] text-gray-500 dark:text-gray-400">{country.regulator}</span>
+                <span className="text-xs text-gray-500 dark:text-gray-400">{country.regulator}</span>
               </div>
-              <span className="text-[10px] text-gray-400">{country.brokerCount} brokers</span>
+              {confirmedCount(country.regulator) !== null && (
+                <span className="text-xs text-gray-400">{confirmedCount(country.regulator)} licensed {confirmedCount(country.regulator) === 1 ? 'broker' : 'brokers'}</span>
+              )}
             </motion.button>
           ))}
         </div>
@@ -127,11 +140,15 @@ export default function CountrySelector() {
                         Best Forex Brokers in {selectedCountry.country}
                       </h3>
                       <div className="flex items-center gap-2 mt-1">
-                        <Badge variant="secondary" className="bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-[10px]">
+                        <Badge variant="secondary" className="bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-xs">
                           <Shield className="h-2.5 w-2.5 mr-0.5" />
                           {selectedCountry.regulator} Regulated
                         </Badge>
-                        <span className="text-xs text-gray-500">{selectedCountry.brokerCount} verified brokers</span>
+                        {confirmedCount(selectedCountry.regulator) !== null && (
+                          <span className="text-xs text-gray-500">
+                            {confirmedCount(selectedCountry.regulator)} {confirmedCount(selectedCountry.regulator) === 1 ? 'broker' : 'brokers'} with a confirmed {selectedCountry.regulator} licence
+                          </span>
+                        )}
                       </div>
 
                       {topBroker && (
@@ -149,7 +166,7 @@ export default function CountrySelector() {
                           </div>
                           <div className="flex gap-2">
                             <Button size="sm" variant="outline" className="text-xs h-7" asChild>
-                              <Link href={`/broker/${topBroker.slug}`}>Review</Link>
+                              <Link href={(brokerPath(topBroker.slug) ?? '/brokers/')}>Review</Link>
                             </Button>
                             <Button size="sm" className="text-xs h-7 bg-blue-600 hover:bg-blue-700" asChild>
                               <a href={topBroker.affiliateUrl} target="_blank" rel="noopener noreferrer">Visit</a>

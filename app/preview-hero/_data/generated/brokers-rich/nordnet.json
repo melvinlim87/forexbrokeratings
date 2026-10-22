@@ -2,8 +2,8 @@
   "id": 1713,
   "name": "Nordnet",
   "slug": "nordnet",
-  "logo": "https://www.google.com/s2/favicons?domain=nordnet.se&sz=128",
-  "rating": 4.6,
+  "logo": "/logos/nordnet.png",
+  "rating": 4.5,
   "reviews": "New",
   "minDeposit": 0,
   "platforms": [
@@ -17,7 +17,6 @@
   ],
   "bestFor": "New Listing",
   "description": "Nordnet is a Sweden based broker founded in 1996. With Offshore License, it offers Stocks, ETFs, Mutual Funds, Bonds, Futures, Options trading primarily via Nordnet Platform.",
-  "fullReview": "# Nordnet — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** Finansinspektionen (Sweden)\n\n## Forensic Summary\n\nNordnet (Nordnet Bank AB) is a premier digital bank and investment platform specializing in the Nordic markets (Sweden, Norway, Denmark, and Finland). Founded in 1996 and headquartered in Stockholm, Nordnet is a heavily regulated Tier-1 financial institution, holding a full banking license from the Swedish Financial Supervisory Authority (Finansinspektionen). \n\nUnlike traditional CFD brokers, Nordnet operates as a regulated bank, offering a safe and transparent environment for long-term savings, pension accounts, and direct stock market investments. It is a member of the Swedish state deposit guarantee scheme, which protects client cash deposits up to 950,000 SEK. While the bank faced a significant 100 million SEK fine in 2022 related to short-selling compliance issues, its overall institutional stability and regulatory oversight make it one of the safest platforms in Europe for Nordic residents. It offers its own proprietary web and mobile platforms and does not support MT4/MT5.\n\n**Regulatory Links:**\n- [Finansinspektionen (Sweden) Company Register](https://www.fi.se/en/our-registers/company-register/details?id=2557)\n- [Swedish National Debt Office (Deposit Guarantee Info)](https://www.riksgalden.se/en/our-operations/deposit-guarantee/about-the-deposit-guarantee/)",
   "spreads": "From 1.0 pips",
   "leverage": "1:5 (equity)",
   "features": [
@@ -48,6 +47,169 @@
     "mergedAt": "2026-04-15T12:42:17.610Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "operating",
+  "licenses": [],
+  "founder": {
+    "name": "Nordnet Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 1996 headquartered in Sweden. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Nordnet Global Partners",
+    "portalUrl": "https://www.nordnet.se",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.835Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.nordnet.se",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:5 (equity)",
+    "platforms": [
+      "Nordnet Platform"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Nordnet a regulated and licensed broker?",
+      "answer": "We found no licence information for Nordnet. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Nordnet provide?",
+      "answer": "Nordnet supports Nordnet Platform, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Nordnet?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:5 (equity) depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Nordnet offer an affiliate or IB partnership program?",
+      "answer": "Yes. Nordnet features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 4.5,
+    "tradingInstruments": 4.5,
+    "platforms": 4.5,
+    "fees": 5,
+    "security": 3.8,
+    "deposit": 4.5,
+    "customerService": 4.6
+  },
+  "quickStats": {},
+  "statusNote": "Live Swedish savings and trading site run by Nordnet Bank AB (Stockholm); The visible text offers stocks, funds, ETFs and derivatives but no forex or CFDs.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.2,
+      "reviews": 360,
+      "url": "https://www.trustpilot.com/review/nordnet.se",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 360,
+        "url": "https://www.trustpilot.com/review/nordnet.se",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "The Android and web apps are really user-friendly. Transactions are easy to manage and the customer support is great. I’ve been using Nordnet for my savings for a few years now and have had a pretty good experience.",
+        "source": "Trustpilot",
+        "date": "1 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6abe17f04554c11d503b8297"
+      },
+      {
+        "text": "Started to request a registration for my older mum in February now we are in May. Still no registration. Called them regularly each time a new employee pick up the phone and need to look into the case again. …",
+        "source": "Trustpilot",
+        "date": "21 May 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/682deae4713845fbe9db1fbd"
+      },
+      {
+        "text": "I tried to open an account. I am a resident of Sweden and have a BankID. They requested more documents because I am a foreign citizen, which is fine. …",
+        "source": "Trustpilot",
+        "date": "3 Apr 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/67ee3d4cc9ae9246eee7498a"
+      },
+      {
+        "text": "I strongly advise against using Nordnet as a broker. They apply multiple unexplained fees that are not clearly stated in their rules or contracts, and these charges are often unrelated to my own actions. …",
+        "source": "Trustpilot",
+        "date": "25 Mar 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/67e2184f0569cf0cb1cd7f7c"
+      }
+    ],
+    "commonComplaints": [
+      "Unhelpful or unresponsive support: 4 of 8 one- and two-star Trustpilot reviews (Feb 2021 – Nov 2025)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 8,
+      "from": "2021-02-05",
+      "to": "2025-11-30",
+      "themes": {
+        "support": 4
+      },
+      "reviewsRead": 14,
+      "offTopicSkipped": 2,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  }
 }

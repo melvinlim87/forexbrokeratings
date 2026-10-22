@@ -3,7 +3,7 @@ title: "BDSwiss Review 2026: Is This Offshore Broker Worth the Risk?"
 description: "BDSwiss 2026 review — Offshore-regulated CFD broker with spreads from 0.0 pips, 1:2000 leverage, MT4/MT5. Real license numbers MISA T2023244, FSC Mauritius C116015873. Honest breakdown of regulation, fees, pros, cons."
 slug: "bdswiss-review-2026"
 date: "2026-04-01"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["bdswiss", "forex", "CFD", "review", "offshore broker", "high leverage"]
 featured: false

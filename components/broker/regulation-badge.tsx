@@ -88,11 +88,11 @@ export function RegulationBadge({ regulation, licenseNumber }: RegulationBadgePr
       <div className="flex flex-col min-w-0">
         <div className="flex items-center gap-2">
           <span className="text-base font-bold">{info.code}</span>
-          <span className={`text-[10px] font-semibold px-1.5 py-0.5 rounded ${getTierColor(info.tier)}`}>
+          <span className={`text-xs font-semibold px-1.5 py-0.5 rounded ${getTierColor(info.tier)}`}>
             {getTierLabel(info.tier)}
           </span>
         </div>
-        <span className="text-[11px] opacity-75 truncate">{info.country}{licenseNumber ? ` · ${licenseNumber}` : ''}</span>
+        <span className="text-xs opacity-75 truncate">{info.country}{licenseNumber ? ` · ${licenseNumber}` : ''}</span>
       </div>
     </div>
   );

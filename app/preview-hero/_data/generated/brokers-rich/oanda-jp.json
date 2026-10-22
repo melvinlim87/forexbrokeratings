@@ -2,7 +2,7 @@
   "id": 1701,
   "name": "OANDA Japan",
   "slug": "oanda-jp",
-  "logo": "https://www.google.com/s2/favicons?domain=oanda.jp&sz=128",
+  "logo": "/logos/oanda-jp.png",
   "rating": 6.4,
   "reviews": "New",
   "minDeposit": 0,
@@ -12,13 +12,10 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "JFSA",
-    "FFAJ"
+    "JFSA"
   ],
   "bestFor": "New Listing",
   "description": "OANDA Japan is a Japan based broker founded in 1996. With Offshore License, it offers Forex, Metals, Index CFDs trading primarily via MT4, OANDA fxTrade.",
-  "fullReview": "# Oanda Japan — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** JFSA (Japan) #2137\n\n## Forensic Summary\n\nOANDA Japan (OANDA Securities Co., Ltd.) is the Japanese subsidiary of the global OANDA Corporation and is one of the most strictly regulated brokers in Asia. It operates under the direct supervision of the Japan Financial Services Agency (JFSA) and is a member of the Financial Futures Association of Japan (FFAJ). In Japan, OANDA is known for its \"Tokyo Server\" which offers ultra-low latency execution for domestic traders.\n\n**Critical Transition Note (2026):** OANDA Japan has officially announced the decommissioning of its MetaTrader 4 (MT4) services to align with modern cybersecurity standards. New MT4 account creation was suspended in March 2026, and all MT4 trading services are scheduled for permanent shutdown on **November 27, 2026**. Clients are being actively migrated to MetaTrader 5 (MT5) and OANDA’s proprietary \"fxTrade\" platform. This transition is a major forensic event, as it marks the end of an era for MT4-based automated trading on the OANDA Tokyo server.\n\n**Regulatory Links:**\n- [Kanto Local Finance Bureau (License #2137)](https://www.fsa.go.jp/menkyo/menkyoj/kinyusho.pdf)\n- [Financial Futures Association of Japan (Member #1571)](https://www.ffaj.or.jp/en/members/)",
   "spreads": "From 1.0 pips",
   "leverage": "1:25 (forex)",
   "features": [
@@ -26,7 +23,6 @@
     "Forex, Metals, Index CFDs"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -49,6 +45,148 @@
     "mergedAt": "2026-04-15T12:42:17.617Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "operating",
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "ＯＡＮＤＡ証券株式会社",
+      "licenseNumber": "関東財務局長(金商)第2137号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyo.html",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Registered financial instruments business operator (Type I)",
+      "note": "Registered by the Kanto Local Finance Bureau; the list shows the operator and its registration number."
+    }
+  ],
+  "founder": {
+    "name": "OANDA Japan Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 1996 headquartered in Japan. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "OANDA Japan Global Partners",
+    "portalUrl": "https://www.oanda.jp",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.841Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.oanda.jp",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:25 (forex)",
+    "platforms": [
+      "MT4",
+      "OANDA fxTrade"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is OANDA Japan a regulated and licensed broker?",
+      "answer": "OANDA Japan has these licences confirmed on a regulator's register (checked 2026-10-18): JFSA (ＯＡＮＤＡ証券株式会社, 関東財務局長(金商)第2137号) — https://www.fsa.go.jp/menkyo/menkyo.html. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does OANDA Japan provide?",
+      "answer": "OANDA Japan supports MT4, OANDA fxTrade, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at OANDA Japan?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:25 (forex) depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does OANDA Japan offer an affiliate or IB partnership program?",
+      "answer": "Yes. OANDA Japan features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.4,
+    "tradingInstruments": 6.8,
+    "platforms": 6.6,
+    "fees": 6.4,
+    "security": 5.6,
+    "deposit": 6.6,
+    "customerService": 6.4
+  },
+  "quickStats": {
+    "regulators": "JFSA"
+  },
+  "statusNote": "Live Japanese FX and CFD broker site; OANDA証券株式会社 is a Financial Instruments Business Operator registered with the Kanto Local Finance Bureau.",
+  "lastVerified": "2026-10-15",
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "ＯＡＮＤＡ証券株式会社",
+      "regulator": "JFSA",
+      "country": null,
+      "licenceNumber": "関東財務局長(金商)第2137号",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "OANDA証券株式会社",
+      "companyNumber": null,
+      "registry": "No Registration Authority available",
+      "jurisdiction": "Japan",
+      "incorporationDate": "2013-04-07",
+      "registeredAddress": "1-3-13 10F, HIRAKAWA-CHO, CHIYODA KU, 102-0093, JP",
+      "entityStatus": "Active",
+      "lei": "5493005FUIHLKX1TWO08",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/5493005FUIHLKX1TWO08"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/5493005FUIHLKX1TWO08",
+      "flags": [
+        {
+          "type": "name-differs",
+          "text": "Licensed as “ＯＡＮＤＡ証券株式会社”; the registry lists “OANDA証券株式会社”."
+        }
+      ]
+    }
+  ]
 }

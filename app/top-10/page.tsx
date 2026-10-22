@@ -8,22 +8,19 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { getTopBrokers } from '@/lib/brokers';
+import siteStats from '@/lib/site-stats.json';
+import { brokerPath } from '@/lib/routes';
+import { absoluteUrl } from '@/lib/site.mjs';
 
-const SITE_URL = 'https://forexbrokeratings.netlify.app';
 const MEDALS = ['🥇', '🥈', '🥉'];
 
-const METHODOLOGY_CRITERIA = [
-  { icon: ShieldCheck, label: 'Regulation & Safety', weight: '25%', description: 'Tier-1 licenses (FCA, ASIC, CySEC, MAS), fund segregation, investor compensation schemes.' },
-  { icon: Scale, label: 'Trading Conditions', weight: '25%', description: 'Spreads, commissions, execution speed, slippage, and order types available.' },
-  { icon: Zap, label: 'Platform & Technology', weight: '20%', description: 'Platform variety (MT4/MT5/cTrader/TradingView), mobile apps, charting tools, and API access.' },
-  { icon: BookOpen, label: 'User Experience', weight: '15%', description: 'Account opening speed, deposit/withdrawal ease, educational resources, and customer support quality.' },
-  { icon: CheckCircle2, label: 'Reputation & Reviews', weight: '15%', description: 'TrustPilot scores, Forex Peace Army ratings, Reddit sentiment, and complaint resolution rate.' },
-];
+// UTC so a build in any timezone prints the same day.
+const checkedDate = new Date(`${siteStats.checkedAt}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
 const FAQS = [
   {
     question: 'How do you rank forex brokers?',
-    answer: 'We evaluate brokers across five key dimensions: Regulation & Safety (25%), Trading Conditions (25%), Platform & Technology (20%), User Experience (15%), and Reputation & Reviews (15%). Each broker is scored independently, and the overall score determines ranking position. We update our rankings quarterly.',
+    answer: `Brokers are listed by their overall rating out of 10, which combines the scoring categories and weights set out on our methodology page. Only brokers that are still operating are listed. Our data was last verified on ${checkedDate}.`,
   },
   {
     question: 'What should I look for when choosing a forex broker?',
@@ -35,7 +32,7 @@ const FAQS = [
   },
   {
     question: 'How often are these rankings updated?',
-    answer: 'We review and update our broker rankings quarterly. However, we make immediate updates when brokers change their fee structure, lose or gain regulatory licenses, or receive significant negative regulatory actions. Each broker\'s "Last Updated" date is shown on its individual review page.',
+    answer: `Our broker data was last verified on ${checkedDate}. We update a broker sooner when it changes its fees, gains or loses a licence, or is hit by a regulator action. Each individual review shows the licences we have confirmed for that broker.`,
   },
   {
     question: 'Do you earn commissions from these brokers?',
@@ -62,7 +59,7 @@ export default function Top10Page() {
         '@type': 'FinancialProduct',
         name: broker.name,
         description: broker.description.slice(0, 200),
-        url: `${SITE_URL}/broker/${broker.slug}`,
+        url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
         provider: {
           '@type': 'Organization',
           name: broker.name,
@@ -93,8 +90,8 @@ export default function Top10Page() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-      { '@type': 'ListItem', position: 2, name: 'Top 10 Forex Brokers', item: `${SITE_URL}/top-10` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+      { '@type': 'ListItem', position: 2, name: 'Top 10 Forex Brokers', item: absoluteUrl('/top-10/') },
     ],
   };
 
@@ -110,13 +107,14 @@ export default function Top10Page() {
         <div className="text-center mb-8">
           <div className="inline-flex items-center gap-2 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 rounded-full px-4 py-1.5 text-sm font-medium mb-4">
             <Award className="h-4 w-4" />
-            Updated March 2026
+            Data last verified {checkedDate}
           </div>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-3">
             Top 10 Forex Brokers of 2026
           </h1>
           <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Our expert rankings based on regulation, trading conditions, platform quality, and user satisfaction. Independently reviewed and updated for 2026.
+            The ten highest-rated operating brokers in our data, with rating, licences, minimum deposit and spreads.
+            For a list limited to brokers with a confirmed top-tier licence, see the <Link href="/rankings/" className="text-blue-600 dark:text-blue-400 hover:underline">top 20 rankings</Link>.
           </p>
         </div>
 
@@ -127,21 +125,13 @@ export default function Top10Page() {
               <BookOpen className="h-5 w-5 text-blue-600 dark:text-blue-400" />
               <h2 className="text-lg font-bold text-gray-900 dark:text-white">Why These Brokers?</h2>
             </div>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">
-              Our rankings use a weighted scoring system across 5 core dimensions. Every broker is evaluated independently — we never accept payment for rankings. Data sources include regulatory databases, broker disclosures, independent spread monitoring, and verified user reviews.
+            <p className="text-sm text-gray-600 dark:text-gray-400">
+              Brokers are ordered by our overall rating out of 10 and only operating brokers are listed. The rating combines
+              the scoring categories and weights set out on our <Link href="/methodology/" className="text-blue-600 dark:text-blue-400 hover:underline">methodology page</Link>,
+              and the licences shown for each broker come from our regulator checks. A high rating is not a recommendation for every
+              trader, so read the full review and check the licence for your country before you deposit. Our data was last verified
+              on {checkedDate}.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {METHODOLOGY_CRITERIA.map(({ icon: Icon, label, weight, description }) => (
-                <div key={label} className="bg-gray-50 dark:bg-gray-800/50 rounded-lg p-3">
-                  <div className="flex items-center gap-2 mb-1">
-                    <Icon className="h-4 w-4 text-blue-600 dark:text-blue-400" />
-                    <span className="text-sm font-semibold text-gray-900 dark:text-white">{label}</span>
-                    <Badge variant="outline" className="text-[10px] ml-auto">{weight}</Badge>
-                  </div>
-                  <p className="text-xs text-gray-500 dark:text-gray-400">{description}</p>
-                </div>
-              ))}
-            </div>
           </CardContent>
         </Card>
 
@@ -213,7 +203,7 @@ export default function Top10Page() {
                         {/* Actions */}
                         <div className="flex items-center gap-2">
                           <Button size="sm" variant="outline" className="text-xs h-8" asChild>
-                            <Link href={`/broker/${broker.slug}`}>Review</Link>
+                            <Link href={(brokerPath(broker.slug) ?? '/brokers/')}>Review</Link>
                           </Button>
                           <Button size="sm" className="text-xs h-8 bg-blue-600 hover:bg-blue-700 text-white" asChild>
                             <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer">
@@ -226,7 +216,7 @@ export default function Top10Page() {
                       {/* Regulation Badges */}
                       <div className="flex flex-wrap gap-1.5 mt-3">
                         {broker.regulations.map(r => (
-                          <Badge key={r} variant="outline" className="text-[10px] font-medium text-green-700 dark:text-green-400 border-green-200 dark:border-green-800">
+                          <Badge key={r} variant="outline" className="text-xs font-medium text-green-700 dark:text-green-400 border-green-200 dark:border-green-800">
                             <Shield className="h-2.5 w-2.5 mr-0.5" />{r}
                           </Badge>
                         ))}
@@ -315,7 +305,7 @@ export default function Top10Page() {
             <h3 className="text-xl font-bold text-white mb-2">Need help choosing?</h3>
             <p className="text-blue-100 text-sm mb-4">Use our interactive comparison tool to find the perfect broker for your trading style.</p>
             <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100 font-semibold" asChild>
-              <Link href="/compare-tool">
+              <Link href="/compare/">
                 <TrendingUp className="h-4 w-4 mr-2" />
                 Compare Brokers Now
               </Link>

@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
+import { brokerPath } from '@/lib/routes';
 
 // ─── Broker Data ────────────────────────────────────────────────────────────────
 interface Broker {
@@ -285,27 +286,27 @@ export default function SingaporePage() {
                         {/* Stats Grid */}
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-3">
                           <div>
-                            <div className="text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">Spreads</div>
+                            <div className="text-xs uppercase tracking-wider text-gray-400 mb-0.5">Spreads</div>
                             <div className="text-sm font-semibold text-gray-900 dark:text-white">{broker.spreads}</div>
                           </div>
                           <div>
-                            <div className="text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">Min Deposit</div>
+                            <div className="text-xs uppercase tracking-wider text-gray-400 mb-0.5">Min Deposit</div>
                             <div className="text-sm font-semibold text-gray-900 dark:text-white">{broker.minDeposit}</div>
                           </div>
                           <div>
-                            <div className="text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">Platforms</div>
+                            <div className="text-xs uppercase tracking-wider text-gray-400 mb-0.5">Platforms</div>
                             <div className="text-sm font-medium text-gray-700 dark:text-gray-300 truncate">{broker.platforms.slice(0, 3).join(', ')}{broker.platforms.length > 3 ? '...' : ''}</div>
                           </div>
                           <div>
-                            <div className="text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">Regulation</div>
+                            <div className="text-xs uppercase tracking-wider text-gray-400 mb-0.5">Regulation</div>
                             <div className="flex flex-wrap gap-1">
                               {broker.otherRegs.slice(0, 3).map(r => (
-                                <span key={r} className="text-[10px] font-medium text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20 px-1.5 py-0.5 rounded">
+                                <span key={r} className="text-xs font-medium text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20 px-1.5 py-0.5 rounded">
                                   {r}
                                 </span>
                               ))}
                               {broker.otherRegs.length > 3 && (
-                                <span className="text-[10px] text-gray-400">+{broker.otherRegs.length - 3}</span>
+                                <span className="text-xs text-gray-400">+{broker.otherRegs.length - 3}</span>
                               )}
                             </div>
                           </div>
@@ -320,11 +321,14 @@ export default function SingaporePage() {
                             <ExternalLink className="h-4 w-4 ml-2" />
                           </Button>
                         </a>
-                        <Link href={`/broker/${broker.name.toLowerCase().replace(/[^a-z0-9]/g, '-')}`} className="w-full">
-                          <Button variant="outline" size="sm" className="w-full text-xs">
-                            Full Review
-                          </Button>
-                        </Link>
+                        {/* Local Singapore brokers mostly have no review with us; show the button only when one exists. */}
+                        {brokerPath(broker.name.toLowerCase().replace(/[^a-z0-9]/g, '-')) && (
+                          <Link href={brokerPath(broker.name.toLowerCase().replace(/[^a-z0-9]/g, '-'))!} className="w-full">
+                            <Button variant="outline" size="sm" className="w-full text-xs">
+                              Full Review
+                            </Button>
+                          </Link>
+                        )}
                       </div>
                     </div>
                   </CardContent>
@@ -350,7 +354,7 @@ export default function SingaporePage() {
                     <div className="font-semibold text-sm text-gray-900 dark:text-white truncate">{broker.name}</div>
                     <div className="text-xs text-gray-500">Rank #{broker.rank} • Rating {broker.rating}/10</div>
                   </div>
-                  <Badge className="bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 flex-shrink-0 text-[10px]">
+                  <Badge className="bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 flex-shrink-0 text-xs">
                     <CheckCircle2 className="h-3 w-3 mr-0.5" />MAS
                   </Badge>
                 </Card>

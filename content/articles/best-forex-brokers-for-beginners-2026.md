@@ -9,7 +9,7 @@ keywords:
   - forex brokers low minimum deposit
   - forex demo accounts 2026
   - easy forex platforms
-author: "ForexBrokerRatings Team"
+author: "Forex Broker Ratings Team"
 ---
 
 # Best Forex Brokers for Beginners in 2026

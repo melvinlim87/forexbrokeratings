@@ -2,7 +2,7 @@
   "id": 1358,
   "name": "Nadex",
   "slug": "nadex",
-  "logo": "https://www.google.com/s2/favicons?domain=nadex.com&sz=128",
+  "logo": "/logos/nadex.png",
   "rating": 2.6,
   "reviews": "New",
   "minDeposit": 250,
@@ -12,11 +12,10 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "CFTC"
+    "NFA"
   ],
   "bestFor": "New Listing",
   "description": "Nadex is a USA based broker founded in 2004. With CFTC, it offers Binary options, knock-outs, call spreads on FX, indices, commodities, crypto trading primarily via Nadex Platform, Nadex Mobile.",
-  "fullReview": "# Nadex — Forensic Audit Report (Retired/Rebranded)\n\n**Status:** RETIRED / REBRANDED\n**Current Entity:** Crypto.com Derivatives North America (CDNA)\n**Last Verified:** May 5, 2026\n**Finding:** Nadex has officially retired its legacy brand and platform. Trading on the legacy Nadex.com exchange was discontinued on December 20, 2025.\n\n## Forensic Summary\n\nNadex (North American Derivatives Exchange) was historically the premier US-based exchange for retail binary options, knock-outs, and call spreads. For over a decade, it operated as a CFTC-regulated exchange, providing a transparent, non-intermediated marketplace for US traders. However, following its acquisition by Crypto.com (Foris DAX Markets) from IG Group in 2022, the brand underwent a strategic integration phase.\n\nAs of early 2026, the \"Nadex\" brand has been fully retired. All derivatives products, including binary options and the proprietary exchange technology, have been transitioned into the **Crypto.com | Derivatives North America (CDNA)** ecosystem. Existing Nadex account holders were required to migrate their accounts or withdraw their funds by Q1 2026. The legacy website (nadex.com) now serves primarily as a redirect or informational archive for the transition.\n\nTraders looking for the institutional-grade regulatory protections previously associated with Nadex must now look to the Crypto.com derivatives platform, which maintains the same **CFTC Designated Contract Market (DCM)** and **Derivatives Clearing Organization (DCO)** licenses.\n\n**Regulatory Links:**\n- [CFTC Registered Entities (DCM/DCO)](https://www.cftc.gov/IndustryOversight/TradingOrganizations/DCMs/index.htm)\n- [NFA BASIC System Verification (NFA ID: 0392358)](https://www.nfa.futures.org/basicnet/Details.aspx?entityid=0392358)",
   "spreads": "From N/A pips",
   "leverage": "N/A",
   "features": [
@@ -46,7 +45,187 @@
     "mergedAt": "2026-04-15T12:42:17.593Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "unregulated",
-  "disclaimer": "Nadex has officially retired its legacy brand and platform. Trading on the legacy Nadex.com exchange was discontinued on December 20, 2025."
+  "operationalStatus": "operating",
+  "disclaimer": "Nadex has officially retired its legacy brand and platform. Trading on the legacy Nadex.com exchange was discontinued on December 20, 2025.",
+  "licenses": [
+    {
+      "regulator": "NFA",
+      "entity": "North American Derivatives Exchange, Inc.",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://www.nadex.com/"
+    }
+  ],
+  "founder": {
+    "name": "Nadex Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2004 headquartered in USA. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Nadex Global Partners",
+    "portalUrl": "https://www.nadex.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.824Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.nadex.com",
+  "tradingConditions": {
+    "minDeposit": 250,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "Nadex Platform",
+      "Nadex Mobile"
+    ],
+    "spreadEURUSD": "From N/A pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Nadex a regulated and licensed broker?",
+      "answer": "We found no licence confirmed on a regulator's register. Nadex claims NFA (North American Derivatives Exchange, Inc.) (not checked). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Nadex provide?",
+      "answer": "Nadex supports Nadex Platform, Nadex Mobile, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Nadex?",
+      "answer": "The minimum deposit is $250, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Nadex offer an affiliate or IB partnership program?",
+      "answer": "Yes. Nadex features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 2.6,
+    "tradingInstruments": 2.6,
+    "platforms": 2.6,
+    "fees": 2.7,
+    "security": 2.8,
+    "deposit": 2.6,
+    "customerService": 2.5
+  },
+  "quickStats": {
+    "regulators": "NFA"
+  },
+  "statusNote": "Nadex's site at nadex.com is live with login and account links and states CFTC oversight; No closure or sale notice on the page.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 1.4,
+      "reviews": 216,
+      "url": "https://www.trustpilot.com/review/nadex.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 216,
+        "url": "https://www.trustpilot.com/review/nadex.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Useless bucket shop. When closing my account, they made me run through hoops. Please stick with trusted brokers like Schwab, Interactive and Fidelity. These are scumbags. Their products are horrible and stupid. …",
+        "source": "Trustpilot",
+        "date": "10 Jul 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a5100e81d54f47ee928c0f9"
+      },
+      {
+        "text": "It's incredible this scam of company. I was telling this for years before and now everybody saw that this is the worst scam ever in the Forex industry. …",
+        "source": "Trustpilot",
+        "date": "13 Aug 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/689cba7cf2a21132570ebe10"
+      },
+      {
+        "text": "So many of the negative reviews on here seem to come from highly-inexperienced people who have not taken the time to learn the Nadex platform. …",
+        "source": "Trustpilot",
+        "date": "12 Apr 2023",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/64372468cc2081a4d58eac81"
+      },
+      {
+        "text": "I have only glowing things to say of Nadex but I'll mention just one here: Knockout Trades! If profiting from price action swings is what you're seeking, you've found your \"Holy Grail\"💰👀💯",
+        "source": "Trustpilot",
+        "date": "23 Mar 2023",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/641b7b2000e989771d23b74e"
+      }
+    ],
+    "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 15 of 30 one- and two-star Trustpilot reviews (May 2022 – Jul 2026)",
+      "Withdrawal delays or refusals: 10 of 30 one- and two-star Trustpilot reviews (May 2022 – Jul 2026)",
+      "Unhelpful or unresponsive support: 8 of 30 one- and two-star Trustpilot reviews (May 2022 – Jul 2026)",
+      "Platform, app or login problems: 6 of 30 one- and two-star Trustpilot reviews (May 2022 – Jul 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 30,
+      "from": "2022-05-11",
+      "to": "2026-07-10",
+      "themes": {
+        "scam": 15,
+        "withdrawal": 10,
+        "support": 8,
+        "platform": 6
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 5,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  }
 }

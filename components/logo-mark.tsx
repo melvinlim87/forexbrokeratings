@@ -1,0 +1,55 @@
+'use client';
+
+import { useState } from 'react';
+import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
+
+function initialsOf(name: string): string {
+  const words = name.replace(/[^a-zA-Z0-9 ]/g, ' ').trim().split(/\s+/).filter(Boolean);
+  if (words.length === 0) return '??';
+  return (words.length === 1 ? words[0].slice(0, 2) : words[0][0] + words[1][0]).toUpperCase();
+}
+
+/** Logo on a light or dark tile (per the logo audit); initials tile when there is no image or it fails to load. */
+export function LogoMark({
+  logo, name, logoColor, size = 40, radius = 12, logoTile, className = '', shadow = '0 2px 8px rgba(0, 0, 0, 0.25)',
+}: {
+  logo?: string | null; name: string; logoColor?: string; size?: number; radius?: number;
+  logoTile?: string | null; className?: string; shadow?: string;
+}) {
+  const [failed, setFailed] = useState(false);
+  const src = logo === '/logos/etoro.svg' ? '/logos/etoro.png' : logo;
+  const showImage = !!src && !failed;
+  return (
+    <div
+      className={`flex flex-shrink-0 items-center justify-center overflow-hidden ${className}`}
+      style={{
+        width: size,
+        height: size,
+        borderRadius: radius,
+        background: LOGO_TILE_BG[logoTileOf(src, logoTile)],
+        border: '1px solid rgba(255, 255, 255, 0.85)',
+        boxShadow: shadow,
+        padding: showImage ? 2 : 0,
+      }}
+    >
+      {showImage ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={src!}
+          alt={`${name} logo`}
+          className="h-full w-full select-none object-contain"
+          loading="lazy"
+          onError={() => setFailed(true)}
+        />
+      ) : (
+        <div
+          className="flex h-full w-full items-center justify-center font-black tracking-wider text-white"
+          style={{ background: `linear-gradient(135deg, ${logoColor || '#6366F1'} 0%, #0f172a 100%)`, fontSize: Math.max(12, Math.round(size * 0.34)) }}
+          aria-label={`${name} initials`}
+        >
+          {initialsOf(name)}
+        </div>
+      )}
+    </div>
+  );
+}

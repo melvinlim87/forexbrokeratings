@@ -3,7 +3,7 @@ title: "M4Markets Review 2026: Ultra-High Leverage Offshore Broker with $5 Minim
 description: "M4Markets review 2026: FSA Seychelles (SD025) regulated, 1:2000 leverage, $5 min deposit, 80+ forex pairs, MT4/MT5. Emerging market broker analysis."
 slug: "m4markets-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["m4markets", "forex", "CFD", "review"]
 ---

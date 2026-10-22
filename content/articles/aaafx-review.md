@@ -3,7 +3,7 @@ title: "AAAFx Review 2026: Is This ZuluTrade-Powered ECN Broker Worth Your Money
 description: "AAAFx review 2026: HCMC-regulated broker (#4/435), ZuluTrade copy trading, EUR/USD from 0.0 pips, $100 min deposit. 17+ years in business. Full analysis inside."
 slug: "aaafx-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["aaafx", "forex", "CFD", "review"]
 ---

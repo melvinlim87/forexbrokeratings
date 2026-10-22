@@ -53,7 +53,7 @@ export function FAQSection({ brokerName, faqs }: FAQSectionProps) {
               </button>
               {openIndex === i && (
                 <div className="px-2 pb-2">
-                  <p className="text-[11px] text-gray-400 leading-relaxed">{faq.answer}</p>
+                  <p className="text-xs text-gray-400 leading-relaxed">{faq.answer}</p>
                 </div>
               )}
             </div>

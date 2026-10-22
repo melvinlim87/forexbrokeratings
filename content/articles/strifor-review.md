@@ -3,7 +3,7 @@ title: "Strifor Review 2026: ⚠️ New Mauritius Broker — Limited Regulation 
 description: "Strifor review 2026: FSC Mauritius (#GB23202670), new broker (~2022), WikiFX 1.99/10, MT5 only, commission-based pricing. Low trust. Read before depositing."
 slug: "strifor-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["strifor", "forex", "CFD", "review"]
 ---

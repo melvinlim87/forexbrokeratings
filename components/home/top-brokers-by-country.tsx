@@ -129,7 +129,7 @@ export default function TopBrokersByCountry() {
               </span>
               <div className="flex items-center gap-1">
                 <Shield className="h-2.5 w-2.5 text-indigo-500" />
-                <span className="text-[10px] text-gray-500 dark:text-gray-400">{c.regulator}</span>
+                <span className="text-xs text-gray-500 dark:text-gray-400">{c.regulator}</span>
               </div>
             </motion.button>
           ))}
@@ -152,7 +152,7 @@ export default function TopBrokersByCountry() {
                       Top 3 Brokers in {selected.country}
                     </h3>
                     <div className="flex items-center gap-2 mt-0.5">
-                      <Badge variant="secondary" className="bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-[10px]">
+                      <Badge variant="secondary" className="bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs">
                         <Shield className="h-2.5 w-2.5 mr-0.5" />
                         {selected.regulator}
                       </Badge>
@@ -189,7 +189,7 @@ export default function TopBrokersByCountry() {
                             </span>
                           </div>
                         </div>
-                        <p className="text-[11px] text-gray-500 dark:text-gray-400 truncate">
+                        <p className="text-xs text-gray-500 dark:text-gray-400 truncate">
                           {broker.bestFor}
                         </p>
                       </div>

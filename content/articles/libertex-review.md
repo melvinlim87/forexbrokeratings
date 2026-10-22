@@ -3,7 +3,7 @@ title: "Libertex Review 2026: CySEC-Regulated CFD Broker with Commission-Free St
 description: "Libertex review 2026: CySEC (#164/12) regulated since 2012, commission-free stock investing, MT4/MT5, $100 min deposit, 40+ crypto. F1 & Bayern sponsor."
 slug: "libertex-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["libertex", "forex", "CFD", "review"]
 ---

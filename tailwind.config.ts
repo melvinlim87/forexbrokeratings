@@ -10,12 +10,34 @@ const config: Config = {
   theme: {
     extend: {
 
+      fontSize: {
+        '2xs': ['0.8125rem', { lineHeight: '1.15rem' }], // Minimum 13px
+        xs: ['0.8125rem', { lineHeight: '1.15rem' }],    // Minimum 13px
+        sm: ['0.875rem', { lineHeight: '1.25rem' }],     // 14px
+        base: ['1rem', { lineHeight: '1.5rem' }],        // 16px
+      },
       borderRadius: {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
       },
+      // Atlas instrument palette (see data-validation/ATLAS_CONCEPT.md). Colour carries meaning only.
+      fontFamily: {
+        display: ['var(--font-atlas-display)', 'Barlow Condensed', 'system-ui', 'sans-serif'],
+        atlas: ['var(--font-atlas)', 'Barlow', 'system-ui', 'sans-serif'],
+      },
       colors: {
+        atl: {
+          void: '#02050A',
+          arc: '#64C8FF',
+          ice: '#EAF4FF',
+          steel: '#8193A8',
+          mint: '#43D9A3',
+          amber: '#FFB347',
+          red: '#FF5D5D',
+          line: 'rgba(120, 190, 255, 0.14)',
+          strong: 'rgba(120, 190, 255, 0.32)',
+        },
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

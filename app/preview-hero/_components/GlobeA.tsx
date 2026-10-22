@@ -52,7 +52,7 @@ export default function GlobeA({ width, height }: Props) {
         </div>
 
         <div
-          className="mb-1 text-[10px] font-semibold uppercase tracking-[0.18em]"
+          className="mb-1 text-[13px] font-semibold uppercase tracking-[0.18em]"
           style={{ color: '#FBBF24' }}
         >
           Globe A — pending
@@ -63,9 +63,9 @@ export default function GlobeA({ width, height }: Props) {
         </h3>
 
         <p className="mb-4 text-sm leading-relaxed" style={{ color: 'var(--ph-text-2)' }}>
-          Depends on <code style={{ color: '#22D3EE' }}>three-globe</code> and{' '}
-          <code style={{ color: '#22D3EE' }}>three-render-objects</code>, which need a
-          specific <code style={{ color: '#22D3EE' }}>three</code> version triple. We&apos;ll
+          Depends on <code style={{ color: '#64C8FF' }}>three-globe</code> and{' '}
+          <code style={{ color: '#64C8FF' }}>three-render-objects</code>, which need a
+          specific <code style={{ color: '#64C8FF' }}>three</code> version triple. We&apos;ll
           pin a compatible combo before launch.
         </p>
 
@@ -77,7 +77,7 @@ export default function GlobeA({ width, height }: Props) {
           }}
         >
           <Sparkles className="h-3.5 w-3.5" />
-          <span className="text-xs font-medium">Switch to Globe B to see the hero →</span>
+          <span className="text-[13px] font-medium">Switch to Globe B to see the hero →</span>
         </div>
       </div>
     </div>

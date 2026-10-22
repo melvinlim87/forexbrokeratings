@@ -7,12 +7,13 @@ import CountUp from 'react-countup';
 import confetti from 'canvas-confetti';
 import { ArrowRight, ChevronDown, Check, Search, Shield, Zap, ExternalLink } from 'lucide-react';
 import { BROKERS, PROP_FIRMS, initialsOf, isImageLogo, type BrokerEntity, type PropFirmEntity } from '../_data/entities';
+import { brokerPath, firmPath } from '@/lib/routes';
 
 /** Build the dossier URL for an entity based on its type. */
 function dossierUrl(entity: BrokerEntity | PropFirmEntity): string {
   return entity.type === 'broker'
-    ? `/preview-hero/brokers/${entity.slug}/`
-    : `/preview-hero/firms/${entity.slug}/`;
+    ? (brokerPath(entity.slug) ?? '/brokers/')
+    : (firmPath(entity.slug) ?? '/prop-firms/');
 }
 
 /* -------------------------------------------------------------
@@ -138,15 +139,15 @@ function ModeToggle({ mode, onChange }: { mode: Mode; onChange: (m: Mode) => voi
             aria-selected={mode === m}
             onClick={() => onChange(m)}
             className="ph-focus-ring relative z-10 rounded-full px-5 py-2 text-sm font-medium transition-colors"
-            style={{ color: mode === m ? '#05070E' : 'var(--ph-text-2)' }}
+            style={{ color: mode === m ? '#02050A' : 'var(--ph-text-2)' }}
           >
             {mode === m && (
               <motion.span
                 layoutId="ph-toggle-pill"
                 className="absolute inset-0 -z-10 rounded-full"
                 style={{
-                  background: 'linear-gradient(135deg, #4ADE80 0%, #22D3EE 100%)',
-                  boxShadow: '0 0 24px rgba(74,222,128,0.45)',
+                  background: 'linear-gradient(135deg, #7FA8FF 0%, #64C8FF 100%)',
+                  boxShadow: '0 0 24px rgba(100, 160, 255,0.45)',
                 }}
                 transition={{ type: 'spring', stiffness: 400, damping: 34 }}
               />
@@ -159,51 +160,59 @@ function ModeToggle({ mode, onChange }: { mode: Mode; onChange: (m: Mode) => voi
   );
 }
 
-/* Tiny inline avatar that prefers an image logo, falling back to colored initials. */
+/* High-contrast, premium inline badge that guarantees 100% logo visibility. */
 function EntityLogo({
   entity,
-  size = 44,
+  size = 48,
   rounded = 'xl',
 }: {
-  entity: { name: string; logo: string; logoColor: string };
+  entity: { name: string; logo: string; logoColor: string; slug?: string };
   size?: number;
   rounded?: 'lg' | 'xl';
 }) {
+  const [failed, setFailed] = useState(false);
   const r = rounded === 'xl' ? 'rounded-xl' : 'rounded-lg';
-  const hasImage = isImageLogo(entity.logo);
-  if (hasImage) {
-    return (
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={entity.logo}
-        alt=""
-        width={size}
-        height={size}
-        loading="lazy"
-        className={`${r} object-contain`}
-        style={{
-          width: size,
-          height: size,
-          background: `linear-gradient(135deg, ${entity.logoColor}33 0%, ${entity.logoColor}11 100%)`,
-          border: `1px solid ${entity.logoColor}55`,
-          padding: 6,
-        }}
-      />
-    );
-  }
+  // Use PNG instead of SVG for optimal square badge framing and full-color fidelity
+  const normalizedLogo =
+    entity.logo === '/logos/etoro.svg'
+      ? '/logos/etoro.png'
+      : (entity.logo || (entity.slug ? `/logos/${entity.slug}.png` : ''));
+  const hasImage = !failed && isImageLogo(normalizedLogo);
+
   return (
     <div
-      className={`${r} flex items-center justify-center text-sm font-bold`}
+      className={`${r} relative flex flex-shrink-0 items-center justify-center overflow-hidden transition-transform duration-200`}
       style={{
         width: size,
         height: size,
-        background: `linear-gradient(135deg, ${entity.logoColor}33 0%, ${entity.logoColor}11 100%)`,
-        border: `1px solid ${entity.logoColor}55`,
-        color: entity.logoColor,
-        fontSize: size * 0.32,
+        background: '#ffffff',
+        border: '1px solid rgba(255, 255, 255, 0.85)',
+        boxShadow: '0 4px 14px rgba(0, 0, 0, 0.35)',
+        padding: 2,
       }}
     >
-      {initialsOf(entity.name)}
+      {hasImage ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={normalizedLogo}
+          alt={entity.name}
+          width={size}
+          height={size}
+          loading="lazy"
+          className="h-full w-full object-contain select-none transition-transform duration-200 group-hover:scale-105"
+          onError={() => setFailed(true)}
+        />
+      ) : (
+        <div
+          className="h-full w-full flex items-center justify-center font-black tracking-wider text-white"
+          style={{
+            background: `linear-gradient(135deg, ${entity.logoColor || '#6366F1'} 0%, #0f172a 100%)`,
+            fontSize: Math.max(13, Math.round(size * 0.34)),
+          }}
+        >
+          {initialsOf(entity.name)}
+        </div>
+      )}
     </div>
   );
 }
@@ -249,7 +258,7 @@ function EntityPicker({
         aria-haspopup="listbox"
         className="ph-focus-ring ph-glass flex w-full items-center gap-3 rounded-2xl p-3 text-left transition-all hover:border-white/20"
       >
-        <EntityLogo entity={selected} size={44} rounded="xl" />
+        <EntityLogo entity={selected} size={48} rounded="xl" />
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2">
             <span className="text-base font-semibold truncate" style={{ color: 'var(--ph-text-1)' }}>
@@ -257,7 +266,7 @@ function EntityPicker({
             </span>
             <Shield className="h-3.5 w-3.5 flex-shrink-0" style={{ color: 'var(--ph-emerald)' }} />
           </div>
-          <div className="text-xs" style={{ color: 'var(--ph-text-3)' }}>
+          <div className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
             {mode === 'broker'
               ? `${(selected as BrokerEntity).jurisdictions.slice(0, 3).join(' · ')}`
               : `${(selected as PropFirmEntity).evaluationModel} · ${(selected as PropFirmEntity).profitSplit}`}
@@ -309,12 +318,12 @@ function EntityPicker({
                     }}
                     className="group flex w-full items-center gap-3 rounded-xl p-2.5 text-left transition-colors hover:bg-white/5"
                   >
-                    <EntityLogo entity={x} size={36} rounded="lg" />
+                    <EntityLogo entity={x} size={40} rounded="lg" />
                     <div className="flex-1 min-w-0">
                       <div className="text-sm font-medium truncate" style={{ color: 'var(--ph-text-1)' }}>
                         {x.name}
                       </div>
-                      <div className="text-xs" style={{ color: 'var(--ph-text-3)' }}>
+                      <div className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                         Trust {x.trustScore}/10
                       </div>
                     </div>
@@ -346,10 +355,10 @@ function AccountTypeSelector({
           key={t}
           type="button"
           onClick={() => onChange(t)}
-          className="ph-focus-ring rounded-full border px-3 py-1 text-xs font-medium transition-all"
+          className="ph-focus-ring rounded-full border px-3 py-1 text-[13px] font-medium transition-all"
           style={{
-            background: value === t ? 'rgba(74,222,128,0.12)' : 'transparent',
-            borderColor: value === t ? 'rgba(74,222,128,0.4)' : 'var(--ph-border-subtle)',
+            background: value === t ? 'rgba(100, 160, 255,0.12)' : 'transparent',
+            borderColor: value === t ? 'rgba(100, 160, 255,0.4)' : 'var(--ph-border-subtle)',
             color: value === t ? 'var(--ph-emerald)' : 'var(--ph-text-2)',
           }}
         >
@@ -365,14 +374,14 @@ function VolumeSlider({ value, onChange }: { value: number; onChange: (v: number
   return (
     <div>
       <div className="mb-2 flex items-center justify-between">
-        <label className="text-xs uppercase tracking-wider" style={{ color: 'var(--ph-text-3)' }}>
+        <label className="text-[13px] uppercase tracking-wider" style={{ color: 'var(--ph-text-3)' }}>
           Monthly volume
         </label>
         <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={() => onChange(value - 1)}
-            className="ph-focus-ring flex h-6 w-6 items-center justify-center rounded-md border text-xs"
+            className="ph-focus-ring flex h-6 w-6 items-center justify-center rounded-md border text-[13px]"
             style={{ borderColor: 'var(--ph-border-subtle)', color: 'var(--ph-text-2)' }}
             aria-label="Decrease lots"
           >
@@ -387,13 +396,13 @@ function VolumeSlider({ value, onChange }: { value: number; onChange: (v: number
             className="ph-money ph-focus-ring w-14 rounded-md border bg-transparent px-2 py-0.5 text-right text-sm font-semibold"
             style={{ borderColor: 'var(--ph-border-subtle)', color: 'var(--ph-text-1)' }}
           />
-          <span className="text-xs" style={{ color: 'var(--ph-text-3)' }}>
+          <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
             lots
           </span>
           <button
             type="button"
             onClick={() => onChange(value + 1)}
-            className="ph-focus-ring flex h-6 w-6 items-center justify-center rounded-md border text-xs"
+            className="ph-focus-ring flex h-6 w-6 items-center justify-center rounded-md border text-[13px]"
             style={{ borderColor: 'var(--ph-border-subtle)', color: 'var(--ph-text-2)' }}
             aria-label="Increase lots"
           >
@@ -410,8 +419,8 @@ function VolumeSlider({ value, onChange }: { value: number; onChange: (v: number
           className="absolute inset-y-0 left-0 rounded-full"
           style={{
             width: `${pct}%`,
-            background: 'linear-gradient(90deg, #4ADE80 0%, #22D3EE 100%)',
-            boxShadow: '0 0 16px rgba(74,222,128,0.4)',
+            background: 'linear-gradient(90deg, #7FA8FF 0%, #64C8FF 100%)',
+            boxShadow: '0 0 16px rgba(100, 160, 255,0.4)',
           }}
         />
         <input
@@ -430,11 +439,11 @@ function VolumeSlider({ value, onChange }: { value: number; onChange: (v: number
             left: `${pct}%`,
             background: 'var(--ph-bg-raised)',
             borderColor: 'var(--ph-emerald)',
-            boxShadow: '0 0 12px rgba(74,222,128,0.6)',
+            boxShadow: '0 0 12px rgba(100, 160, 255,0.6)',
           }}
         />
       </div>
-      <div className="mt-1 flex justify-between text-[10px]" style={{ color: 'var(--ph-text-4)' }}>
+      <div className="mt-1 flex justify-between text-[13px]" style={{ color: 'var(--ph-text-4)' }}>
         <span>0</span>
         <span>50</span>
         <span>100</span>
@@ -456,7 +465,7 @@ function AccountSizePicker({
 }) {
   return (
     <div>
-      <label className="mb-2 block text-xs uppercase tracking-wider" style={{ color: 'var(--ph-text-3)' }}>
+      <label className="mb-2 block text-[13px] uppercase tracking-wider" style={{ color: 'var(--ph-text-3)' }}>
         Account size
       </label>
       <div className="grid grid-cols-3 gap-1.5 sm:grid-cols-5">
@@ -465,10 +474,10 @@ function AccountSizePicker({
             key={s}
             type="button"
             onClick={() => onChange(s)}
-            className="ph-focus-ring rounded-lg border px-2 py-2 text-xs font-medium transition-all"
+            className="ph-focus-ring rounded-lg border px-2 py-2 text-[13px] font-medium transition-all"
             style={{
-              background: value === s ? 'rgba(74,222,128,0.12)' : 'rgba(255,255,255,0.02)',
-              borderColor: value === s ? 'rgba(74,222,128,0.45)' : 'var(--ph-border-subtle)',
+              background: value === s ? 'rgba(100, 160, 255,0.12)' : 'rgba(255,255,255,0.02)',
+              borderColor: value === s ? 'rgba(100, 160, 255,0.45)' : 'var(--ph-border-subtle)',
               color: value === s ? 'var(--ph-emerald)' : 'var(--ph-text-2)',
             }}
           >
@@ -493,6 +502,7 @@ function OutputDisplay({
   calc: ReturnType<typeof calculateBroker>;
   propCalc: ReturnType<typeof calculatePropFirm>;
 }) {
+  const sym = mode === 'prop-firm' && propFirm?.pricingCurrency === 'EUR' ? '€' : mode === 'prop-firm' && propFirm?.pricingCurrency === 'GBP' ? '£' : '$';
   const primary = mode === 'broker' ? calc.monthly : propCalc.totalSaving;
   const yearly = mode === 'broker' ? calc.yearly : propCalc.totalSaving;
   const perTrade = mode === 'broker' ? calc.perTrade : propCalc.rebate;
@@ -500,7 +510,7 @@ function OutputDisplay({
 
   return (
     <div className="relative">
-      <div className="mb-1 text-[11px] uppercase tracking-[0.15em]" style={{ color: 'var(--ph-text-3)' }}>
+      <div className="mb-1 text-[13px] uppercase tracking-[0.15em]" style={{ color: 'var(--ph-text-3)' }}>
         {mode === 'broker' ? 'Your estimated cashback' : 'Your total saving'}
       </div>
 
@@ -520,7 +530,7 @@ function OutputDisplay({
             end={primary}
             duration={0.6}
             separator=","
-            prefix="$"
+            prefix={sym}
             preserveValue
             decimals={0}
           />
@@ -530,7 +540,7 @@ function OutputDisplay({
         </span>
       </div>
 
-      <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs" style={{ color: 'var(--ph-text-2)' }}>
+      <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px]" style={{ color: 'var(--ph-text-2)' }}>
         {mode === 'broker' ? (
           <>
             <span>
@@ -552,14 +562,14 @@ function OutputDisplay({
             <span>
               Standard price{' '}
               <span className="ph-money line-through" style={{ color: 'var(--ph-text-3)' }}>
-                ${propCalc.standardPrice}
+                {sym}{propCalc.standardPrice}
               </span>
             </span>
             <span className="opacity-50">·</span>
             <span>
               Your price{' '}
               <span className="ph-money font-semibold" style={{ color: 'var(--ph-emerald)' }}>
-                ${propCalc.discountedPrice}
+                {sym}{propCalc.discountedPrice}
               </span>
             </span>
           </>
@@ -568,7 +578,7 @@ function OutputDisplay({
 
       {mode === 'broker' && costReduction > 0 && (
         <div
-          className="mt-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs"
+          className="mt-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px]"
           style={{
             background: 'rgba(74, 222, 128, 0.1)',
             border: '1px solid rgba(74, 222, 128, 0.25)',
@@ -629,7 +639,7 @@ export default function CashbackCalculator() {
           particleCount: 60,
           spread: 55,
           origin: { y: 0.6, x: 0.3 },
-          colors: ['#4ADE80', '#22D3EE', '#A78BFA'],
+          colors: ['#7FA8FF', '#64C8FF', '#8EA4FF'],
           disableForReducedMotion: true,
         });
       }
@@ -650,7 +660,7 @@ export default function CashbackCalculator() {
       <div
         className="absolute -inset-px rounded-3xl opacity-70"
         style={{
-          background: 'conic-gradient(from 180deg at 50% 50%, rgba(74,222,128,0.4), rgba(34,211,238,0.3), rgba(167,139,250,0.4), rgba(74,222,128,0.4))',
+          background: 'conic-gradient(from 180deg at 50% 50%, rgba(100, 160, 255,0.4), rgba(100, 200, 255,0.3), rgba(142, 164, 255,0.4), rgba(100, 160, 255,0.4))',
           filter: 'blur(20px)',
         }}
       />
@@ -658,9 +668,9 @@ export default function CashbackCalculator() {
       <div className="relative rounded-3xl ph-glass-strong p-6 md:p-8">
         {/* Eyebrow */}
         <div className="mb-5 flex items-center justify-between">
-          <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.18em]" style={{ color: 'var(--ph-text-2)' }}>
+          <div className="flex items-center gap-2 text-[13px] font-medium uppercase tracking-[0.18em]" style={{ color: 'var(--ph-text-2)' }}>
             <span className="ph-live-dot" aria-hidden />
-            <span>Live rates</span>
+            <span>Indicative rates</span>
             <span className="opacity-40">·</span>
             <span>Real brokers</span>
           </div>
@@ -730,9 +740,9 @@ export default function CashbackCalculator() {
           type="button"
           className="ph-focus-ring group mt-5 flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm font-semibold transition-all hover:scale-[1.02]"
           style={{
-            background: 'linear-gradient(135deg, #4ADE80 0%, #22D3EE 100%)',
-            color: '#05070E',
-            boxShadow: '0 0 32px rgba(74,222,128,0.35), 0 1px 0 rgba(255,255,255,0.25) inset',
+            background: 'linear-gradient(135deg, #7FA8FF 0%, #64C8FF 100%)',
+            color: '#02050A',
+            boxShadow: '0 0 32px rgba(100, 160, 255,0.35), 0 1px 0 rgba(255,255,255,0.25) inset',
           }}
         >
           <span>Start earning this rate</span>
@@ -740,10 +750,10 @@ export default function CashbackCalculator() {
         </button>
 
         {/* Trust footer */}
-        <div className="mt-3 flex items-center justify-between text-[10px]" style={{ color: 'var(--ph-text-3)' }}>
+        <div className="mt-3 flex items-center justify-between text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
           <div className="flex items-center gap-1.5">
             <Shield className="h-3 w-3" />
-            <span>Rate verified · updated {lastVerified}</span>
+            <span>Indicative rate · checked {lastVerified}</span>
           </div>
           {state.mode === 'broker' && broker && (
             <Link

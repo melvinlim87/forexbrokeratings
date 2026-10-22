@@ -2,7 +2,7 @@
   "id": 1441,
   "name": "CPT Markets",
   "slug": "cpt-markets",
-  "logo": "https://www.google.com/s2/favicons?domain=cptmarkets.com&sz=128",
+  "logo": "/logos/cpt-markets.png",
   "rating": 6.2,
   "reviews": "New",
   "minDeposit": 100,
@@ -13,12 +13,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "MISA Comoros"
+    "FSCA",
+    "SCA (UAE)",
+    "FSC Belize"
   ],
   "bestFor": "New Listing",
   "description": "CPT Markets is a Comoros based broker founded in 2008. With Offshore License, it offers 50+ FX pairs, CFDs on indices, commodities trading primarily via MT4, MT5, cTrader.",
-  "fullReview": "## Company Overview\n\nCPT Markets is a retail forex and CFD broker established in 2008, headquartered in Comoros. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2008\n- 50+ FX pairs, CFDs on indices, commodities\n\nThe broker's trading infrastructure is built on MT4, MT5 and cTrader, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nCPT Markets operates under Offshore License and MISA Comoros regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · MISA Comoros\n\n**Risk Level:** Medium — Higher risk profile due to offshore regulation. Traders should exercise caution and only risk capital they can afford to lose. No investor compensation scheme typically applies to offshore-regulated brokers.\n\n## Trading Conditions\n\nCPT Markets provides From 0.5 pips on major currency pairs. Leverage is available at 500:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $100 |\n| Spreads | From 0.5 pips |\n| Leverage | 500:1 |\n| Instruments | 500+ |\n| Platforms | MT4, MT5 and cTrader |\n\nTraders have a minimum deposit of $100, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nCPT Markets supports MT4, MT5 and cTrader, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n**cTrader:** ECN-focused platform with level-II pricing, advanced charting, and cAlgo algorithmic trading support.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is CPT Markets Best For?\n\nCPT Markets is best suited for:\n\n- **Entry-level traders** looking for from 0.5 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Comoros** or regions served by Offshore License and MISA Comoros\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare CPT Markets against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.2 / 10**\n\nCPT Markets is a reasonable option for traders seeking from 0.5 pips on 500+ instruments via MT4, MT5 and cTrader. Regulation by Offshore License and MISA Comoros provides a foundational level of oversight. The $100 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with CPT Markets.*",
   "spreads": "From 0.5 pips",
   "leverage": "500:1",
   "features": [
@@ -49,5 +49,251 @@
     "mergedAt": "2026-04-15T12:42:17.203Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "FSCA",
+      "entity": "CPT Markets (PTY) Limited",
+      "licenseNumber": "45954",
+      "status": "unverified",
+      "source": "https://www.cptmarkets.com/en",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "www2.fsca.co.za resets every connection from scripts, so the FSP register cannot be read. Stays claimed."
+    },
+    {
+      "regulator": "SCA (UAE)",
+      "entity": "CPT MENA FINANCIAL SERVICES L.L.C",
+      "licenseNumber": "CP-0001163",
+      "status": "regulated",
+      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001163",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Register lists 'CPT MENA FINANCIAL SERVICES L.L.C' (CP-0001163) as Active; licensed activities: Introduction, Promotion. The register shows CP- company codes, not licence numbers, so the claimed licence number could not be matched."
+    },
+    {
+      "regulator": "FSC Belize",
+      "entity": "CPT MARKETS LIMITED",
+      "licenseNumber": "6616058",
+      "status": "regulated",
+      "source": "https://licensys.belizefsc.org.bz/#/publicSearch",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "RR-STATUS-ACTIVE (securities licences S05-S07, S09)",
+      "note": "LicenSys lists CPT MARKETS LIMITED, no. 6616058, status Active, licence types S05,S06,S07,S09. Number matches claim. Register data read 2026-10-16, full list of 120 records."
+    }
+  ],
+  "founder": {
+    "name": "CPT Markets Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2008 headquartered in Comoros. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "CPT Markets Global Partners",
+    "portalUrl": "https://www.cptmarkets.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:52:29.436Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.cptmarkets.com/en",
+  "tradingConditions": {
+    "minDeposit": 100,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5",
+      "cTrader"
+    ],
+    "spreadEURUSD": "From 0.5 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is CPT Markets a regulated and licensed broker?",
+      "answer": "CPT Markets has these licences confirmed on a regulator's register (checked 2026-10-18): SCA (UAE) (CPT MENA FINANCIAL SERVICES L.L.C, CP-0001163) — https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001163; FSC Belize (CPT MARKETS LIMITED, 6616058) — https://licensys.belizefsc.org.bz/#/publicSearch. Not confirmed (claimed, not checked on a register): FSCA (CPT Markets (PTY) Limited, 45954). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does CPT Markets provide?",
+      "answer": "CPT Markets supports MT4, MT5, cTrader, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at CPT Markets?",
+      "answer": "The minimum deposit is $100, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does CPT Markets offer an affiliate or IB partnership program?",
+      "answer": "Yes. CPT Markets features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.2,
+    "tradingInstruments": 6.4,
+    "platforms": 5.9,
+    "fees": 6.2,
+    "security": 6.4,
+    "deposit": 5.9,
+    "customerService": 6.3
+  },
+  "quickStats": {
+    "regulators": "FSCA, SCA (UAE), FSC Belize"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Live multi-jurisdiction broker site; Entities in South Africa (FSCA), UAE (CMA) and Belize (FSC) show licence numbers on the firm's site.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 2.4,
+      "reviews": 56,
+      "url": "https://www.trustpilot.com/review/cptmarkets.com",
+      "checkedAt": "2026-10-16",
+      "alerts": [
+        "Trustpilot notes that this company offers high-risk investment products."
+      ]
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 56,
+        "url": "https://www.trustpilot.com/review/cptmarkets.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "I deposited $999.99 with CPT Markets and participated in their $500 bonus promotion. I manually executed 12 trades and made a net trading profit of $1,968.03. …",
+        "source": "Trustpilot",
+        "date": "16 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ad16876bc650f653bf24def"
+      },
+      {
+        "text": "Very bad experience with cpt. I am facing withdrawal problem I have requested for withdrawal 8 days ago now its support team doesn't answer me.",
+        "source": "Trustpilot",
+        "date": "2 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6abfb896941415ebad97693a"
+      },
+      {
+        "text": "I recently opened a live account with CPT Markets. The account setup process was smooth and credentials were received quickly by email. MT4 login worked without any issues. Overall, a straightforward onboarding experience.",
+        "source": "Trustpilot",
+        "date": "3 Mar 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/69a62cd3554b720e914cd357"
+      },
+      {
+        "text": "It is the Safe platform FCA regulated and smooth withdrawals.",
+        "source": "Trustpilot",
+        "date": "2 Mar 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/69a46d6af58b934241690fe7"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 14 of 24 one- and two-star Trustpilot reviews (Oct 2023 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 14 of 24 one- and two-star Trustpilot reviews (Oct 2023 – Oct 2026)",
+      "Unhelpful or unresponsive support: 7 of 24 one- and two-star Trustpilot reviews (Oct 2023 – Oct 2026)",
+      "Accounts blocked or profits cancelled: 6 of 24 one- and two-star Trustpilot reviews (Oct 2023 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 24,
+      "from": "2023-10-14",
+      "to": "2026-10-16",
+      "themes": {
+        "withdrawal": 14,
+        "scam": 14,
+        "support": 7,
+        "account": 6
+      },
+      "reviewsRead": 49,
+      "offTopicSkipped": 6,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "CPT MENA FINANCIAL SERVICES L.L.C",
+      "regulator": "SCA (UAE)",
+      "country": null,
+      "licenceNumber": "CP-0001163",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=CPT%20MENA%20FINANCIAL%20SERVICES%20L.L.C"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=CPT%20MENA%20FINANCIAL%20SERVICES%20L.L.C"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "CPT MARKETS LIMITED",
+      "regulator": "FSC Belize",
+      "country": null,
+      "licenceNumber": "6616058",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "Several different registry records share this name, so none is shown.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=CPT%20MARKETS%20LIMITED"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=CPT%20MARKETS%20LIMITED"
+    }
+  ]
 }

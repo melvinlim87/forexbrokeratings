@@ -11,6 +11,7 @@ import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import { brokers } from '@/lib/brokers';
 import ScoreRing from '@/components/ui/score-ring';
+import { brokerPath } from '@/lib/routes';
 
 /**
  * TradingCostCalculator — Interactive widget showing real trading costs
@@ -166,8 +167,8 @@ export default function TradingCostCalculator() {
                 aria-label="Monthly trading volume in lots"
               />
               <div className="flex justify-between mt-2">
-                <span className="text-[10px] text-gray-400">1 lot</span>
-                <span className="text-[10px] text-gray-400">500 lots</span>
+                <span className="text-xs text-gray-400">1 lot</span>
+                <span className="text-xs text-gray-400">500 lots</span>
               </div>
 
               {/* Preset Buttons */}
@@ -247,13 +248,13 @@ export default function TradingCostCalculator() {
                       </div>
                       <div className="min-w-0">
                         <Link
-                          href={`/broker/${broker.slug}`}
+                          href={(brokerPath(broker.slug) ?? '/brokers/')}
                           className="text-xs font-semibold text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors truncate block"
                         >
                           {broker.name}
                         </Link>
                         {isCheapest && (
-                          <Badge className="mt-0.5 bg-emerald-500 text-white text-[8px] px-1.5 py-0 h-4">
+                          <Badge className="mt-0.5 bg-emerald-500 text-white text-xs px-1.5 py-0 h-4">
                             <Zap className="h-2 w-2 mr-0.5" /> Cheapest
                           </Badge>
                         )}
@@ -320,7 +321,7 @@ export default function TradingCostCalculator() {
               <div className="px-4 py-3 bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
                 <div className="flex items-start gap-2">
                   <Info className="h-3.5 w-3.5 text-gray-400 flex-shrink-0 mt-0.5" />
-                  <p className="text-[10px] text-gray-500 dark:text-gray-400 leading-relaxed">
+                  <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
                     Costs calculated using average EUR/USD spreads on standard accounts + round-turn commissions. 
                     Actual costs may vary based on account type, market conditions, and time of trading. 
                     Data updated regularly from broker disclosures and independent testing.

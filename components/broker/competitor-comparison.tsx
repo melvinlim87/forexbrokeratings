@@ -62,12 +62,12 @@ export function CompetitorComparison({ mainBroker, competitors }: CompetitorComp
     { label: 'Regulation', render: (b: ComparisonBroker) => (
       <div className="flex flex-wrap justify-center gap-0.5">
         {b.regulations.slice(0, 2).map(r => (
-          <span key={r} className={`text-[10px] px-1 py-0.5 rounded ${b.regulations.length === mostReg ? 'bg-emerald-900/40 text-emerald-400' : 'bg-gray-800 text-gray-400'}`}>{r}</span>
+          <span key={r} className={`text-xs px-1 py-0.5 rounded ${b.regulations.length === mostReg ? 'bg-emerald-900/40 text-emerald-400' : 'bg-gray-800 text-gray-400'}`}>{r}</span>
         ))}
-        {b.regulations.length > 2 && <span className="text-[10px] text-gray-500">+{b.regulations.length - 2}</span>}
+        {b.regulations.length > 2 && <span className="text-xs text-gray-500">+{b.regulations.length - 2}</span>}
       </div>
     ), basic: false },
-    { label: 'Best For', render: (b: ComparisonBroker) => <span className="text-gray-400 italic text-[10px]">{b.bestFor?.replace('Best for ', '') || '—'}</span>, basic: false },
+    { label: 'Best For', render: (b: ComparisonBroker) => <span className="text-gray-400 italic text-xs">{b.bestFor?.replace('Best for ', '') || '—'}</span>, basic: false },
     { label: 'Founded', render: (b: ComparisonBroker) => <span className="text-gray-400">{b.founded}</span>, basic: false },
   ];
 
@@ -83,7 +83,7 @@ export function CompetitorComparison({ mainBroker, competitors }: CompetitorComp
       <div className="flex items-center gap-2 px-4 py-3 border-b border-gray-800 bg-gray-900/80">
         <Columns className="h-4 w-4 text-orange-400" />
         <h3 className="text-base font-semibold text-white">Side-by-Side Comparison</h3>
-        <span className="ml-auto text-[10px] text-gray-500">🟢 = best in category</span>
+        <span className="ml-auto text-xs text-gray-500">🟢 = best in category</span>
       </div>
 
       <div className="overflow-x-auto">
@@ -97,14 +97,14 @@ export function CompetitorComparison({ mainBroker, competitors }: CompetitorComp
                     <span className={`font-semibold text-base ${b.slug === mainBroker.slug ? 'text-emerald-400' : 'text-white'}`}>
                       {b.name}
                     </span>
-                    {b.slug === mainBroker.slug && <span className="text-[9px] text-emerald-500 bg-emerald-900/30 px-1.5 py-0.5 rounded-full">This Broker</span>}
+                    {b.slug === mainBroker.slug && <span className="text-xs text-emerald-500 bg-emerald-900/30 px-1.5 py-0.5 rounded-full">This Broker</span>}
                     {overallWinner && b.slug === overallWinner.slug && b.slug !== mainBroker.slug && (
-                      <span className="inline-flex items-center gap-0.5 text-[9px] text-amber-400 bg-amber-900/30 px-1.5 py-0.5 rounded-full">
+                      <span className="inline-flex items-center gap-0.5 text-xs text-amber-400 bg-amber-900/30 px-1.5 py-0.5 rounded-full">
                         <Award className="h-2.5 w-2.5" /> Winner
                       </span>
                     )}
                     {wins[b.slug] > 0 && (
-                      <span className="text-[9px] text-gray-500">{wins[b.slug]} win{wins[b.slug] > 1 ? 's' : ''}</span>
+                      <span className="text-xs text-gray-500">{wins[b.slug]} win{wins[b.slug] > 1 ? 's' : ''}</span>
                     )}
                   </div>
                 </th>
@@ -154,7 +154,7 @@ export function CompetitorComparison({ mainBroker, competitors }: CompetitorComp
               </span>
             </div>
           </div>
-          <p className="text-[10px] text-gray-500 mt-1.5 ml-6">* Cost/Lot = (EUR/USD spread × $10) + commission per standard lot</p>
+          <p className="text-xs text-gray-500 mt-1.5 ml-6">* Cost/Lot = (EUR/USD spread × $10) + commission per standard lot</p>
         </div>
       )}
 

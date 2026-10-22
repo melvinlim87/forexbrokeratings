@@ -59,8 +59,8 @@ export default function GlobeStage() {
               onClick={() => setVariant(v)}
               className="ph-focus-ring relative rounded-full px-3.5 py-1.5 text-[13px] font-semibold transition-colors"
               style={{
-                color: variant === v ? '#05070E' : 'var(--ph-text-1)',
-                background: variant === v ? 'linear-gradient(135deg, #4ADE80, #22D3EE)' : 'transparent',
+                color: variant === v ? '#02050A' : 'var(--ph-text-1)',
+                background: variant === v ? 'linear-gradient(135deg, #7FA8FF, #64C8FF)' : 'transparent',
               }}
             >
               Globe {v}
@@ -70,14 +70,14 @@ export default function GlobeStage() {
 
         {/* Live regulatory map label — below the A/B switcher */}
         <div
-          className="pointer-events-none text-left text-[12px] font-semibold uppercase tracking-[0.12em]"
+          className="pointer-events-none text-left text-[13px] font-semibold uppercase tracking-[0.12em]"
           style={{ color: 'var(--ph-text-1)' }}
         >
           <div className="mb-1 flex items-center gap-1.5">
             <span className="ph-live-dot" aria-hidden />
             <span>Live regulatory map</span>
           </div>
-          <div className="text-[11px] font-medium" style={{ color: 'var(--ph-text-2)' }}>
+          <div className="text-[13px] font-medium" style={{ color: 'var(--ph-text-2)' }}>
             {JURISDICTIONS.length} jurisdictions · {BROKERS.length} brokers
           </div>
         </div>
@@ -104,7 +104,7 @@ export default function GlobeStage() {
 
       {/* Bottom caption */}
       <div
-        className="pointer-events-none absolute bottom-4 left-0 right-0 z-20 text-center text-[11px] uppercase tracking-[0.18em]"
+        className="pointer-events-none absolute bottom-4 left-0 right-0 z-20 text-center text-[13px] uppercase tracking-[0.18em]"
         style={{ color: 'var(--ph-text-3)' }}
       >
         Drag · auto-rotating · arcs = multi-jurisdiction entities
@@ -118,12 +118,12 @@ function GlobeSkeleton() {
     <div className="flex h-full w-full items-center justify-center">
       <div className="relative h-48 w-48">
         <div className="absolute inset-0 animate-pulse rounded-full" style={{
-          background: 'radial-gradient(circle, rgba(74,222,128,0.12) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(100, 160, 255,0.12) 0%, transparent 70%)',
         }} />
         <div className="absolute inset-4 rounded-full" style={{
           background: '#0A0E1A',
-          border: '1px solid rgba(34,211,238,0.2)',
-          boxShadow: '0 0 64px rgba(34,211,238,0.15)',
+          border: '1px solid rgba(100, 200, 255,0.2)',
+          boxShadow: '0 0 64px rgba(100, 200, 255,0.15)',
         }} />
       </div>
     </div>

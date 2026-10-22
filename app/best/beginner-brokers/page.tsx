@@ -6,8 +6,11 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { getTopBrokers } from '@/lib/brokers';
+import { absoluteUrl } from '@/lib/site.mjs';
+import { brokerPath } from '@/lib/routes';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/best/beginner-brokers/' },
   title: 'Best Forex Brokers for Beginners 2026 | Top 10 Starter Brokers',
   description: 'Start forex trading with the best beginner-friendly brokers in 2026. Low deposits, demo accounts, educational resources, and easy-to-use platforms.',
   openGraph: {
@@ -40,7 +43,7 @@ export default function BeginnerBrokersPage() {
       item: {
         '@type': 'FinancialProduct',
         name: broker.name,
-        url: `https://forexbrokeratings.netlify.app/brokers/${broker.slug}`,
+        url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
         description: `${broker.bestFor} — Min deposit: $${broker.minDeposit}`,
         aggregateRating: {
           '@type': 'AggregateRating',
@@ -63,7 +66,7 @@ export default function BeginnerBrokersPage() {
               <Badge className="bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400">
                 <GraduationCap className="h-3 w-3 mr-1" /> Beginner Friendly
               </Badge>
-              <Badge variant="outline">Updated March 2026</Badge>
+              <Badge variant="outline">Updated October 2026</Badge>
             </div>
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
               Best Forex Brokers for Beginners 2026
@@ -127,7 +130,7 @@ export default function BeginnerBrokersPage() {
                         <Image src={broker.logo} alt={broker.name} fill className="object-contain p-1" unoptimized />
                       </div>
                       <div>
-                        <Link href={`/brokers/${broker.slug}`} className="font-bold text-gray-900 dark:text-white hover:text-purple-600 dark:hover:text-purple-400 transition-colors">
+                        <Link href={brokerPath(broker.slug) ?? '/brokers/'} className="font-bold text-gray-900 dark:text-white hover:text-purple-600 dark:hover:text-purple-400 transition-colors">
                           {broker.name}
                         </Link>
                         <div className="text-xs text-gray-500">{broker.bestFor}</div>
@@ -173,7 +176,7 @@ export default function BeginnerBrokersPage() {
                         </a>
                       </Button>
                       <Button asChild variant="outline" size="sm">
-                        <Link href={`/brokers/${broker.slug}`}>Review</Link>
+                        <Link href={brokerPath(broker.slug) ?? '/brokers/'}>Review</Link>
                       </Button>
                     </div>
                   </div>

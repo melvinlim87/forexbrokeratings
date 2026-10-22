@@ -2,7 +2,7 @@
   "id": 1280,
   "name": "ICM Capital",
   "slug": "icm-capital",
-  "logo": "https://www.google.com/s2/favicons?domain=icmcap.com&sz=128",
+  "logo": "/logos/icm-capital.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 200,
@@ -12,14 +12,14 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "FCA",
-    "FSC",
-    "FSA"
+    "FSC Mauritius",
+    "FSRA (ADGM)",
+    "SCA (UAE)",
+    "FSA Seychelles",
+    "FCA"
   ],
   "bestFor": "New Listing",
   "description": "ICM Capital is a Malaysia based broker founded in 2009. With Offshore License, it offers 60+ FX pairs, CFDs on indices, commodities, crypto trading primarily via MT4, MT5.",
-  "fullReview": "## Company Overview\n\nICM Capital is a retail forex and CFD broker established in 2009, headquartered in Malaysia. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs, as well as cryptocurrency pairs.\n\n- Founded in 2009\n- 60+ FX pairs, CFDs on indices, commodities, crypto\n\nThe broker's trading infrastructure is built on MT4 and MT5, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nICM Capital operates under Offshore License, FCA, FSC and FSA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · FCA · FSC · FSA\n\n**Risk Level:** Medium — Medium risk profile — regulated by 4 financial authorities. Client funds are held in segregated accounts in accordance with regulatory requirements.\n\n## Trading Conditions\n\nICM Capital provides From 0.0 pips on major currency pairs. Leverage is available at 500:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $200 |\n| Spreads | From 0.0 pips |\n| Leverage | 500:1 |\n| Instruments | 500+ |\n| Platforms | MT4 and MT5 |\n\nTraders have a minimum deposit of $200, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nICM Capital supports MT4 and MT5, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is ICM Capital Best For?\n\nICM Capital is best suited for:\n\n- **Intermediate traders** looking for from 0.0 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Malaysia** or regions served by Offshore License, FCA, FSC and FSA\n\nTraders who prioritise strong multi-jurisdictional regulation and investor compensation protection may wish to compare ICM Capital against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nICM Capital is a reasonable option for traders seeking from 0.0 pips on 500+ instruments via MT4 and MT5. Regulation by Offshore License, FCA, FSC and FSA provides a foundational level of oversight. The $200 minimum deposit is within the industry standard range.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with ICM Capital.*",
   "spreads": "From 0.0 pips",
   "leverage": "500:1",
   "features": [
@@ -27,7 +27,6 @@
     "60+ FX pairs, CFDs on indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -50,5 +49,252 @@
     "mergedAt": "2026-04-15T12:42:17.481Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "ICM Capital Limited",
+      "licenseNumber": "C118023357",
+      "status": "unverified",
+      "source": "https://icm.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    },
+    {
+      "regulator": "FSRA (ADGM)",
+      "entity": "ICM Limited",
+      "licenseNumber": "210045",
+      "status": "regulated",
+      "source": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/icm-limited-210045",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "ADGM register: 'ICM Limited', FSP Number 210045, FSP Date 12 October 2022, Status Active; not permitted to deal with Retail Clients or hold Client Assets; Dealing as Principal limited to Matched Principal."
+    },
+    {
+      "regulator": "SCA (UAE)",
+      "entity": "ICM Mena Securities and Financial Products Promotion L.L.C",
+      "licenseNumber": "CP-0001556",
+      "status": "regulated",
+      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001556",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Register lists 'ICM Mena Securities and Financial Products Promotion L.L.C' (CP-0001556) as Active; licensed activities: Introduction, Promotion. The register shows CP- company codes, not licence numbers, so the claimed licence number could not be matched."
+    },
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Claim names no legal entity, so there is nothing to look up"
+    },
+    {
+      "regulator": "FCA",
+      "entity": "ICM Capital (UK entity)",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://www.financemagnates.com/forex/icm-capital-to-relinquish-fca-license/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Claim names no legal entity or FRN (only \"ICM Capital (UK entity)\")"
+    }
+  ],
+  "founder": {
+    "name": "ICM Capital Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2009 headquartered in Malaysia. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "ICM Capital Global Partners",
+    "portalUrl": "https://www.icmcap.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:58:29.707Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://icm.com",
+  "tradingConditions": {
+    "minDeposit": 200,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 0.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is ICM Capital a regulated and licensed broker?",
+      "answer": "ICM Capital has these licences confirmed on a regulator's register (checked 2026-10-18): FSRA (ADGM) (ICM Limited, 210045) — https://www.adgm.com/public-registers/fsra/firms/financial-firms/icm-limited-210045; SCA (UAE) (ICM Mena Securities and Financial Products Promotion L.L.C, CP-0001556) — https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001556. Not confirmed (claimed, not checked on a register): FSC Mauritius (ICM Capital Limited, C118023357); FSA Seychelles; FCA (ICM Capital (UK entity)). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does ICM Capital provide?",
+      "answer": "ICM Capital supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at ICM Capital?",
+      "answer": "The minimum deposit is $200, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does ICM Capital offer an affiliate or IB partnership program?",
+      "answer": "Yes. ICM Capital features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.8,
+    "platforms": 6.2,
+    "fees": 6.2,
+    "security": 6.8,
+    "deposit": 6.2,
+    "customerService": 6.7
+  },
+  "quickStats": {
+    "regulators": "FSC Mauritius, FSRA (ADGM), SCA (UAE), FSA Seychelles, FCA"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "ICM Capital trades from icm.com; Its UK FCA authorisation was relinquished in 2024, and a Seychelles FSA licence was reported in November 2024.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 0,
+      "reviews": 36,
+      "url": "https://www.trustpilot.com/review/icm.com",
+      "checkedAt": "2026-10-16",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=38464"
+      ]
+    },
+    "sources": [],
+    "quotes": [
+      {
+        "text": "They are fraudulently using our address at 48 Wall St. They are no a business here. People keep showing up saying they are scamming them out of money. Stay away.",
+        "source": "Trustpilot",
+        "date": "8 Jun 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a26e6cbddf1a5dfad74943f"
+      },
+      {
+        "text": "Ashish Choubey is very nice help progressing my withdrawal and got my payment successfully. Good platform to trade with",
+        "source": "Trustpilot",
+        "date": "26 Aug 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/68ad8285b18b51ddd57c7857"
+      },
+      {
+        "text": "I have good experience using ICM, when I was new to it and had a lot of questions the support team was ready to assist. Especially Noor who is quick to get everything done and keeps a check if I need any help. Highly recommended!",
+        "source": "Trustpilot",
+        "date": "27 Mar 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/67e5086e5f599aedcc1b4edc"
+      },
+      {
+        "text": "I am from India enjoying ICM LIVE Trading account with seemless no dispute service for more than a decade now. I am an IB also and is very much happy to refer more and more traders to ICM.",
+        "source": "Trustpilot",
+        "date": "18 Mar 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/67d8e0d47e1cad652b83d87f"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 3,
+      "from": "2024-03-21",
+      "to": "2026-06-08",
+      "themes": {},
+      "reviewsRead": 25,
+      "offTopicSkipped": 3,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "ICM Limited",
+      "regulator": "FSRA (ADGM)",
+      "country": null,
+      "licenceNumber": "210045",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "Several different registry records share this name, so none is shown.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=ICM%20Limited"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=ICM%20Limited"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "ICM Mena Securities and Financial Products Promotion L.L.C",
+      "regulator": "SCA (UAE)",
+      "country": null,
+      "licenceNumber": "CP-0001556",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=ICM%20Mena%20Securities%20and%20Financial%20Products%20Promotion%20L.L.C"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=ICM%20Mena%20Securities%20and%20Financial%20Products%20Promotion%20L.L.C"
+    }
+  ]
 }

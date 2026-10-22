@@ -119,7 +119,7 @@ function StatTile({
           )}
         </div>
 
-        <div className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
+        <div className="mt-1 text-[13px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
           {label}
         </div>
       </div>
@@ -170,7 +170,7 @@ function HighlightCard({
             <Icon className="h-5 w-5" />
           </div>
           <div
-            className="rounded-full px-2.5 py-1 text-[9px] font-semibold uppercase tracking-wider"
+            className="rounded-full px-2.5 py-1 text-[13px] font-semibold uppercase tracking-wider"
             style={{
               background: `${accent}18`,
               color: accent,
@@ -181,7 +181,7 @@ function HighlightCard({
           </div>
         </div>
 
-        <div className="mb-1 text-[10px] font-semibold uppercase tracking-[0.14em]" style={{ color: accent }}>
+        <div className="mb-1 text-[13px] font-semibold uppercase tracking-[0.14em]" style={{ color: accent }}>
           {kicker}
         </div>
         <h3 className="mb-2 text-lg font-bold leading-tight" style={{ color: 'var(--ph-text-1)' }}>
@@ -194,7 +194,7 @@ function HighlightCard({
 
       {href && (
         <div
-          className="relative mt-4 flex items-center justify-between text-xs font-semibold transition-transform group-hover:translate-x-1"
+          className="relative mt-4 flex items-center justify-between text-[13px] font-semibold transition-transform group-hover:translate-x-1"
           style={{ color: 'var(--ph-emerald)' }}
         >
           See a live example
@@ -225,7 +225,7 @@ export default function DeepResearch() {
     <section className="relative z-10 mx-auto mt-20 w-full max-w-[1400px] px-6 lg:px-10">
       {/* Section header */}
       <div className="mb-10 text-center">
-        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] uppercase tracking-[0.14em] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
+        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] uppercase tracking-[0.14em] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
           <Sparkles className="h-3 w-3" style={{ color: 'var(--ph-violet)' }} />
           Read with peace of mind
         </div>
@@ -246,21 +246,21 @@ export default function DeepResearch() {
           icon={FileText}
           label="Research files"
           value={CORPUS_STATS.totalFiles}
-          accent="#4ADE80"
+          accent="#7FA8FF"
           index={0}
         />
         <StatTile
           icon={BookOpen}
           label="Words of original content"
           value={CORPUS_STATS.totalWords}
-          accent="#22D3EE"
+          accent="#64C8FF"
           index={1}
         />
         <StatTile
           icon={Shield}
           label="Jurisdictions mapped"
           value={JURISDICTIONS.length}
-          accent="#A78BFA"
+          accent="#8EA4FF"
           index={2}
         />
         <StatTile
@@ -280,9 +280,9 @@ export default function DeepResearch() {
           title="3,000+ words per broker"
           body="Every review covers founding history, regulation, trading conditions, payouts, real risk factors, and controversies. Not rewrites — original research by our editorial team."
           metric="465+ reviews"
-          accent="#4ADE80"
+          accent="#7FA8FF"
           index={0}
-          href="/preview-hero/brokers/ic-markets/"
+          href="/brokers/ic-markets/"
         />
         <HighlightCard
           icon={Eye}
@@ -290,9 +290,9 @@ export default function DeepResearch() {
           title={`${JURISDICTIONS.length} regulators verified`}
           body="For brokers like IG and Interactive Brokers, we track every country-specific license — numbers, leverage caps, retail vs. professional classifications. One broker, every legal truth."
           metric={`${JURISDICTIONS.length} regulators`}
-          accent="#22D3EE"
+          accent="#64C8FF"
           index={1}
-          href="/preview-hero/firms/ftmo/"
+          href="/prop-firms/ftmo/"
         />
         <HighlightCard
           icon={Search}
@@ -300,7 +300,7 @@ export default function DeepResearch() {
           title="Receipts for every claim"
           body="When we say a broker is regulated by 10 agencies, we show you the license numbers and when we last audited them. Nothing in our reviews is taken on trust."
           metric="Auditable"
-          accent="#A78BFA"
+          accent="#8EA4FF"
           index={2}
         />
       </div>
@@ -315,7 +315,7 @@ export default function DeepResearch() {
       >
         <div className="mb-6 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
           <div>
-            <div className="mb-1 text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-emerald)' }}>
+            <div className="mb-1 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-emerald)' }}>
               How we audit
             </div>
             <h3 className="text-2xl font-bold" style={{ color: 'var(--ph-text-1)' }}>
@@ -326,7 +326,7 @@ export default function DeepResearch() {
             </p>
           </div>
           <Link
-            href="/preview-hero/brokers/ig/"
+            href="/brokers/ig/"
             className="ph-focus-ring group inline-flex items-center gap-2 rounded-full px-4 py-2 text-[14px] font-semibold"
             style={{
               background: 'rgba(74, 222, 128, 0.1)',
@@ -369,13 +369,13 @@ export default function DeepResearch() {
 function MethodologyStep({ step, title, body }: { step: string; title: string; body: string }) {
   return (
     <div className="rounded-2xl p-4" style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--ph-border-subtle)' }}>
-      <div className="mb-2 text-[10px] font-mono font-semibold" style={{ color: 'var(--ph-emerald)' }}>
+      <div className="mb-2 text-[13px] font-mono font-semibold" style={{ color: 'var(--ph-emerald)' }}>
         {step}
       </div>
       <div className="mb-1 text-sm font-semibold" style={{ color: 'var(--ph-text-1)' }}>
         {title}
       </div>
-      <div className="text-xs leading-relaxed" style={{ color: 'var(--ph-text-3)' }}>
+      <div className="text-[13px] leading-relaxed" style={{ color: 'var(--ph-text-3)' }}>
         {body}
       </div>
     </div>

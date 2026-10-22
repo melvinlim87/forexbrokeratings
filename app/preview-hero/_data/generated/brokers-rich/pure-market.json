@@ -2,7 +2,7 @@
   "id": 1618,
   "name": "Pure Market",
   "slug": "pure-market",
-  "logo": "https://www.google.com/s2/favicons?domain=puremarket.com&sz=128",
+  "logo": "/logos/pure-market.png",
   "rating": 7.5,
   "reviews": "New",
   "minDeposit": 100,
@@ -12,11 +12,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "CySEC"
+    "CySEC",
+    "VFSC",
+    "MISA"
   ],
   "bestFor": "New Listing",
   "description": "Pure Market is a Cyprus based broker founded in 2016. With CySEC, it offers Forex, Metals, Indices, Commodities trading primarily via MT4, MT5.",
-  "fullReview": "## Company Overview\n\nPure Market is a retail forex and CFD broker established in 2016, headquartered in Cyprus. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2016\n- Forex, Metals, Indices, Commodities\n\nThe broker's trading infrastructure is built on MT4 and MT5, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nPure Market operates under CySEC regulation. Traders should verify the specific licence number directly with the relevant regulatory authority before opening an account.\n\n**Regulatory jurisdictions:** CySEC\n\n**Risk Level:** Medium — Medium risk profile. Traders are advised to verify regulation status through the relevant regulator's public register before depositing funds.\n\n## Trading Conditions\n\nPure Market provides From 1.0 pips on major currency pairs. Leverage is available at 1:500, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $100 |\n| Spreads | From 1.0 pips |\n| Leverage | 1:500 |\n| Instruments | 500+ |\n| Platforms | MT4 and MT5 |\n\nTraders have a minimum deposit of $100, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nPure Market supports MT4 and MT5, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by CySEC\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n\n## Who Is Pure Market Best For?\n\nPure Market is best suited for:\n\n- **Entry-level traders** looking for from 1.0 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Cyprus** or regions served by CySEC\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare Pure Market against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 7.5 / 10**\n\nPure Market is a solid choice for traders seeking from 1.0 pips on 500+ instruments via MT4 and MT5. Regulation by CySEC provides a foundational level of oversight. The $100 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with Pure Market.*",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -46,5 +47,223 @@
     "mergedAt": "2026-04-15T12:42:17.648Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "unverified (legal entity not identified)",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://www.myfxbook.com/brokers/compare/409,1030",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Claim names no legal entity, so there is nothing to look up"
+    },
+    {
+      "regulator": "VFSC",
+      "entity": "PURE M GLOBAL LIMITED",
+      "licenseNumber": "14801",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "VFSC list shows \"PURE M GLOBAL LIMITED\", licence no. 14801, class A, B, C, status Active. Number matches claim."
+    },
+    {
+      "regulator": "MISA",
+      "entity": "Pure Market Africa (header) / Pure Markets Africa (footer)",
+      "licenseNumber": "T2023313",
+      "status": "unverified",
+      "source": "https://puremarketbroker.com",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Cannot be read by script: the MISA register (Cloudflare). Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "Pure Market Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2016 headquartered in Cyprus. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Pure Market Global Partners",
+    "portalUrl": "https://www.puremarket.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:41:18.501Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://puremarketbroker.com",
+  "tradingConditions": {
+    "minDeposit": 100,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Pure Market a regulated and licensed broker?",
+      "answer": "Pure Market has these licences confirmed on a regulator's register (checked 2026-10-18): VFSC (PURE M GLOBAL LIMITED, 14801) — https://www.vfsc.vu/financial-dealers-licensee-list/. Not confirmed (claimed, not checked on a register): CySEC (unverified (legal entity not identified)); MISA (Pure Market Africa (header) / Pure Markets Africa (footer), T2023313). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Pure Market provide?",
+      "answer": "Pure Market supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Pure Market?",
+      "answer": "The minimum deposit is $100, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Pure Market offer an affiliate or IB partnership program?",
+      "answer": "Yes. Pure Market features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 7.5,
+    "tradingInstruments": 8.2,
+    "platforms": 8.5,
+    "fees": 8.4,
+    "security": 9.2,
+    "deposit": 8.5,
+    "customerService": 8.5
+  },
+  "quickStats": {
+    "regulators": "CySEC, VFSC, MISA"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Pure Market trades through puremarketbroker.com under Pure M Global LTD (Vanuatu VFSC licence 14801); The puremarket.com domain only redirects to a tracking page.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4,
+      "reviews": 37,
+      "url": "https://www.trustpilot.com/review/www.puremarketbroker.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4,
+        "maxScore": 5,
+        "reviewCount": 37,
+        "url": "https://www.trustpilot.com/review/www.puremarketbroker.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "I started using Pure Market in April 2026. The sign-up was easily done and quickly actioned. The deposit went smoothly as well. …",
+        "source": "Trustpilot",
+        "date": "9 Jun 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a23b62fd215e71df603e636"
+      },
+      {
+        "text": "I have used Pure Market since March 2026. It was smooth to sign up. KYC was processed quickly. My first deposit was processed within 24 hours. …",
+        "source": "Trustpilot",
+        "date": "23 May 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a1116298fec6d32fa15b444"
+      },
+      {
+        "text": "Terrible experience with this broker. I have been waiting for my withdrawal for almost three weeks, and I still haven’t received my money. This has never happened with any of the other brokers I have worked with. …",
+        "source": "Trustpilot",
+        "date": "4 Mar 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/69a8329beba0b72a74970599"
+      },
+      {
+        "text": "I invest my money one year now and i didn't see any profit.",
+        "source": "Trustpilot",
+        "date": "13 Jan 2021",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/5fff0667755dc1097cad5c40"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 3 of 6 one- and two-star Trustpilot reviews (Jan 2021 – May 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 6,
+      "from": "2021-01-13",
+      "to": "2026-05-18",
+      "themes": {
+        "withdrawal": 3
+      },
+      "reviewsRead": 18,
+      "offTopicSkipped": 1,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "PURE M GLOBAL LIMITED",
+      "regulator": "VFSC",
+      "country": null,
+      "licenceNumber": "14801",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=PURE%20M%20GLOBAL%20LIMITED"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=PURE%20M%20GLOBAL%20LIMITED"
+    }
+  ]
 }

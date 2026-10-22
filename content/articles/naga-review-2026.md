@@ -3,7 +3,7 @@ title: "NAGA Review 2026: The Social Trading Broker Backed by a Public Company"
 description: "NAGA 2026 review — Frankfurt-listed social trading broker with Autocopy, 4,000+ instruments, CySEC 204/13. Full breakdown of fees, platforms, copy trading, pros, cons, and whether NAGA is legit."
 slug: "naga-review-2026"
 date: "2026-04-01"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["naga", "social trading", "copy trading", "CFD", "review", "cysec"]
 featured: false

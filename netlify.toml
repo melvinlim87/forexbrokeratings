@@ -4,3 +4,16 @@
 
 # No SPA redirect needed — static export handles all routes
 # Netlify serves /broker/pepperstone/index.html automatically
+
+# Atlas AI (netlify/functions/atlas-ai.mjs, served at /api/atlas-ai) reads the verified registry at runtime.
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  included_files = [
+    "public/atlas-index.json",
+    "public/domain-index.json",
+    "lib/brokers-data.json",
+    "lib/risk-report.json",
+    "lib/live-offers.json",
+    "lib/review-routes.json",
+  ]

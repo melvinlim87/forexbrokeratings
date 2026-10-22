@@ -4,7 +4,7 @@ title_tag: "Best Forex Brokers Singapore 2026 | MAS Regulated & Compared"
 meta_description: "Top forex brokers in Singapore for 2026. All MAS regulated with SGD accounts. Compare spreads, platforms & features for Singaporean traders."
 slug: best-forex-brokers-singapore-2026
 date: 2026-04-01
-author: ForexBrokerRatings Team
+author: Forex Broker Ratings Team
 category: Brokers by Region
 tags: [singapore forex brokers, mas regulated, sgx, sgd account, singapore trading]
 ---

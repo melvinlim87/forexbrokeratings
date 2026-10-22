@@ -5,8 +5,9 @@ import { Star, Shield, ArrowRight, Award, CheckCircle2, HelpCircle, ChevronDown,
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { getTopBrokers } from '@/lib/brokers';
+import { brokerPath } from '@/lib/routes';
+import { absoluteUrl } from '@/lib/site.mjs';
 
-const SITE_URL = 'https://forexbrokeratings.netlify.app';
 
 const FAQS = [
   {
@@ -45,12 +46,12 @@ export const metadata: Metadata = {
   title: 'Top 10 Forex Brokers 2026 — Ranked & Reviewed by Experts',
   description:
     'Our expert-ranked list of the 10 best forex brokers in 2026. Compare regulation, spreads, platforms, and fees. Independently tested with real trading data.',
-  alternates: { canonical: '/top-10-forex-brokers-2026' },
+  alternates: { canonical: '/top-10-forex-brokers-2026/' },
   openGraph: {
     title: 'Top 10 Forex Brokers 2026 — Ranked & Reviewed',
     description:
       'Expert-ranked top 10 forex brokers for 2026. Compare spreads, regulation, platforms, and fees across 70+ tested brokers.',
-    url: `${SITE_URL}/top-10-forex-brokers-2026`,
+    url: absoluteUrl('/top-10-forex-brokers-2026/'),
     type: 'article',
   },
 };
@@ -73,7 +74,7 @@ export default function Top10ForexBrokers2026() {
         '@type': 'FinancialProduct',
         name: broker.name,
         description: broker.description.slice(0, 200),
-        url: `${SITE_URL}/broker/${broker.slug}`,
+        url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
         provider: {
           '@type': 'Organization',
           name: broker.name,
@@ -304,7 +305,7 @@ export default function Top10ForexBrokers2026() {
                                 <ExternalLink className="h-4 w-4 ml-2" />
                               </Link>
                               <Link
-                                href={`/broker/${broker.slug}`}
+                                href={(brokerPath(broker.slug) ?? '/brokers/')}
                                 className="inline-flex items-center text-sm text-primary hover:underline font-medium"
                               >
                                 Full Review <ArrowRight className="h-4 w-4 ml-1" />

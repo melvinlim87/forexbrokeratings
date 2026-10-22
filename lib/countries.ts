@@ -32,7 +32,7 @@ export const countries: CountryData[] = [
     ],
     legalNote: 'ASIC-regulated brokers must hold an Australian Financial Services License (AFSL). Always verify a broker\'s AFSL number on ASIC\'s professional register before opening an account.',
     brokerFilter: (b: any) => b.regulations?.some((r: string) => r.includes('ASIC')) || b.entityRegulations?.some((e: any) => e.country === 'AU' || e.country === 'Australia'),
-    metaTitle: 'Best ASIC-Regulated Forex Brokers in Australia 2026 | ForexBrokerRatings',
+    metaTitle: 'Best ASIC-Regulated Forex Brokers in Australia 2026 | Forex Broker Ratings',
     metaDescription: 'Compare the top ASIC-regulated forex brokers available to Australian traders in 2026. Expert reviews, verified AFSL numbers, and side-by-side comparisons.',
   },
   {
@@ -51,7 +51,7 @@ export const countries: CountryData[] = [
     ],
     legalNote: 'All FCA-regulated brokers appear on the FCA Financial Services Register. UK residents should verify a broker\'s FRN (Firm Reference Number) before trading. Spread betting profits are tax-free in the UK.',
     brokerFilter: (b: any) => b.regulations?.some((r: string) => r.includes('FCA')) || b.entityRegulations?.some((e: any) => e.country === 'GB' || e.country === 'United Kingdom'),
-    metaTitle: 'Best FCA-Regulated Forex Brokers in the UK 2026 | ForexBrokerRatings',
+    metaTitle: 'Best FCA-Regulated Forex Brokers in the UK 2026 | Forex Broker Ratings',
     metaDescription: 'Compare the top FCA-regulated forex brokers for UK traders in 2026. FSCS protection, spread betting options, and expert reviews with verified FRN numbers.',
   },
   {
@@ -70,7 +70,7 @@ export const countries: CountryData[] = [
     ],
     legalNote: 'Only CFTC-registered, NFA-member brokers may accept US residents for retail forex trading. Using an offshore broker as a US resident may violate CFTC regulations. Always verify NFA membership on NFA BASIC.',
     brokerFilter: (b: any) => b.regulations?.some((r: string) => r.includes('CFTC') || r.includes('NFA') || r.includes('US')) || b.entityRegulations?.some((e: any) => e.country === 'US' || e.country === 'United States'),
-    metaTitle: 'Best CFTC-Regulated Forex Brokers for US Traders 2026 | ForexBrokerRatings',
+    metaTitle: 'Best CFTC-Regulated Forex Brokers for US Traders 2026 | Forex Broker Ratings',
     metaDescription: 'Find the best CFTC/NFA-regulated forex brokers accepting US clients in 2026. Very few brokers qualify — see which ones made our expert list.',
   },
   {
@@ -89,7 +89,7 @@ export const countries: CountryData[] = [
     ],
     legalNote: 'Verify a broker\'s MAS CMS license number on the MAS Financial Institutions Directory before opening an account. Only trade with MAS-licensed or exempt entities.',
     brokerFilter: (b: any) => b.regulations?.some((r: string) => r.includes('MAS')) || b.entityRegulations?.some((e: any) => e.country === 'SG' || e.country === 'Singapore'),
-    metaTitle: 'Best MAS-Regulated Forex Brokers in Singapore 2026 | ForexBrokerRatings',
+    metaTitle: 'Best MAS-Regulated Forex Brokers in Singapore 2026 | Forex Broker Ratings',
     metaDescription: 'Compare top MAS-regulated forex brokers for Singapore traders in 2026. Verified CMS licenses, no capital gains tax advantages, and expert reviews.',
   },
   {
@@ -108,7 +108,7 @@ export const countries: CountryData[] = [
     ],
     legalNote: 'Verify a broker\'s FSP license number on the FSCA Financial Services Providers register. Consider brokers with dual FSCA + FCA regulation for added protection.',
     brokerFilter: (b: any) => b.regulations?.some((r: string) => r.includes('FSCA')) || b.entityRegulations?.some((e: any) => e.country === 'ZA' || e.country === 'South Africa'),
-    metaTitle: 'Best FSCA-Regulated Forex Brokers in South Africa 2026 | ForexBrokerRatings',
+    metaTitle: 'Best FSCA-Regulated Forex Brokers in South Africa 2026 | Forex Broker Ratings',
     metaDescription: 'Compare the best forex brokers for South African traders in 2026. FSCA-regulated options, ZAR accounts, and expert reviews.',
   },
 ];

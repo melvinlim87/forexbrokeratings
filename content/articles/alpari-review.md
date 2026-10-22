@@ -3,7 +3,7 @@ title: "Alpari Review 2026: 28 Years of History, But Is It Still Safe to Trade?"
 description: "Alpari review 2026: Former FCA broker now offshore-only (SVG). 28-year history, 1:1000 leverage, $50 min deposit. Warning: FCA license revoked 2015. Read before you trade."
 slug: "alpari-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["alpari", "forex", "CFD", "review"]
 ---

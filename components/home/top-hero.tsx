@@ -218,7 +218,7 @@ export default function TopHero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.45 }}
           >
-            Trusted by millions of traders worldwide. Read our{' '}
+            Independent, licence-checked reviews. Read our{' '}
             <Link href="/methodology" className="underline text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300">
               editorial methodology
             </Link>{' '}

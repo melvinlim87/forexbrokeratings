@@ -277,7 +277,7 @@ export default function BrokerMatchQuiz() {
                               <h3 className="text-base font-semibold text-gray-900 dark:text-white">
                                 {broker.name}
                                 {index === 0 && (
-                                  <Badge className="ml-2 bg-emerald-500 text-white text-[10px] px-1.5 py-0">Best Match</Badge>
+                                  <Badge className="ml-2 bg-emerald-500 text-white text-xs px-1.5 py-0">Best Match</Badge>
                                 )}
                               </h3>
                               <p className="text-xs text-blue-600 dark:text-blue-400 font-medium">{broker.bestFor}</p>
@@ -292,7 +292,7 @@ export default function BrokerMatchQuiz() {
                           </div>
 
                           {/* Quick Stats */}
-                          <div className="flex items-center gap-3 mt-2 text-[10px] text-gray-500 dark:text-gray-400">
+                          <div className="flex items-center gap-3 mt-2 text-xs text-gray-500 dark:text-gray-400">
                             <span>Min: <strong className="text-gray-700 dark:text-gray-300">${broker.minDeposit}</strong></span>
                             <span>Spreads: <strong className="text-gray-700 dark:text-gray-300">{broker.spreads}</strong></span>
                             <span>{broker.platforms.slice(0, 2).join(', ')}</span>

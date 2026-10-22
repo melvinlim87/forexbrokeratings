@@ -69,7 +69,7 @@ export default function TrendingStrip() {
                 <span className="font-medium group-hover:text-amber-400 transition-colors">{item.label}</span>
                 <span className="text-slate-500">·</span>
                 <span className="text-slate-400">{item.metric}</span>
-                <span className="text-emerald-400 font-medium text-[10px] bg-emerald-500/10 px-1.5 py-0.5 rounded-full">
+                <span className="text-emerald-400 font-medium text-xs bg-emerald-500/10 px-1.5 py-0.5 rounded-full">
                   {item.change}
                 </span>
               </Link>

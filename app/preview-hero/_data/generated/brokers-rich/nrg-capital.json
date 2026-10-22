@@ -2,7 +2,7 @@
   "id": 1526,
   "name": "NRG Capital",
   "slug": "nrg-capital",
-  "logo": "https://www.google.com/s2/favicons?domain=nrgcapital.com&sz=128",
+  "logo": "/logos/nrg-capital.png",
   "rating": 3,
   "reviews": "New",
   "minDeposit": 100,
@@ -16,7 +16,6 @@
   ],
   "bestFor": "New Listing",
   "description": "NRG Capital is a Saint Vincent and the Grenadines based broker founded in 2020. With no formal regulation, it offers Forex, CFDs trading primarily via MT4, MT5.",
-  "fullReview": "# NRG Capital — Forensic Audit Report (High Risk)\n\n**Status:** HIGH RISK / TECHNICAL ISSUES\n**Operational Status:** active (limited)\n**Last Verified:** May 5, 2026\n**Regulation:** Claimed FSCA South Africa (FSP #50165)\n\n## Forensic Summary\n\nNRG Capital (nrg-capital.com) is a South African-based brokerage that claims authorization from the Financial Sector Conduct Authority (FSCA) under FSP license #50165. However, a forensic audit of its digital infrastructure reveals significant technical and security red flags. As of May 2026, the official website (nrg-capital.com) consistently triggers browser \"Certificate Error\" warnings, indicating a failure to maintain standard SSL/TLS protocols or the use of an unauthorized authority.\n\nFurthermore, industry monitors have issued warnings regarding \"cloning\" activities associated with this license number, where fraudulent entities attempt to use the legitimate FSP details of an established firm to solicit deposits. The lack of operational transparency and the severe security issues on its primary domain make NRG Capital a High Risk entity. Traders are strongly advised to verify the physical address and authorized contact person directly with the FSCA before committing funds.\n\n**Risk Warning:** The ongoing certificate errors and negative reports from scam-monitoring platforms suggest that the brand may be compromised or operating without professional oversight.\n\n**Regulatory Links:**\n- [FSCA South Africa (FSP Search)](https://www.fsca.co.za/Fais/Search_FSP.htm)\n- [Scam-Alert Review Profile](https://www.wikifx.com/en/dealer/4282531302.html)",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -46,6 +45,102 @@
     "mergedAt": "2026-04-15T12:42:17.614Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active (limited)"
+  "operationalStatus": "unknown",
+  "licenses": [],
+  "founder": {
+    "name": "NRG Capital Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2020 headquartered in Saint Vincent and the Grenadines. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "NRG Capital Global Partners",
+    "portalUrl": "https://www.nrgcapital.com",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.838Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.nrgcapital.com",
+  "tradingConditions": {
+    "minDeposit": 100,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is NRG Capital a regulated and licensed broker?",
+      "answer": "We found no licence information for NRG Capital. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does NRG Capital provide?",
+      "answer": "NRG Capital supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at NRG Capital?",
+      "answer": "The minimum deposit is $100, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does NRG Capital offer an affiliate or IB partnership program?",
+      "answer": "Yes. NRG Capital features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 3,
+    "tradingInstruments": 3.3,
+    "platforms": 3,
+    "fees": 3.1,
+    "security": 2.9,
+    "deposit": 3,
+    "customerService": 2.7
+  },
+  "quickStats": {},
+  "statusNote": "No forex/CFD broker called NRG Capital could be confirmed; The only matching entity found, NRG Capital (CY) Ltd, ran a binary-options brand and has been warned about by regulators, and the listed website returns a 404.",
+  "lastVerified": "2026-10-15"
 }

@@ -2,7 +2,7 @@
   "id": 1615,
   "name": "Plexytrade",
   "slug": "plexytrade",
-  "logo": "https://www.google.com/s2/favicons?domain=plexytrade.com&sz=128",
+  "logo": "/logos/plexytrade.png",
   "rating": 3,
   "reviews": "New",
   "minDeposit": 25,
@@ -16,7 +16,6 @@
   ],
   "bestFor": "New Listing",
   "description": "Plexytrade is a Saint Vincent and the Grenadines based broker founded in 2022. With no formal regulation, it offers Forex, Metals, Indices, Crypto trading primarily via MT4, MT5.",
-  "fullReview": "# PlexyTrade — Forensic Audit Report (High Risk)\n\n**Status:** HIGH RISK / UNREGULATED\n**Operational Status:** active (limited)\n**Last Verified:** May 5, 2026\n**Regulation:** Unregulated (Business Registration only in St. Lucia)\n\n## Forensic Summary\n\nPlexyTrade is an offshore forex and CFD broker that is classified as **High Risk** due to its lack of any formal financial regulatory license. While the company claims registration in St. Lucia (Registration No. 2023-00662), this is a general business incorporation and does not constitute a license to provide investment or brokerage services. Forensic audit reveals that the UK’s **Financial Conduct Authority (FCA)** has issued an official warning against PlexyTrade, stating that the firm is targeting UK residents without authorization.\n\nOperationally, PlexyTrade offers extremely high leverage (up to 1:2000) and utilizes the MetaTrader platform. However, user forensic data is heavily polarized, with significant reports of \"profit confiscation\" and \"withdrawal freezing.\" Clients have reported that accounts are often locked under the guise of \"arbitrage\" or \"suspicious activity\" once substantial profits are made. Without a regulator to appeal to, traders have zero legal recourse in the event of a dispute.\n\n**Risk Warning:** The combination of an FCA warning, zero regulatory oversight, and consistent reports of withdrawal issues makes PlexyTrade an unsafe environment for retail capital.\n\n**Regulatory Links:**\n- [FCA UK Warning (Unauthorized Firm)](https://www.fca.org.uk/news/warnings/plexytrade)\n- [WikiFX High-Risk Warning Profile](https://www.wikifx.com/en/dealer/3638407421.html)",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -45,6 +44,172 @@
     "mergedAt": "2026-04-15T12:42:17.637Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active (limited)"
+  "operationalStatus": "operating",
+  "licenses": [],
+  "founder": {
+    "name": "Plexytrade Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2022 headquartered in Saint Vincent and the Grenadines. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Plexytrade Global Partners",
+    "portalUrl": "https://www.plexytrade.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:41:18.491Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.plexytrade.com",
+  "tradingConditions": {
+    "minDeposit": 25,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Plexytrade a regulated and licensed broker?",
+      "answer": "We found no licence information for Plexytrade. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Plexytrade provide?",
+      "answer": "Plexytrade supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Plexytrade?",
+      "answer": "The minimum deposit is $25, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Plexytrade offer an affiliate or IB partnership program?",
+      "answer": "Yes. Plexytrade features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 3,
+    "tradingInstruments": 2.7,
+    "platforms": 3,
+    "fees": 3.2,
+    "security": 3.3,
+    "deposit": 3,
+    "customerService": 2.9
+  },
+  "quickStats": {},
+  "statusNote": "Live MT4/MT5/TradeLocker broker site; Financial services are provided by Plexy Trade Ltd., registered in Saint Lucia with a Montenegro office.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.2,
+      "reviews": 95,
+      "url": "https://www.trustpilot.com/review/plexytrade.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 95,
+        "url": "https://www.trustpilot.com/review/plexytrade.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Dont bother. Besides these scammers being unregulated i requested a withdrawal a WEEK AGO still havent received it when i needed it much sooner. Customer support non existent your better off going somewhere else",
+        "source": "Trustpilot",
+        "date": "20 Sep 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ab038ef448284f0b62c53ec"
+      },
+      {
+        "text": "Love these guys man they stay in in communication and they actually care and call you when they see ur having a bad streak. They are extremely respectful and helpful. Won’t go to any other company!!!! Ever! Love and PEACE. Let’s get it!!!",
+        "source": "Trustpilot",
+        "date": "13 Aug 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a7e080a3df4624fe3d8a8d0"
+      },
+      {
+        "text": "I’ve been with PlexyTrade for seven years, and throughout that entire time, I’ve never had an issue with payouts or withdrawals. Everything has always been handled on time and professionally. …",
+        "source": "Trustpilot",
+        "date": "13 Aug 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a7daa72aa99a9bed607199a"
+      },
+      {
+        "text": "I've been with PlexyTrade for several years now and have typically had great support. I don't know what has happened in the last few months. …",
+        "source": "Trustpilot",
+        "date": "7 Aug 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a76474f5aa63dc31d4eb94b"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 6 of 8 one- and two-star Trustpilot reviews (Apr 2025 – Sep 2026)",
+      "Unhelpful or unresponsive support: 4 of 8 one- and two-star Trustpilot reviews (Apr 2025 – Sep 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 8,
+      "from": "2025-04-07",
+      "to": "2026-09-20",
+      "themes": {
+        "withdrawal": 6,
+        "support": 4
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 1,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  }
 }

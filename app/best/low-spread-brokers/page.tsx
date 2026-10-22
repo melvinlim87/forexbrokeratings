@@ -6,8 +6,11 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { getTopBrokers } from '@/lib/brokers';
+import { absoluteUrl } from '@/lib/site.mjs';
+import { brokerPath } from '@/lib/routes';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/best/low-spread-brokers/' },
   title: 'Lowest Spread Forex Brokers 2026 | Top 10 Tight Spread Brokers',
   description: 'Find the forex brokers with the lowest EUR/USD spreads in 2026. Compare raw spreads from 0.0 pips across the top 10 low-cost brokers.',
   openGraph: {
@@ -40,7 +43,7 @@ export default function LowSpreadBrokersPage() {
       item: {
         '@type': 'FinancialProduct',
         name: broker.name,
-        url: `https://forexbrokeratings.netlify.app/brokers/${broker.slug}`,
+        url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
         description: `${broker.bestFor} — EUR/USD spread: ${broker.avgSpreadEurUsd} pips`,
         aggregateRating: {
           '@type': 'AggregateRating',
@@ -63,7 +66,7 @@ export default function LowSpreadBrokersPage() {
               <Badge className="bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400">
                 <TrendingDown className="h-3 w-3 mr-1" /> Lowest Costs
               </Badge>
-              <Badge variant="outline">Updated March 2026</Badge>
+              <Badge variant="outline">Updated October 2026</Badge>
             </div>
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
               Lowest Spread Forex Brokers 2026
@@ -124,7 +127,7 @@ export default function LowSpreadBrokersPage() {
                         <Image src={broker.logo} alt={broker.name} fill className="object-contain p-1" unoptimized />
                       </div>
                       <div>
-                        <Link href={`/brokers/${broker.slug}`} className="font-bold text-gray-900 dark:text-white hover:text-green-600 dark:hover:text-green-400 transition-colors">
+                        <Link href={brokerPath(broker.slug) ?? '/brokers/'} className="font-bold text-gray-900 dark:text-white hover:text-green-600 dark:hover:text-green-400 transition-colors">
                           {broker.name}
                         </Link>
                         <div className="text-xs text-gray-500">{broker.bestFor}</div>
@@ -171,7 +174,7 @@ export default function LowSpreadBrokersPage() {
                         </a>
                       </Button>
                       <Button asChild variant="outline" size="sm">
-                        <Link href={`/brokers/${broker.slug}`}>Review</Link>
+                        <Link href={brokerPath(broker.slug) ?? '/brokers/'}>Review</Link>
                       </Button>
                     </div>
                   </div>

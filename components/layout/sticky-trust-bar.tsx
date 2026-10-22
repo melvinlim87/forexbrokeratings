@@ -1,5 +1,6 @@
 'use client';
 
+import siteStats from '@/lib/site-stats.json';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -49,19 +50,19 @@ export default function StickyTrustBar() {
                 <div className="flex items-center gap-1.5 text-xs">
                   <Users className="h-3.5 w-3.5 text-blue-500" />
                   <span className="text-gray-600 dark:text-gray-300">
-                    <strong className="text-gray-900 dark:text-white">9M+</strong> visitors served
+                    <strong className="text-gray-900 dark:text-white">{siteStats.activeBrokerCount}+</strong> brokers reviewed
                   </span>
                 </div>
                 <div className="flex items-center gap-1.5 text-xs">
                   <Award className="h-3.5 w-3.5 text-amber-500" />
                   <span className="text-gray-600 dark:text-gray-300">
-                    <strong className="text-gray-900 dark:text-white">50+</strong> brokers tested
+                    Licences re-checked <strong className="text-gray-900 dark:text-white">{siteStats.checkedLabel}</strong>
                   </span>
                 </div>
                 <div className="flex items-center gap-1.5 text-xs">
                   <ShieldCheck className="h-3.5 w-3.5 text-emerald-500" />
                   <span className="text-gray-600 dark:text-gray-300">
-                    <strong className="text-gray-900 dark:text-white">&lt;0.1%</strong> error rate
+                    Closed &amp; flagged firms <strong className="text-gray-900 dark:text-white">removed</strong>
                   </span>
                 </div>
               </div>
@@ -70,7 +71,7 @@ export default function StickyTrustBar() {
               <div className="md:hidden flex items-center gap-1.5 text-xs">
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-500" />
                 <span className="text-gray-600 dark:text-gray-300">
-                  Trusted by <strong className="text-gray-900 dark:text-white">9M+</strong> traders
+                  Licences re-checked <strong className="text-gray-900 dark:text-white">{siteStats.checkedLabel}</strong>
                 </span>
               </div>
 

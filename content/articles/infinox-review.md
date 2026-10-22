@@ -3,7 +3,7 @@ title: "Infinox Review 2026: FCA-Regulated Broker with $1 Minimum Deposit & IX S
 description: "Infinox review 2026: FCA (#501178) regulated, $1 min deposit, ECN from 0.0 pips, 500+ stock CFDs, IX Social copy trading. London-based broker analysis."
 slug: "infinox-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["infinox", "forex", "CFD", "review"]
 ---

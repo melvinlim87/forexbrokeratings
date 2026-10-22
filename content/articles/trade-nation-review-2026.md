@@ -3,7 +3,7 @@ title: "Trade Nation Review 2026: Fixed Spreads, Zero Minimums — The Fair-Trad
 description: "Trade Nation 2026 review — FCA (FRN 525164) and ASIC (AFSL 422661) dual-regulated broker with fixed spreads from 0.6 pips, zero minimum deposit, tax-free spread betting (UK). Full breakdown."
 slug: "trade-nation-review-2026"
 date: "2026-04-15"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["trade nation", "forex", "CFD", "review", "spread betting", "FCA", "fixed spreads"]
 featured: false

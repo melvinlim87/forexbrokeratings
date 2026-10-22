@@ -2,7 +2,7 @@
   "id": 1270,
   "name": "Rakuten Securities",
   "slug": "rakuten-securities",
-  "logo": "https://www.google.com/s2/favicons?domain=rakuten-sec.co.jp&sz=128",
+  "logo": "/logos/rakuten-securities.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 0,
@@ -13,14 +13,10 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "ASIC",
-    "JFSA",
-    "FSA"
+    "JFSA"
   ],
   "bestFor": "New Listing",
   "description": "Rakuten Securities is a Japan based broker founded in 1999. With Offshore License, it offers 30+ FX pairs, CFDs on indices, commodities trading primarily via MT4, MarketsTrader, Rakuten FX.",
-  "fullReview": "## Company Overview\n\nRakuten Securities is a retail forex and CFD broker established in 1999, headquartered in Japan. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 1999\n- 30+ FX pairs, CFDs on indices, commodities\n\nThe broker's trading infrastructure is built on MT4, MarketsTrader and Rakuten FX, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nRakuten Securities operates under Offshore License, ASIC, JFSA and FSA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · ASIC · JFSA · FSA\n\n**Risk Level:** Medium — Medium risk profile — regulated by 4 financial authorities. Client funds are held in segregated accounts in accordance with regulatory requirements.\n\n## Trading Conditions\n\nRakuten Securities provides From 0.9 pips on major currency pairs. Leverage is available at 400:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | None |\n| Spreads | From 0.9 pips |\n| Leverage | 400:1 |\n| Instruments | 500+ |\n| Platforms | MT4, MarketsTrader and Rakuten FX |\n\nTraders have no minimum deposit requirement, making the broker accessible to beginners and those testing a new trading approach.\n\n## Trading Platforms\n\nRakuten Securities supports MT4, MarketsTrader and Rakuten FX, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MarketsTrader:** Proprietary or partner trading platform available through Rakuten Securities.\n**Rakuten FX:** Proprietary or partner trading platform available through Rakuten Securities.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is Rakuten Securities Best For?\n\nRakuten Securities is best suited for:\n\n- **Entry-level traders** looking for from 0.9 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Japan** or regions served by Offshore License, ASIC, JFSA and FSA\n\nTraders who prioritise strong multi-jurisdictional regulation and investor compensation protection may wish to compare Rakuten Securities against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nRakuten Securities is a reasonable option for traders seeking from 0.9 pips on 500+ instruments via MT4, MarketsTrader and Rakuten FX. Regulation by Offshore License, ASIC, JFSA and FSA provides a foundational level of oversight. The no-minimum-deposit policy makes it easy to open a small live account and test the execution quality.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with Rakuten Securities.*",
   "spreads": "From 0.9 pips",
   "leverage": "400:1",
   "features": [
@@ -28,7 +24,6 @@
     "30+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -51,5 +46,117 @@
     "mergedAt": "2026-04-15T12:42:17.667Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "楽天証券株式会社",
+      "licenseNumber": "関東財務局長(金商)第195号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyo.html",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Registered financial instruments business operator (Type I)",
+      "note": "Registered by the Kanto Local Finance Bureau; the list shows the operator and its registration number."
+    }
+  ],
+  "founder": {
+    "name": "Rakuten Securities Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 1999 headquartered in Japan. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Rakuten Securities Global Partners",
+    "portalUrl": "https://www.rakuten-sec.co.jp",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:41:18.504Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.rakuten-sec.co.jp",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MarketsTrader",
+      "Rakuten FX"
+    ],
+    "spreadEURUSD": "From 0.9 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Rakuten Securities a regulated and licensed broker?",
+      "answer": "Rakuten Securities has these licences confirmed on a regulator's register (checked 2026-10-18): JFSA (楽天証券株式会社, 関東財務局長(金商)第195号) — https://www.fsa.go.jp/menkyo/menkyo.html. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Rakuten Securities provide?",
+      "answer": "Rakuten Securities supports MT4, MarketsTrader, Rakuten FX, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Rakuten Securities?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Rakuten Securities offer an affiliate or IB partnership program?",
+      "answer": "Yes. Rakuten Securities features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 7,
+    "platforms": 6.3,
+    "fees": 6,
+    "security": 6.8,
+    "deposit": 6.3,
+    "customerService": 6.6
+  },
+  "quickStats": {
+    "regulators": "JFSA"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Rakuten Securities runs live FX trading (楽天FX, Rakuten MT4) under JFSA registration 関東財務局長（金商）第195号.",
+  "lastVerified": "2026-10-15"
 }

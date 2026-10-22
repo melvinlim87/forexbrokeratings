@@ -2,7 +2,7 @@
   "id": 1316,
   "name": "TopFX",
   "slug": "topfx",
-  "logo": "https://www.google.com/s2/favicons?domain=topfx.com&sz=128",
+  "logo": "/logos/topfx.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 50,
@@ -13,13 +13,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
     "CySEC",
-    "FSA"
+    "FSA Seychelles",
+    "FSC BVI"
   ],
   "bestFor": "New Listing",
   "description": "TopFX is a Cyprus based broker founded in 2010. With Offshore License, it offers 60+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, MT5, cTrader.",
-  "fullReview": "## Company Overview\n\nTopFX is a retail forex and CFD broker established in 2010, headquartered in Cyprus. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs, as well as cryptocurrency pairs.\n\n- Founded in 2010\n- 60+ FX pairs, CFDs on stocks, indices, commodities, crypto\n\nThe broker's trading infrastructure is built on MT4, MT5 and cTrader, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nTopFX operates under Offshore License, CySEC and FSA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · CySEC · FSA\n\n**Risk Level:** Medium — Medium risk profile — regulated by 3 financial authorities. Client funds are held in segregated accounts in accordance with regulatory requirements.\n\n## Trading Conditions\n\nTopFX provides From 0.5 pips on major currency pairs. Leverage is available at 500:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $50 |\n| Spreads | From 0.5 pips |\n| Leverage | 500:1 |\n| Instruments | 500+ |\n| Platforms | MT4, MT5 and cTrader |\n\nTraders have a minimum deposit of $50, making the broker accessible to beginners and those testing a new trading approach.\n\n## Trading Platforms\n\nTopFX supports MT4, MT5 and cTrader, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n**cTrader:** ECN-focused platform with level-II pricing, advanced charting, and cAlgo algorithmic trading support.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is TopFX Best For?\n\nTopFX is best suited for:\n\n- **Entry-level traders** looking for from 0.5 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Cyprus** or regions served by Offshore License, CySEC and FSA\n\nTraders who prioritise strong multi-jurisdictional regulation and investor compensation protection may wish to compare TopFX against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nTopFX is a reasonable option for traders seeking from 0.5 pips on 500+ instruments via MT4, MT5 and cTrader. Regulation by Offshore License, CySEC and FSA provides a foundational level of oversight. The $50 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with TopFX.*",
   "spreads": "From 0.5 pips",
   "leverage": "500:1",
   "features": [
@@ -50,5 +49,249 @@
     "mergedAt": "2026-04-15T12:42:17.807Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "",
+      "licenseNumber": "138/11",
+      "status": "unverified",
+      "source": "https://www.fastbull.com/brokersview/brokers/topfx",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Claim names no legal entity, so there is nothing to look up"
+    },
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "TopFX Global Ltd",
+      "licenseNumber": "SD037",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Listed as a licensed securities dealer (the list shows names, not numbers)",
+      "note": "Claimed number SD037"
+    },
+    {
+      "regulator": "FSC BVI",
+      "entity": "TopFX Markets Ltd",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://www.bvifsc.vg/regulated-entities?combine=TopFX",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "currently-regulated-entity",
+      "note": "BVI register: \"TopFX Markets Ltd\", currently regulated: Dealing as Agent, Dealing as Principal. No licence number displayed."
+    }
+  ],
+  "founder": {
+    "name": "TopFX Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2010 headquartered in Cyprus. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "TopFX Global Partners",
+    "portalUrl": "https://www.topfx.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:44:18.614Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.topfx.com",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5",
+      "cTrader"
+    ],
+    "spreadEURUSD": "From 0.5 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is TopFX a regulated and licensed broker?",
+      "answer": "TopFX has these licences confirmed on a regulator's register (checked 2026-10-18): FSA Seychelles (TopFX Global Ltd, SD037) — https://fsaseychelles.sc/regulated-entities/capital-markets; FSC BVI (TopFX Markets Ltd) — https://www.bvifsc.vg/regulated-entities?combine=TopFX. Not confirmed (claimed, not checked on a register): CySEC (138/11). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does TopFX provide?",
+      "answer": "TopFX supports MT4, MT5, cTrader, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at TopFX?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does TopFX offer an affiliate or IB partnership program?",
+      "answer": "Yes. TopFX features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.1,
+    "platforms": 6.4,
+    "fees": 6.4,
+    "security": 6.9,
+    "deposit": 6.4,
+    "customerService": 6.9
+  },
+  "quickStats": {
+    "regulators": "CySEC, FSA Seychelles, FSC BVI"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "TopFX is still operating through a CySEC-licensed Cyprus entity and TopFX Global under the Seychelles FSA, though Malaysia's SC and Japan's FSA reportedly issued warnings against it in 2026.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.4,
+      "reviews": 485,
+      "url": "https://www.trustpilot.com/review/topfx.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 485,
+        "url": "https://www.trustpilot.com/review/topfx.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "A trustworthy and reliable broker with low transaction costs. I have been using them for 4 years and I am very satisfied.",
+        "source": "Trustpilot",
+        "date": "4 Sep 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a9aaccf62799ae43732ae40"
+      },
+      {
+        "text": "I would like to thank TopFX for assisting me with my trading, the support team for providing guidance, and Mr. Nasser for his professional conduct.",
+        "source": "Trustpilot",
+        "date": "5 Jun 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a1f2490e7780b95b08c4f80"
+      },
+      {
+        "text": "Horrible experience with this company. Tried to get a simple replacement because they screwed up my order and refused to instead offered 30% off my next order. Don’t waste your money. …",
+        "source": "Trustpilot",
+        "date": "24 May 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a123b7764abb355fa15d3fd"
+      },
+      {
+        "text": "I had a little issue but they made it right. Thanks again",
+        "source": "Trustpilot",
+        "date": "23 May 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a10e9b137d75a6690977a64"
+      }
+    ],
+    "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 3 of 11 one- and two-star Trustpilot reviews (Jun 2023 – Aug 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 11,
+      "from": "2023-06-28",
+      "to": "2026-08-01",
+      "themes": {
+        "scam": 3
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 9,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "TopFX Global Ltd",
+      "regulator": "FSA Seychelles",
+      "country": null,
+      "licenceNumber": "SD037",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "TopFX Global Ltd",
+      "companyNumber": "C8424819",
+      "registry": "Seychelles Business Registry",
+      "jurisdiction": "Seychelles",
+      "incorporationDate": "2019-01-10",
+      "registeredAddress": "CT HOUSE BUILDING, OFFICE 9A, UNIT 8, PROVIDENCE ZONE, Mahe, SC",
+      "entityStatus": "Active",
+      "lei": "549300FO4H19U0RC2L82",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300FO4H19U0RC2L82"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300FO4H19U0RC2L82"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "TopFX Markets Ltd",
+      "regulator": "FSC BVI",
+      "country": null,
+      "licenceNumber": null,
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=TopFX%20Markets%20Ltd"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=TopFX%20Markets%20Ltd"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
 title: "CMC Markets Review 2026: Advanced Trading Platform Deep Dive"
 slug: "cmc-markets-review-2026"
 date: "2026-04-01"
-author: "ForexBrokerRatings Editorial"
+author: "Forex Broker Ratings Editorial"
 category: "Broker Reviews"
 description: "CMC Markets review 2026: deep dive into Next Generation platform, 12,000+ instruments, FCA-regulated CFD broker. Spreads, features, and verdict."
 keywords: ["CMC Markets review", "CMC Markets trading platform", "CMC Markets Next Generation", "CMC Markets spreads"]
@@ -41,7 +41,7 @@ CMC Markets' regulatory profile is exceptional. As a publicly listed company on 
 
 Client funds are held in segregated trust accounts at major banks, separate from CMC Markets' corporate funds. As a publicly listed company, CMC Markets publishes audited financial results annually, providing an additional layer of transparency that most privately held brokers cannot match.
 
-For a full comparison of regulated brokers, see our [Best Regulated Forex Brokers 2026](/best-regulated-forex-brokers-2026) guide.
+For a full comparison of regulated brokers, see our [Best Regulated Forex Brokers 2026](/blog/best-regulated-forex-brokers-2026/) guide.
 
 ## The Next Generation Platform: A Deep Dive
 
@@ -94,7 +94,7 @@ CMC Markets offers one of the broadest instrument selections of any retail CFD b
 
 This extraordinary breadth means you can trade virtually any market from a single account. No need for separate brokers for forex, stocks, and crypto.
 
-For forex-specific comparisons, see our [Best Forex Brokers 2026](/best-forex-brokers-2026) roundup.
+For forex-specific comparisons, see our [Best Forex Brokers 2026](/blog/best-forex-brokers-2026/) roundup.
 
 ## Account Types and Pricing
 
@@ -149,10 +149,10 @@ The app consistently ranks among the top trading apps on both iOS (4.5/5) and An
 ## Comparing CMC Markets to Competitors
 
 ### CMC Markets vs IG Group
-Both are London-based, FCA-regulated brokers with long histories. IG Group offers slightly tighter spreads and a broader range of share dealing options (including physical shares and ISAs in the UK). However, CMC Markets' Next Generation platform is generally considered more advanced for technical analysis. Our [IG Review 2026](/ig-review-2026) provides a detailed comparison.
+Both are London-based, FCA-regulated brokers with long histories. IG Group offers slightly tighter spreads and a broader range of share dealing options (including physical shares and ISAs in the UK). However, CMC Markets' Next Generation platform is generally considered more advanced for technical analysis. Our [IG Review 2026](/blog/ig-review/) provides a detailed comparison.
 
 ### CMC Markets vs Saxo Bank
-Saxo Bank targets more affluent traders with higher minimum deposits and access to a wider range of direct market instruments (bonds, options, futures). CMC Markets offers a more accessible entry point with comparable platform quality. See our [Saxo Bank Review 2026](/saxo-bank-review-2026) for details.
+Saxo Bank targets more affluent traders with higher minimum deposits and access to a wider range of direct market instruments (bonds, options, futures). CMC Markets offers a more accessible entry point with comparable platform quality. See our [Saxo Bank Review 2026](/blog/saxo-bank-review/) for details.
 
 ### CMC Markets vs Pepperstone
 Pepperstone wins on raw spread pricing, especially for forex. But CMC Markets offers significantly more instruments (12,000+ vs Pepperstone's ~1,200) and a superior proprietary platform. For pure forex trading, Pepperstone may be more cost-effective; for multi-asset trading, CMC Markets is the clear winner.
@@ -225,8 +225,8 @@ Yes, MT4 is available, but CMC Markets' proprietary Next Generation platform is 
 
 CMC Markets is the serious trader's broker. The Next Generation platform alone is worth the account opening — it's a genuinely powerful trading tool that matches or exceeds dedicated platforms like TradingView and Bloomberg Terminal (at a fraction of the cost). Combined with 12,000+ instruments, LSE listing, and world-class regulation, CMC Markets delivers a premium trading experience.
 
-The trade-off is slightly wider spreads compared to pure ECN brokers. If you're a high-frequency scalper counting every tenth of a pip, brokers like [IC Markets](/best-forex-brokers-for-automated-trading-2026) or [Pepperstone](/pepperstone-review-2026) may serve you better on pure pricing. But if you value platform quality, instrument breadth, and regulatory trust, CMC Markets is hard to beat.
+The trade-off is slightly wider spreads compared to pure ECN brokers. If you're a high-frequency scalper counting every tenth of a pip, brokers like [IC Markets](/blog/best-forex-brokers-for-automated-trading-2026/) or [Pepperstone](/blog/pepperstone-review/) may serve you better on pure pricing. But if you value platform quality, instrument breadth, and regulatory trust, CMC Markets is hard to beat.
 
 **Our Rating: 4.6/5** — Best for serious traders who prioritize platform quality, instrument variety, and regulatory trust over raw spread pricing.
 
-For more broker reviews, explore our [Best Forex Brokers 2026](/best-forex-brokers-2026) guide or compare CMC Markets directly against [IG Group](/ig-review-2026) and [Saxo Bank](/saxo-bank-review-2026).
+For more broker reviews, explore our [Best Forex Brokers 2026](/blog/best-forex-brokers-2026/) guide or compare CMC Markets directly against [IG Group](/blog/ig-review/) and [Saxo Bank](/blog/saxo-bank-review/).

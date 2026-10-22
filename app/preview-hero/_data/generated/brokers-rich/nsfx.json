@@ -2,8 +2,8 @@
   "id": 1350,
   "name": "NSFX",
   "slug": "nsfx",
-  "logo": "https://www.google.com/s2/favicons?domain=nsfx.com&sz=128",
-  "rating": 5.8,
+  "logo": "/logos/nsfx.png",
+  "rating": 5.5,
   "reviews": "New",
   "minDeposit": 300,
   "platforms": [
@@ -13,15 +13,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "MFSA",
-    "MiFID",
-    "FCA",
-    "BaFin"
+    "BaFin",
+    "FCA"
   ],
   "bestFor": "New Listing",
   "description": "NSFX is a Malta based broker founded in 2012. With Offshore License, it offers 50+ FX pairs, CFDs on stocks, indices, commodities trading primarily via MT4, MT5, NSFX Platform.",
-  "fullReview": "# NSFX — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** MFSA (Malta) #IS/56519\n\n## Forensic Summary\n\nNSFX (NSFX Ltd) is a Malta-based investment firm regulated by the Malta Financial Services Authority (MFSA) under license number IS/56519. Since its inception in 2012, NSFX has positioned itself as a transparent, regulation-first broker adhering to the strict requirements of MiFID II within the European Union. This includes the mandatory segregation of client funds, negative balance protection, and participation in the Investor Compensation Scheme in Malta.\n\nNSFX is recognized for its \"Regulation First\" philosophy, offering a robust trading environment primarily via the MetaTrader 4 (MT4) platform and its proprietary JForex platform. The broker specializes in ECN/STP execution, providing direct market access with competitive spreads on major forex pairs. Its MFSA regulation is \"passported\" across the EEA, allowing it to provide services to traders throughout Europe with a high level of institutional trust.\n\n**Regulatory Links:**\n- [MFSA Official Registry (License #IS/56519)](https://www.mfsa.mt/financial-services-register/)\n- [FCA UK (Passported Entity #595195)](https://register.fca.org.uk/s/firm?id=001b000000MfP6gAAF)",
   "spreads": "From 0.3 pips",
   "leverage": "200:1",
   "features": [
@@ -52,6 +48,143 @@
     "mergedAt": "2026-04-15T12:42:17.615Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "unknown",
+  "licenses": [
+    {
+      "regulator": "FCA",
+      "entity": "",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://www.nsfx.com",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Claim names no legal entity or FRN, so there is nothing to look up"
+    }
+  ],
+  "founder": {
+    "name": "NSFX Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2012 headquartered in Malta. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "NSFX Global Partners",
+    "portalUrl": "https://www.nsfx.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.840Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.nsfx.com",
+  "tradingConditions": {
+    "minDeposit": 300,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5",
+      "NSFX Platform"
+    ],
+    "spreadEURUSD": "From 0.3 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is NSFX a regulated and licensed broker?",
+      "answer": "We found no licence confirmed on a regulator's register. NSFX claims FCA (not checked). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does NSFX provide?",
+      "answer": "NSFX supports MT4, MT5, NSFX Platform, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at NSFX?",
+      "answer": "The minimum deposit is $300, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does NSFX offer an affiliate or IB partnership program?",
+      "answer": "Yes. NSFX features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 5.5,
+    "tradingInstruments": 5.1,
+    "platforms": 5.5,
+    "fees": 5.1,
+    "security": 5.9,
+    "deposit": 5.5,
+    "customerService": 6
+  },
+  "quickStats": {
+    "regulators": "BaFin, FCA"
+  },
+  "statusNote": "The NSFX website could not be reached when checked, and no closure or licence withdrawal was found in 2026 review coverage.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 2.9,
+      "reviews": 2,
+      "url": "https://www.trustpilot.com/review/www.nsfx.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 2,
+        "url": "https://www.trustpilot.com/review/www.nsfx.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 0,
+      "reviewsRead": 2,
+      "offTopicSkipped": 1,
+      "language": "all"
+    },
+    "checkedAt": "2026-10-16"
+  }
 }

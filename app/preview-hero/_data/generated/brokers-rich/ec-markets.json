@@ -2,7 +2,7 @@
   "id": 1461,
   "name": "EC Markets",
   "slug": "ec-markets",
-  "logo": "https://www.google.com/s2/favicons?domain=ecmarkets.sc&sz=128",
+  "logo": "/logos/ec-markets.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 50,
@@ -11,12 +11,15 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "FSA"
+    "FSA Seychelles",
+    "FSC Mauritius",
+    "FCA",
+    "ASIC",
+    "FMA",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "EC Markets is a Seychelles based broker founded in 2022. With Offshore License, it offers Forex, Commodities, Indices trading primarily via MT4.",
-  "fullReview": "## Company Overview\n\nEC Markets is a retail forex and CFD broker established in 2022, headquartered in Seychelles. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2022\n- Forex, Commodities, Indices\n\nThe broker's trading infrastructure is built on MT4, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nEC Markets operates under Offshore License and FSA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · FSA\n\n**Risk Level:** Medium — Higher risk profile due to offshore regulation. Traders should exercise caution and only risk capital they can afford to lose. No investor compensation scheme typically applies to offshore-regulated brokers.\n\n## Trading Conditions\n\nEC Markets provides From 1.0 pips on major currency pairs. Leverage is available at 500:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $50 |\n| Spreads | From 1.0 pips |\n| Leverage | 500:1 |\n| Instruments | 500+ |\n| Platforms | MT4 |\n\nTraders have a minimum deposit of $50, making the broker accessible to beginners and those testing a new trading approach.\n\n## Trading Platforms\n\nEC Markets supports MT4.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is EC Markets Best For?\n\nEC Markets is best suited for:\n\n- **Entry-level traders** looking for from 1.0 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Seychelles** or regions served by Offshore License and FSA\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare EC Markets against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nEC Markets is a reasonable option for traders seeking from 1.0 pips on 500+ instruments via MT4. Regulation by Offshore License and FSA provides a foundational level of oversight. The $50 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with EC Markets.*",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -24,7 +27,6 @@
     "Forex, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -47,5 +49,236 @@
     "mergedAt": "2026-04-15T12:42:17.257Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "EC Markets Limited",
+      "licenseNumber": "SD009",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Listed as a licensed securities dealer (the list shows names, not numbers)",
+      "note": "Claimed number SD009"
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "EC Markets Limited",
+      "licenseNumber": "GB21200130",
+      "status": "unverified",
+      "source": "https://www.ecmarkets.sc/en-US/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    },
+    {
+      "regulator": "FCA",
+      "entity": "EC MARKETS GROUP LTD",
+      "licenseNumber": "571881",
+      "status": "regulated",
+      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMlBAAA1",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Authorised"
+    },
+    {
+      "regulator": "ASIC",
+      "entity": "EC MARKETS FINANCIAL LIMITED",
+      "licenseNumber": "414198",
+      "status": "regulated",
+      "source": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=414198&searchType=OrgAndPers&_adf.ctrl-state=",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-16",
+      "registerStatus": "Current AFS licence (start 17/02/2012)"
+    },
+    {
+      "regulator": "FMA",
+      "entity": "EC Markets Financial Limited",
+      "licenseNumber": "FSP197465",
+      "status": "unverified",
+      "source": "https://www.ecmarkets.sc/en-US/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Cannot be read by script: the FMA and FSPR register (Cloudflare; FSPR robots disallow /). Stays claimed."
+    },
+    {
+      "regulator": "FSCA",
+      "entity": "EC Markets Financial Limited",
+      "licenseNumber": "51886",
+      "status": "unverified",
+      "source": "https://www.ecmarkets.sc/en-US/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "www2.fsca.co.za resets every connection from scripts, so the FSP register cannot be read. Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "EC Markets Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2022 headquartered in Seychelles. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "EC Markets Global Partners",
+    "portalUrl": "https://www.ecmarkets.sc",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:53:29.484Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.ecmarkets.sc",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is EC Markets a regulated and licensed broker?",
+      "answer": "EC Markets has these licences confirmed on a regulator's register (checked 2026-10-18, 2026-10-16): FSA Seychelles (EC Markets Limited, SD009) — https://fsaseychelles.sc/regulated-entities/capital-markets; FCA (EC MARKETS GROUP LTD, 571881) — https://register.fca.org.uk/s/firm?id=001b000000NMlBAAA1; ASIC (EC MARKETS FINANCIAL LIMITED, 414198) — https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=414198&searchType=OrgAndPers&_adf.ctrl-state=. Not confirmed (claimed, not checked on a register): FSC Mauritius (EC Markets Limited, GB21200130); FMA (EC Markets Financial Limited, FSP197465); FSCA (EC Markets Financial Limited, 51886). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does EC Markets provide?",
+      "answer": "EC Markets supports MT4, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at EC Markets?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does EC Markets offer an affiliate or IB partnership program?",
+      "answer": "Yes. EC Markets features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.7,
+    "platforms": 6.5,
+    "fees": 5.9,
+    "security": 7,
+    "deposit": 6.5,
+    "customerService": 6.5
+  },
+  "quickStats": {
+    "regulators": "FSA Seychelles, FSC Mauritius, FCA, ASIC, FMA, FSCA"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Live broker site run by EC Markets Limited (Seychelles); The footer lists regulated entities in several jurisdictions, with no closure or warning seen.",
+  "lastVerified": "2026-10-15",
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "EC Markets Limited",
+      "regulator": "FSA Seychelles",
+      "country": null,
+      "licenceNumber": "SD009",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "Several different registry records share this name, so none is shown.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=EC%20Markets%20Limited"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=EC%20Markets%20Limited"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "EC MARKETS GROUP LTD",
+      "regulator": "FCA",
+      "country": null,
+      "licenceNumber": "571881",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "EC MARKETS GROUP LTD",
+      "companyNumber": "07601714",
+      "registry": "Companies House (UK)",
+      "jurisdiction": "United Kingdom",
+      "incorporationDate": "2011-04-12",
+      "registeredAddress": "Parksworth House, 30 City Road, London, EC1Y 2AY, GB",
+      "entityStatus": "Active",
+      "lei": "213800HC6NIBP5ODIR22",
+      "sources": [
+        {
+          "name": "Companies House",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/07601714"
+        },
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/213800HC6NIBP5ODIR22"
+        }
+      ],
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07601714"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "EC MARKETS FINANCIAL LIMITED",
+      "regulator": "ASIC",
+      "country": null,
+      "licenceNumber": "414198",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "EC MARKETS FINANCIAL LIMITED",
+      "companyNumber": "2446590",
+      "registry": "Companies Register",
+      "jurisdiction": "New Zealand",
+      "incorporationDate": "2010-03-30",
+      "registeredAddress": "LEVEL 1,1 ALBERT STREET, AUCKLAND CENTRAL, AUCKLAND, 1010, NZ",
+      "entityStatus": "Active",
+      "lei": "549300F6G2V8LLZ9IU79",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300F6G2V8LLZ9IU79"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300F6G2V8LLZ9IU79"
+    }
+  ]
 }

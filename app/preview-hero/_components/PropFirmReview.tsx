@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * Prop firm in-depth review — /preview-hero/firms/[slug]/
+ * Prop firm in-depth review — /prop-firms/[slug]/
  *
  * Enhancements over v1:
  *   - SVG animated rating ring
@@ -42,6 +42,7 @@ import { initialsOf, isImageLogo } from '../_data/entities';
 import { MarkdownProse, ReviewsPanel, FactRow } from './ReviewShared';
 import { BrokerLogo } from './BrokerLogo';
 import { PlatformBadges } from './PlatformBadges';
+import { AuthProvider, useBrokerAuth } from '@/lib/auth-context';
 
 /* ------------------------------------------------------------------ */
 /*  Types                                                               */
@@ -136,7 +137,7 @@ function parseMoney(val: string | undefined): number | null {
 /* ------------------------------------------------------------------ */
 
 /** Animated SVG rating ring */
-function RatingRing({ rating, max = 10, color = '#4ADE80' }: { rating: number; max?: number; color?: string }) {
+function RatingRing({ rating, max = 10, color = '#7FA8FF' }: { rating: number; max?: number; color?: string }) {
   const pct = Math.min(1, rating / max);
   const r = 34;
   const circ = 2 * Math.PI * r;
@@ -146,8 +147,8 @@ function RatingRing({ rating, max = 10, color = '#4ADE80' }: { rating: number; m
       <svg width="90" height="90" style={{ overflow: 'visible' }}>
         <defs>
           <linearGradient id={id} x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#4ADE80" />
-            <stop offset="100%" stopColor="#22D3EE" />
+            <stop offset="0%" stopColor="#7FA8FF" />
+            <stop offset="100%" stopColor="#64C8FF" />
           </linearGradient>
         </defs>
         <circle cx="45" cy="45" r={r} fill="none" stroke="rgba(255,255,255,0.07)" strokeWidth="5.5" />
@@ -174,7 +175,7 @@ function RatingRing({ rating, max = 10, color = '#4ADE80' }: { rating: number; m
         >
           {rating.toFixed(1)}
         </div>
-        <div className="mt-0.5 text-[10px]" style={{ color: 'var(--ph-text-3)' }}>/ {max}</div>
+        <div className="mt-0.5 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>/ {max}</div>
       </div>
     </div>
   );
@@ -213,8 +214,8 @@ function PhaseCard({ phase, idx, total }: { phase: ChallengePhase; idx: number; 
           {phase.name ?? `Phase ${idx + 1}`}
         </span>
         {isLast && (
-          <span className="ml-auto rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase"
-            style={{ background: 'rgba(74,222,128,0.14)', color: 'var(--ph-emerald)', border: '1px solid rgba(74,222,128,0.3)' }}>
+          <span className="ml-auto rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase"
+            style={{ background: 'rgba(100, 160, 255,0.14)', color: 'var(--ph-emerald)', border: '1px solid rgba(100, 160, 255,0.3)' }}>
             Funded
           </span>
         )}
@@ -224,7 +225,7 @@ function PhaseCard({ phase, idx, total }: { phase: ChallengePhase; idx: number; 
       <div className="space-y-2.5">
         {profitPct !== null && (
           <div>
-            <div className="mb-1 flex justify-between text-[12px]">
+            <div className="mb-1 flex justify-between text-[13px]">
               <span style={{ color: 'var(--ph-text-3)' }}>Profit target</span>
               <span className="ph-money font-bold" style={{ color: 'var(--ph-emerald)' }}>{phase.profit_target}</span>
             </div>
@@ -235,14 +236,14 @@ function PhaseCard({ phase, idx, total }: { phase: ChallengePhase; idx: number; 
                 whileInView={{ width: `${Math.min(100, profitPct * 5)}%` }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.7, ease: [0.16,1,0.3,1], delay: idx * 0.1 + 0.15 }}
-                style={{ background: 'linear-gradient(90deg,#4ADE80,#22D3EE)' }}
+                style={{ background: 'linear-gradient(90deg,#7FA8FF,#64C8FF)' }}
               />
             </div>
           </div>
         )}
         {dailyLossPct !== null && (
           <div>
-            <div className="mb-1 flex justify-between text-[12px]">
+            <div className="mb-1 flex justify-between text-[13px]">
               <span style={{ color: 'var(--ph-text-3)' }}>Daily loss limit</span>
               <span className="ph-money font-bold" style={{ color: '#F87171' }}>{phase.max_daily_loss}</span>
             </div>
@@ -260,7 +261,7 @@ function PhaseCard({ phase, idx, total }: { phase: ChallengePhase; idx: number; 
         )}
         {totalLossPct !== null && (
           <div>
-            <div className="mb-1 flex justify-between text-[12px]">
+            <div className="mb-1 flex justify-between text-[13px]">
               <span style={{ color: 'var(--ph-text-3)' }}>Max total loss</span>
               <span className="ph-money font-bold" style={{ color: '#FB923C' }}>{phase.max_total_loss}</span>
             </div>
@@ -279,7 +280,7 @@ function PhaseCard({ phase, idx, total }: { phase: ChallengePhase; idx: number; 
       </div>
 
       {/* Grid stats */}
-      <div className="mt-3 grid grid-cols-2 gap-2 text-[12px] sm:grid-cols-3">
+      <div className="mt-3 grid grid-cols-2 gap-2 text-[13px] sm:grid-cols-3">
         {phase.min_trading_days !== undefined && (
           <div className="rounded-lg px-2.5 py-1.5" style={{ background: 'rgba(255,255,255,0.04)' }}>
             <div style={{ color: 'var(--ph-text-3)' }}>Min days</div>
@@ -301,7 +302,8 @@ function PhaseCard({ phase, idx, total }: { phase: ChallengePhase; idx: number; 
 /*  Main component                                                      */
 /* ------------------------------------------------------------------ */
 
-export default function PropFirmReview({ summary, rich }: { summary: Summary; rich: Rich | null }) {
+function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich | null }) {
+  const { isAuthenticated, user, openAuthModal } = useBrokerAuth();
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const pricingRows = Object.entries(summary.pricing)
@@ -321,6 +323,13 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
   const cons         = rich?.cons ?? [];
   const phases       = rich?.challenge_phases ?? [];
   const faqs         = rich?.faqData ?? [];
+  // Verified pricing carries its own currency; closed firms keep the page but lose every CTA.
+  const extra        = summary as unknown as { pricingCurrency?: string; pricingVerified?: boolean; promoCode?: { code: string; discount?: string; validUntil?: string; source?: string }; operationalStatus?: string; lastVerified?: string; pricingPeriod?: string; pricingProgram?: string };
+  // Prices not re-checked on the firm's own site are not shown at all (same rule as the /prop-firms/ list).
+  const priced       = extra.pricingVerified === true;
+  const cur          = extra.pricingCurrency === 'EUR' ? '€' : extra.pricingCurrency === 'GBP' ? '£' : '$';
+  const firmClosed   = ['defunct', 'suspended', 'not-found', 'ceased'].includes(String(extra.operationalStatus ?? (rich as { operationalStatus?: string } | null)?.operationalStatus ?? ''));
+  const statusNote   = String((rich as { statusNote?: string } | null)?.statusNote ?? '');
   const userReviews  = rich?.userReviewsData ?? null;
   const trust        = rich?.trust_and_credibility ?? null;
 
@@ -335,9 +344,14 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
   return (
     <div className="preview-hero-root relative isolate min-h-screen overflow-hidden">
       <div className="ph-mesh-bg" />
-      <div className="absolute inset-0 ph-grid-bg opacity-30" />
 
       <div className="relative z-10 mx-auto max-w-[1100px] px-5 pb-20 pt-6 md:px-8 lg:pt-10">
+        {firmClosed && (
+          <div role="status" className="mb-6 rounded-2xl px-4 py-3 text-[14px] leading-relaxed" style={{ background: 'rgba(248,113,113,0.10)', border: '1px solid rgba(248,113,113,0.4)', color: 'var(--ph-text-2)' }}>
+            <div className="mb-0.5 font-semibold" style={{ color: '#F87171' }}>{summary.name} is no longer operating</div>
+            {statusNote || 'This page is kept for reference only.'} Do not buy a challenge from any site using this name.
+          </div>
+        )}
 
         {/* ── Breadcrumb ─────────────────────────────────────────── */}
         <motion.div
@@ -348,11 +362,11 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
           style={{ color: 'var(--ph-text-3)' }}
         >
           <Link
-            href="/preview-hero/"
+            href='/'
             className="ph-focus-ring inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 ph-glass transition-colors hover:text-white"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
-            Back to hero
+            Home
           </Link>
           <span className="opacity-50">·</span>
           <span>Prop Firms</span>
@@ -360,131 +374,132 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
           <span style={{ color: 'var(--ph-text-1)' }}>{summary.name}</span>
         </motion.div>
 
-        {/* ── Hero ───────────────────────────────────────────────── */}
+        {/* ── Unified Hero & Specifications Cockpit Card ───────────── */}
         <motion.header
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="relative mb-6 overflow-hidden rounded-3xl ph-glass-strong p-6 md:p-8"
+          className="relative mb-6 overflow-hidden rounded-3xl ph-card-hero"
         >
           <div
             className="pointer-events-none absolute inset-0"
             style={{ background: `radial-gradient(ellipse 60% 40% at 100% 0%,${summary.logoColor}28 0%,transparent 60%)` }}
           />
-          <div className="relative flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
-            {/* Left: logo + name + meta */}
-            <div className="flex items-center gap-4">
-              <BrokerLogo logo={summary.logo} name={summary.name} logoColor={summary.logoColor} size={64} className="md:!h-20 md:!w-20" />
+          {/* Single Unified Hero Body — Zero Dividing Line */}
+          <div className="relative p-5 md:p-7 lg:p-8">
+            <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+              {/* Left: logo + name + meta */}
+              <div className="flex items-center gap-4 md:gap-5">
+                <BrokerLogo logo={summary.logo} name={summary.name} logoColor={summary.logoColor} size={70} className="md:!h-20 md:!w-20" />
 
-              <div>
-                <div className="mb-1 flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-text-3)' }}>
-                  <span className="ph-live-dot" aria-hidden />
-                  Prop firm review
-                  {summary.popularityRank <= 10 && (
-                    <>
-                      <span className="opacity-40">·</span>
-                      <span style={{ color: 'var(--ph-violet)' }}>
-                        <Trophy className="mr-1 inline-block h-3 w-3" />#{summary.popularityRank} most popular
+                <div>
+                  <div className="mb-1.5 flex flex-wrap items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-text-3)' }}>
+                    <span className="ph-live-dot" aria-hidden />
+                    Prop firm review
+                    {summary.popularityRank <= 10 && (
+                      <>
+                        <span className="opacity-40">·</span>
+                        <span style={{ color: 'var(--ph-violet)' }}>
+                          <Trophy className="mr-1 inline-block h-3.5 w-3.5" />#{summary.popularityRank} most popular
+                        </span>
+                      </>
+                    )}
+                  </div>
+                  <h1 className="text-[clamp(1.75rem,4vw,2.75rem)] font-bold leading-[1.1] tracking-tight">
+                    <span className="ph-gradient-text">{summary.name} Review</span>
+                  </h1>
+                  <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px]" style={{ color: 'var(--ph-text-2)' }}>
+                    {summary.founded && (
+                      <span className="flex items-center gap-1">
+                        <Clock className="h-3.5 w-3.5" />
+                        Since {summary.founded}
                       </span>
-                    </>
-                  )}
-                </div>
-                <h1 className="text-[clamp(1.75rem,4vw,2.75rem)] font-bold leading-[1.1] tracking-tight">
-                  <span className="ph-gradient-text">{summary.name} Review</span>
-                </h1>
-                <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px]" style={{ color: 'var(--ph-text-2)' }}>
-                  {summary.founded && (
-                    <span className="flex items-center gap-1">
-                      <Clock className="h-3.5 w-3.5" />
-                      Since {summary.founded}
-                    </span>
-                  )}
-                  {summary.headquarters && (
-                    <>
-                      <span className="opacity-40">·</span>
-                      <span>{summary.headquarters}</span>
-                    </>
-                  )}
-                  <span className="opacity-40">·</span>
-                  <span className="flex items-center gap-1" style={{ color: 'var(--ph-emerald)' }}>
-                    <Shield className="h-3.5 w-3.5" />
-                    Audited {summary.lastVerified}
-                  </span>
+                    )}
+                    {summary.headquarters && (
+                      <>
+                        <span className="opacity-40">·</span>
+                        <span>{summary.headquarters}</span>
+                      </>
+                    )}
+                    {priced && (
+                      <>
+                        <span className="opacity-40">·</span>
+                        <span className="flex items-center gap-1 font-medium" style={{ color: 'var(--ph-emerald)' }}>
+                          <Shield className="h-3.5 w-3.5" />
+                          Prices checked {extra.lastVerified ?? summary.lastVerified}
+                        </span>
+                      </>
+                    )}
+                  </div>
+                  {/* Platform badges for prop firms */}
+                  {(rich?.platforms as string[] | undefined)?.length ? (
+                    <div className="mt-3">
+                      <PlatformBadges platforms={rich!.platforms as string[]} />
+                    </div>
+                  ) : null}
                 </div>
               </div>
-              {/* Platform badges for prop firms */}
-              {(rich?.platforms as string[] | undefined)?.length ? (
-                <div className="mt-3">
-                  <PlatformBadges platforms={rich!.platforms as string[]} />
+
+              {/* Right: SVG ring + CTA */}
+              <div className="flex flex-col items-stretch gap-3 md:items-end">
+                <div className="flex items-center gap-3 rounded-2xl px-4 py-2 ph-glass" style={{ border: '1px solid rgba(255,255,255,0.08)' }}>
+                  <RatingRing rating={summary.rating} color={summary.logoColor} />
+                  <div>
+                    <div className="flex gap-0.5">
+                      {Array.from({ length: 5 }, (_, i) => (
+                        <Star
+                          key={i}
+                          className="h-3.5 w-3.5"
+                          style={{ color: '#FBBF24' }}
+                          fill={i < Math.round((summary.rating / 10) * 5) ? '#FBBF24' : 'none'}
+                          strokeWidth={1.5}
+                        />
+                      ))}
+                    </div>
+                    <div className="mt-0.5 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
+                      Expert rating
+                    </div>
+                  </div>
                 </div>
-              ) : null}
+                {!firmClosed && <a
+                  href={summary.affiliateUrl ?? '#'}
+                  target="_blank"
+                  rel="noopener sponsored"
+                  className="ph-focus-ring group flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-[14px] font-semibold"
+                  style={{
+                    background: 'linear-gradient(135deg,#7FA8FF 0%,#64C8FF 100%)',
+                    color: '#02050A',
+                    boxShadow: '0 0 32px rgba(100, 160, 255,0.35),0 1px 0 rgba(255,255,255,0.25) inset',
+                  }}
+                >
+                  Start a challenge
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </a>}
+              </div>
             </div>
 
-            {/* Right: SVG ring + CTA */}
-            <div className="flex flex-col items-stretch gap-3 md:items-end">
-              <div className="flex items-center gap-3 rounded-2xl px-4 py-2 ph-glass" style={{ border: '1px solid rgba(255,255,255,0.08)' }}>
-                <RatingRing rating={summary.rating} color={summary.logoColor} />
-                <div>
-                  <div className="flex gap-0.5">
-                    {Array.from({ length: 5 }, (_, i) => (
-                      <Star
-                        key={i}
-                        className="h-3.5 w-3.5"
-                        style={{ color: '#FBBF24' }}
-                        fill={i < Math.round((summary.rating / 10) * 5) ? '#FBBF24' : 'none'}
-                        strokeWidth={1.5}
-                      />
-                    ))}
-                  </div>
-                  <div className="mt-0.5 text-[11px]" style={{ color: 'var(--ph-text-3)' }}>
-                    Expert rating
-                  </div>
-                </div>
-              </div>
-              <a
-                href={summary.affiliateUrl ?? '#'}
-                target="_blank"
-                rel="noopener sponsored"
-                className="ph-focus-ring group flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-[14px] font-semibold"
-                style={{
-                  background: 'linear-gradient(135deg,#4ADE80 0%,#22D3EE 100%)',
-                  color: '#05070E',
-                  boxShadow: '0 0 32px rgba(74,222,128,0.35),0 1px 0 rgba(255,255,255,0.25) inset',
-                }}
-              >
-                Start a challenge
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
+            {/* ── Key Prop Firm Specifications (Merged Directly in One Section, Zero Dividing Line) ── */}
+            <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
+              <InlineMetric icon={Target}     label="Evaluation"    value={summary.evaluationModel}               color="var(--ph-emerald)" />
+              <InlineMetric icon={TrendingUp} label="Profit Split"  value={priced ? summary.profitSplit : 'Not checked yet'} color="var(--ph-cyan)" />
+              <InlineMetric icon={Wallet}     label="Min Challenge" value={priced ? `${cur}${lowestPrice.toLocaleString()}` : 'Not checked yet'} color="var(--ph-violet)" />
+              {priced && <InlineMetric icon={Activity}   label="Tiers"         value={`${summary.accountSizes.length} sizes`} color="var(--ph-amber)" />}
             </div>
           </div>
         </motion.header>
 
-        {/* ── Quick metrics ──────────────────────────────────────── */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.08 }}
-          className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-4"
-        >
-          <MetricCard icon={Target}     label="Evaluation"   value={summary.evaluationModel}   color="var(--ph-emerald)" />
-          <MetricCard icon={TrendingUp} label="Profit split" value={summary.profitSplit}        color="var(--ph-cyan)" />
-          <MetricCard icon={Wallet}     label="Min challenge" value={`$${lowestPrice.toLocaleString()}`} color="var(--ph-violet)" />
-          <MetricCard icon={Activity}   label="Tiers"        value={`${summary.accountSizes.length}`} color="var(--ph-amber)" />
-        </motion.div>
-
         {/* ── Cashback / saving strip ────────────────────────────── */}
-        <motion.div
+        {priced && <motion.div
           initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4, delay: 0.1 }}
           className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
-          style={{ background: 'radial-gradient(ellipse at 0% 50%,rgba(74,222,128,0.10) 0%,transparent 60%),rgba(10,14,26,0.85)' }}
+          style={{ background: 'radial-gradient(ellipse at 0% 50%,rgba(100, 160, 255,0.10) 0%,transparent 60%),rgba(10,14,26,0.85)' }}
         >
           <div className="flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
             <div>
-              <div className="mb-1 text-[11px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-emerald)' }}>
+              <div className="mb-1 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-emerald)' }}>
                 Your saving on this firm
               </div>
               <div className="flex items-baseline gap-2">
@@ -503,15 +518,24 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
               </div>
             </div>
             <div className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px]"
-              style={{ background: 'rgba(74,222,128,0.12)', border: '1px solid rgba(74,222,128,0.3)', color: 'var(--ph-emerald)' }}>
+              style={{ background: 'rgba(100, 160, 255,0.12)', border: '1px solid rgba(100, 160, 255,0.3)', color: 'var(--ph-emerald)' }}>
               <Zap className="h-3.5 w-3.5" />
               Discount + additional rebate
             </div>
           </div>
-        </motion.div>
+        </motion.div>}
 
         {/* ── Pricing table with savings % ──────────────────────── */}
-        <motion.section
+        {!priced && (
+          <section className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6">
+            <h2 className="mb-2 text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>Prices not checked yet</h2>
+            <p className="text-[14px] leading-[1.6]" style={{ color: 'var(--ph-text-2)' }}>
+              We have not yet checked {summary.name}&apos;s prices, profit split or account sizes on its own site, so we show none.
+              {summary.affiliateUrl && !firmClosed ? <> See the current terms on <a href={summary.affiliateUrl} target="_blank" rel="noopener sponsored" className="underline" style={{ color: 'var(--ph-cyan)' }}>{summary.name}&apos;s website</a>.</> : null}
+            </p>
+          </section>
+        )}
+        {priced && <motion.section
           initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -522,15 +546,20 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
             <h2 className="text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>
               Account sizes &amp; pricing
             </h2>
-            <div className="rounded-full px-3 py-1 text-[11px] uppercase tracking-[0.12em]" style={{ background: 'rgba(255,255,255,0.05)', color: 'var(--ph-text-2)' }}>
+            <div className="rounded-full px-3 py-1 text-[13px] uppercase tracking-[0.12em]" style={{ background: 'rgba(255,255,255,0.05)', color: 'var(--ph-text-2)' }}>
               {pricingRows.length} tiers
             </div>
           </div>
+          <p className="-mt-2 mb-4 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
+            {extra.pricingVerified
+              ? <>{extra.pricingProgram ? <>{extra.pricingProgram} · </> : null}{extra.pricingPeriod === 'month' ? 'monthly subscription prices · ' : null}Prices checked on {summary.name}&apos;s own site on {extra.lastVerified ?? summary.lastVerified}{extra.promoCode ? <> · &quot;Your price&quot; uses code <span className="ph-money rounded px-1.5 py-0.5 font-semibold" style={{ background: 'rgba(67, 217, 163,0.12)', color: '#43D9A3' }}>{extra.promoCode.code}</span> ({extra.promoCode.discount})</> : ' · no public discount code right now'}.</>
+              : <>Indicative pricing — not yet re-checked against {summary.name}&apos;s own site.</>}
+          </p>
 
           <div className="overflow-x-auto">
             <table className="w-full min-w-[540px] text-[14px]">
               <thead>
-                <tr className="border-b text-left text-[11px] uppercase tracking-[0.1em]" style={{ borderColor: 'var(--ph-border-subtle)', color: 'var(--ph-text-3)' }}>
+                <tr className="border-b text-left text-[13px] uppercase tracking-[0.1em]" style={{ borderColor: 'var(--ph-border-subtle)', color: 'var(--ph-text-3)' }}>
                   <th className="pb-3">Account</th>
                   <th className="pb-3 text-right">Standard</th>
                   <th className="pb-3 text-right">Your price</th>
@@ -546,21 +575,21 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                   return (
                     <tr key={row.size} className="border-b transition-colors hover:bg-white/[0.02]" style={{ borderColor: 'var(--ph-border-subtle)' }}>
                       <td className="py-3 font-semibold" style={{ color: 'var(--ph-text-1)' }}>
-                        ${(row.size / 1000).toFixed(0)}K
+                        {cur}{(row.size / 1000).toFixed(0)}K
                       </td>
-                      <td className="py-3 text-right ph-money" style={{ color: 'var(--ph-text-3)', textDecoration: 'line-through' }}>
-                        ${row.standard}
+                      <td className="py-3 text-right ph-money" style={{ color: 'var(--ph-text-3)', textDecoration: row.discounted < row.standard ? 'line-through' : 'none' }}>
+                        {cur}{row.standard}
                       </td>
                       <td className="py-3 text-right ph-money font-bold" style={{ color: 'var(--ph-text-1)' }}>
-                        ${row.discounted}
+                        {cur}{row.discounted}
                       </td>
                       <td className="py-3 text-right ph-money" style={{ color: 'var(--ph-cyan)' }}>
-                        +${row.additionalRebate}
+                        +{cur}{row.additionalRebate}
                       </td>
                       <td className="py-3 text-right">
-                        <span className="ph-money inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[12px] font-semibold"
-                          style={{ background: 'rgba(74,222,128,0.12)', color: 'var(--ph-emerald)' }}>
-                          <Zap className="h-3 w-3" />${saving}
+                        <span className="ph-money inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[13px] font-semibold"
+                          style={{ background: 'rgba(100, 160, 255,0.12)', color: 'var(--ph-emerald)' }}>
+                          <Zap className="h-3 w-3" />{cur}{saving}
                         </span>
                       </td>
                       <td className="py-3 text-right">
@@ -581,7 +610,7 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
               </tbody>
             </table>
           </div>
-        </motion.section>
+        </motion.section>}
 
         {/* ── Challenge phases — visual stepper ─────────────────── */}
         {phases.length > 0 && (
@@ -593,7 +622,7 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
             className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <div className="mb-5">
-              <div className="mb-1 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-cyan)' }}>
+              <div className="mb-1 flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-cyan)' }}>
                 <Target className="h-3.5 w-3.5" />
                 Evaluation roadmap
               </div>
@@ -610,10 +639,10 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
               {phases.map((phase, i) => (
                 <div key={i} className="flex items-center gap-2 shrink-0">
                   <div
-                    className="flex h-8 w-8 items-center justify-center rounded-full text-[12px] font-bold shrink-0"
+                    className="flex h-8 w-8 items-center justify-center rounded-full text-[13px] font-bold shrink-0"
                     style={{
-                      background: i === phases.length - 1 ? 'linear-gradient(135deg,#4ADE80,#22D3EE)' : 'rgba(255,255,255,0.08)',
-                      color: i === phases.length - 1 ? '#05070E' : 'var(--ph-text-2)',
+                      background: i === phases.length - 1 ? 'linear-gradient(135deg,#7FA8FF,#64C8FF)' : 'rgba(255,255,255,0.08)',
+                      color: i === phases.length - 1 ? '#02050A' : 'var(--ph-text-2)',
                     }}
                   >
                     {i + 1}
@@ -623,8 +652,8 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                   )}
                 </div>
               ))}
-              <div className="ml-2 shrink-0 flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold"
-                style={{ background: 'rgba(74,222,128,0.12)', color: 'var(--ph-emerald)', border: '1px solid rgba(74,222,128,0.3)' }}>
+              <div className="ml-2 shrink-0 flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[13px] font-semibold"
+                style={{ background: 'rgba(100, 160, 255,0.12)', color: 'var(--ph-emerald)', border: '1px solid rgba(100, 160, 255,0.3)' }}>
                 <Trophy className="h-3 w-3" />
                 Funded
               </div>
@@ -647,9 +676,9 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
             transition={{ duration: 0.4, delay: 0.15 }}
             className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
-            <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 60% 40% at 0% 0%,rgba(34,211,238,0.07) 0%,transparent 60%)' }} />
+            <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 60% 40% at 0% 0%,rgba(100, 200, 255,0.07) 0%,transparent 60%)' }} />
             <div className="relative">
-              <div className="mb-4 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-cyan)' }}>
+              <div className="mb-4 flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-cyan)' }}>
                 <BarChart2 className="h-3.5 w-3.5" />
                 Track record &amp; payouts
               </div>
@@ -658,28 +687,28 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                   <div className="rounded-2xl p-3.5 text-center" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid var(--ph-border-subtle)' }}>
                     <Wallet className="mx-auto mb-1.5 h-5 w-5" style={{ color: 'var(--ph-emerald)' }} />
                     <div className="text-[13px] font-bold" style={{ color: 'var(--ph-text-1)' }}>{String(rich.payout_frequency)}</div>
-                    <div className="text-[11px]" style={{ color: 'var(--ph-text-3)' }}>Payout frequency</div>
+                    <div className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>Payout frequency</div>
                   </div>
                 )}
                 {rich?.payout_speed && (
                   <div className="rounded-2xl p-3.5 text-center" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid var(--ph-border-subtle)' }}>
                     <Clock className="mx-auto mb-1.5 h-5 w-5" style={{ color: 'var(--ph-cyan)' }} />
                     <div className="text-[13px] font-bold" style={{ color: 'var(--ph-text-1)' }}>{String(rich.payout_speed)}</div>
-                    <div className="text-[11px]" style={{ color: 'var(--ph-text-3)' }}>Payout speed</div>
+                    <div className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>Payout speed</div>
                   </div>
                 )}
                 {trust?.total_funded_traders && (
                   <div className="rounded-2xl p-3.5 text-center" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid var(--ph-border-subtle)' }}>
                     <Users className="mx-auto mb-1.5 h-5 w-5" style={{ color: 'var(--ph-violet)' }} />
                     <div className="text-[15px] font-bold" style={{ color: 'var(--ph-text-1)' }}>{String(trust.total_funded_traders)}</div>
-                    <div className="text-[11px]" style={{ color: 'var(--ph-text-3)' }}>Funded traders</div>
+                    <div className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>Funded traders</div>
                   </div>
                 )}
                 {trust?.total_payouts_amount && (
                   <div className="rounded-2xl p-3.5 text-center" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid var(--ph-border-subtle)' }}>
                     <DollarSign className="mx-auto mb-1.5 h-5 w-5" style={{ color: 'var(--ph-amber)' }} />
                     <div className="text-[15px] font-bold" style={{ color: 'var(--ph-text-1)' }}>{String(trust.total_payouts_amount)}</div>
-                    <div className="text-[11px]" style={{ color: 'var(--ph-text-3)' }}>Total paid out</div>
+                    <div className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>Total paid out</div>
                   </div>
                 )}
               </div>
@@ -694,7 +723,7 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                       <span className="ph-money text-xl font-bold" style={{ color: 'var(--ph-text-1)' }}>
                         {trust.trustpilot_score}
                       </span>
-                      <span className="text-[12px]" style={{ color: 'var(--ph-text-3)' }}>
+                      <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                         / 5 on Trustpilot
                         {trust.trustpilot_review_count && ` · ${trust.trustpilot_review_count} reviews`}
                       </span>
@@ -734,8 +763,8 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                   key={label}
                   className="flex items-center gap-2.5 rounded-2xl px-3.5 py-3"
                   style={{
-                    background: val ? 'rgba(74,222,128,0.07)' : 'rgba(248,113,113,0.07)',
-                    border: `1px solid ${val ? 'rgba(74,222,128,0.25)' : 'rgba(248,113,113,0.25)'}`,
+                    background: val ? 'rgba(100, 160, 255,0.07)' : 'rgba(248,113,113,0.07)',
+                    border: `1px solid ${val ? 'rgba(100, 160, 255,0.25)' : 'rgba(248,113,113,0.25)'}`,
                   }}
                 >
                   {val
@@ -760,11 +789,11 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
           >
             {pros.length > 0 && (
               <div className="relative overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6">
-                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 60% 40% at 0% 0%,rgba(74,222,128,0.08) 0%,transparent 60%)' }} />
+                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 60% 40% at 0% 0%,rgba(100, 160, 255,0.08) 0%,transparent 60%)' }} />
                 <div className="relative">
                   <div className="mb-4 flex items-center justify-between">
                     <h3 className="text-base font-bold md:text-lg" style={{ color: 'var(--ph-emerald)' }}>Pros</h3>
-                    <span className="rounded-full px-2.5 py-1 text-[11px] font-semibold" style={{ background: 'rgba(74,222,128,0.12)', color: 'var(--ph-emerald)' }}>{pros.length}</span>
+                    <span className="rounded-full px-2.5 py-1 text-[13px] font-semibold" style={{ background: 'rgba(100, 160, 255,0.12)', color: 'var(--ph-emerald)' }}>{pros.length}</span>
                   </div>
                   <ul className="space-y-2">
                     {pros.map((p, i) => (
@@ -791,7 +820,7 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                 <div className="relative">
                   <div className="mb-4 flex items-center justify-between">
                     <h3 className="text-base font-bold md:text-lg" style={{ color: '#F87171' }}>Cons</h3>
-                    <span className="rounded-full px-2.5 py-1 text-[11px] font-semibold" style={{ background: 'rgba(248,113,113,0.12)', color: '#F87171' }}>{cons.length}</span>
+                    <span className="rounded-full px-2.5 py-1 text-[13px] font-semibold" style={{ background: 'rgba(248,113,113,0.12)', color: '#F87171' }}>{cons.length}</span>
                   </div>
                   <ul className="space-y-2">
                     {cons.map((c, i) => (
@@ -839,14 +868,14 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
             transition={{ duration: 0.4, delay: 0.18 }}
             className="relative mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-8"
           >
-            <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 50% 30% at 100% 0%,rgba(34,211,238,0.07) 0%,transparent 55%)' }} />
+            <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 50% 30% at 100% 0%,rgba(100, 200, 255,0.07) 0%,transparent 55%)' }} />
             <div className="relative">
               <div className="mb-5 flex items-center gap-2">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: 'rgba(74,222,128,0.14)', border: '1px solid rgba(74,222,128,0.35)', color: 'var(--ph-emerald)' }}>
+                <div className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: 'rgba(100, 160, 255,0.14)', border: '1px solid rgba(100, 160, 255,0.35)', color: 'var(--ph-emerald)' }}>
                   <BookOpen className="h-4 w-4" />
                 </div>
                 <div>
-                  <div className="text-[11px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-emerald)' }}>In-depth review</div>
+                  <div className="text-[13px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-emerald)' }}>In-depth review</div>
                   <h2 className="text-xl font-bold md:text-2xl" style={{ color: 'var(--ph-text-1)' }}>
                     Our full breakdown of {summary.name}
                   </h2>
@@ -859,13 +888,14 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
 
         {/* ── User reviews ───────────────────────────────────────── */}
         <motion.section
+          id="reviews"
           initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4, delay: 0.2 }}
           className="mb-6"
         >
-          <ReviewsPanel reviews={userReviews} />
+          <ReviewsPanel reviews={userReviews} entityName={summary.name} isPropFirm={true} />
         </motion.section>
 
         {/* ── FAQ accordion ──────────────────────────────────────── */}
@@ -877,10 +907,10 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
             transition={{ duration: 0.4, delay: 0.22 }}
             className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
-            <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 40% 30% at 50% 0%,rgba(34,211,238,0.06) 0%,transparent 60%)' }} />
+            <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 40% 30% at 50% 0%,rgba(100, 200, 255,0.06) 0%,transparent 60%)' }} />
             <div className="relative">
               <div className="mb-4 flex items-center gap-3">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: 'rgba(34,211,238,0.14)', border: '1px solid rgba(34,211,238,0.35)', color: 'var(--ph-cyan)' }}>
+                <div className="flex h-9 w-9 items-center justify-center rounded-xl" style={{ background: 'rgba(100, 200, 255,0.14)', border: '1px solid rgba(100, 200, 255,0.35)', color: 'var(--ph-cyan)' }}>
                   <HelpCircle className="h-4 w-4" />
                 </div>
                 <h2 className="text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>
@@ -894,7 +924,7 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                     className="overflow-hidden rounded-2xl transition-colors"
                     style={{
                       background: openFaq === i ? 'rgba(255,255,255,0.04)' : 'rgba(255,255,255,0.02)',
-                      border: `1px solid ${openFaq === i ? 'rgba(34,211,238,0.25)' : 'var(--ph-border-subtle)'}`,
+                      border: `1px solid ${openFaq === i ? 'rgba(100, 200, 255,0.25)' : 'var(--ph-border-subtle)'}`,
                     }}
                   >
                     <button
@@ -945,18 +975,18 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
             <h3 className="mb-4 text-base font-bold md:text-lg" style={{ color: 'var(--ph-text-1)' }}>Quick facts</h3>
             <div className="space-y-3">
               <FactRow label="Evaluation model" value={summary.evaluationModel} />
-              <FactRow label="Profit split"     value={summary.profitSplit} />
-              <FactRow label="Account tiers"    value={summary.accountSizes.map((s) => `$${(s / 1000).toFixed(0)}K`).join(' · ')} />
+              <FactRow label="Profit split"     value={priced ? summary.profitSplit : 'Not checked yet'} />
+              {priced && <FactRow label="Account tiers"    value={summary.accountSizes.map((s) => `${cur}${(s / 1000).toFixed(0)}K`).join(' · ')} />}
               {summary.headquarters && <FactRow label="Headquarters"   value={summary.headquarters} />}
               {summary.founded      && <FactRow label="Founded"        value={String(summary.founded)} />}
               {rich?.ceo            && <FactRow label="CEO"            value={String(rich.ceo)} />}
               {rich?.parent_company && <FactRow label="Parent company" value={String(rich.parent_company)} />}
               {rich?.leverage       && <FactRow label="Leverage"       value={String(rich.leverage)} />}
-              {rich?.reset_fee      && <FactRow label="Reset fee"      value={String(rich.reset_fee)} />}
+              {priced && rich?.reset_fee      && <FactRow label="Reset fee"      value={String(rich.reset_fee)} />}
               {rich?.spreads        && <FactRow label="Spreads"        value={String(rich.spreads)} />}
               {rich?.commission     && <FactRow label="Commission"     value={String(rich.commission)} />}
               {(rich?.payout_methods as string[] | undefined)?.length && (
-                <FactRow label="Payout methods" value={(rich.payout_methods as string[]).join(', ')} />
+                <FactRow label="Payout methods" value={((rich?.payout_methods ?? []) as string[]).join(', ')} />
               )}
             </div>
           </div>
@@ -969,29 +999,30 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
                   Ready to take the challenge?
                 </h3>
                 <p className="text-[14px] leading-[1.6]" style={{ color: 'var(--ph-text-2)' }}>
-                  Buy your {summary.name} challenge through us and get discounted pricing plus a
-                  rebate on the fee. Everything else stays the same.
+                  {priced
+                    ? <>Buy your {summary.name} challenge through us and get discounted pricing plus a rebate on the fee. Everything else stays the same.</>
+                    : <>Check {summary.name}&apos;s current prices and terms on its own site before you buy.</>}
                 </p>
-                {totalCashback > 0 && (
+                {priced && totalCashback > 0 && (
                   <div className="mt-3 inline-flex items-center gap-2 rounded-xl px-3 py-2 text-[13px]"
-                    style={{ background: 'rgba(74,222,128,0.10)', border: '1px solid rgba(74,222,128,0.25)' }}>
+                    style={{ background: 'rgba(100, 160, 255,0.10)', border: '1px solid rgba(100, 160, 255,0.25)' }}>
                     <Zap className="h-3.5 w-3.5" style={{ color: 'var(--ph-emerald)' }} />
                     <span style={{ color: 'var(--ph-text-2)' }}>
-                      Save up to <span className="ph-money font-bold" style={{ color: 'var(--ph-emerald)' }}>${totalCashback}</span> across all tiers
+                      Save up to <span className="ph-money font-bold" style={{ color: 'var(--ph-emerald)' }}>{cur}{totalCashback}</span> across all tiers
                     </span>
                   </div>
                 )}
               </div>
-              <a
+              {!firmClosed && <a
                 href={summary.affiliateUrl ?? '#'}
                 target="_blank"
                 rel="noopener sponsored"
                 className="ph-focus-ring group mt-4 flex items-center justify-center gap-2 rounded-2xl px-4 py-3 text-[14px] font-semibold"
-                style={{ background: 'linear-gradient(135deg,#4ADE80 0%,#22D3EE 100%)', color: '#05070E', boxShadow: '0 0 32px rgba(74,222,128,0.3)' }}
+                style={{ background: 'linear-gradient(135deg,#7FA8FF 0%,#64C8FF 100%)', color: '#02050A', boxShadow: '0 0 32px rgba(100, 160, 255,0.3)' }}
               >
                 Start a challenge with {summary.name}
                 <ExternalLink className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-              </a>
+              </a>}
             </div>
           </div>
         </motion.section>
@@ -1002,20 +1033,29 @@ export default function PropFirmReview({ summary, rich }: { summary: Summary; ri
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4, delay: 0.26 }}
-          className="flex flex-col items-center gap-1.5 rounded-2xl p-5 text-center text-[12px] ph-glass"
+          className="flex flex-col items-center gap-1.5 rounded-2xl p-5 text-center text-[13px] ph-glass"
           style={{ color: 'var(--ph-text-3)' }}
         >
           <div className="flex items-center gap-2">
             <Shield className="h-3.5 w-3.5" style={{ color: 'var(--ph-emerald)' }} />
             <span style={{ color: 'var(--ph-text-2)' }}>
-              Audited on {summary.lastVerified} · Public fee page, payout records, and user forums cross-checked
+              {priced
+                ? <>Prices checked on {summary.name}&apos;s own site on {extra.lastVerified ?? summary.lastVerified}</>
+                : <>Prices, profit split and account sizes not checked yet</>}
             </span>
           </div>
-          <div>We re-audit every firm on a rolling 90-day cycle for peace of mind.</div>
         </motion.div>
 
       </div>
     </div>
+  );
+}
+
+export default function PropFirmReview({ summary, rich }: { summary: Summary; rich: Rich | null }) {
+  return (
+    <AuthProvider>
+      <PropFirmReviewInner summary={summary} rich={rich} />
+    </AuthProvider>
   );
 }
 
@@ -1028,12 +1068,22 @@ function MetricCard({ icon: Icon, label, value, color }: { icon: typeof Target; 
     <div className="relative overflow-hidden rounded-2xl ph-glass p-3 md:p-4">
       <div className="pointer-events-none absolute inset-0" style={{ background: `radial-gradient(ellipse 80% 60% at 0% 0%,${color}0D 0%,transparent 70%)` }} />
       <div className="relative">
-        <div className="flex items-center gap-1.5 text-[11px] uppercase tracking-[0.12em]" style={{ color: 'var(--ph-text-3)' }}>
+        <div className="flex items-center gap-1.5 text-[13px] uppercase tracking-[0.12em]" style={{ color: 'var(--ph-text-3)' }}>
           <Icon className="h-3.5 w-3.5" style={{ color }} />
           {label}
         </div>
         <div className="mt-1.5 truncate text-base font-bold md:text-lg" style={{ color: 'var(--ph-text-1)' }}>{value}</div>
       </div>
+    </div>
+  );
+}
+
+function InlineMetric({ icon: Icon, label, value, color }: { icon: typeof Target; label: string; value: string; color: string }) {
+  return (
+    <div className="flex items-center gap-2">
+      <Icon className="h-4 w-4 shrink-0" style={{ color }} />
+      <span className="text-[13px] font-semibold uppercase tracking-[0.08em]" style={{ color: 'var(--ph-text-3)' }}>{label}</span>
+      <span className="text-[14px] md:text-[15px] font-bold" style={{ color: 'var(--ph-text-1)' }}>{value}</span>
     </div>
   );
 }

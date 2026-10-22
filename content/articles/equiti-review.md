@@ -3,7 +3,7 @@ title: "Equiti Review 2026: FCA-Regulated Broker with Strong Middle East & Afric
 description: "Equiti review 2026: FCA UK (FRN 741942) regulated, ECN spreads from 0.0 pips, NFA registered, $50 min deposit. Multi-jurisdiction broker. Full analysis."
 slug: "equiti-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["equiti", "forex", "CFD", "review"]
 ---

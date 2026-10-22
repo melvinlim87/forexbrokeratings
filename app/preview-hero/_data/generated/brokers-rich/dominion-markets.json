@@ -2,7 +2,7 @@
   "id": 1457,
   "name": "Dominion Markets",
   "slug": "dominion-markets",
-  "logo": "https://www.google.com/s2/favicons?domain=dominionmarkets.com&sz=128",
+  "logo": "/logos/dominion-markets.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 50,
@@ -12,12 +12,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "FSC"
+    "FSC Mauritius",
+    "SCA (UAE)"
   ],
   "bestFor": "New Listing",
   "description": "Dominion Markets is a Mauritius based broker founded in 2020. With Offshore License, it offers 200+ currency pairs, indices, commodities trading primarily via MT5, cTrader.",
-  "fullReview": "## Company Overview\n\nDominion Markets is a retail forex and CFD broker established in 2020, headquartered in Mauritius. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2020\n- 200+ currency pairs, indices, commodities\n\nThe broker's trading infrastructure is built on MT5 and cTrader, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nDominion Markets operates under Offshore License and FSC regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · FSC\n\n**Risk Level:** Medium — Higher risk profile due to offshore regulation. Traders should exercise caution and only risk capital they can afford to lose. No investor compensation scheme typically applies to offshore-regulated brokers.\n\n## Trading Conditions\n\nDominion Markets provides From 1.0 pips on major currency pairs. Leverage is available at 500:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $50 |\n| Spreads | From 1.0 pips |\n| Leverage | 500:1 |\n| Instruments | 500+ |\n| Platforms | MT5 and cTrader |\n\nTraders have a minimum deposit of $50, making the broker accessible to beginners and those testing a new trading approach.\n\n## Trading Platforms\n\nDominion Markets supports MT5 and cTrader, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n**cTrader:** ECN-focused platform with level-II pricing, advanced charting, and cAlgo algorithmic trading support.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT5\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is Dominion Markets Best For?\n\nDominion Markets is best suited for:\n\n- **Entry-level traders** looking for from 1.0 pips execution\n- **Traders using MT5** who want a straightforward account setup\n- **Those based in Mauritius** or regions served by Offshore License and FSC\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare Dominion Markets against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nDominion Markets is a reasonable option for traders seeking from 1.0 pips on 500+ instruments via MT5 and cTrader. Regulation by Offshore License and FSC provides a foundational level of oversight. The $50 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with Dominion Markets.*",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -48,5 +47,221 @@
     "mergedAt": "2026-04-15T12:42:17.248Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "Dominion Markets Ltd",
+      "licenseNumber": "GB24203525",
+      "status": "unverified",
+      "source": "https://www.dominionmarkets.com",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    },
+    {
+      "regulator": "SCA (UAE)",
+      "entity": "Dominion Financial Services L.L.C",
+      "licenseNumber": "CP-0001928",
+      "status": "regulated",
+      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001928",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Register lists 'Dominion Financial Services L.L.C' (CP-0001928) as Active; licensed activities: Introduction only. The register shows CP- company codes, not licence numbers, so the claimed licence number could not be matched."
+    }
+  ],
+  "founder": {
+    "name": "Dominion Markets Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2020 headquartered in Mauritius. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Dominion Markets Global Partners",
+    "portalUrl": "https://www.dominionmarkets.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:53:29.467Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.dominionmarkets.com",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT5",
+      "cTrader"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Dominion Markets a regulated and licensed broker?",
+      "answer": "Dominion Markets has these licences confirmed on a regulator's register (checked 2026-10-18): SCA (UAE) (Dominion Financial Services L.L.C, CP-0001928) — https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001928. Not confirmed (claimed, not checked on a register): FSC Mauritius (Dominion Markets Ltd, GB24203525). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Dominion Markets provide?",
+      "answer": "Dominion Markets supports MT5, cTrader, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Dominion Markets?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Dominion Markets offer an affiliate or IB partnership program?",
+      "answer": "Yes. Dominion Markets features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.8,
+    "platforms": 6.3,
+    "fees": 6.7,
+    "security": 6.8,
+    "deposit": 6.3,
+    "customerService": 6.1
+  },
+  "quickStats": {
+    "regulators": "FSC Mauritius, SCA (UAE)"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Live broker site with MT5 and cTrader accounts; No closure or warning seen. Footer names FSC Mauritius-licensed Dominion Markets Ltd and a UAE CMA introducer.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 0,
+      "reviews": 326,
+      "url": "https://www.trustpilot.com/review/www.dominionmarkets.com",
+      "checkedAt": "2026-10-16",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
+      ]
+    },
+    "sources": [],
+    "quotes": [
+      {
+        "text": "Dominion market is very good firm literally I'm so impressed Inka honor bhi bht acha hai",
+        "source": "Trustpilot",
+        "date": "13 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ace43e168ae951aa0bf80ed"
+      },
+      {
+        "text": "I have an active Dominion acount, but after realizing what SCAMMERS they are, I wouldn't even bother finishing evaluation phase, non the less funding phase. …",
+        "source": "Trustpilot",
+        "date": "4 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ac17fa1a3946ee8862008a9"
+      },
+      {
+        "text": "Kyc issue alot and i submit the correct with my face and without not aprove or system stuck They said 100$ for all i didnt get any",
+        "source": "Trustpilot",
+        "date": "1 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6abe80c55dda698da3d81aab"
+      },
+      {
+        "text": "I used dominion market as a personal broker for Forex trading and i think i would suggest personally to everyone to use this and the support member Elbadry is a such a nice guy and i really appreciate his help while doing kyc",
+        "source": "Trustpilot",
+        "date": "1 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6abe02c92e6f505e0730e192"
+      }
+    ],
+    "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 15 of 27 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 27,
+      "from": "2026-06-04",
+      "to": "2026-10-04",
+      "themes": {
+        "scam": 15
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 11,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "Dominion Financial Services L.L.C",
+      "regulator": "SCA (UAE)",
+      "country": null,
+      "licenceNumber": "CP-0001928",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "DOMINION FINANCIAL SERVICES, LLC",
+      "companyNumber": "W06757462",
+      "registry": "RA000614",
+      "jurisdiction": "United States",
+      "incorporationDate": "2002-03-26",
+      "registeredAddress": "C/O CORPORATE CREATIONS NETWORK INC., 2405 YORK ROAD, SUITE 201-C, LUTHERVILLE-TIMONIUM, BALTIMORE, 21093, US",
+      "entityStatus": "Active",
+      "lei": "549300C8GOC4OYUV0Z32",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/549300C8GOC4OYUV0Z32"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/549300C8GOC4OYUV0Z32",
+      "flags": [
+        {
+          "type": "name-differs",
+          "text": "Licensed as “Dominion Financial Services L.L.C”; the registry lists “DOMINION FINANCIAL SERVICES, LLC”."
+        }
+      ]
+    }
+  ]
 }

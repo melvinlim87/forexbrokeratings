@@ -3,7 +3,7 @@ title: "ACY Securities Review 2026: ASIC-Regulated ECN Broker with a $50 Entry P
 description: "ACY Securities 2026 review — ASIC-regulated Australian broker (AFSL 447917) with raw ECN spreads from 0.0 pips, $6 RT commission, $50 minimum. Honest pros, cons, fees, and whether ACY is worth it."
 slug: "acy-securities-review-2026"
 date: "2026-04-01"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["acy securities", "forex", "CFD", "review", "asic", "ecn", "australia"]
 featured: false

@@ -10,6 +10,8 @@ import { Separator } from '@/components/ui/separator';
 import { brokers } from '@/lib/brokers';
 import { countries, getCountryBySlug, getAllCountrySlugs } from '@/lib/countries';
 import BrokerCard from '@/components/broker-card';
+import { absoluteUrl } from '@/lib/site.mjs';
+import { brokerPath } from '@/lib/routes';
 
 interface PageProps {
   params: { slug: string };
@@ -28,12 +30,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
     description: country.metaDescription,
     keywords: `best forex brokers ${country.name}, ${country.regulator} regulated brokers, forex trading ${country.name} 2026`,
     alternates: {
-      canonical: `/country/${country.slug}`,
+      canonical: `/country/${country.slug}/`,
     },
     openGraph: {
       title: country.metaTitle,
       description: country.metaDescription,
-      url: `/country/${country.slug}`,
+      url: `/country/${country.slug}/`,
     },
   };
 }
@@ -52,7 +54,7 @@ export default function CountryPage({ params }: PageProps) {
     '@type': 'CollectionPage',
     name: `Best Forex Brokers in ${country.name}`,
     description: country.metaDescription,
-    url: `https://forexbrokeratings.netlify.app/country/${country.slug}`,
+    url: absoluteUrl(`/country/${country.slug}/`),
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: topBrokers.map((b, i) => ({
@@ -61,7 +63,7 @@ export default function CountryPage({ params }: PageProps) {
         item: {
           '@type': 'FinancialProduct',
           name: b.name,
-          url: `https://forexbrokeratings.netlify.app/broker/${b.slug}`,
+          url: absoluteUrl(brokerPath(b.slug) ?? '/brokers/'),
         },
       })),
     },
@@ -149,7 +151,7 @@ export default function CountryPage({ params }: PageProps) {
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
                 <Star className="h-8 w-8 text-yellow-400 mx-auto mb-2" />
-                <div className="text-sm font-semibold">Updated March 2026</div>
+                <div className="text-sm font-semibold">Updated October 2026</div>
                 <div className="text-xs text-slate-400">Fresh data quarterly</div>
               </div>
             </div>

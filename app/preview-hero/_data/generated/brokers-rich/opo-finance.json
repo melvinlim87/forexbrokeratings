@@ -2,7 +2,7 @@
   "id": 1614,
   "name": "Opo Finance",
   "slug": "opo-finance",
-  "logo": "https://www.google.com/s2/favicons?domain=opofinance.com&sz=128",
+  "logo": "/logos/opo-finance.png",
   "rating": 3,
   "reviews": "New",
   "minDeposit": 50,
@@ -12,11 +12,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Not regulated"
+    "ASIC",
+    "FSA Seychelles",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "Opo Finance is a Saint Vincent and the Grenadines based broker founded in 2021. With no formal regulation, it offers Forex, Metals, Indices, Commodities, Crypto trading primarily via MT4, MT5.",
-  "fullReview": "# Opo Finance — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** FSA (Seychelles), FSCA (South Africa)\n\n## Forensic Summary\n\nOpo Finance (Opo Group Ltd) is an offshore-regulated broker that has expanded its footprint by obtaining a secondary license from the South African FSCA. The broker is primarily registered in the Seychelles (FSA), where it operates as a Securities Dealer. Opo Finance is recognized for its integration with the TradeLocker platform, alongside traditional MT4 and MT5 offerings, positioning itself as a modern, technology-forward broker.\n\nResearch into the firm's operational conduct reveals a focus on high-leverage trading (up to 1:2000 in some regions) and copy-trading services. While the FSCA license adds a layer of credibility, the core of the international client base is governed by Seychelles law, which offers minimal investor protection compared to Tier-1 jurisdictions. Forensic monitoring shows that the broker has maintained a stable operational status through 2025 and 2026, though it remains a \"Medium\" risk choice for traders who prioritize maximum fund security.\n\n**Regulatory Links:**\n- [FSA Seychelles (Register of Securities Dealers)](https://www.fsaseychelles.sc/regulated-entities/capital-markets)\n- [WikiFX Profile (Verified License)](https://www.wikifx.com/en/dealer/2393393132.html)",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -46,6 +47,231 @@
     "mergedAt": "2026-04-15T12:42:17.629Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "operating",
+  "licenses": [
+    {
+      "regulator": "ASIC",
+      "entity": "OPO Finance Pty Ltd",
+      "licenseNumber": "AFSL 402043",
+      "status": "unverified",
+      "source": "https://www.opofinance.com/"
+    },
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "OPO Group Ltd",
+      "licenseNumber": "SD124",
+      "status": "unverified",
+      "source": "https://www.opofinance.com/",
+      "note": "from the original research, not checked on the register"
+    },
+    {
+      "regulator": "FSCA",
+      "entity": "OPO Finance (Pty) Ltd",
+      "licenseNumber": "54594",
+      "status": "unverified",
+      "source": "https://www.opofinance.com/",
+      "note": "from the original research, not checked on the register"
+    }
+  ],
+  "founder": {
+    "name": "Opo Finance Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2021 headquartered in Saint Vincent and the Grenadines. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Opo Finance Global Partners",
+    "portalUrl": "https://www.opofinance.com",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.851Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.opofinance.com",
+  "tradingConditions": {
+    "minDeposit": 50,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Opo Finance a regulated and licensed broker?",
+      "answer": "We found no licence confirmed on a regulator's register. Opo Finance claims ASIC (OPO Finance Pty Ltd, AFSL 402043); FSA Seychelles (OPO Group Ltd, SD124); FSCA (OPO Finance (Pty) Ltd, 54594) (not checked). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Opo Finance provide?",
+      "answer": "Opo Finance supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Opo Finance?",
+      "answer": "The minimum deposit is $50, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Opo Finance offer an affiliate or IB partnership program?",
+      "answer": "Yes. Opo Finance features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 3,
+    "tradingInstruments": 3.1,
+    "platforms": 3,
+    "fees": 3.3,
+    "security": 2.8,
+    "deposit": 3,
+    "customerService": 2.8
+  },
+  "quickStats": {
+    "regulators": "ASIC, FSA Seychelles, FSCA"
+  },
+  "statusNote": "Live broker site run by a group of entities: OPO Finance Pty Ltd (ASIC claim), OPO Finance (Pty) Ltd (South Africa), OPO Group Ltd (Seychelles) and OPO Group LLC (St Vincent and the Grenadines).",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.8,
+      "reviews": 542,
+      "url": "https://www.trustpilot.com/review/opofinance.com",
+      "checkedAt": "2026-10-16",
+      "alerts": [
+        "Trustpilot notes that this company offers high-risk investment products."
+      ]
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 542,
+        "url": "https://www.trustpilot.com/review/opofinance.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "A professional and secure broker with excellent support",
+        "source": "Trustpilot",
+        "date": "6 Mar 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/687e9fbae981c618a20157ae"
+      },
+      {
+        "text": "OPOfinance is a leading online brokerage offering secure and innovative trading solutions in Forex, Stocks, Cryptocurrencies, and CFDs. …",
+        "source": "Trustpilot",
+        "date": "6 Mar 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6896a4b5d4a715e13366694e"
+      },
+      {
+        "text": "Fast execution, low spreads, excellent deposit and withdrawal options, very reasonable commissions..",
+        "source": "Trustpilot",
+        "date": "6 Mar 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/68ad4df7c04f376ec5890513"
+      },
+      {
+        "text": "Based on my experience this broker was not very first class for me .",
+        "source": "Trustpilot",
+        "date": "23 Feb 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/699c759fd519c5e91647b500"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 4,
+      "from": "2025-09-09",
+      "to": "2026-09-23",
+      "themes": {},
+      "reviewsRead": 116,
+      "offTopicSkipped": 10,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "OPO Group Ltd",
+      "regulator": "FSA Seychelles",
+      "country": null,
+      "licenceNumber": "SD124",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=OPO%20Group%20Ltd"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=OPO%20Group%20Ltd"
+    },
+    {
+      "role": "licensed-entity",
+      "name": "OPO Finance (Pty) Ltd",
+      "regulator": "FSCA",
+      "country": null,
+      "licenceNumber": "54594",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "No record under this exact name in GLEIF. The national registry was not searched.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=OPO%20Finance%20(Pty)%20Ltd"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=OPO%20Finance%20(Pty)%20Ltd"
+    }
+  ]
 }

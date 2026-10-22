@@ -3,7 +3,7 @@ title: "MultiBank Group Review 2026: Multi-Regulated Broker with 20,000+ Stock C
 description: "MultiBank Group review 2026: ASIC (#416635), DFSA, BaFin regulated, 20,000+ stock CFDs, ECN from 0.0 pips, $50 min deposit. Dubai-based global broker."
 slug: "multibank-group-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["multibank group", "forex", "CFD", "review"]
 ---

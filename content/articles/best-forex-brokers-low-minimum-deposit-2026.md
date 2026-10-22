@@ -3,7 +3,7 @@ title: "Best Forex Brokers with Low Minimum Deposit in 2026"
 description: "Start trading forex with as little as $0. Compare the best low minimum deposit forex brokers in 2026 with tight spreads, real regulation, and micro lot trading."
 category: "Best Brokers"
 date: "2026-04-01"
-author: "ForexBrokerRatings Team"
+author: "Forex Broker Ratings Team"
 ---
 
 # Best Forex Brokers with Low Minimum Deposit in 2026
@@ -195,7 +195,7 @@ HF Markets is regulated by the FCA (801701), CySEC (183/12), and DFSA (F004885).
 - Bonus offers not available in all jurisdictions
 - Inactivity fee after 6 months
 
-🔗 [Read our full HF Markets review](/brokers/hf-markets)
+🔗 [Read our full HF Markets review](/brokers/hfm/)
 
 ---
 
@@ -252,7 +252,7 @@ Vantage Markets bridges the gap between budget accessibility and ECN quality. At
 - No cTrader
 - US clients not accepted
 
-🔗 [Read our full Vantage Markets review](/brokers/vantage-fx)
+🔗 [Read our full Vantage Markets review](/brokers/vantage/)
 
 ---
 
@@ -360,4 +360,4 @@ The best low minimum deposit broker depends on your location and goals: **ECN qu
 
 *Last updated: April 1, 2026. All deposit minimums verified on broker websites.*
 
-> **Next:** Compare [Best Forex Brokers for Beginners](/articles/best-forex-brokers-for-beginners-2026) or [Best ECN Brokers](/articles/best-ecn-brokers-2026).
+> **Next:** Compare [Best Forex Brokers for Beginners](/blog/best-forex-brokers-for-beginners-2026/) or [Best ECN Brokers](/blog/best-ecn-brokers-2026/).

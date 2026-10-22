@@ -95,7 +95,7 @@ export function RegulationLeadersWidget() {
                 <div className="text-sm font-medium text-gray-900 dark:text-white truncate group-hover:text-blue-600">{b.name}</div>
                 <div className="flex gap-1 mt-0.5 flex-wrap">
                   {b.regs.map(r => (
-                    <span key={r} className="text-[10px] font-medium text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20 px-1 py-0.5 rounded">{r}</span>
+                    <span key={r} className="text-xs font-medium text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20 px-1 py-0.5 rounded">{r}</span>
                   ))}
                 </div>
               </div>

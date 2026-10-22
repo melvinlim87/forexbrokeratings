@@ -3,7 +3,7 @@ title: "LiteFinance Review 2026: 20+ Year Offshore Broker — Is It Still Worth 
 description: "LiteFinance review 2026: 20+ years operating, offshore-only (SVG/Marshall Islands), 1:1000 leverage, 600+ instruments, copy trading. CySEC license withdrawn."
 slug: "litefinance-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["litefinance", "forex", "CFD", "review"]
 ---

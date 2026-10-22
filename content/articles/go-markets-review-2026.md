@@ -3,7 +3,7 @@ title: "GO Markets Review 2026: Australia's Quiet Achiever — Dual Tier-1 Regul
 description: "GO Markets 2026 review — ASIC (AFSL 254963) and FCA (FRN 815452) dual-regulated Australian broker. Spreads from 0.0 pips, MT4/MT5, 1,100+ instruments. Honest breakdown."
 slug: "go-markets-review-2026"
 date: "2026-04-15"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["go markets", "forex", "CFD", "review", "ASIC", "FCA", "Australian broker"]
 featured: false

@@ -3,7 +3,7 @@ title: "Hantec Markets Review 2026: 30+ Years of FCA & ASIC Regulated Forex Trad
 description: "Hantec Markets review 2026: FCA (326260) & ASIC (326802) regulated since 1990. NDD execution, MT4/MT5, precious metals expertise. Full broker analysis."
 slug: "hantec-markets-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["hantec markets", "forex", "CFD", "review"]
 ---

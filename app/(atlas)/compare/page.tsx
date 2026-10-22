@@ -1,0 +1,72 @@
+// Compare page: 3-way side-by-side for brokers and/or prop firms, with popular head-to-heads
+// (pre-built pairs, as ForexBrokers.com and FXEmpire offer) and a plain explanation of each row group.
+
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import CompareClient from '@/app/preview-hero/_components/CompareClient';
+import { comparePath } from '@/lib/routes';
+
+export const metadata: Metadata = {
+  title: 'Compare Forex Brokers and Prop Firms Side by Side (2026)',
+  description: 'Put up to three brokers or prop firms side by side: confirmed licences, costs, platforms, cashback and prop-firm prices from our verified registry.',
+  alternates: { canonical: '/compare/' },
+  robots: { index: true, follow: true },
+};
+
+const PAIRS: [string, string, string, string][] = [
+  ['pepperstone', 'Pepperstone', 'ic-markets', 'IC Markets'],
+  ['ig', 'IG', 'saxo-bank', 'Saxo Bank'],
+  ['xm', 'XM', 'exness', 'Exness'],
+  ['etoro', 'eToro', 'plus500', 'Plus500'],
+  ['cmc-markets', 'CMC Markets', 'ig', 'IG'],
+  ['fp-markets', 'FP Markets', 'pepperstone', 'Pepperstone'],
+  ['ftmo', 'FTMO', 'fundednext', 'FundedNext'],
+  ['the5ers', 'The5ers', 'fxify', 'FXIFY'],
+];
+
+const GROUPS: [string, string][] = [
+  ['Trust and identity', 'Our trust score, when the firm was founded, where it is based and which regulators it lists. Each review shows which licences we confirmed on a register and which are only claimed.'],
+  ['Terms and conditions', 'Minimum deposit, account types and platforms for brokers; the evaluation model, profit split and account sizes for prop firms.'],
+  ['Cashback', 'For brokers, the best indicative rebate per standard lot. For prop firms, the saving on the largest account from the discount plus our rebate.'],
+  ['Best in row', 'Where a row has a clear winner, such as the highest trust score or rebate, it is highlighted so you can see it at a glance.'],
+];
+
+export default function ComparePage() {
+  return (
+    <>
+      <CompareClient />
+      <div className="atlas-root font-atlas" style={{ minHeight: 0 }}>
+        <div className="relative z-10 mx-auto max-w-[1100px] space-y-14 px-4 pb-24 md:px-8">
+          <section aria-labelledby="pairs-title">
+            <h2 id="pairs-title" className="font-display text-[30px] font-semibold leading-tight text-atl-ice">Popular head-to-heads</h2>
+            <p className="mt-1 text-[15px] text-atl-steel">Open a ready-made comparison, then swap any slot.</p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {PAIRS.map(([a, an, b, bn]) => (
+                <li key={`${a}-${b}`}>
+                  <Link href={comparePath(a, b)} className="atl-chip">{an} vs {bn}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+          <section aria-labelledby="rows-title" className="grid gap-8 border-t border-atl-line pt-10 md:grid-cols-[1fr_2fr]">
+            <div>
+              <h2 id="rows-title" className="font-display text-[28px] font-semibold leading-tight text-atl-ice">What we compare</h2>
+              <p className="mt-2 text-[14px] text-atl-steel">
+                Every value comes from the same verified record used on the reviews, so a comparison never disagrees with a review.{' '}
+                <Link href="/methodology/" className="atl-link">How we test</Link>
+              </p>
+            </div>
+            <dl className="grid gap-5 sm:grid-cols-2">
+              {GROUPS.map(([t, d]) => (
+                <div key={t}>
+                  <dt className="text-[16px] font-semibold text-atl-ice">{t}</dt>
+                  <dd className="mt-1.5 text-[14px] leading-relaxed text-atl-steel">{d}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        </div>
+      </div>
+    </>
+  );
+}

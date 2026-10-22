@@ -1,0 +1,205 @@
+{
+  "timestamp": "2026-09-13T08:16:17.300Z",
+  "verifiedPass": [
+    {
+      "name": "Pepperstone",
+      "slug": "pepperstone",
+      "officialWebsite": "https://www.pepperstone.com"
+    },
+    {
+      "name": "IG",
+      "slug": "ig",
+      "officialWebsite": "https://www.ig.com"
+    },
+    {
+      "name": "eToro",
+      "slug": "etoro",
+      "officialWebsite": "https://www.etoro.com"
+    },
+    {
+      "name": "Exness",
+      "slug": "exness",
+      "officialWebsite": "https://www.exness.com"
+    },
+    {
+      "name": "FXTM (ForexTime)",
+      "slug": "fxtm",
+      "officialWebsite": "https://www.forextime.com"
+    },
+    {
+      "name": "AvaTrade",
+      "slug": "avatrade",
+      "officialWebsite": "https://www.avatrade.com"
+    },
+    {
+      "name": "Saxo Bank",
+      "slug": "saxo-bank",
+      "officialWebsite": "https://www.home.saxo"
+    },
+    {
+      "name": "Interactive Brokers",
+      "slug": "interactive-brokers",
+      "officialWebsite": "https://www.interactivebrokers.com"
+    },
+    {
+      "name": "CMC Markets",
+      "slug": "cmc-markets",
+      "officialWebsite": "https://www.cmcmarkets.com"
+    },
+    {
+      "name": "XTB",
+      "slug": "xtb",
+      "officialWebsite": "https://www.xtb.com"
+    },
+    {
+      "name": "Plus500",
+      "slug": "plus500",
+      "officialWebsite": "https://www.plus500.com"
+    },
+    {
+      "name": "Tickmill",
+      "slug": "tickmill",
+      "officialWebsite": "https://www.tickmill.com"
+    },
+    {
+      "name": "Eightcap",
+      "slug": "eightcap",
+      "officialWebsite": "https://www.eightcap.com"
+    },
+    {
+      "name": "Axi (AxiTrader)",
+      "slug": "axi",
+      "officialWebsite": "https://www.axi.com"
+    },
+    {
+      "name": "Darwinex",
+      "slug": "darwinex",
+      "officialWebsite": "https://www.darwinex.com"
+    },
+    {
+      "name": "Oanda",
+      "slug": "oanda",
+      "officialWebsite": "https://www.oanda.com"
+    },
+    {
+      "name": "Dukascopy Bank",
+      "slug": "dukascopy",
+      "officialWebsite": "https://www.dukascopy.com"
+    },
+    {
+      "name": "IronFX",
+      "slug": "ironfx",
+      "officialWebsite": "https://www.ironfx.com"
+    },
+    {
+      "name": "JustMarkets",
+      "slug": "justmarkets",
+      "officialWebsite": "https://www.justmarkets.com"
+    }
+  ],
+  "discrepancies": [
+    {
+      "name": "IC Markets",
+      "slug": "ic-markets",
+      "officialWebsite": "https://www.icmarkets.com",
+      "diffCount": 1,
+      "diffs": [
+        "Missing modern platform support in DB: 'TradingView'"
+      ]
+    },
+    {
+      "name": "Admiral Markets",
+      "slug": "admiral-markets",
+      "officialWebsite": "https://www.admirals.com",
+      "diffCount": 2,
+      "diffs": [
+        "Min Deposit: DB has '$0', Official is '$1'",
+        "Official URL: DB has 'N/A', Official is 'https://www.admirals.com'"
+      ]
+    },
+    {
+      "name": "XM",
+      "slug": "xm",
+      "officialWebsite": "https://www.xm.com",
+      "diffCount": 1,
+      "diffs": [
+        "Missing modern platform support in DB: 'TradingView'"
+      ]
+    },
+    {
+      "name": "FP Markets",
+      "slug": "fp-markets",
+      "officialWebsite": "https://www.fpmarkets.com",
+      "diffCount": 1,
+      "diffs": [
+        "Missing modern platform support in DB: 'TradingView'"
+      ]
+    },
+    {
+      "name": "BlackBull Markets",
+      "slug": "blackbull-markets",
+      "officialWebsite": "https://www.blackbullmarkets.com",
+      "diffCount": 2,
+      "diffs": [
+        "Founded year: DB has '2013', Official is '2014'",
+        "Missing modern platform support in DB: 'cTrader'"
+      ]
+    },
+    {
+      "name": "FxPro",
+      "slug": "fxpro",
+      "officialWebsite": "https://www.fxpro.com",
+      "diffCount": 1,
+      "diffs": [
+        "Founded year: DB has '1999', Official is '2006'"
+      ]
+    },
+    {
+      "name": "Swissquote",
+      "slug": "swissquote",
+      "officialWebsite": "https://www.swissquote.com",
+      "diffCount": 2,
+      "diffs": [
+        "Founded year: DB has '2000', Official is '1996'",
+        "Missing modern platform support in DB: 'TradingView'"
+      ]
+    },
+    {
+      "name": "Hf Markets",
+      "slug": "hf-markets",
+      "officialWebsite": "https://www.hfm.com",
+      "diffCount": 1,
+      "diffs": [
+        "Official URL: DB has 'N/A', Official is 'https://www.hfm.com'"
+      ]
+    },
+    {
+      "name": "Capital.com",
+      "slug": "capital-com",
+      "officialWebsite": "https://www.capital.com",
+      "diffCount": 1,
+      "diffs": [
+        "Missing modern platform support in DB: 'TradingView'"
+      ]
+    },
+    {
+      "name": "easyMarkets",
+      "slug": "easymarkets",
+      "officialWebsite": "https://www.easymarkets.com",
+      "diffCount": 1,
+      "diffs": [
+        "Official URL: DB has 'https://www.easy-markets.com', Official is 'https://www.easymarkets.com'"
+      ]
+    },
+    {
+      "name": "VT Markets",
+      "slug": "vt-markets",
+      "officialWebsite": "https://www.vtmarkets.com",
+      "diffCount": 2,
+      "diffs": [
+        "Founded year: DB has '2016', Official is '2015'",
+        "Min Deposit: DB has '$200', Official is '$50'"
+      ]
+    }
+  ]
+}

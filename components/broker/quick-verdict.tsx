@@ -81,7 +81,7 @@ export default function QuickVerdict({ brokerName, rating, bestFor, pros, cons, 
                 Open Account with {brokerName} <ArrowRight className="h-3 w-3" />
               </Button>
             </a>
-            <span className="text-[10px] text-gray-500">Free to open · Risk warning applies</span>
+            <span className="text-xs text-gray-500">Free to open · Risk warning applies</span>
           </div>
         </div>
       </div>

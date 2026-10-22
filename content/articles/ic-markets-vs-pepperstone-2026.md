@@ -9,7 +9,7 @@ keywords:
   - IC Markets or Pepperstone which is better
   - best ECN broker 2026
   - Pepperstone vs IC Markets spreads
-author: "ForexBrokerRatings Team"
+author: "Forex Broker Ratings Team"
 ---
 
 # IC Markets vs Pepperstone: Which is Better in 2026?

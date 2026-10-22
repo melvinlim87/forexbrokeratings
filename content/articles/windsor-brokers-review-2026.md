@@ -3,7 +3,7 @@ title: "Windsor Brokers Review 2026: A Multi-Regulated Broker for Emerging Marke
 description: "Windsor Brokers 2026 review — Multi-jurisdictional CFD broker regulated by FSA Seychelles, JSC Jordan, CMA Kenya, and FSC BVI. Detailed analysis of regulation, trading conditions, platforms, pros, cons, and who it's best for."
 slug: "windsor-brokers-review-2026"
 date: "2026-04-02"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["windsor brokers", "forex", "CFD", "review", "emerging markets", "multi-regulated"]
 featured: false

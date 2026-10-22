@@ -157,7 +157,7 @@ export default function HomeRatingMatrix() {
                       <div className="flex items-center gap-2">
                         <span className="font-semibold text-gray-900 dark:text-white text-sm truncate">{broker.name}</span>
                         {index === 0 && (
-                          <span className="flex-shrink-0 text-[9px] font-bold bg-gradient-to-r from-amber-500 to-amber-600 text-white px-1.5 py-0.5 rounded-full uppercase tracking-wide shadow-sm">
+                          <span className="flex-shrink-0 text-xs font-bold bg-gradient-to-r from-amber-500 to-amber-600 text-white px-1.5 py-0.5 rounded-full uppercase tracking-wide shadow-sm">
                             🏆 Top Pick
                           </span>
                         )}
@@ -209,7 +209,7 @@ export default function HomeRatingMatrix() {
                   <div className="md:hidden col-span-1 grid grid-cols-2 gap-2 mt-1">
                     {broker.ratings.categories.slice(0, 4).map(cat => (
                       <div key={cat.label} className="flex items-center gap-1">
-                        <span className="text-[10px] text-gray-500 w-14 truncate">{cat.label}</span>
+                        <span className="text-xs text-gray-500 w-14 truncate">{cat.label}</span>
                         <MiniBar score={cat.score} color={cat.color} />
                       </div>
                     ))}

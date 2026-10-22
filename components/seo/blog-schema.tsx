@@ -1,3 +1,4 @@
+import { absoluteUrl } from '@/lib/site.mjs';
 interface BlogSchemaProps {
   title: string;
   excerpt: string;
@@ -8,8 +9,8 @@ interface BlogSchemaProps {
 }
 
 export default function BlogSchema({ title, excerpt, date, slug, category, image }: BlogSchemaProps) {
-  const baseUrl = 'https://forexbrokeratings.netlify.app';
-  const url = `${baseUrl}/blog/${slug}`;
+  const baseUrl = absoluteUrl('/');
+  const url = absoluteUrl(`/blog/${slug}/`);
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -21,16 +22,16 @@ export default function BlogSchema({ title, excerpt, date, slug, category, image
     dateModified: date,
     author: {
       '@type': 'Organization',
-      name: 'ForexBrokerRatings',
+      name: 'Forex Broker Ratings',
       url: baseUrl,
     },
     publisher: {
       '@type': 'Organization',
-      name: 'ForexBrokerRatings',
+      name: 'Forex Broker Ratings',
       url: baseUrl,
       logo: {
         '@type': 'ImageObject',
-        url: `${baseUrl}/logo.png`,
+        url: absoluteUrl('/logo.png'),
       },
     },
     mainEntityOfPage: {

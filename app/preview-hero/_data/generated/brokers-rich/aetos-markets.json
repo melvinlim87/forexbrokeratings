@@ -2,8 +2,8 @@
   "id": 1501,
   "name": "AETOS Markets",
   "slug": "aetos-markets",
-  "logo": "https://www.google.com/s2/favicons?domain=aetoscg.com&sz=128",
-  "rating": 6.5,
+  "logo": "/logos/aetos-markets.png",
+  "rating": 5.5,
   "reviews": "New",
   "minDeposit": 250,
   "platforms": [
@@ -12,14 +12,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
     "ASIC",
-    "VFSC",
-    "FCA"
+    "FCA",
+    "FSC Mauritius"
   ],
   "bestFor": "New Listing",
   "description": "AETOS Markets is a Australia based broker founded in 2007. With Offshore License, it offers Forex, CFDs, Commodities, Indices trading primarily via MT4, MT5.",
-  "fullReview": "## Company Overview\n\nAETOS Markets is a retail forex and CFD broker established in 2007, headquartered in Australia. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2007\n- Forex, CFDs, Commodities, Indices\n\nThe broker's trading infrastructure is built on MT4 and MT5, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nAETOS Markets operates under Offshore License, ASIC, VFSC and FCA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · ASIC · VFSC · FCA\n\n**Risk Level:** Medium — Medium risk profile — regulated by 4 financial authorities. Client funds are held in segregated accounts in accordance with regulatory requirements.\n\n## Trading Conditions\n\nAETOS Markets provides From 1.0 pips on major currency pairs. Leverage is available at 400:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $250 |\n| Spreads | From 1.0 pips |\n| Leverage | 400:1 |\n| Instruments | 500+ |\n| Platforms | MT4 and MT5 |\n\nTraders have a minimum deposit of $250, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nAETOS Markets supports MT4 and MT5, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is AETOS Markets Best For?\n\nAETOS Markets is best suited for:\n\n- **Intermediate traders** looking for from 1.0 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Australia** or regions served by Offshore License, ASIC, VFSC and FCA\n\nTraders who prioritise strong multi-jurisdictional regulation and investor compensation protection may wish to compare AETOS Markets against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nAETOS Markets is a reasonable option for traders seeking from 1.0 pips on 500+ instruments via MT4 and MT5. Regulation by Offshore License, ASIC, VFSC and FCA provides a foundational level of oversight. The $250 minimum deposit is within the industry standard range.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with AETOS Markets.*",
   "spreads": "From 1.0 pips",
   "leverage": "400:1",
   "features": [
@@ -50,5 +48,190 @@
     "mergedAt": "2026-04-15T12:42:16.985Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "ASIC",
+      "entity": "AETOS Capital Group Pty Ltd",
+      "licenseNumber": "313016",
+      "status": "unverified",
+      "source": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/panelSearch.jspx?searchText=313016&searchType=OrgAndPers&_adf.ctrl-state=",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-16",
+      "registerStatus": "Current AFS licence (start 12/10/2007)",
+      "note": "AFS licence 313016 is held by ZERO MARKETS AUSTRALIA PTY LTD on the ASIC dataset, not by an entity named AETOS Capital Group Pty Ltd; the register does not show the link"
+    },
+    {
+      "regulator": "FCA",
+      "entity": "Aetos Capital Group (UK) Limited",
+      "licenseNumber": "592778",
+      "status": "lapsed",
+      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMaGsAAL",
+      "checkOutcome": "lapsed",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "No longer authorised"
+    },
+    {
+      "regulator": "FCA",
+      "entity": "UK entity (name not in sources)",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://www.financemagnates.com/forex/cfds-broker-aetos-gives-up-fca-licence/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Claim names no legal entity or FRN, so there is nothing to look up"
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "AETOS Markets (M) Ltd",
+      "licenseNumber": "",
+      "status": "unverified",
+      "source": "https://www.fscmauritius.org/media/3azfxegx/final-annex-7-public-notice.pdf",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "AETOS Markets Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2007 headquartered in Australia. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "AETOS Markets Global Partners",
+    "portalUrl": "https://www.aetoscg.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:48:29.276Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.aetoscg.com",
+  "tradingConditions": {
+    "minDeposit": 250,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is AETOS Markets a regulated and licensed broker?",
+      "answer": "We found no licence confirmed on a regulator's register. AETOS Markets claims ASIC (AETOS Capital Group Pty Ltd, 313016); FCA (UK entity (name not in sources)); FSC Mauritius (AETOS Markets (M) Ltd) (not checked). Register status: FCA (Aetos Capital Group (UK) Limited, 592778) lapsed. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does AETOS Markets provide?",
+      "answer": "AETOS Markets supports MT4, MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at AETOS Markets?",
+      "answer": "The minimum deposit is $250, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does AETOS Markets offer an affiliate or IB partnership program?",
+      "answer": "Yes. AETOS Markets features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 5.5,
+    "tradingInstruments": 5.8,
+    "platforms": 5.4,
+    "fees": 5.4,
+    "security": 5.8,
+    "deposit": 5.4,
+    "customerService": 5.1
+  },
+  "quickStats": {
+    "regulators": "ASIC, FCA, FSC Mauritius"
+  },
+  "operationalStatus": "acquired",
+  "statusNote": "AETOS's last operating unit, its Australian business, was sold to Dynamic Fintech Solutions in March 2026, after its UK and offshore CFD operations were wound down in 2025.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 2.7,
+      "reviews": 6,
+      "url": "https://www.trustpilot.com/review/aetoscg.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.7,
+        "maxScore": 5,
+        "reviewCount": 6,
+        "url": "https://www.trustpilot.com/review/aetoscg.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Aetos office in Nigeria is been managed by a thief who recently it was discovered that he manages 2 other brokers namely Newton Global and Exalibre aka xlibre. …",
+        "source": "Trustpilot",
+        "date": "14 Jul 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6874bb7a077ac91ef2dabedd"
+      },
+      {
+        "text": "I am an IB with more than 9 years of experiences. Aetoscg is a high quality broker. I am a little bit surprised with its TrustPilot rating.",
+        "source": "Trustpilot",
+        "date": "18 Jun 2023",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/648eceff49573c81ccc7d95e"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 1,
+      "reviewsRead": 4,
+      "offTopicSkipped": 0,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  }
 }

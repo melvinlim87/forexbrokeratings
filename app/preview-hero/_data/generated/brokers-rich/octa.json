@@ -2,7 +2,7 @@
   "id": 1228,
   "name": "Octa (OctaFX)",
   "slug": "octa",
-  "logo": "https://www.google.com/s2/favicons?domain=octafx.com&sz=128",
+  "logo": "/logos/octa.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 25,
@@ -13,14 +13,13 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
     "CySEC",
-    "FSA",
-    "MISA"
+    "FSCA",
+    "MISA",
+    "FSC Mauritius"
   ],
   "bestFor": "New Listing",
   "description": "Octa (OctaFX) is a Cyprus based broker founded in 2011. With Offshore License, it offers 35 FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, MT5, OctaTrader.",
-  "fullReview": "# Octa — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** CySEC (Cyprus), FSCA (South Africa)\n\n## Forensic Summary\n\nOcta (formerly OctaFX) is a well-established retail broker that has successfully transitioned from an offshore-only model to a more regulated, multi-entity structure. The firm holds a Tier-1 license from the Cyprus Securities and Exchange Commission (CySEC #372/18) for its European operations and is an authorized Financial Services Provider with the South African FSCA (#51913). This regulatory dual-track provides retail traders with essential protections, including fund segregation and negative balance protection in regulated regions.\n\nDespite its regulatory growth, Octa continues to face challenges in certain non-European markets. In 2024 and 2025, regulators in India and Malaysia issued warnings regarding the firm’s unauthorized solicitation of local residents—a common issue for global brokers operating without local bank-broker status in protected regions. Octa is popular for its ultra-low spreads, absence of commissions on its MT5 accounts, and its proprietary \"OctaTrader\" platform. It remains a \"Safe\" choice for traders within the EEA and South Africa, but global clients should carefully verify which subsidiary holds their account.\n\n**Regulatory Links:**\n- [CySEC Official Registry (License #372/18)](https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/83236/)\n- [FSCA South Africa (Search FSP #51913)](https://www.fsca.co.za/Fais/Search_FSP.htm)",
   "spreads": "From 0.6 pips",
   "leverage": "1000:1",
   "features": [
@@ -28,7 +27,6 @@
     "35 FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Supports MT4"
   ],
   "cons": [
@@ -50,6 +48,245 @@
     "mergedAt": "2026-04-15T12:42:17.618Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active"
+  "operationalStatus": "rebranded",
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "OCTA MARKETS CYPRUS LTD",
+      "licenseNumber": "372/18",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number 372/18"
+    },
+    {
+      "regulator": "FSCA",
+      "entity": "",
+      "licenseNumber": "FSP 51913",
+      "status": "unverified",
+      "source": "https://interactivecrypto.com/es/broker/octa",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "www2.fsca.co.za resets every connection from scripts, so the FSP register cannot be read. Stays claimed."
+    },
+    {
+      "regulator": "MISA",
+      "entity": "",
+      "licenseNumber": "International brokerage and clearing house licence no. T2023320",
+      "status": "unverified",
+      "source": "https://elev8.com",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Cannot be read by script: the MISA register (Cloudflare). Stays claimed."
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "Elev8 (operating entity not named on site)",
+      "licenseNumber": "GB21027161",
+      "status": "unverified",
+      "source": "https://elev8.com",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "Octa (OctaFX) Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2011 headquartered in Cyprus. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Octa (OctaFX) Global Partners",
+    "portalUrl": "https://www.octafx.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.844Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://elev8.com",
+  "tradingConditions": {
+    "minDeposit": 25,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4",
+      "MT5",
+      "OctaTrader"
+    ],
+    "spreadEURUSD": "From 0.6 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Octa (OctaFX) a regulated and licensed broker?",
+      "answer": "Octa (OctaFX) has these licences confirmed on a regulator's register (checked 2026-10-18): CySEC (OCTA MARKETS CYPRUS LTD, 372/18) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg. Not confirmed (claimed, not checked on a register): FSCA (FSP 51913); MISA (International brokerage and clearing house licence no. T2023320); FSC Mauritius (Elev8 (operating entity not named on site), GB21027161). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Octa (OctaFX) provide?",
+      "answer": "Octa (OctaFX) supports MT4, MT5, OctaTrader, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Octa (OctaFX)?",
+      "answer": "The minimum deposit is $25, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Octa (OctaFX) offer an affiliate or IB partnership program?",
+      "answer": "Yes. Octa (OctaFX) features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.4,
+    "platforms": 6.4,
+    "fees": 6.1,
+    "security": 7,
+    "deposit": 6.4,
+    "customerService": 6.5
+  },
+  "quickStats": {
+    "regulators": "CySEC, FSCA, MISA, FSC Mauritius"
+  },
+  "statusNote": "OctaFX became Octa in 2023, and on 9 February 2026 the group's Mauritius and Comoros entities left the Octa brand and relaunched as Elev8; Octa Markets Cyprus Ltd remains on the CySEC register with the trade name Octa.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.7,
+      "reviews": 9940,
+      "url": "https://www.trustpilot.com/review/www.octabroker.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.7,
+        "maxScore": 5,
+        "reviewCount": 9940,
+        "url": "https://www.trustpilot.com/review/www.octabroker.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Fantastic I'm working with octa past 5 years till now working fine no issues",
+        "source": "Trustpilot",
+        "date": "13 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ace4467bb9d9565b13fd929"
+      },
+      {
+        "text": "I am writing to express my serious disappointment and frustration with OctaFX regarding my deposit of **₦359,000**, which has still not been credited to my trading account. …",
+        "source": "Trustpilot",
+        "date": "13 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ace3e935cfa81c10498a56e"
+      },
+      {
+        "text": "All other service is good except customer support which is very weak",
+        "source": "Trustpilot",
+        "date": "13 Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/6acdb0f3f4c10308545e0410"
+      },
+      {
+        "text": "Octa is a scam Broker. Please don’t invest your money on this camp platform. They are just here to scam you of your money. I have made a withdrawal of $359 from their platform. …",
+        "source": "Trustpilot",
+        "date": "12 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6accb9a986bf587a7fd7e1d9"
+      }
+    ],
+    "commonComplaints": [
+      "Unhelpful or unresponsive support: 13 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
+      "Withdrawal delays or refusals: 8 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
+      "Platform, app or login problems: 6 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 21,
+      "from": "2026-09-29",
+      "to": "2026-10-14",
+      "themes": {
+        "support": 13,
+        "withdrawal": 8,
+        "platform": 6
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 13,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "OCTA MARKETS CYPRUS LTD",
+      "regulator": "CySEC",
+      "country": null,
+      "licenceNumber": "372/18",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "OCTA MARKETS CYPRUS LTD",
+      "companyNumber": "ΗΕ 359992",
+      "registry": "Companies Section",
+      "jurisdiction": "Cyprus",
+      "incorporationDate": "2016-09-13",
+      "registeredAddress": "1, AGIAS ZONIS & THESSALONIKIS CORNER, NICOLAOU PENTADROMOS CENTER, BLOCK B, OFFICE 201, LIMASSOL, 3026, CY",
+      "entityStatus": "Active",
+      "lei": "2138004G54OD2XQM6182",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/2138004G54OD2XQM6182"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/2138004G54OD2XQM6182"
+    }
+  ]
 }

@@ -10,6 +10,7 @@
  * Dark, premium, keyboard-first — Linear / Arc browser aesthetic.
  */
 
+import { LogoMark } from '@/components/logo-mark';
 import Link from 'next/link';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -35,6 +36,7 @@ import {
   type BrokerEntity,
   type PropFirmEntity,
 } from '../_data/entities';
+import { brokerPath, firmPath } from '@/lib/routes';
 
 type Mode = 'all' | 'broker' | 'prop-firm';
 
@@ -92,7 +94,7 @@ function hydrateBroker(b: BrokerEntity): Result {
     logo: b.logo,
     logoColor: b.logoColor,
     trustScore: b.trustScore,
-    href: `/preview-hero/brokers/${b.slug}/`,
+    href: (brokerPath(b.slug) ?? '/brokers/'),
     subtitle: b.jurisdictions.slice(0, 3).join(' · ') || b.headquarters || '—',
     matchScore: 0,
   };
@@ -106,7 +108,7 @@ function hydratePropFirm(f: PropFirmEntity): Result {
     logo: f.logo,
     logoColor: f.logoColor,
     trustScore: f.trustScore,
-    href: `/preview-hero/firms/${f.slug}/`,
+    href: (firmPath(f.slug) ?? '/prop-firms/'),
     subtitle: `${f.evaluationModel} · ${f.profitSplit}`,
     matchScore: 0,
   };
@@ -169,7 +171,7 @@ export default function SearchClient() {
         router.push(results[selectedIndex].href);
       } else if (e.key === 'Escape') {
         if (query) setQuery('');
-        else router.push('/preview-hero/');
+        else router.push('/');
       }
     }
     window.addEventListener('keydown', onKey);
@@ -188,7 +190,6 @@ export default function SearchClient() {
   return (
     <div className="preview-hero-root relative isolate min-h-screen overflow-hidden">
       <div className="ph-mesh-bg" />
-      <div className="absolute inset-0 ph-grid-bg opacity-30" />
 
       <div className="relative z-10 mx-auto flex min-h-screen max-w-[900px] flex-col px-6 pb-8 pt-8 lg:pt-12">
         {/* Header */}
@@ -199,15 +200,15 @@ export default function SearchClient() {
           className="mb-6 flex items-center justify-between"
         >
           <Link
-            href="/preview-hero/"
-            className="ph-focus-ring inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs ph-glass transition-colors hover:text-white"
+            href='/'
+            className="ph-focus-ring inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] ph-glass transition-colors hover:text-white"
             style={{ color: 'var(--ph-text-2)' }}
           >
             <ArrowLeft className="h-3 w-3" />
-            Back to hero
+            Home
           </Link>
 
-          <div className="flex items-center gap-1.5 text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
+          <div className="flex items-center gap-1.5 text-[13px] uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
             <Sparkles className="h-3 w-3" style={{ color: 'var(--ph-cyan)' }} />
             Instant search
           </div>
@@ -237,7 +238,7 @@ export default function SearchClient() {
           className="relative mb-4"
         >
           <div className="absolute -inset-px rounded-2xl opacity-60" style={{
-            background: 'conic-gradient(from 180deg at 50% 50%, rgba(74,222,128,0.3), rgba(34,211,238,0.2), rgba(167,139,250,0.3), rgba(74,222,128,0.3))',
+            background: 'conic-gradient(from 180deg at 50% 50%, rgba(100, 160, 255,0.3), rgba(100, 200, 255,0.2), rgba(142, 164, 255,0.3), rgba(100, 160, 255,0.3))',
             filter: 'blur(16px)',
           }} />
           <div className="relative flex items-center gap-3 rounded-2xl ph-glass-strong px-5 py-4">
@@ -263,7 +264,7 @@ export default function SearchClient() {
                 <X className="h-4 w-4" style={{ color: 'var(--ph-text-3)' }} />
               </button>
             )}
-            <div className="hidden items-center gap-1 rounded-md border px-2 py-1 text-[10px] font-mono md:flex" style={{
+            <div className="hidden items-center gap-1 rounded-md border px-2 py-1 text-[13px] font-mono md:flex" style={{
               borderColor: 'var(--ph-border-subtle)',
               color: 'var(--ph-text-3)',
             }}>
@@ -289,7 +290,7 @@ export default function SearchClient() {
               key={m.id}
               type="button"
               onClick={() => setMode(m.id)}
-              className="ph-focus-ring rounded-full border px-3 py-1 text-xs font-medium transition-all"
+              className="ph-focus-ring rounded-full border px-3 py-1 text-[13px] font-medium transition-all"
               style={{
                 background: mode === m.id ? 'rgba(74, 222, 128, 0.12)' : 'transparent',
                 borderColor: mode === m.id ? 'rgba(74, 222, 128, 0.4)' : 'var(--ph-border-subtle)',
@@ -299,7 +300,7 @@ export default function SearchClient() {
               {m.label}
             </button>
           ))}
-          <div className="ml-auto text-[10px] uppercase tracking-[0.12em]" style={{ color: 'var(--ph-text-3)' }}>
+          <div className="ml-auto text-[13px] uppercase tracking-[0.12em]" style={{ color: 'var(--ph-text-3)' }}>
             {results.length} {results.length === 1 ? 'result' : 'results'}
             {query && ` · ${brokerCount} brokers · ${firmCount} firms`}
           </div>
@@ -332,7 +333,7 @@ export default function SearchClient() {
                 <div className="text-sm font-semibold" style={{ color: 'var(--ph-text-1)' }}>
                   No matches for &quot;{query}&quot;
                 </div>
-                <div className="mt-1 text-xs" style={{ color: 'var(--ph-text-3)' }}>
+                <div className="mt-1 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                   Try a shorter query or switch the filter mode
                 </div>
               </motion.div>
@@ -354,26 +355,11 @@ export default function SearchClient() {
                   className="ph-focus-ring flex items-center gap-3 rounded-xl p-3 transition-colors"
                   style={{
                     background: i === selectedIndex ? 'rgba(74, 222, 128, 0.08)' : 'transparent',
-                    border: `1px solid ${i === selectedIndex ? 'rgba(74,222,128,0.25)' : 'transparent'}`,
+                    border: `1px solid ${i === selectedIndex ? 'rgba(100, 160, 255,0.25)' : 'transparent'}`,
                   }}
                 >
                   {/* Logo */}
-                  <div
-                    className="flex h-10 w-10 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl"
-                    style={{
-                      background: `linear-gradient(135deg, ${r.logoColor}33 0%, ${r.logoColor}11 100%)`,
-                      border: `1px solid ${r.logoColor}55`,
-                      padding: isImageLogo(r.logo) ? 5 : 0,
-                      color: r.logoColor,
-                    }}
-                  >
-                    {isImageLogo(r.logo) ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={r.logo} alt="" className="h-full w-full object-contain" loading="lazy" />
-                    ) : (
-                      <span className="text-xs font-bold">{initialsOf(r.name)}</span>
-                    )}
-                  </div>
+                  <LogoMark logo={r.logo} name={r.name} logoColor={r.logoColor} size={44} />
 
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2">
@@ -386,21 +372,21 @@ export default function SearchClient() {
                         <Target className="h-3 w-3 flex-shrink-0" style={{ color: 'var(--ph-violet)' }} />
                       )}
                       <span
-                        className="rounded-full px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider"
+                        className="rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider"
                         style={{
-                          background: r.type === 'broker' ? 'rgba(74,222,128,0.1)' : 'rgba(167,139,250,0.1)',
+                          background: r.type === 'broker' ? 'rgba(100, 160, 255,0.1)' : 'rgba(142, 164, 255,0.1)',
                           color: r.type === 'broker' ? 'var(--ph-emerald)' : 'var(--ph-violet)',
                         }}
                       >
                         {r.type === 'broker' ? 'Broker' : 'Prop Firm'}
                       </span>
                     </div>
-                    <div className="truncate text-xs" style={{ color: 'var(--ph-text-3)' }}>
+                    <div className="truncate text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                       {r.subtitle}
                     </div>
                   </div>
 
-                  <div className="flex flex-shrink-0 items-center gap-2 text-xs" style={{ color: 'var(--ph-text-2)' }}>
+                  <div className="flex flex-shrink-0 items-center gap-2 text-[13px]" style={{ color: 'var(--ph-text-2)' }}>
                     <Star className="h-3 w-3" style={{ color: '#FBBF24' }} fill="#FBBF24" />
                     <span className="ph-money font-semibold">{r.trustScore.toFixed(1)}</span>
                     {i === selectedIndex && (
@@ -414,7 +400,7 @@ export default function SearchClient() {
         </div>
 
         {/* Hint bar */}
-        <div className="mt-4 flex items-center justify-center gap-5 text-[10px] uppercase tracking-[0.12em]" style={{ color: 'var(--ph-text-4)' }}>
+        <div className="mt-4 flex items-center justify-center gap-5 text-[13px] uppercase tracking-[0.12em]" style={{ color: 'var(--ph-text-4)' }}>
           <Hint label="navigate" keys={['↑', '↓']} />
           <Hint label="open" keys={['↵']} />
           <Hint label="clear" keys={['esc']} />
@@ -430,7 +416,7 @@ function Hint({ label, keys }: { label: string; keys: string[] }) {
       {keys.map((k) => (
         <kbd
           key={k}
-          className="rounded border px-1.5 py-0.5 font-mono text-[10px]"
+          className="rounded border px-1.5 py-0.5 font-mono text-[13px]"
           style={{
             borderColor: 'var(--ph-border-subtle)',
             background: 'rgba(255,255,255,0.02)',

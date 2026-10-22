@@ -3,7 +3,7 @@ title: "Taurex Review 2026: Dual FCA & CySEC Regulated Broker with Competitive R
 description: "Taurex review 2026: FCA (#688456) & CySEC (#395/20) dual-regulated, EUR/USD from 0.0 pips, $100 min deposit, London HQ. Rebranded from Zenfinex."
 slug: "taurex-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["taurex", "forex", "CFD", "review"]
 ---

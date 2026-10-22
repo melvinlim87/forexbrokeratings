@@ -1,127 +1,119 @@
-'use client';
-
-import { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-import { motion } from 'framer-motion';
-import { Award, ArrowRight, Shield, TrendingUp, Star } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { Award } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { getTopBrokers, brokers } from '@/lib/brokers';
+import RankedBrokerTable from '@/components/ranked/ranked-broker-table';
+import { checkedDate, eligibleBrokers, exclusionCounts, TOP_TIER_REGULATORS } from '@/lib/eligible-brokers';
+
+// Server component: the top 20 is computed at build time from lib/brokers-data.json,
+// lib/risk-report.json and lib/site-stats.json (see lib/eligible-brokers.ts).
+const counts = exclusionCounts();
+const top20 = eligibleBrokers.slice(0, 20);
 
 export default function RankingsPage() {
-  const rankedBrokers = getTopBrokers(10);
-  const [expandedBroker, setExpandedBroker] = useState<number | null>(null);
-
+  const lowestShown = top20[top20.length - 1];
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
-      <div className="container mx-auto px-4 py-6">
+      <div className="container mx-auto px-4 py-6 max-w-5xl">
         <div className="mb-6">
           <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
             <Award className="inline-block h-6 w-6 text-amber-500 mr-2" />
-            Forex Broker Rankings 2025
+            Forex Broker Rankings 2026
           </h1>
-          <p className="text-sm text-gray-600 dark:text-gray-400">Our comprehensive rankings based on regulation, trading conditions, platforms, and overall value.</p>
+          <p className="text-sm text-gray-600 dark:text-gray-400">
+            The {top20.length} highest-rated forex brokers out of {counts.eligible} that pass our checks. Every broker below is
+            operating, holds a licence we have confirmed at a top-tier regulator, and has no avoid or high-risk verdict. Data last
+            verified {checkedDate}.
+          </p>
         </div>
 
-        {/* Rankings Cards */}
-        <div className="space-y-3">
-          {rankedBrokers.map((broker, index) => (
-            <motion.div
-              key={broker.id}
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.3, delay: index * 0.05 }}
-            >
-              <Card className="overflow-hidden hover:shadow-lg transition-shadow">
-                <CardContent className="p-3">
-                  <div className="flex items-center gap-4">
-                    {/* Rank */}
-                    <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-white font-bold text-lg shadow-md">
-                      {index + 1}
-                    </div>
+        <Card className="mb-6">
+          <CardContent className="p-4 md:p-6">
+            <RankedBrokerTable brokers={top20} caption={`Top ${top20.length} forex brokers by rating`} />
+            {lowestShown && (
+              <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
+                Ranked by overall rating out of 10. Brokers with the same rating are listed alphabetically. The {top20.length}th
+                broker on this list is rated {lowestShown.rating}.
+              </p>
+            )}
+          </CardContent>
+        </Card>
 
-                    {/* Logo */}
-                    <div className="h-10 w-20 relative bg-gray-50 dark:bg-gray-800 rounded flex-shrink-0 overflow-hidden">
-                      <Image src={broker.logo} alt={broker.name} fill className="object-contain p-1" unoptimized />
-                    </div>
+        <div className="grid gap-6 md:grid-cols-2">
+          <Card>
+            <CardContent className="p-4 md:p-6">
+              <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-2">How this ranking works</h2>
+              <div className="space-y-3 text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                <p>
+                  We start from the {counts.operating} brokers we track that are operating, offer forex and are onboarding clients. A broker
+                  stays in the pool only if it holds a confirmed licence at one of these regulators: {TOP_TIER_REGULATORS.join(', ')}.
+                  A licence counts as confirmed when our verification pass marked that entity as regulated, and the table lists
+                  exactly those licences.
+                </p>
+                <p>
+                  We then remove any broker with an avoid or high-risk verdict in our{' '}
+                  <Link href="/safety/" className="text-blue-600 dark:text-blue-400 hover:underline">safety report</Link>.
+                  That took out {counts.flagged} operating brokers, and a further {counts.noLicence} were left out because we could
+                  not confirm a top-tier licence. The remaining {counts.eligible} are sorted by rating, and the table shows the first
+                  {' '}{top20.length}.
+                </p>
+                <p>
+                  Ratings are our overall scores out of 10. The full scoring method is on the{' '}
+                  <Link href="/methodology/" className="text-blue-600 dark:text-blue-400 hover:underline">methodology page</Link>.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
 
-                    {/* Info */}
-                    <div className="flex-1 min-w-0">
-                      <div className="flex items-center justify-between">
-                        <div>
-                          <h3 className="text-base font-semibold text-gray-900 dark:text-white">{broker.name}</h3>
-                          <p className="text-xs text-blue-600 dark:text-blue-400 font-medium">{broker.bestFor}</p>
-                        </div>
-                        <div className="flex items-center gap-2">
-                          <div className="flex items-center bg-amber-50 dark:bg-amber-900/20 rounded px-2 py-1">
-                            <Star className="w-4 h-4 text-amber-500 fill-amber-500 mr-1" />
-                            <span className="text-sm font-bold text-amber-700 dark:text-amber-400">{broker.rating}</span>
-                          </div>
-                        </div>
-                      </div>
-
-                      {/* Quick Stats */}
-                      <div className="flex items-center gap-4 mt-2 text-xs text-gray-500 dark:text-gray-400">
-                        <span>Min Deposit: <strong className="text-gray-700 dark:text-gray-300">${broker.minDeposit}</strong></span>
-                        <span>Spreads: <strong className="text-gray-700 dark:text-gray-300">{broker.spreads}</strong></span>
-                        <span>Instruments: <strong className="text-gray-700 dark:text-gray-300">{broker.tradingInstruments}+</strong></span>
-                      </div>
-
-                      {/* Regulations */}
-                      <div className="flex flex-wrap gap-1 mt-2">
-                        {broker.regulations.map(r => (
-                          <span key={r} className="text-[10px] font-medium text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20 px-1.5 py-0.5 rounded">
-                            <Shield className="inline h-2 w-2 mr-0.5" />{r}
-                          </span>
-                        ))}
-                      </div>
-
-                      {/* Expandable Review */}
-                      {expandedBroker === broker.id && (
-                        <div className="mt-3 pt-3 border-t border-gray-200 dark:border-gray-700">
-                          <p className="text-xs text-gray-600 dark:text-gray-400 mb-2">{broker.description}</p>
-                          <div className="grid grid-cols-2 gap-4 text-xs">
-                            <div>
-                              <h4 className="font-semibold text-green-600 dark:text-green-400 mb-1">Pros</h4>
-                              <ul className="space-y-0.5">
-                                {broker.pros.slice(0, 3).map((p, i) => (
-                                  <li key={i} className="text-gray-600 dark:text-gray-400">✓ {p}</li>
-                                ))}
-                              </ul>
-                            </div>
-                            <div>
-                              <h4 className="font-semibold text-red-600 dark:text-red-400 mb-1">Cons</h4>
-                              <ul className="space-y-0.5">
-                                {broker.cons.slice(0, 3).map((c, i) => (
-                                  <li key={i} className="text-gray-600 dark:text-gray-400">✗ {c}</li>
-                                ))}
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      )}
-
-                      {/* Actions */}
-                      <div className="flex items-center gap-2 mt-2">
-                        <Button size="sm" variant="outline" className="h-7 text-xs px-2" onClick={() => setExpandedBroker(expandedBroker === broker.id ? null : broker.id)}>
-                          {expandedBroker === broker.id ? 'Less' : 'More'}
-                        </Button>
-                        <Button size="sm" variant="outline" className="h-7 text-xs px-2" asChild>
-                          <Link href={`/broker/${broker.slug}`}>Full Review</Link>
-                        </Button>
-                        <Button size="sm" className="h-7 text-xs px-2 bg-blue-600 hover:bg-blue-700 text-white" asChild>
-                          <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer">Visit Broker</a>
-                        </Button>
-                      </div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </motion.div>
-          ))}
+          <Card>
+            <CardContent className="p-4 md:p-6">
+              <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-2">Reading the table</h2>
+              <dl className="space-y-3 text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                <div>
+                  <dt className="font-semibold text-gray-900 dark:text-white">Confirmed licences</dt>
+                  <dd>
+                    Top-tier regulators where we have confirmed a licence for at least one of the broker’s entities. Which entity
+                    opens your account depends on where you live, so check that entity before you deposit.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-gray-900 dark:text-white">Min. deposit</dt>
+                  <dd>The smallest first deposit we have on record. Some account types ask for more.</dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-gray-900 dark:text-white">EUR/USD cost</dt>
+                  <dd>
+                    The spread and commission we have on record. Where both are known, the all-in figure is the spread in pips times
+                    $10 plus the round-turn commission, per standard lot. Not recorded means we have no figure for it.
+                  </dd>
+                </div>
+              </dl>
+            </CardContent>
+          </Card>
         </div>
+
+        <Card className="mt-6">
+          <CardContent className="p-4 md:p-6">
+            <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-2">Where to go next</h2>
+            <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+              <li>
+                <Link href="/best/" className="text-blue-600 dark:text-blue-400 hover:underline">Best brokers by category</Link>:
+                the top five for ECN execution, lowest cost and beginners, on the same checks.
+              </li>
+              <li>
+                <Link href="/guides/how-to-choose/" className="text-blue-600 dark:text-blue-400 hover:underline">How to choose a forex broker</Link>:
+                a checklist for verifying a licence, comparing costs and testing a withdrawal.
+              </li>
+              <li>
+                <Link href="/compare/" className="text-blue-600 dark:text-blue-400 hover:underline">Broker comparison tool</Link>:
+                put up to three brokers side by side.
+              </li>
+              <li>
+                <Link href="/brokers/" className="text-blue-600 dark:text-blue-400 hover:underline">All forex brokers</Link>:
+                search and filter the full list of reviewed brokers.
+              </li>
+            </ul>
+          </CardContent>
+        </Card>
       </div>
     </div>
   );

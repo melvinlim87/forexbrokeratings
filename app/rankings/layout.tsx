@@ -1,10 +1,13 @@
 import { Metadata } from 'next';
+import { checkedDate, exclusionCounts } from '@/lib/eligible-brokers';
+
+const counts = exclusionCounts();
 
 export const metadata: Metadata = {
-  title: 'Forex Broker Rankings 2026 | Top Rated Brokers | Forex Broker Ratings',
-  description: 'Official forex broker rankings for 2026. Our expert-rated top 10 brokers based on regulation, spreads, platforms, and overall quality.',
+  title: 'Forex Broker Rankings 2026: Top 20 Brokers by Rating',
+  description: `The 20 highest-rated forex brokers of ${counts.eligible} with a confirmed top-tier licence and no avoid or high-risk verdict. Checked ${checkedDate}.`,
   alternates: {
-    canonical: '/rankings',
+    canonical: '/rankings/',
   },
 };
 

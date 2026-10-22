@@ -53,14 +53,14 @@ export function UserReviews({ brokerName, sources, quotes, overallSentiment, pro
             rel="noopener noreferrer"
             className="flex-1 bg-gray-800/50 rounded px-2 py-1.5 text-center hover:bg-gray-800/70 transition-colors block"
           >
-            <div className="text-[10px] text-gray-500 flex items-center justify-center gap-0.5">
+            <div className="text-xs text-gray-500 flex items-center justify-center gap-0.5">
               {source.platform}
               <ExternalLink className="h-2.5 w-2.5" />
             </div>
             <div className="flex items-center justify-center gap-0.5">
               <Star className="h-3 w-3 text-amber-400 fill-amber-400" />
               <span className="text-base font-bold text-white">{source.score}</span>
-              <span className="text-[10px] text-gray-500">/{source.maxScore}</span>
+              <span className="text-xs text-gray-500">/{source.maxScore}</span>
             </div>
           </a>
         ))}
@@ -71,7 +71,7 @@ export function UserReviews({ brokerName, sources, quotes, overallSentiment, pro
         <div className="grid grid-cols-2 gap-2 mb-2">
           <div>
             {prosCons.pros.slice(0, 3).map((pro, i) => (
-              <div key={i} className="text-[11px] text-gray-300 flex items-start gap-1 mb-0.5">
+              <div key={i} className="text-xs text-gray-300 flex items-start gap-1 mb-0.5">
                 <span className="text-emerald-400 mt-0.5 text-base">+</span>
                 <span className="line-clamp-1">{pro}</span>
               </div>
@@ -79,7 +79,7 @@ export function UserReviews({ brokerName, sources, quotes, overallSentiment, pro
           </div>
           <div>
             {prosCons.cons.slice(0, 3).map((con, i) => (
-              <div key={i} className="text-[11px] text-gray-300 flex items-start gap-1 mb-0.5">
+              <div key={i} className="text-xs text-gray-300 flex items-start gap-1 mb-0.5">
                 <span className="text-red-400 mt-0.5 text-base">−</span>
                 <span className="line-clamp-1">{con}</span>
               </div>
@@ -97,7 +97,7 @@ export function UserReviews({ brokerName, sources, quotes, overallSentiment, pro
             'bg-gray-800/20 border-gray-700/30'
           }`}>
             <p className="text-gray-300 italic line-clamp-2">&ldquo;{quote.text}&rdquo;</p>
-            <div className="flex items-center gap-2 text-[10px] text-gray-500 mt-0.5">
+            <div className="flex items-center gap-2 text-xs text-gray-500 mt-0.5">
               <span>{quote.source}</span>
               <span>{quote.date}</span>
             </div>
@@ -107,7 +107,7 @@ export function UserReviews({ brokerName, sources, quotes, overallSentiment, pro
       {quotes.length > 2 && (
         <button
           onClick={() => setShowAll(!showAll)}
-          className="mt-1.5 text-[10px] text-gray-500 hover:text-gray-300 flex items-center gap-0.5"
+          className="mt-1.5 text-xs text-gray-500 hover:text-gray-300 flex items-center gap-0.5"
         >
           {showAll ? <><ChevronUp className="h-3 w-3" />Less</> : <><ChevronDown className="h-3 w-3" />All {quotes.length} reviews</>}
         </button>

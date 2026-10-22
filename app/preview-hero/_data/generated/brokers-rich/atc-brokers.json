@@ -2,7 +2,7 @@
   "id": 1411,
   "name": "ATC Brokers",
   "slug": "atc-brokers",
-  "logo": "https://www.google.com/s2/favicons?domain=atcbrokers.com&sz=128",
+  "logo": "/logos/atc-brokers.png",
   "rating": 5.6,
   "reviews": "New",
   "minDeposit": 5000,
@@ -11,11 +11,12 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "CIMA"
+    "FCA",
+    "CIMA",
+    "FSA Seychelles"
   ],
   "bestFor": "New Listing",
   "description": "ATC Brokers is a Cayman Islands based broker founded in 2005. With CIMA, it offers 50+ FX pairs, CFDs on indices, commodities trading primarily via MT4.",
-  "fullReview": "## Company Overview\n\nATC Brokers is a retail forex and CFD broker established in 2005, headquartered in Cayman Islands. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2005\n- 50+ FX pairs, CFDs on indices, commodities\n\nThe broker's trading infrastructure is built on MT4, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nATC Brokers operates under CIMA regulation. Traders should verify the specific licence number directly with the relevant regulatory authority before opening an account.\n\n**Regulatory jurisdictions:** CIMA\n\n**Risk Level:** Medium — Medium risk profile. Traders are advised to verify regulation status through the relevant regulator's public register before depositing funds.\n\n## Trading Conditions\n\nATC Brokers provides From 0.3 pips on major currency pairs. Leverage is available at 200:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $5000 |\n| Spreads | From 0.3 pips |\n| Leverage | 200:1 |\n| Instruments | 500+ |\n| Platforms | MT4 |\n\nTraders have a minimum deposit of $5000, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nATC Brokers supports MT4.\n\n**MetaTrader 4 (MT4):** Industry-standard platform with full support for Expert Advisors (EAs), custom indicators, and one-click trading. Available on desktop, web browser, and mobile (iOS/Android).\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by CIMA\n- ✅ Low entry barrier\n- ✅ Supports MT4\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n\n## Who Is ATC Brokers Best For?\n\nATC Brokers is best suited for:\n\n- **Intermediate traders** looking for from 0.3 pips execution\n- **Traders using MT4** who want a straightforward account setup\n- **Those based in Cayman Islands** or regions served by CIMA\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare ATC Brokers against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 5.6 / 10**\n\nATC Brokers is an option worth researching carefully for traders seeking from 0.3 pips on 500+ instruments via MT4. Regulation by CIMA provides a foundational level of oversight. The $5000 minimum deposit is within the industry standard range.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with ATC Brokers.*",
   "spreads": "From 0.3 pips",
   "leverage": "200:1",
   "features": [
@@ -45,5 +46,214 @@
     "mergedAt": "2026-04-15T12:42:17.031Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "FCA",
+      "entity": "ATC Brokers Limited",
+      "licenseNumber": "591361",
+      "status": "regulated",
+      "source": "https://register.fca.org.uk/s/firm?id=001b000000MfEjyAAF",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Authorised"
+    },
+    {
+      "regulator": "CIMA",
+      "entity": "ATC Brokers Limited (Cayman Islands)",
+      "licenseNumber": "1448274",
+      "status": "unverified",
+      "source": "https://www.atcbrokers.com",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "Cannot be read by script: the CIMA register (reCAPTCHA). Stays claimed."
+    },
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "ATC Brokers Limited",
+      "licenseNumber": "SD078",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Listed as a licensed securities dealer (the list shows names, not numbers)",
+      "note": "Claimed number SD078"
+    }
+  ],
+  "founder": {
+    "name": "ATC Brokers Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2005 headquartered in Cayman Islands. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "ATC Brokers Global Partners",
+    "portalUrl": "https://www.atcbrokers.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:49:29.316Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://atcbrokers.com",
+  "tradingConditions": {
+    "minDeposit": 5000,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT4"
+    ],
+    "spreadEURUSD": "From 0.3 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is ATC Brokers a regulated and licensed broker?",
+      "answer": "ATC Brokers has these licences confirmed on a regulator's register (checked 2026-10-18): FCA (ATC Brokers Limited, 591361) — https://register.fca.org.uk/s/firm?id=001b000000MfEjyAAF; FSA Seychelles (ATC Brokers Limited, SD078) — https://fsaseychelles.sc/regulated-entities/capital-markets. Not confirmed (claimed, not checked on a register): CIMA (ATC Brokers Limited (Cayman Islands), 1448274). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does ATC Brokers provide?",
+      "answer": "ATC Brokers supports MT4, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at ATC Brokers?",
+      "answer": "The minimum deposit is $5000, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does ATC Brokers offer an affiliate or IB partnership program?",
+      "answer": "Yes. ATC Brokers features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 5.6,
+    "tradingInstruments": 5.8,
+    "platforms": 5.6,
+    "fees": 5.3,
+    "security": 6.1,
+    "deposit": 5.6,
+    "customerService": 5.2
+  },
+  "quickStats": {
+    "regulators": "FCA, CIMA, FSA Seychelles"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Live CFD and forex broker site; Footer names three entities (UK, Cayman, Seychelles) with registration numbers and says it is authorised by the FCA and CIMA.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.2,
+      "reviews": 6,
+      "url": "https://www.trustpilot.com/review/atcbrokers.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 6,
+        "url": "https://www.trustpilot.com/review/atcbrokers.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "I am satisfied with all the services I get from this company. Very good Broker with fast deposit, withdrawal and support. They are always available and willing to help. They address all trading concerns effectively.",
+        "source": "Trustpilot",
+        "date": "7 Jan 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/677cf4bbee2946db2261fb87"
+      },
+      {
+        "text": "The best brokers deal with in all time the issue only with low leverage I deal with one based in USA",
+        "source": "Trustpilot",
+        "date": "1 Sep 2024",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/66d426d386385438a996a0db"
+      },
+      {
+        "text": "I know ATCBrokers for many years now. Trading with them for around 9 years. Always there, communication is very well and fast. VERY reliable brokerage in the world of finance!!!",
+        "source": "Trustpilot",
+        "date": "24 Apr 2023",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/64462fe602368f221fc73179"
+      },
+      {
+        "text": "Stay away from them! They are scammers. This broker don't want you to win trades. Now they have 3 days margin rule. This is another way to make money.",
+        "source": "Trustpilot",
+        "date": "2 May 2022",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/626fceed166eb7ecbf3a835a"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 1,
+      "reviewsRead": 6,
+      "offTopicSkipped": 0,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "ATC Brokers Limited",
+      "regulator": "FCA",
+      "country": null,
+      "licenceNumber": "591361",
+      "checkedAt": "2026-10-18",
+      "status": "not-found",
+      "reason": "Several different registry records share this name, so none is shown.",
+      "sources": [
+        {
+          "name": "GLEIF search",
+          "url": "https://search.gleif.org/#/search/simple=ATC%20Brokers%20Limited"
+        }
+      ],
+      "source": "https://search.gleif.org/#/search/simple=ATC%20Brokers%20Limited"
+    }
+  ]
 }

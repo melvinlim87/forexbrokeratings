@@ -6,6 +6,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import ScoreRing from '@/components/ui/score-ring';
+import { brokerPath } from '@/lib/routes';
 
 const RANK_STYLES = [
   { border: 'border-amber-300 dark:border-amber-700', rank: 'text-amber-500', badge: 'bg-amber-500 text-white', icon: Trophy, label: 'Best Overall' },
@@ -48,7 +49,7 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
     )}>
       {style && (
         <div className="absolute top-0 right-0 z-10">
-          <Badge className={cn("rounded-bl-lg rounded-tr-lg px-2 py-1 text-[10px] font-bold gap-1", style.badge)}>
+          <Badge className={cn("rounded-bl-lg rounded-tr-lg px-2 py-1 text-xs font-bold gap-1", style.badge)}>
             <style.icon className="h-3 w-3" />
             {style.label}
           </Badge>
@@ -81,12 +82,12 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
               <h3 className="text-base font-semibold text-gray-900 dark:text-white truncate">{broker.name}</h3>
               <div className="flex items-center gap-1.5 flex-shrink-0 ml-2">
                 <ScoreRing score={broker.rating} size={40} strokeWidth={3} />
-                <Badge variant="secondary" className="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-[10px] px-1.5 py-0">
+                <Badge variant="secondary" className="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs px-1.5 py-0">
                   <ShieldCheck className="h-2.5 w-2.5 mr-0.5" />
                   Regulated
                 </Badge>
                 {broker.userReviewsData?.trustpilot && (
-                  <a href={broker.userReviewsData.trustpilot.url} target="_blank" rel="noopener noreferrer" aria-label={`${broker.name} TrustPilot rating: ${broker.userReviewsData.trustpilot.rating} out of 5`} className="flex items-center gap-0.5 bg-[#00b67a]/10 text-[#00b67a] rounded px-1.5 py-0.5 text-[10px] font-medium hover:bg-[#00b67a]/20 transition-colors">
+                  <a href={broker.userReviewsData.trustpilot.url} target="_blank" rel="noopener noreferrer" aria-label={`${broker.name} TrustPilot rating: ${broker.userReviewsData.trustpilot.rating} out of 5`} className="flex items-center gap-0.5 bg-[#00b67a]/10 text-[#00b67a] rounded px-1.5 py-0.5 text-xs font-medium hover:bg-[#00b67a]/20 transition-colors">
                     <Star className="h-2.5 w-2.5 fill-current" aria-hidden="true" />
                     {broker.userReviewsData.trustpilot.rating}/5
                   </a>
@@ -108,9 +109,12 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
 
             {/* Actions */}
             <div className="flex items-center gap-2 mt-2">
-              <Button size="sm" variant="outline" className="h-7 text-xs px-2.5" asChild>
-                <Link href={`/broker/${broker.slug}`} aria-label={`Read full review of ${broker.name}`}>Full Review</Link>
-              </Button>
+              {/* Firms outside the registry (e.g. some US stock brokers) have no review page. */}
+              {brokerPath(broker.slug) && (
+                <Button size="sm" variant="outline" className="h-7 text-xs px-2.5" asChild>
+                  <Link href={brokerPath(broker.slug)!} aria-label={`Read full review of ${broker.name}`}>Full Review</Link>
+                </Button>
+              )}
               <Button size="sm" className="h-7 text-xs px-2.5 bg-blue-600 hover:bg-blue-700 text-white gap-1" asChild>
                 <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${broker.name} broker website`}>
                   Visit Broker <ExternalLink className="h-3 w-3" aria-hidden="true" />

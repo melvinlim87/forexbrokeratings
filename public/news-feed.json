@@ -1,0 +1,3326 @@
+{
+ "generatedAt": "2026-10-22T09:15:50.308Z",
+ "note": "Headlines, summaries and figures come from the named official sources and link back to them. Not investment advice.",
+ "count": 200,
+ "sources": [
+  {
+   "id": "central-banks",
+   "name": "Central bank press feeds",
+   "status": "ok",
+   "items": 214
+  },
+  {
+   "id": "ons",
+   "name": "UK Office for National Statistics",
+   "status": "ok",
+   "items": 4
+  },
+  {
+   "id": "eurostat",
+   "name": "Eurostat",
+   "status": "ok",
+   "items": 4
+  },
+  {
+   "id": "abs",
+   "name": "Australian Bureau of Statistics",
+   "status": "ok",
+   "items": 1
+  },
+  {
+   "id": "bls",
+   "name": "US Bureau of Labor Statistics",
+   "status": "off",
+   "note": "off: api.bls.gov robots.txt disallows automated access (set BLS_API_OPT_IN=1 to override)"
+  },
+  {
+   "id": "fred",
+   "name": "FRED",
+   "status": "off",
+   "note": "off: no FRED_API_KEY in .env.local"
+  }
+ ],
+ "items": [
+  {
+   "id": "abs-cpi-monthly-2026-08",
+   "source": "Australian Bureau of Statistics",
+   "sourceUrl": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/monthly-consumer-price-index-indicator/latest-release",
+   "title": "Australia monthly CPI inflation: 4.0% a year in August 2026",
+   "summary": "Australia monthly CPI inflation was 4.0% a year in August 2026, up from 3.5% in July 2026.",
+   "publishedAt": "2026-10-22T09:14:19.193Z",
+   "publishedAtKind": "observed",
+   "region": "Australia",
+   "currencies": [
+    "AUD"
+   ],
+   "category": "inflation",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026-08",
+    "value": 4,
+    "unit": "%",
+    "previous": {
+     "period": "2026-07",
+     "value": 3.5
+    }
+   }
+  },
+  {
+   "id": "eurostat-namq_10_gdp-2026-q2",
+   "source": "Eurostat",
+   "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table",
+   "title": "Euro area GDP growth on the previous quarter: 0.6% in Q2 2026",
+   "summary": "Euro area GDP growth on the previous quarter was 0.6% in Q2 2026, up from 0.0% in Q1 2026.",
+   "publishedAt": "2026-10-22T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "growth",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026-Q2",
+    "value": 0.6,
+    "unit": "%",
+    "previous": {
+     "period": "2026-Q1",
+     "value": 0
+    }
+   }
+  },
+  {
+   "id": "boj-5efd81cff8",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+   "title": "Statistics on Securities Financing Transactions in Japan",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-21T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-70b79f1a9b",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/dl/loan/loos/release/loos2610.pdf",
+   "title": "Senior Loan Officer Opinion Survey (Oct.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-21T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "eurostat-sts_trtu_m-2026-08",
+   "source": "Eurostat",
+   "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table",
+   "title": "Euro area retail trade volume, change on the previous month: 0.1% in August 2026",
+   "summary": "Euro area retail trade volume, change on the previous month was 0.1% in August 2026, up from -0.6% in July 2026.",
+   "publishedAt": "2026-10-21T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "retail",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026-08",
+    "value": 0.1,
+    "unit": "%",
+    "previous": {
+     "period": "2026-07",
+     "value": -0.6
+    }
+   }
+  },
+  {
+   "id": "eurostat-une_rt_m-2026-08",
+   "source": "Eurostat",
+   "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+   "title": "Euro area unemployment rate (seasonally adjusted): 6.4% in August 2026",
+   "summary": "Euro area unemployment rate (seasonally adjusted) was 6.4% in August 2026, unchanged from July 2026.",
+   "publishedAt": "2026-10-21T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "jobs",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026-08",
+    "value": 6.4,
+    "unit": "%",
+    "previous": {
+     "period": "2026-07",
+     "value": 6.4
+    }
+   }
+  },
+  {
+   "id": "ecb-c89c45c477",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261021_1~d190f2c349.en.pdf",
+   "title": "Piero Cipollone: Pontes and Appia: unlocking opportunities for banks",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-21T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-c66aeb50a0",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261021~401d6c4b70.en.html",
+   "title": "Philip R. Lane: Euro liquidity lines and the international monetary system",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-21T04:15:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ons-d7g7-2026-sep",
+   "source": "Office for National Statistics",
+   "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+   "title": "UK CPI inflation: 3.5% a year in September 2026",
+   "summary": "UK CPI inflation was 3.5% a year in September 2026, up from 3.1% in August 2026. Next release: 18 November 2026.",
+   "publishedAt": "2026-10-20T23:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "inflation",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026 SEP",
+    "value": 3.5,
+    "unit": "%",
+    "previous": {
+     "period": "2026 AUG",
+     "value": 3.1
+    }
+   }
+  },
+  {
+   "id": "ecb-18ada44867",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261020~97e2e4bc38.en.html",
+   "title": "Frank Elderson: Interview with Die Presse",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-20T07:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "speeches",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ons-mgsx-2026-jul",
+   "source": "Office for National Statistics",
+   "sourceUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+   "title": "UK unemployment rate (aged 16 and over): 4.7% in July 2026",
+   "summary": "UK unemployment rate (aged 16 and over) was 4.7% in July 2026, down from 4.9% in June 2026. The ONS rate covers the three months to the month shown. Next release: 17 November 2026.",
+   "publishedAt": "2026-10-19T23:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "jobs",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026 JUL",
+    "value": 4.7,
+    "unit": "%",
+    "previous": {
+     "period": "2026 JUN",
+     "value": 4.9
+    }
+   }
+  },
+  {
+   "id": "ecb-69afe8bb3e",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261019~f0a3e053de.en.html",
+   "title": "Frank Elderson: From climate and nature risks to economic resilience and competitiveness",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-19T06:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-769c50703f",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/new-framework-supports-access-to-basic-transaction-services",
+   "title": "New framework supports access to basic transaction services",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua (RBNZ) has brought together public and private sector organisations to sign a Memorandum of Understanding (MoU) aimed at supporting access to basic transaction services in New Zealand.",
+   "publishedAt": "2026-10-18T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-e545c03081",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261017~7015ea3099.en.html",
+   "title": "Christine Lagarde: IMFC Statement",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-17T05:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "eurostat-prc_hicp_minr-2026-09",
+   "source": "Eurostat",
+   "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+   "title": "Euro area HICP inflation: 3.8% a year in September 2026",
+   "summary": "Euro area HICP inflation was 3.8% a year in September 2026, up from 3.2% in August 2026.",
+   "publishedAt": "2026-10-16T21:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "inflation",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026-09",
+    "value": 3.8,
+    "unit": "%",
+    "previous": {
+     "period": "2026-08",
+     "value": 3.2
+    }
+   }
+  },
+  {
+   "id": "fed-70363c9b20",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
+   "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-16T15:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-0b6a6c0a76",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/july/banknote-advisory-minutes-15-july",
+   "title": "Banknote imagery advisory group minutes – 15 July 2026",
+   "summary": "Meeting held 15 July 2026",
+   "publishedAt": "2026-10-16T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-36b701317c",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+   "title": "BOJ Current Account Balances by Sector (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-16T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-e0c053c7ae",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/october/david-roberts-tsc-reappointment",
+   "title": "David Roberts CV and questionnaire for the Treasury Select Committee",
+   "summary": "Published for the Treasury Select Committee",
+   "publishedAt": "2026-10-15T09:52:41.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-64065ebdd5",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/september/sonia-stakeholder-advisory-group-25-september-2026",
+   "title": "Minutes of the SONIA Stakeholder Advisory Group - 25 September 2026",
+   "summary": "The SONIA Stakeholder Advisory Group supports the Bank’s administration of SONIA by providing advice and technical input to the Bank and the SONIA Oversight Committee",
+   "publishedAt": "2026-10-15T08:27:59.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-974cb54458",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/about/press/koen_2026/ko261015a.htm",
+   "title": "Speech by Board Member KOEDA in Kumamoto (Economic Activity, Prices, and Monetary Policy in Japan)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-15T01:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "speeches",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-f4bb976041",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/paym/market/mkt261015a.pdf",
+   "title": "Summary of the \"Meeting on Market Operations\" (October 2026)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-15T01:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-b156b88e8e",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261014a.pdf",
+   "title": "The Fifteenth Tripartite Governors' Meeting among PBOC, BOJ, and BOK",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-14T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-2bed019ff1",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/rbnz-and-fma-outline-supervisory-expectations-on-cyber-and-ai-risks",
+   "title": "RBNZ and FMA outline supervisory expectations on cyber and AI risks",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua (RBNZ) and the Financial Markets Authority – Te Mana Tātai Hokohoko (FMA) have today outlined their supervisory expectations on cyber risks associated with frontier Artificial Intelligence (AI).",
+   "publishedAt": "2026-10-14T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-b31bcbd9e4",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/apra-and-rbnz-complete-joint-bank-stress-test-to-promote-trans-tasman-resilience",
+   "title": "APRA and RBNZ complete joint bank stress test to promote trans-Tasman resilience",
+   "summary": "The Australian Prudential Regulation Authority (APRA) and the Reserve Bank of New Zealand – Te Pūtea Matua (RBNZ) have completed the 2026 Trans-Tasman Stress Test, their first joint stress testing exercise since 2017.",
+   "publishedAt": "2026-10-14T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rba-6569ec680a",
+   "source": "Reserve Bank of Australia",
+   "sourceUrl": "https://www.rba.gov.au/media-releases/2026/mr-26-29.html",
+   "title": "Appointment of Chief Risk Officer",
+   "summary": "Media release number 2026-29: Rachael Phelan has been appointed as Chief Risk Officer at the RBA, leading our Risk function and responsible for the delivery of the Bank's risk strategy.",
+   "publishedAt": "2026-10-14T03:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Australia",
+   "currencies": [
+    "AUD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-81e2cc6a2a",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261014~e4ca33588e.en.html",
+   "title": "Frank Elderson: Ensuring resilience in the face of uncertainty",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-14T00:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-e40b81810f",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/money/ms/ms2609.pdf",
+   "title": "Money Stock (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-13T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-31a2bbd9d0",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261013~9db9bf4fd6.en.html",
+   "title": "Philip R. Lane: The AI opportunity for Europe",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-13T18:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-2405669fa7",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/september/money-markets-committee-minutes-september-2026",
+   "title": "Minutes of the Money Market Committee meeting – September 2026",
+   "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+   "publishedAt": "2026-10-13T15:04:27.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-150b8a36ed",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2609.pdf",
+   "title": "Basic Figures on Fails (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-13T07:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-7b652aff69",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/o_survey/ishiki2610.htm",
+   "title": "Results of the 107th Opinion Survey on the General Public's Views and Behavior",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-13T04:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-af611c135d",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2609.pdf",
+   "title": "Corporate Goods Price Index (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-12T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-e1b0934375",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2609.pdf",
+   "title": "Principal Figures of Financial Institutions (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-12T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-15b4b4b5fa",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+   "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-09T14:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-b3b3733d2d",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
+   "title": "CMORG holds sector-wide cloud outage simulation exercise",
+   "summary": "The Cross-Market Operational Resilience Group (CMORG) yesterday (8 October 2026) completed its biennial simulation exercise, known as SIMEX26, focused this year on a global cloud services disruption.",
+   "publishedAt": "2026-10-09T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-280f142164",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/finsys/macpru/mac261009a.pdf",
+   "title": "Twenty-fifth Meeting of the \"Council for Cooperation on Financial Stability\"",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-09T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-7984f6d03a",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261009a.pdf",
+   "title": "Amendment to \"Prices of Eligible Collateral\"",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-09T07:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-559b4014ef",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/imes/dps/dps26.htm",
+   "title": "IMES Discussion Paper Series (2026)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-09T02:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-e95750d1b7",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
+   "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-08T20:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-115092f33e",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261008~a10153d090.en.html",
+   "title": "Meeting of 9-10 September 2026",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-08T11:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-aa8623d070",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261008~3184e7d0d0.en.html",
+   "title": "Piero Cipollone: Interview with Corriere della Sera",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-08T06:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "speeches",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-4188a7fb34",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/brp/rer/rer261008.htm",
+   "title": "Regional Economic Report (Summary) (Oct. 2026)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-08T05:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-e50d48bbc8",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/br/bop_06/bpdata/diiqcy.htm",
+   "title": "Direct Investment by Region and Industry (2nd quarter 2026)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-07T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-93ac6415db",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/october/boe-announces-the-four-animals-that-will-feature-on-next-series-of-banknotes",
+   "title": "Bank of England announces the four animals that will feature on our next series of banknotes",
+   "summary": "The Atlantic puffin, barn owl, buff-tailed bumblebee and European hedgehog will represent UK wildlife and feature as the central images on our next series of banknotes.",
+   "publishedAt": "2026-10-07T23:01:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-eeb8f6b78f",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+   "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-07T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "boe-b68e8cdf28",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/june/fxjsc-legal-sub-committee-meeting-16-june-26",
+   "title": "Minutes of the London FXJSC Legal Sub Committee Meeting – 16 June 2026",
+   "summary": "The Bank of England provides the Secretariat to the London Foreign Exchange Joint Standing Committee (FXJSC) Legal Sub-Committee. The FXJSC is made up of market participants, infrastructure providers and the UK financial regulators.",
+   "publishedAt": "2026-10-07T13:36:25.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-9d960d719b",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/recruitment-for-two-new-assistant-governors-and-chief-of-staff-underway",
+   "title": "Recruitment for two new Assistant Governors and Chief of Staff underway",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua (RBNZ) has commenced recruitment for the two new roles of Assistant Governor Monetary Policy and Assistant Governor Payments and Cash.",
+   "publishedAt": "2026-10-07T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-62e40abc14",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/june/fxjsc-operations-sub-committee-meeting-16-june-2026",
+   "title": "Minutes of the London FXJSC Operations Sub-Committee Meeting – 16 June 2026",
+   "summary": "The Bank of England chairs the London Foreign Exchange Joint Standing Committee (FXJSC) Operations and Legal Sub-Committees. The FXJSC is made up of market participants, infrastructure providers and the UK financial regulators.",
+   "publishedAt": "2026-10-07T09:49:25.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-eb98212a0c",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/june/fxjsc-main-committee-meeting-24-june-2026",
+   "title": "Minutes of the London FXJSC Main Committee Meeting – 24 June 2026",
+   "summary": "The Bank of England chairs the London Foreign Exchange Joint Standing Committee (FXJSC), which is a forum for discussion of the wholesale foreign exchange market. The FXJSC is made up of market participants, infrastructure providers and the UK financial regulators.",
+   "publishedAt": "2026-10-07T09:08:40.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-32f0bb5287",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/october/regulatory-thresholds-set-to-shift-to-automatic-increases",
+   "title": "Regulatory thresholds set to shift to automatic increases",
+   "summary": "Proportionality is set to be improved for firms as over 100 regulatory thresholds could be automatically increased periodically.",
+   "publishedAt": "2026-10-07T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-a487a87985",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261007~6447350434.en.html",
+   "title": "Results of the September 2026 survey on credit terms and conditions in euro-denominated securities financing and OTC derivatives markets (SESFOD)",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-07T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-8a3d3e93de",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+   "title": "Amounts Outstanding in the Call Money Market (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-07T06:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-93f8de4196",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+   "title": "Consumption Activity Index",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-07T05:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-5848afbd4c",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2609.xlsx",
+   "title": "Market Operations by the Bank of Japan (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-06T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-7aee76005a",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2609.pdf",
+   "title": "Monetary Base and the Bank of Japan's Transactions (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-06T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-f5d9cc3a87",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2609.pdf",
+   "title": "Bank of Japan's Transactions with the Government (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-06T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-0c1b25134f",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/september/uk-money-markets-committee-minutes-september-2026",
+   "title": "Minutes of the UK Money Markets Code Sub-Committee – September 2026",
+   "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+   "publishedAt": "2026-10-06T13:07:03.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-5dae0e8c1e",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261006~0da978f159.en.html",
+   "title": "Piero Cipollone: Money in the digital age: digital euro, tokenisation and the role of central banks",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-06T13:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-cc53352957",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261006_1~0df91e4e44.en.html",
+   "title": "Frank Elderson: Effective supervision through timely remediation",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-06T13:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-985fd00dec",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261006~bc94400297.en.html",
+   "title": "Philip R. Lane: Interview with Ansa",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-06T07:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "speeches",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-a284ee3bb7",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
+   "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-05T20:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-def80eefc6",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/updates-to-the-october-mpr-and-november-fsr",
+   "title": "Updates to the October Monetary Policy Review and November Financial Stability Report",
+   "summary": "We have updated the media conference and publication arrangements for the October 2026 MPR and the November 2026 FSR.",
+   "publishedAt": "2026-10-05T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "ecb-517b42d1a3",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261005~1d8d998ef4.en.html",
+   "title": "Philip R. Lane: Diagnostic Challenges for ECB Monetary Policy",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-05T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-5b49adc708",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/research_data/gap/index.htm",
+   "title": "Output Gap, Potential Growth Rate, and Labor Market Indicators",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-05T05:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-f0d8958c05",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/conf/conf2610a.htm",
+   "title": "8th Conference on Nontraditional Data, Machine Learning, and Natural Language Processing in Macroeconomics (ECONDAT 2026 Fall Meeting)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-05T00:20:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-c068f92560",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2610.xlsx",
+   "title": "Sources of Changes in Current Account Balances (Projections for Oct.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-04T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-cadde35138",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
+   "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-02T20:45:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-fe551cc7e9",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
+   "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-02T20:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-59322cafa4",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
+   "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-10-02T15:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ecb-cb6784f470",
+   "source": "European Central Bank",
+   "sourceUrl": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261002~54c6b5672b.en.html",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "summary": "Press release from the European Central Bank.",
+   "publishedAt": "2026-10-02T13:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Eurozone",
+   "currencies": [
+    "EUR"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-591ac27573",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/october/appointment-of-members-of-the-edmc",
+   "title": "Appointment of members of the Enforcement Decision Making Committee (EDMC)",
+   "summary": "Following an external recruitment process, the Bank of England has appointed Carlos Conceicao and Alexander Justham as members of its Enforcement Decision Making Committee, with effect from September 2026.",
+   "publishedAt": "2026-10-02T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-fae2292097",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/other/col/col2609.xlsx",
+   "title": "Collateral Accepted by the Bank of Japan (End of Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-02T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-7fdac7718c",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2608.pdf",
+   "title": "Average Contract Interest Rates on Loans and Discounts (Aug.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-01T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-d09908cd37",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/tk/tankan09b.htm",
+   "title": "Tankan (Sept.): Comprehensive Data Set",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-01T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-ed07aa0fee",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+   "title": "Monetary Base (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-01T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-4f43fbabd0",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261001",
+   "title": "FDF and SNB enter into new profit distribution agreement",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-10-01T16:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-35de6b6efb",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/july/court-minutes-16-july-2026",
+   "title": "Minutes of the Meeting of the Court of Directors held on 16 July 2026",
+   "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+   "publishedAt": "2026-10-01T13:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-c82ec1302d",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf09.xlsx",
+   "title": "Sources of Changes in Current Account Balances and Market Operations (Sept.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-10-01T04:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-e6de72b52e",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/tk/tankan09a.htm",
+   "title": "Tankan (Sept.): Summary and Outline",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-30T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-fe1f52d0bd",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi260918.pdf",
+   "title": "Summary of Opinions at the Monetary Policy Meeting on September 17 and 18, 2026",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-30T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "fed-975ec4f251",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
+   "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-30T13:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-56be305e96",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/consultation-finds-strong-support-for-access-to-cash",
+   "title": "Consultation finds strong support for access to cash services",
+   "summary": "Today, we published findings from our Keeping Cash Local consultation about access to cash services, with new research on community views about cash services and cash use.",
+   "publishedAt": "2026-09-30T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-75e46dbef3",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/september-2026",
+   "title": "Financial Policy Committee Record – September 2026",
+   "summary": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
+   "publishedAt": "2026-09-30T09:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-a1daf7d913",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr260930a.pdf",
+   "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-30T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-5888bc85c3",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+   "title": "Liquidity Indicators in the JGB Markets (August)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-30T07:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-38119ffa5e",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2608.pdf",
+   "title": "Payment and Settlement Statistics (Aug.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-30T02:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ons-ihyq-2026-q2",
+   "source": "Office for National Statistics",
+   "sourceUrl": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihyq/qna",
+   "title": "UK GDP growth on the previous quarter: 0.5% in Q2 2026",
+   "summary": "UK GDP growth on the previous quarter was 0.5% in Q2 2026, down from 0.6% in Q1 2026. Next release: 12 November 2026.",
+   "publishedAt": "2026-09-29T23:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "growth",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026 Q2",
+    "value": 0.5,
+    "unit": "%",
+    "previous": {
+     "period": "2026 Q1",
+     "value": 0.6
+    }
+   }
+  },
+  {
+   "id": "fed-1478a16716",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260929a.htm",
+   "title": "Agencies publish resolution plan feedback letters for 15 banking organizations",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-29T20:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-10190fc089",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2608.pdf",
+   "title": "Services Producer Price Index (Aug.)",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-27T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-7b5cd63c28",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260731.pdf",
+   "title": "Minutes of the Monetary Policy Meeting on July 30 and 31, 2026",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-27T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "fed-5a0ccfacc3",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
+   "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-25T20:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-d8875c2c2a",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr260925a.pdf",
+   "title": "Conduct of Funds-Supplying Operations against Pooled Collateral",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-25T08:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-c551d95a37",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/september/market-participants-group-meeting-25-september-2026",
+   "title": "Minutes of the Market Participants Group meeting – 24 September 2026",
+   "summary": "The Market Participants Group (MPG) is a senior-level forum for financial market participants to share their views on relevant themes and narratives in financial markets with members of the Bank of England’s Monetary Policy Committee.",
+   "publishedAt": "2026-09-25T06:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-7c8a1fbd4d",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e13.htm",
+   "title": "(BOJ Review)The Expansion and Diversification of Private Credit Funds",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-25T05:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-acf2110e68",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e12.htm",
+   "title": "(BOJ Review) Granular Insights into Depositor Dynamics and Deposit Spreads in Japanese G-SIBs' Foreign Currency Deposits",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-25T05:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-cca12182e8",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+   "title": "Indicators for Core CPI",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-25T05:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boj-a041684c01",
+   "source": "Bank of Japan",
+   "sourceUrl": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+   "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
+   "summary": "Press release from the Bank of Japan.",
+   "publishedAt": "2026-09-24T23:50:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Japan",
+   "currencies": [
+    "JPY"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-a09909ffdb",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
+   "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-24T18:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-4369d45eef",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260924a.htm",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Sandy Spring Bank",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-24T15:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-00642587f7",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/reserve-bank-requests-tsb-to-commission-independent-report",
+   "title": "Reserve Bank requests TSB to commission independent report",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua is requesting an independent report from TSB under Section 95 of the Banking (Prudential Supervision) Act 1989.",
+   "publishedAt": "2026-09-24T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-f762029163",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/new-monetary-policy-committee-member-appointed",
+   "title": "New Monetary Policy Committee member appointed",
+   "summary": "A new internal member of the Monetary Policy Committee (MPC), Rebecca Williams, has been appointed by the Minister of Finance, Nicola Willis, on the recommendation of the RBNZ Board.",
+   "publishedAt": "2026-09-24T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-c3885d12c3",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
+   "title": "Monetary policy assessment of 24 September 2026",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-09-24T07:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "fed-bb3326ddb2",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
+   "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-22T20:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-ce047737c0",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/markets/market-notices/2026/september/foreign-currency-reserves-2026-market-notice-22-september-2026",
+   "title": "Foreign Currency Reserves 2026 – Market Notice 22 September 2026",
+   "summary": "Not for distribution, directly or indirectly, in or into the United States, Canada, Australia, Japan or any other jurisdiction where it is unlawful to distribute this announcement",
+   "publishedAt": "2026-09-22T15:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-7e071eee91",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260922",
+   "title": "Swiss balance of payments and international investment position",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-09-22T07:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-8351a92ce9",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/september/bank-of-england-announces-new-office-space-in-leeds",
+   "title": "Bank of England announces new office space in Leeds",
+   "summary": "The Bank of England has secured a new long-term premises in Leeds, marking a major milestone in its commitment to build its presence in the region.",
+   "publishedAt": "2026-09-21T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-bdb4dd663a",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/reserve-bank-welcomes-findings-of-independent-review-of-covid-19-monetary-policy",
+   "title": "Reserve Bank welcomes findings of independent review of Covid-19 monetary policy",
+   "summary": "Board Chair Rodger Finlay has welcomed the findings of the Independent review of Covid-19 monetary policy released today by the Minister of Finance.",
+   "publishedAt": "2026-09-21T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-d8b5ff1b80",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/rbnz-leaders-visit-dunedin-to-understand-how-the-local-economy-is-evolving",
+   "title": "RBNZ leaders visit Dunedin to understand how the local economy is evolving",
+   "summary": "Governor Anna Breman, alongside External Monetary Policy Committee member Prasanna Gai and Board Chair Rodger Finlay, visited Dunedin to meet with local communities and businesses from key sectors in the regional centre.",
+   "publishedAt": "2026-09-21T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-5af1f88b34",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/markets/market-notices/2026/september/foreign-currency-reserves-2026-market-notice-21-september-2026",
+   "title": "Foreign Currency Reserves 2026 – Market Notice 21 September 2026",
+   "summary": "Not for distribution, directly or indirectly, in or into the United States, Canada, Australia, Japan or any other jurisdiction where it is unlawful to distribute this announcement",
+   "publishedAt": "2026-09-21T11:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-205b5c1927",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918b.htm",
+   "title": "Federal Reserve Board announces termination of enforcement action with SNB Bancshares and Bank of Eufaula",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-18T15:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-2d9f2c4328",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918a.htm",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of Northstar Bank, former employee of American Express Travel Related Services Company, Inc., and former employee of Regions Bank",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-18T15:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-6a86e24810",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/july/minutes-of-the-transaction-and-post-trade-reporting-harmonisation-taskforce-july-2026",
+   "title": "Minutes of the Transaction and Post-trade Reporting Harmonisation Taskforce - July 2026",
+   "summary": "The Transaction and Post-trade Reporting Harmonisation Taskforce, through its three working groups, will help inform the design of the Bank and FCA’s long-term approach to harmonising UK MiFIR, UK EMIR and UK SFTR reporting requirements",
+   "publishedAt": "2026-09-18T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "ons-j5ek-2026-aug",
+   "source": "Office for National Statistics",
+   "sourceUrl": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j5ek/drsi",
+   "title": "UK retail sales volume, change on the previous month: 0.5% in August 2026",
+   "summary": "UK retail sales volume, change on the previous month was 0.5% in August 2026, up from -0.6% in July 2026. Computed from the ONS retail sales volume index (series J5EK). Next release: 23 October 2026.",
+   "publishedAt": "2026-09-17T23:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "retail",
+   "impact": "high",
+   "language": "en",
+   "data": {
+    "period": "2026 AUG",
+    "value": 0.4849660523763344,
+    "unit": "%",
+    "previous": {
+     "period": "2026 JUL",
+     "value": -0.5785920925747479
+    }
+   }
+  },
+  {
+   "id": "boe-3c979d9a69",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/september/mpc-dates-for-2027",
+   "title": "Monetary Policy Committee dates for 2027",
+   "summary": "2027 confirmed dates",
+   "publishedAt": "2026-09-17T13:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-e46a9793f1",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/september/the-governor-interview-transcript-17-september-2026",
+   "title": "Transcript of the Governor's pooled broadcast interview given on 17 September 2026",
+   "summary": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+   "publishedAt": "2026-09-17T13:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "speeches",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-7225828dd5",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/maori-access-to-capital-ma2k-snapshot-2026",
+   "title": "Māori access to capital (MA2K) snapshot 2026",
+   "summary": "Te Pūtea Matua – Reserve Bank of New Zealand has today published the 2026 Māori Access to Capital (MA2K) Snapshot, providing an updated industry-level view of Māori access to capital across participating banks, alongside the latest available aggregate system-level information.",
+   "publishedAt": "2026-09-17T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-4bc8e232bf",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026",
+   "title": "Bank rate maintained at 3.75% - September 2026 Monetary Policy Summary and Minutes",
+   "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+   "publishedAt": "2026-09-17T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "boe-623a738e40",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/markets/market-notices/2026/asset-purchase-facility-gilt-sales-market-notice-17-september-2026",
+   "title": "Asset Purchase Facility: Gilt Sales – Market Notice 17 September 2026",
+   "summary": "This Market Notice outlines the Bank Executive’s approach to implementing the Monetary Policy Committee’s (MPC) decision to unwind the gilts held for monetary policy purposes in the Asset Purchase Facility (APF).",
+   "publishedAt": "2026-09-17T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-637278426c",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-september-2026",
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - September 2026",
+   "summary": "Exchange of letters between the Governor and the Chancellor",
+   "publishedAt": "2026-09-17T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-c8dfd4a79a",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/letter/2026/exchange-of-letters-between-the-governor-and-the-chancellor-regarding-qt-and-the-apf",
+   "title": "Exchange of letters between the Governor and the Chancellor regarding QT and the APF - September 2026",
+   "summary": "Exchange of letters between the Governor and the Chancellor",
+   "publishedAt": "2026-09-17T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-96bceaa064",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-16T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "fed-fe283a4d73",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-16T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "boe-da408f3c0b",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/september/chancellor-announces-boe-appointments",
+   "title": "Chancellor announces Bank of England appointments",
+   "summary": "His Majesty the King and the Chancellor have appointed three new non-executive directors to the Bank of England’s Court of Directors",
+   "publishedAt": "2026-09-16T14:03:08.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-a9e578f0fd",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/exploring-the-future-of-banking-in-new-zealand",
+   "title": "Exploring the future of banking in New Zealand",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua (RBNZ) has today published a Future of Banking study exploring how banking in New Zealand could evolve over the next decade.",
+   "publishedAt": "2026-09-16T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-a7c708b3f4",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/reserve-bank-announces-leadership-changes-as-assistant-governor-karen-silk-prepares-to-depart",
+   "title": "Reserve Bank announces leadership changes as Assistant Governor Karen Silk prepares to depart",
+   "summary": "Reserve Bank of New Zealand – Te Pūtea Matua Assistant Governor Money Karen Silk will leave the Bank in December, after more than four years with the organisation.",
+   "publishedAt": "2026-09-15T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-e58ba38bcb",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-08",
+   "title": "Statistical Notice 2026/08 - Changes to the criteria for monthly form BT reporting",
+   "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+   "publishedAt": "2026-09-15T09:21:31.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-8d64e47c57",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/march/minutes-of-the-securities-lending-committee-meeting-march-2026",
+   "title": "Minutes of the Securities Lending Committee meeting – March 2026",
+   "summary": "The Securities Lending Committee is a forum for market participants and authorities to discuss the UK securities lending market.",
+   "publishedAt": "2026-09-15T08:09:58.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-d9b51c6354",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260914",
+   "title": "2026 Carl Menger Award",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-09-14T16:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-00fafe3545",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/rbnz-to-regulate-and-supervise-the-high-value-clearing-system",
+   "title": "RBNZ to regulate and supervise the High Value Clearing System",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua will now regulate and supervise the High Value Clearing System, under the Financial Market Infrastructures Act 2021. This follows the Minister of Finance’s decision to designate the system on the Reserve Bank’s recommendation.",
+   "publishedAt": "2026-09-14T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-6e57909843",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/rbnz-releases-near-final-dta-standards-and-licensing-questions",
+   "title": "Reserve Bank releases near-final DTA standards and licensing questions for regulated deposit takers",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua has published near-final versions of four Deposit Takers Act 2023 (DTA) standards, consultation submissions, and the questions that existing banks and non-bank deposit takers will need to answer if they are applying for a DTA licence.",
+   "publishedAt": "2026-09-13T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-543e9b537d",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260911a.htm",
+   "title": "Agencies seek comment on proposed third-party risk management guidance and issue statement on community bank engagement with core service providers",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-09-11T14:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-f466903e97",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/09/bank-canada-board-launches-process-fill-external-deputy-governor-position/",
+   "title": "Bank of Canada Board launches process to fill external Deputy Governor position",
+   "summary": "The Board of Directors of the Bank of Canada has initiated a recruitment process to fill the external Deputy Governor position left vacant by the appointment of Nicolas Vincent as a full-time Deputy Governor.",
+   "publishedAt": "2026-09-10T11:00:09.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-fd794c5bfd",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/september/statement-announcing-governors-interview",
+   "title": "Announcement of the publication of the Governor's interview transcript",
+   "summary": "Statement from the Bank of England",
+   "publishedAt": "2026-09-10T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "speeches",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-f7e0d24d0c",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/securing-the-future-the-role-of-the-repo-market",
+   "title": "Securing the future: the role of the repo market",
+   "summary": "In a speech delivered today at the KangaNews Debt Capital Markets Summit in Auckland, Reserve Bank Assistant Governor Money, Karen Silk, highlighted the growing importance of the repo market in supporting financial market liquidity, monetary policy implementation, and financial system resilience.",
+   "publishedAt": "2026-09-08T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-7a92115a8e",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/rbnz-approves-entry-of-first-non-bank-member-to-exchange-settlement-account-system",
+   "title": "RBNZ approves entry of first non-bank member to Exchange Settlement Account System (ESAS)",
+   "summary": "This follows the completion of the ESAS Access Review which was conducted to assess whether the 30-year access criteria were still fit for purpose in a rapidly changing finance eco-system.",
+   "publishedAt": "2026-09-07T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-ddc3a7697f",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/09/bank-canada-unveils-new-vertical-20-bank-note/",
+   "title": "Bank of Canada unveils new vertical $20 bank note",
+   "summary": "Her Excellency the Right Honourable Louise Arbour, Governor General of Canada, and the Honourable Wayne Long, Secretary of State (Canada Revenue Agency and Financial Institutions), joined Bank of Canada Governor Tiff Macklem today at an event to unveil Canada’s new vertical $20 bank note featuring…",
+   "publishedAt": "2026-09-03T13:20:16.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-19aad76014",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260902",
+   "title": "Federal Council appoints Christoph Ammann as new President of SNB Bank Council",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-09-02T10:15:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-c3283b5359",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/09/fad-press-release-2026-09-02/",
+   "title": "Bank of Canada maintains the policy rate at 2¼%",
+   "summary": "The Bank of Canada today held its target for the overnight rate at 2.25%, with the Bank Rate at 2.5% and the deposit rate at 2.20%.",
+   "publishedAt": "2026-09-02T09:47:53.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-8c2b4ddd1d",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/ocr-increased-by-25-basis-points-to-2-75",
+   "title": "OCR increased by 25 basis points to 2.75%",
+   "summary": "Monetary Policy Statement media release and the MPC’s Record of Meeting, which summarises the committee's discussions.",
+   "publishedAt": "2026-09-01T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-0f3773802b",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/august/delay-to-the-november-2026-rtgs-standards-release",
+   "title": "Delay to the November 2026 RTGS standards release",
+   "summary": "Bank of England statement",
+   "publishedAt": "2026-08-27T13:16:29.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-b5566fcaa7",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
+   "title": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-08-19T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-e1b8f71c6e",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/08/rbnz-explores-issues-facing-nzs-payments-system",
+   "title": "RBNZ explores issues facing New Zealand's payments system",
+   "summary": "We are seeking feedback on the issues we have identified with our payments system, and the proposed areas of work needed to address these.",
+   "publishedAt": "2026-08-17T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-2a844e91d9",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260817",
+   "title": "New Director at Study Center Gerzensee",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-08-17T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-5ede4dfd6a",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/08/reserve-bank-maintains-loan-to-value-ratio-settings",
+   "title": "Reserve Bank maintains Loan-to-Value Ratio (LVR) settings",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua’s Financial Policy Committee (FPC) has decided to maintain current LVR settings in its annual review of macroprudential policy.",
+   "publishedAt": "2026-08-13T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-c11a6ea7ce",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260812",
+   "title": "Swiss National Bank welcomes measures to strengthen ‘too big to fail’ regulations",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-08-12T12:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-298edbe9ca",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/08/strong-relationships-maintained-in-latest-rbnz-relationship-charter-survey",
+   "title": "Strong relationships maintained in latest RBNZ Relationship Charter survey",
+   "summary": "The Reserve Bank of New Zealand Te Pūtea Matua's engagement with regulated entities continues to be based on strong relationships, according to the results of the 2026 Relationship Charter survey.",
+   "publishedAt": "2026-08-12T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-c87ec759ed",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/08/rbnz-outlines-priorities-for-a-resilient-and-enabling-financial-system",
+   "title": "RBNZ outlines priorities for a resilient and enabling financial system",
+   "summary": "Assistant Governor Financial Stability Angus McGregor highlighted the importance of financial stability and outlined priorities shaping our prudential regulation approach in remarks delivered today at the Financial Services Council Conference.",
+   "publishedAt": "2026-08-12T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-3be2bc22d4",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/markets/london-foreign-exchange-joint-standing-committee/results-of-the-semi-annual-fx-turnover-survey-april-2026",
+   "title": "Results of the Semi-Annual FX Turnover Surveys in April 2026",
+   "summary": "In April 2026, 25 financial institutions active in the UK foreign exchange (FX) market participated in the semi-annual turnover survey for the Foreign Exchange Joint Standing Committee (FXJSC). The survey results are summarised below.",
+   "publishedAt": "2026-08-11T13:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-157dfe782d",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/08/consultation-on-a-prudential-levy-opens",
+   "title": "Consultation on a prudential levy opens",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua has today released a consultation document on the introduction of a prudential levy. This consultation is being undertaken on behalf of the Minister of Finance. This initiative was announced as part of the Government’s Budget 2026.",
+   "publishedAt": "2026-08-10T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-eb897a96b3",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/08/rbnz-leadership-continues-regional-engagement-in-nelson-tasman",
+   "title": "RBNZ leadership continues regional engagement to hear first-hand economic perspectives in Nelson-Tasman",
+   "summary": "Reserve Bank of New Zealand (RBNZ) Governor Dr Anna Breman, Board Member Jeremy Banks, External Monetary Policy Committee Member Carl Hansen, and Director of Stakeholder Engagement Naomi Mitchell have travelled to Nelson-Tasman to engage with local businesses, industries, and communities as part of…",
+   "publishedAt": "2026-08-06T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-0a51c0279d",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/statistics/notice/2026/green-notice-2026-02",
+   "title": "Green notice 2026/02",
+   "summary": "Green notices cover significant and/or significant proposals for Bank of England reporting. If any of these proposals are finalised and are to be implemented, they will appear in a statistical notice.",
+   "publishedAt": "2026-08-06T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-b7b48800d9",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/june/ai-consortium-minutes-3-june-2026",
+   "title": "Artificial Intelligence Consortium minutes – June 2026",
+   "summary": "The Artificial Intelligence Consortium (AIC) aims to provide a platform for public-private engagement to further dialogue on the capabilities, development, deployment, use, and potential risks of artificial intelligence (AI) in UK financial services.",
+   "publishedAt": "2026-08-05T10:51:26.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-f55168d697",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/august/appointment-of-chair-and-deputy-chair-of-the-edmc",
+   "title": "Appointment of Chair and Deputy Chair of the Enforcement Decision Making Committee (EDMC)",
+   "summary": "Following an external recruitment process, the Bank of England (the Bank) has appointed Nicholas Segal as Chair of its Enforcement Decision Making Committee (EDMC), and Peter King as Deputy Chair, with effect from 1 August 2026.",
+   "publishedAt": "2026-08-03T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-40f33b5074",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/08/strong-public-interest-in-cash-consultation",
+   "title": "Strong public interest in cash consultation",
+   "summary": "The Keeping Cash Local consultation has now closed with nearly 6000 responses received, and findings are expected to be released in late September.",
+   "publishedAt": "2026-08-02T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-0a3d745434",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/07/g7-2026-cross-border-coordination-exercise-cbce/",
+   "title": "G7 2026 Cross-Border Coordination Exercise (CBCE)",
+   "summary": "The G7 Cyber Expert Group (CEG) successfully concluded its 2026 Cross-border coordination exercise (CBCE) on May 18, 2026. This exercise demonstrates the Group’s ongoing commitment to strengthening cyber resilience across the G7 financial sector.",
+   "publishedAt": "2026-07-31T09:30:53.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-e15c7b2f3d",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260731",
+   "title": "Interim results of the Swiss National Bank as at 30 June 2026",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-07-31T05:15:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-d8037ab9de",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/july/court-minutes-4-june-2026",
+   "title": "Minutes of the Meeting of the Court of Directors held on 4 June 2026",
+   "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+   "publishedAt": "2026-07-30T13:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-ed379823e6",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/july-2026",
+   "title": "Bank Rate maintained at 3.75% - July 2026 Monetary Policy Summary and Minutes",
+   "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+   "publishedAt": "2026-07-30T11:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "fed-b31df595e9",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-07-29T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-1ba232d040",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/07/rbnz-deputy-chair-appointed",
+   "title": "RBNZ Deputy Chair appointed",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua welcomes the elevation of Byron Pepper to the role of Deputy Chair of its Board.",
+   "publishedAt": "2026-07-29T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-41d6d28278",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/",
+   "title": "Bank of Canada publishes its 2027 schedule for policy interest rate announcements and other major publications",
+   "summary": "The Bank of Canada today published its 2027 schedule for policy interest rate announcements and the release of the quarterly Monetary Policy Report.",
+   "publishedAt": "2026-07-27T10:00:38.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-a0f3ed1d3f",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/letter/2026/letter-from-the-governor-to-the-daily-mail",
+   "title": "Letter from the Governor to the Daily Mail",
+   "summary": "Letter from Governor Andrew Bailey to the Daily Mail on the subject of AI and cyber-attacks",
+   "publishedAt": "2026-07-23T16:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-d906798ddd",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/july/pra-consults-on-updated-guidance-for-friendly-society-amalgamations-and-transfers",
+   "title": "PRA consults on updated guidance for friendly society amalgamations and transfers",
+   "summary": "The proposals would provide more detail on the PRA’s approach to Part VIII transactions, helping firms plan amalgamations and transfers more efficiently.",
+   "publishedAt": "2026-07-22T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-8a29a88cd6",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/july/pra-fines-hdi-global-se-4165000-for-inaccurate-reporting",
+   "title": "PRA fines HDI Global SE £4,165,000 for inaccurate reporting of FSCS Liabilities and FSCS Fee Tariff data",
+   "summary": "The Prudential Regulation Authority (PRA) has imposed a financial penalty of £4,165,000 on HDI Global SE in connection with the submission of incorrect data to the PRA.",
+   "publishedAt": "2026-07-20T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-7d4691b59e",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/07/fad-press-release-2026-07-15/",
+   "title": "Bank of Canada maintains the policy rate at 2¼%",
+   "summary": "The Bank of Canada today held its target for the overnight rate at 2.25%, with the Bank Rate at 2.5% and the deposit rate at 2.20%.",
+   "publishedAt": "2026-07-15T09:47:46.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "boe-649a1d72f1",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/july/pra-and-fca-propose-new-captive-insurance-regime-to-drive-uk-growth-and-competitiveness",
+   "title": "PRA and FCA propose new captive insurance regime to drive UK growth and competitiveness",
+   "summary": "Innovative new proposals aim to establish the UK as a centre for the fast-growing captive insurance market.",
+   "publishedAt": "2026-07-14T14:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-bf29247366",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/june/money-markets-committee-minutes-june-2026",
+   "title": "Minutes of the Money Market Committee meeting – June 2026",
+   "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+   "publishedAt": "2026-07-13T12:32:45.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-b8a56032ca",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/07/speech-by-paul-conway",
+   "title": "Speech by Paul Conway: Finding signal in the inflation noise",
+   "summary": "In a speech delivered today at an event hosted by BusinessNZ in Wellington, Chief Economist, Paul Conway, discussed the fallout from the conflict in the Middle East, and how inflation expectations and price-setting behaviour will influence the path of interest rates as we return inflation back to…",
+   "publishedAt": "2026-07-13T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "speeches",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-238ab80855",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/july/uk-financial-regulators-to-begin-overseeing-critical-third-parties-announced-by-hmt",
+   "title": "UK financial regulators to begin overseeing Critical Third Parties announced by HM Treasury",
+   "summary": "The Bank of England, the Prudential Regulation Authority and the Financial Conduct Authority will start overseeing the first Critical Third Parties on Monday 13 July 2026, following designation by HM Treasury.",
+   "publishedAt": "2026-07-10T09:15:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-2674fe6f06",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
+   "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-07-09T19:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-569788985d",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
+   "title": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-07-08T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "boe-dda534573b",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/june/uk-money-markets-committee-minutes-june-2026",
+   "title": "Minutes of the UK Money Markets Code Sub-Committee – June 2026",
+   "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+   "publishedAt": "2026-07-08T14:52:13.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-a4f934bef0",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/letter/2026/letter-from-the-governor-to-joe-powell",
+   "title": "Letter from the Governor to Joe Powell MP",
+   "summary": "Letter from the Governor",
+   "publishedAt": "2026-07-08T14:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-a5ab2ca374",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-07",
+   "title": "Statistical Notice 2026/07 - Bank of England Levy: Notification Document Levy Year 2026/27",
+   "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+   "publishedAt": "2026-07-08T10:09:46.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-4bcfd303df",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/07/ocr-increased-to-2-50-to-return-inflation-to-2-percent",
+   "title": "OCR increased to 2.50% to return inflation to 2%",
+   "summary": "Monetary Policy Review media release and the MPC’s Record of Meeting, which summarises the committee's discussions, leading to the decision.",
+   "publishedAt": "2026-07-07T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-ec22588d6d",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/july-2026",
+   "title": "Financial Policy Committee Record – July 2026",
+   "summary": "Our Financial Policy Committee (FPC) meets to identify risks to financial stability and agree policy actions aimed at safeguarding the resilience of the UK financial system.",
+   "publishedAt": "2026-07-07T09:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-a53787b2c3",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/news/2026/july/boe-appoints-rhys-phillips-as-the-new-chief-cashier",
+   "title": "Bank of England appoints Rhys Phillips as the new Chief Cashier",
+   "summary": "The Governor of the Bank of England, Andrew Bailey, has announced that Rhys Phillips will be the next Chief Cashier and Director of Notes. He will take up the role on 19 October 2026.",
+   "publishedAt": "2026-07-06T09:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-2b367ba2ad",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/march/fxjsc-main-committee-meeting-26-march-2026",
+   "title": "Minutes of the London FXJSC Main Committee Meeting – 26 March 2026",
+   "summary": "The Bank of England chairs the London Foreign Exchange Joint Standing Committee (FXJSC), which is a forum for discussion of the wholesale foreign exchange market. The FXJSC is made up of market participants, infrastructure providers and the UK financial regulators.",
+   "publishedAt": "2026-07-02T09:26:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-3eb902b944",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/march/fxjsc-legal-sub-committee-meeting-17-march-2026",
+   "title": "Minutes of the London FXJSC Legal Sub Committee Meeting – 17 March 2026",
+   "summary": "The Bank of England provides the Secretariat to the London Foreign Exchange Joint Standing Committee (FXJSC) Legal Sub-Committee. The FXJSC is made up of market participants, infrastructure providers and the UK financial regulators.",
+   "publishedAt": "2026-07-02T09:26:00.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boe-c638db8642",
+   "source": "Bank of England",
+   "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/march/fxjsc-operations-sub-committee-meeting-18-march-2026",
+   "title": "Minutes of the London FXJSC Operations Sub-Committee Meeting – 18 March 2026",
+   "summary": "The Bank of England chairs the London Foreign Exchange Joint Standing Committee (FXJSC) Operations and Legal Sub-Committees. The FXJSC is made up of market participants, infrastructure providers and the UK financial regulators.",
+   "publishedAt": "2026-07-02T08:48:44.000Z",
+   "publishedAtKind": "official",
+   "region": "UK",
+   "currencies": [
+    "GBP"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-be8b9963dd",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260702",
+   "title": "Publication of Financial Stability Report 2026",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-07-02T04:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-306a4e41f5",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/07/rbnz-appoints-assistant-governor-financial-stability",
+   "title": "RBNZ appoints Assistant Governor Financial Stability",
+   "summary": "Reserve Bank of New Zealand Governor Anna Breman has appointed Angus McGregor as Assistant Governor Financial Stability following an extensive recruitment process.",
+   "publishedAt": "2026-07-01T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-6874029b0a",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/06/bank-canada-publishes-report-monetary-policy-framework-consultations/",
+   "title": "Bank of Canada publishes report on monetary policy framework consultations",
+   "summary": "The Bank of Canada today published a report summarizing the feedback it received from stakeholders and the Canadian public during consultations on its monetary policy framework.",
+   "publishedAt": "2026-06-25T15:00:55.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-87975841e0",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260623",
+   "title": "Swiss balance of payments and international investment position",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-06-23T07:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-809f5bf6ba",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260622",
+   "title": "SNB adjusts remuneration of sight deposits",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-06-22T07:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "snb-794aa29eff",
+   "source": "Swiss National Bank",
+   "sourceUrl": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260618",
+   "title": "Monetary policy assessment of 18 June 2026",
+   "summary": "Press release from the Swiss National Bank.",
+   "publishedAt": "2026-06-18T07:30:00.000Z",
+   "publishedAtKind": "official",
+   "region": "Switzerland",
+   "currencies": [
+    "CHF"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "fed-659adb147a",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617b.htm",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the June 16-17 FOMC meeting",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-06-17T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  },
+  {
+   "id": "fed-f8bf223b4a",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-06-17T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-e3897e69c2",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/06/dta-consultations-on-crisis-preparedness-and-draft-standards",
+   "title": "DTA consultations on crisis preparedness and final tranche of draft standards",
+   "summary": "The Reserve Bank of New Zealand (RBNZ) - Te Pūtea Matua has opened consultations on six draft standards and a package of crisis preparedness policies for deposit takers.",
+   "publishedAt": "2026-06-17T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-6d818fab83",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/06/fad-press-release-2026-06-10/",
+   "title": "Bank of Canada maintains the policy rate at 2¼%",
+   "summary": "The Bank of Canada today held its target for the overnight rate at 2.25%, with the Bank Rate at 2.5% and the deposit rate at 2.20%.",
+   "publishedAt": "2026-06-10T09:47:13.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "rates",
+   "impact": "high",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-90c0f6744f",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/06/asb-bank-ordered-to-pay-largest-aml-cft-penalty-to-date",
+   "title": "ASB Bank ordered to pay $6.731 million in largest AML/CFT penalty to date",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua welcomes the High Court’s decision to impose a civil pecuniary penalty of $6.731 million on ASB Bank Limited.",
+   "publishedAt": "2026-06-09T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-a96d39ed61",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/06/rbnz-announces-decision-on-use-of-the-word-bank",
+   "title": "RBNZ announces decision on use of the word 'bank'",
+   "summary": "All New Zealand deposit takers licensed under the DTA will be able to call themselves banks.",
+   "publishedAt": "2026-06-03T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-836ff92640",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/06/cash-consultation-alternate-formats",
+   "title": "Cash consultation alternate formats and additional information published",
+   "summary": "Alternate formats of the Keeping Cash Local consultation document and survey – in NZSL, Braille, Easy Read, Audio and Large Print – are now available for disabled people and their communities to have their say.",
+   "publishedAt": "2026-06-01T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-2e27c8643f",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/05/rbnz-governor-connects-with-hawkes-bay-on-monetary-policy",
+   "title": "RBNZ Governor connects with Hawke's Bay on Monetary Policy",
+   "summary": "On Friday 29 May, Reserve Bank of New Zealand Governor, Dr Anna Breman, spoke to rural and primary sector leaders in the Hawke’s Bay discussing insights from the May 2026 Monetary Policy Statement.",
+   "publishedAt": "2026-05-28T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-784abf7312",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/05/prudential-levy-consultation",
+   "title": "Prudential Levy Consultation",
+   "summary": "As part of the Government’s Budget 2026 the Minister of Finance announced the Government’s intention to introduce a prudential levy under the Reserve Bank of New Zealand Act 2021 (RBNZ Act).",
+   "publishedAt": "2026-05-27T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-d0ecd46295",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/05/reserve-bank-files-high-court-action-against-the-co-operative-bank",
+   "title": "Reserve Bank files High Court action against The Co-operative Bank",
+   "summary": "The Reserve Bank of New Zealand – Te Pūtea Matua (RBNZ) has filed civil proceedings in the Wellington High Court against The Co-operative Bank Limited.",
+   "publishedAt": "2026-05-27T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "boc-0f8576a539",
+   "source": "Bank of Canada",
+   "sourceUrl": "https://www.bankofcanada.ca/2026/05/bank-canada-joins-bis-project-agora-test-improvements-wholesale-cross-border-payments/",
+   "title": "Bank of Canada joins BIS Project Agorá to test improvements in wholesale cross-border payments",
+   "summary": "The Bank of Canada announced today it is joining the Bank for International Settlements’ Project Agorá, an initiative exploring how tokenization could improve wholesale cross-border payments.",
+   "publishedAt": "2026-05-27T09:00:10.000Z",
+   "publishedAtKind": "official",
+   "region": "Canada",
+   "currencies": [
+    "CAD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "rbnz-8fb477cde0",
+   "source": "Reserve Bank of New Zealand",
+   "sourceUrl": "https://www.rbnz.govt.nz/news-and-events/news/2026/05/ocr-held-at-2-25-percent",
+   "title": "OCR held at 2.25%",
+   "summary": "Monetary Policy Statement media release and the MPC’s Record of Meeting, which summarises the committee's discussions.",
+   "publishedAt": "2026-05-26T12:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "New Zealand",
+   "currencies": [
+    "NZD"
+   ],
+   "category": "other",
+   "impact": "low",
+   "language": "en"
+  },
+  {
+   "id": "fed-b15581f884",
+   "source": "Federal Reserve",
+   "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260520a.htm",
+   "title": "Minutes of the Federal Open Market Committee, April 28-29, 2026",
+   "summary": "Press release from the Federal Reserve.",
+   "publishedAt": "2026-05-20T18:00:00.000Z",
+   "publishedAtKind": "official",
+   "region": "US",
+   "currencies": [
+    "USD"
+   ],
+   "category": "rates",
+   "impact": "medium",
+   "language": "en"
+  }
+ ]
+}

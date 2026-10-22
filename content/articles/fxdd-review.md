@@ -3,7 +3,7 @@ title: "FXDD Review 2026: ⚠️ Critical Warning — Withdrawal Blocks & Unveri
 description: "FXDD review 2026: CRITICAL — Frozen withdrawals since 2024, unverified 888 Markets sale, TrustPilot 1.6/5. Former MFSA regulated. DO NOT DEPOSIT."
 slug: "fxdd-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["fxdd", "forex", "CFD", "review"]
 ---

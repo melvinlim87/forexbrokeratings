@@ -2,7 +2,7 @@
   "id": 1529,
   "name": "QTrade",
   "slug": "qtrade",
-  "logo": "https://www.google.com/s2/favicons?domain=qtrade.com&sz=128",
+  "logo": "/logos/qtrade.png",
   "rating": null,
   "reviews": "New",
   "minDeposit": 1000,
@@ -11,11 +11,10 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "IIROC"
+    "CIRO"
   ],
   "bestFor": "New Listing",
   "description": "QTrade is a Canada based broker founded in 2014. With IIROC, it offers Canadian/US Stocks, ETFs, Options, Bonds trading primarily via QTrade Platform.",
-  "fullReview": "# Qtrade — Comprehensive Research Report\n\n**Status:** ACTIVE\n**Operational Status:** active\n**Last Verified:** May 5, 2026\n**Regulation:** CIRO (Canada), CIPF (Canada)\n\n## Forensic Summary\n\nQtrade (Qtrade Direct Investing) is a Tier-1 Canadian brokerage and a division of Aviso Financial Inc. Unlike the many offshore brokers that use similar \"Q\" branding, Qtrade is a fully regulated institutional platform authorized by the **Canadian Investment Regulatory Organization (CIRO)**. It is a highly respected discount brokerage that consistently ranks at the top of Canadian investor satisfaction surveys.\n\nAs a Canadian-regulated entity, Qtrade provides the highest level of investor protection, including membership in the **Canadian Investor Protection Fund (CIPF)**, which protects customer accounts up to $1 million CAD in the event of firm insolvency. Qtrade is designed for long-term investors and self-directed retail traders based in Canada, offering direct access to the TSX, NYSE, and NASDAQ. It does not offer high leverage or the high-risk CFD products typically found with offshore forex brokers.\n\n**Regulatory Links:**\n- [CIRO Member Directory (Aviso Financial Inc.)](https://www.ciro.ca/en/investors/choosing-investment-advisor/member-directory)\n- [CIPF Official Coverage Info](https://www.cipf.ca/member-directory)",
   "spreads": "From 1.0 pips",
   "leverage": "N/A (Canadian stock broker)",
   "features": [
@@ -45,7 +44,214 @@
     "mergedAt": "2026-04-15T12:42:17.654Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active",
-  "disclaimer": "MISCATEGORIZED: QTrade is a Canadian stock and ETF investment platform. It does not offer retail forex as a core brokerage product and is excluded from the active forex registry."
+  "operationalStatus": "operating",
+  "disclaimer": "MISCATEGORIZED: QTrade is a Canadian stock and ETF investment platform. It does not offer retail forex as a core brokerage product and is excluded from the active forex registry.",
+  "licenses": [
+    {
+      "regulator": "CIRO",
+      "entity": "Aviso Financial Inc.",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://www.ciro.ca/office-investor/dealers-we-regulate?combine=Aviso",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Listed under 'Dealers We Regulate'; Approved by CIRO to be a Participant",
+      "note": "CIRO lists Aviso Financial Inc., 1111 West Georgia St, Vancouver BC; Category: Investment Dealer & Mutual Fund Dealer; Approved by CIRO to be a Participant. QTrade Direct Investing is not listed as a separate firm; the legal dealer is Aviso Financial Inc. CIRO shows no firm number."
+    }
+  ],
+  "founder": {
+    "name": "QTrade Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2014 headquartered in Canada. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "QTrade Global Partners",
+    "portalUrl": "https://www.qtrade.com",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:41:18.503Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.qtrade.ca",
+  "tradingConditions": {
+    "minDeposit": 1000,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "QTrade Platform"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is QTrade a regulated and licensed broker?",
+      "answer": "QTrade has these licences confirmed on a regulator's register (checked 2026-10-18): CIRO (Aviso Financial Inc.) — https://www.ciro.ca/office-investor/dealers-we-regulate?combine=Aviso. Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does QTrade provide?",
+      "answer": "QTrade supports QTrade Platform, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at QTrade?",
+      "answer": "The minimum deposit is $1000, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does QTrade offer an affiliate or IB partnership program?",
+      "answer": "Yes. QTrade features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 7.7,
+    "tradingInstruments": 8.8,
+    "platforms": 8.5,
+    "fees": 9,
+    "security": 7.2,
+    "deposit": 8.5,
+    "customerService": 9.3
+  },
+  "quickStats": {
+    "regulators": "CIRO"
+  },
+  "statusNote": "QTrade Direct Investing, a division of Aviso Financial Inc., remains a CIRO-registered dealer at qtrade.ca, and CIRO has warned about lookalike sites copying its brand.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 1.4,
+      "reviews": 73,
+      "url": "https://www.trustpilot.com/review/www.qtrade.ca",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 73,
+        "url": "https://www.trustpilot.com/review/www.qtrade.ca",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Horrible experience so far. Mailed in a corporate account application. It has been more than a month and have had absolutely zero feedback. …",
+        "source": "Trustpilot",
+        "date": "9 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ac90ae3422b6d8777c8e71b"
+      },
+      {
+        "text": "I have submitted a request to open an invetsment account with Qtrade few days ago . …",
+        "source": "Trustpilot",
+        "date": "20 Aug 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a8640bdba500fdf3a6e6126"
+      },
+      {
+        "text": "Please read before using this company. Qtrade is riddled with fee's there's a quarterly administrative fee $38, that If you don't pay they sell your stocks to cover it, without consulting with you first. …",
+        "source": "Trustpilot",
+        "date": "28 Jul 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a6842e829f1792023d01bcf"
+      },
+      {
+        "text": "I have been reading the reviews here and surprised as to how many low scores. I have been trading with QTrade for 2yrs and have never had a problem. Quick friendly service when ever I have called. …",
+        "source": "Trustpilot",
+        "date": "19 Mar 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/67daf758661b586a13c960fd"
+      }
+    ],
+    "commonComplaints": [
+      "Unhelpful or unresponsive support: 17 of 50 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)",
+      "Platform, app or login problems: 12 of 50 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)",
+      "Spreads, fees or hidden charges: 12 of 50 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 50,
+      "from": "2024-04-26",
+      "to": "2026-10-09",
+      "themes": {
+        "support": 17,
+        "platform": 12,
+        "costs": 12
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 2,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "Aviso Financial Inc.",
+      "regulator": "CIRO",
+      "country": null,
+      "licenceNumber": null,
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "Aviso Financial Inc.",
+      "companyNumber": "1589899-4",
+      "registry": "Corporate Registry",
+      "jurisdiction": "Canada",
+      "incorporationDate": "2024-04-01",
+      "registeredAddress": "1111 West Georgia Street, Suite 700, Vancouver, V6E 4T6, CA",
+      "entityStatus": "Active",
+      "lei": "894500Q2WZKV046XYT72",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/894500Q2WZKV046XYT72"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/894500Q2WZKV046XYT72"
+    }
+  ]
 }

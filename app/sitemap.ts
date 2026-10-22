@@ -1,119 +1,47 @@
 import { MetadataRoute } from 'next';
-import * as fs from 'fs';
-import * as path from 'path';
-import { brokers } from '@/lib/brokers';
+import brokersJson from './preview-hero/_data/generated/brokers.json';
+import propFirmsJson from './preview-hero/_data/generated/prop-firms.json';
 import { getArticleSlugs } from '@/lib/articles';
+import { articlesMeta } from '@/lib/articles-meta';
+import { getAllCountrySlugs } from '@/lib/countries';
+import { absoluteUrl } from '@/lib/site.mjs';
+import { reviewPages } from '@/lib/review-pages.mjs';
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://forexbrokeratings.com';
-const now = new Date();
+// Only live, indexable canonical URLs, absolute and with the trailing slash the site serves
+// (data-validation/URL_STRUCTURE_2026-10-16.md §5). Retired URLs (/broker/, /prop-firm/, /preview-hero/), duplicate
+// reviews (they 301) and /search/ (noindex) are left out. lastModified is the record's own date and is omitted where
+// we have none; Google ignores priority and changefreq, so they are not set.
 
-/* ------------------------------------------------------------------ */
-/* Helpers — read preview-hero generated JSON slugs at build time      */
-/* ------------------------------------------------------------------ */
+type Dated = { slug: string; lastVerified?: string };
+const dateOf = (rows: Dated[]) => new Map(rows.filter((r) => r.lastVerified).map((r) => [r.slug, r.lastVerified as string]));
+const BROKER_DATES = dateOf((brokersJson as unknown as { brokers: Dated[] }).brokers);
+const FIRM_DATES = dateOf((propFirmsJson as unknown as { propFirms: Dated[] }).propFirms);
+const ARTICLE_DATES = new Map(articlesMeta.map((a) => [a.slug, a.date]));
 
-function getBrokerRichSlugs(): string[] {
-  try {
-    const dir = path.join(process.cwd(), 'app', 'preview-hero', '_data', 'generated', 'brokers-rich');
-    return fs.readdirSync(dir)
-      .filter(f => f.endsWith('.json'))
-      .map(f => f.replace('.json', ''));
-  } catch {
-    return [];
-  }
-}
+const entry = (path: string, date?: string): MetadataRoute.Sitemap[number] =>
+  date ? { url: absoluteUrl(path), lastModified: date } : { url: absoluteUrl(path) };
 
-function getPropFirmRichSlugs(): string[] {
-  try {
-    const dir = path.join(process.cwd(), 'app', 'preview-hero', '_data', 'generated', 'prop-firms-rich');
-    return fs.readdirSync(dir)
-      .filter(f => f.endsWith('.json'))
-      .map(f => f.replace('.json', ''));
-  } catch {
-    return [];
-  }
-}
-
-/* ------------------------------------------------------------------ */
-/* Sitemap                                                              */
-/* ------------------------------------------------------------------ */
+const STATIC_PAGES = [
+  '/', '/brokers/', '/prop-firms/', '/compare/', '/promotions/', '/safety/', '/check/', '/watch/',
+  '/news/', '/best/', '/best/beginner-brokers/', '/best/ecn-brokers/', '/best/low-spread-brokers/',
+  '/rankings/', '/top-10/', '/top-10-forex-brokers-2026/', '/singapore/',
+  '/guides/how-to-choose/', '/methodology/', '/blog/',
+];
+const CATEGORY_SLUGS = ['ecn', 'mt4', 'low-spread', 'us-friendly', 'fca-regulated', 'copy-trading', 'zero-deposit', 'ctrader'];
+const BLOG_CATEGORY_SLUGS = ['reviews', 'comparisons', 'guides'];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-
-  /* ---- New review pages (preview-hero) — the canonical SEO targets ---- */
-  const brokerRichSlugs = getBrokerRichSlugs();
-  const propFirmRichSlugs = getPropFirmRichSlugs();
-
-  const newBrokerPages: MetadataRoute.Sitemap = brokerRichSlugs.map(slug => ({
-    url: `${BASE_URL}/brokers/${slug}/`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.9,
-  }));
-
-  const newPropFirmPages: MetadataRoute.Sitemap = propFirmRichSlugs.map(slug => ({
-    url: `${BASE_URL}/firms/${slug}/`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.85,
-  }));
-
-  /* ---- Legacy dossier pages (old design, still indexed for now) ---- */
-  const legacyBrokerPages: MetadataRoute.Sitemap = brokers.map(broker => ({
-    url: `${BASE_URL}/${broker.type === 'prop-firm' ? 'prop-firm' : 'broker'}/${broker.slug}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }));
-
-  /* ---- Blog articles ---- */
+  const { brokerPages, firmPages } = reviewPages();
   let articleSlugs: string[] = [];
-  try { articleSlugs = getArticleSlugs(); } catch { /* ok */ }
-  const blogPages: MetadataRoute.Sitemap = articleSlugs.map(slug => ({
-    url: `${BASE_URL}/blog/${slug}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }));
-
-  /* ---- Category pages ---- */
-  const categorySlugs = ['ecn', 'mt4', 'low-spread', 'us-friendly', 'fca-regulated', 'copy-trading', 'zero-deposit', 'ctrader'];
-  const categoryPages: MetadataRoute.Sitemap = categorySlugs.map(slug => ({
-    url: `${BASE_URL}/category/${slug}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }));
-
-  /* ---- Blog category pages ---- */
-  const blogCategoryPages: MetadataRoute.Sitemap = ['reviews', 'comparisons', 'guides'].map(slug => ({
-    url: `${BASE_URL}/blog/category/${slug}`,
-    lastModified: now,
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }));
-
-  /* ---- Static pages ---- */
-  const staticPages: MetadataRoute.Sitemap = [
-    { url: BASE_URL,                               lastModified: now, changeFrequency: 'daily',   priority: 1.0 },
-    { url: `${BASE_URL}/brokers`,                  lastModified: now, changeFrequency: 'daily',   priority: 0.95 },
-    { url: `${BASE_URL}/firms`,                    lastModified: now, changeFrequency: 'daily',   priority: 0.95 },
-    { url: `${BASE_URL}/compare`,                  lastModified: now, changeFrequency: 'weekly',  priority: 0.8 },
-    { url: `${BASE_URL}/top-10`,                   lastModified: now, changeFrequency: 'weekly',  priority: 0.9 },
-    { url: `${BASE_URL}/rankings`,                 lastModified: now, changeFrequency: 'weekly',  priority: 0.8 },
-    { url: `${BASE_URL}/methodology`,              lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${BASE_URL}/blog`,                     lastModified: now, changeFrequency: 'daily',   priority: 0.8 },
-    { url: `${BASE_URL}/rebates`,                  lastModified: now, changeFrequency: 'weekly',  priority: 0.8 },
-    { url: `${BASE_URL}/scam-check`,               lastModified: now, changeFrequency: 'weekly',  priority: 0.7 },
-    { url: `${BASE_URL}/singapore`,                lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
-  ];
+  try { articleSlugs = getArticleSlugs(); } catch { /* no articles folder */ }
 
   return [
-    ...staticPages,
-    ...newBrokerPages,      // 536 broker review pages — highest priority
-    ...newPropFirmPages,    // 139 prop firm review pages
-    ...legacyBrokerPages,
-    ...blogPages,
-    ...categoryPages,
-    ...blogCategoryPages,
+    ...STATIC_PAGES.map((p) => entry(p)),
+    ...brokerPages.map((s) => entry(`/brokers/${s}/`, BROKER_DATES.get(s))),
+    ...firmPages.map((s) => entry(`/prop-firms/${s}/`, FIRM_DATES.get(s))),
+    ...articleSlugs.map((s) => entry(`/blog/${s}/`, ARTICLE_DATES.get(s))),
+    ...BLOG_CATEGORY_SLUGS.map((s) => entry(`/blog/category/${s}/`)),
+    ...CATEGORY_SLUGS.map((s) => entry(`/category/${s}/`)),
+    ...getAllCountrySlugs().map((s) => entry(`/country/${s}/`)),
   ];
 }

@@ -3,7 +3,7 @@ title: "Markets.com Review 2026: CySEC-Regulated CFD Broker with 2,200+ Instrume
 description: "Markets.com review 2026: CySEC (#092/08) regulated, 2,200+ CFDs, thematic blends, TradingView, $200 min deposit, 4.7M users. Full broker analysis."
 slug: "markets-com-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["markets.com", "forex", "CFD", "review"]
 ---

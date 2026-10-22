@@ -3,7 +3,7 @@ title: "Dukascopy Review 2026: The Swiss Bank That Trades Forex — Is It Worth 
 description: "Dukascopy 2026 review — FINMA-regulated Swiss bank with true ECN execution via SWFX marketplace. Spreads from 0.1 pips, 1,100+ instruments, JForex platform. Full broker breakdown."
 slug: "dukascopy-review-2026"
 date: "2026-04-15"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["dukascopy", "forex", "CFD", "review", "swiss bank", "FINMA", "ECN"]
 featured: false

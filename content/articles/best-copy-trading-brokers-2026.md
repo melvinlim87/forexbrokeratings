@@ -4,7 +4,7 @@ title_tag: "Best Copy Trading Platforms 2026 | Top Brokers Compared"
 meta_description: "Best copy trading brokers in 2026. Compare features, min investment, fees & track records. Find the right social trading platform for your goals."
 slug: best-copy-trading-brokers-2026
 date: 2026-04-01
-author: ForexBrokerRatings Team
+author: Forex Broker Ratings Team
 category: Broker Reviews
 tags: [copy trading, social trading, mirror trading, copy trading platform, best copy trading broker]
 ---

@@ -4,7 +4,7 @@ title_tag: "Forex.com vs OANDA 2026 | Head-to-Head US Broker Comparison"
 meta_description: "Forex.com vs OANDA: Compare spreads, platforms, regulation & features. Both CFTC/NFA regulated — see which US forex broker is better for you in 2026."
 slug: forex-com-vs-oanda-comparison
 date: 2026-04-01
-author: ForexBrokerRatings Team
+author: Forex Broker Ratings Team
 category: Broker Comparisons
 tags: [forex.com, oanda, us forex brokers, broker comparison, cftc regulated]
 ---

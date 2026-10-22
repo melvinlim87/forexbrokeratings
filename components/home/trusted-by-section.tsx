@@ -102,7 +102,7 @@ export default function TrustedBySection() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
-            <span className="text-lg">Trusted by over 100,000 traders worldwide</span>
+            <span className="text-lg">Licences re-checked against regulator registers</span>
             <div className="flex -space-x-2">
               {[...Array(5)].map((_, i) => (
                 <div key={i} className="h-8 w-8 rounded-full bg-gray-200 dark:bg-gray-700 border-2 border-white dark:border-gray-800 flex items-center justify-center text-xs font-medium">

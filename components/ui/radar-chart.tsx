@@ -92,7 +92,7 @@ export default function RadarChart({ brokers, size = 280 }: RadarChartProps) {
               y={p.y}
               textAnchor="middle"
               dominantBaseline="middle"
-              className="text-[10px] font-medium fill-gray-500 dark:fill-gray-400"
+              className="text-xs font-medium fill-gray-500 dark:fill-gray-400"
             >
               {a.label}
             </text>

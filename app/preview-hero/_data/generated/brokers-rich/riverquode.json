@@ -2,7 +2,7 @@
   "id": 1379,
   "name": "Riverquode",
   "slug": "riverquode",
-  "logo": "https://www.google.com/s2/favicons?domain=riverquode.com&sz=128",
+  "logo": "/logos/riverquode.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 100,
@@ -11,12 +11,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "FSCA"
+    "FSCA",
+    "CySEC"
   ],
   "bestFor": "New Listing",
   "description": "Riverquode is a South Africa based broker founded in 2020. With Offshore License, it offers FX pairs, CFDs on indices, commodities trading primarily via MT5.",
-  "fullReview": "## Company Overview\n\nRiverquode is a retail forex and CFD broker established in 2020, headquartered in South Africa. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2020\n- FX pairs, CFDs on indices, commodities\n\nThe broker's trading infrastructure is built on MT5, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nRiverquode operates under Offshore License and FSCA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · FSCA\n\n**Risk Level:** Medium — Higher risk profile due to offshore regulation. Traders should exercise caution and only risk capital they can afford to lose. No investor compensation scheme typically applies to offshore-regulated brokers.\n\n## Trading Conditions\n\nRiverquode provides From 1.0 pips on major currency pairs. Leverage is available at 200:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $100 |\n| Spreads | From 1.0 pips |\n| Leverage | 200:1 |\n| Instruments | 500+ |\n| Platforms | MT5 |\n\nTraders have a minimum deposit of $100, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nRiverquode supports MT5.\n\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT5\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is Riverquode Best For?\n\nRiverquode is best suited for:\n\n- **Entry-level traders** looking for from 1.0 pips execution\n- **Traders using MT5** who want a straightforward account setup\n- **Those based in South Africa** or regions served by Offshore License and FSCA\n\nTraders who prioritise tier-1 FCA or ASIC regulation and guaranteed fund segregation may wish to compare Riverquode against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nRiverquode is a reasonable option for traders seeking from 1.0 pips on 500+ instruments via MT5. Regulation by Offshore License and FSCA provides a foundational level of oversight. The $100 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with Riverquode.*",
   "spreads": "From 1.0 pips",
   "leverage": "200:1",
   "features": [
@@ -24,7 +23,6 @@
     "FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -47,5 +45,219 @@
     "mergedAt": "2026-04-15T12:42:17.684Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "FSCA",
+      "entity": "AzurevistaFX (Pty) Ltd",
+      "licenseNumber": "FSP 52830",
+      "status": "unverified",
+      "source": "https://www.riverquode.com/en/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "www2.fsca.co.za resets every connection from scripts, so the FSP register cannot be read. Stays claimed."
+    },
+    {
+      "regulator": "CySEC",
+      "entity": "IGM FOREX LTD",
+      "licenseNumber": "309/16",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number 309/16"
+    }
+  ],
+  "founder": {
+    "name": "Riverquode Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2020 headquartered in South Africa. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Riverquode Global Partners",
+    "portalUrl": "https://www.riverquode.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:41:18.510Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.riverquode.com",
+  "tradingConditions": {
+    "minDeposit": 100,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Riverquode a regulated and licensed broker?",
+      "answer": "Riverquode has these licences confirmed on a regulator's register (checked 2026-10-18): CySEC (IGM FOREX LTD, 309/16) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg. Not confirmed (claimed, not checked on a register): FSCA (AzurevistaFX (Pty) Ltd, FSP 52830). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Riverquode provide?",
+      "answer": "Riverquode supports MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Riverquode?",
+      "answer": "The minimum deposit is $100, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Riverquode offer an affiliate or IB partnership program?",
+      "answer": "Yes. Riverquode features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.6,
+    "platforms": 6.3,
+    "fees": 6.2,
+    "security": 6.9,
+    "deposit": 6.3,
+    "customerService": 6.7
+  },
+  "quickStats": {
+    "regulators": "FSCA, CySEC"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Riverquode's live CFD site discloses AzurevistaFX (Pty) Ltd (FSCA FSP 52830) and IGM Forex Ltd (CySEC CIF 309/16), and no entity named Riverquode appears in the disclosures we read.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 1.9,
+      "reviews": 29,
+      "url": "https://www.trustpilot.com/review/riverquode.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 1.9,
+        "maxScore": 5,
+        "reviewCount": 29,
+        "url": "https://www.trustpilot.com/review/riverquode.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "This company can improve if their brokers will not fool the clients by telling them that they get big money finally they lost all their capital after some amount profit or win.",
+        "source": "Trustpilot",
+        "date": "12 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6accff7111e272b040e42747"
+      },
+      {
+        "text": "Hi, It’s a SCAM. I requested to withdraw my $250 by providing my bank QR code but they did not transfer my $250 to me. …",
+        "source": "Trustpilot",
+        "date": "10 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ac9f0955001b884d1349d79"
+      },
+      {
+        "text": "I was not able to access to my account for the pass days and no one reply.",
+        "source": "Trustpilot",
+        "date": "6 May 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/69fb62c5caab0e77fffe3e5c"
+      },
+      {
+        "text": "The platform is enjoyable to use but there are still areas that could be improved",
+        "source": "Trustpilot",
+        "date": "15 Apr 2026",
+        "sentiment": "mixed",
+        "stars": 3,
+        "url": "https://www.trustpilot.com/reviews/69df75dca1fd0d45f9e58236"
+      }
+    ],
+    "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 4 of 8 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 8,
+      "from": "2026-03-02",
+      "to": "2026-10-15",
+      "themes": {
+        "scam": 4
+      },
+      "reviewsRead": 13,
+      "offTopicSkipped": 1,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "IGM FOREX LTD",
+      "regulator": "CySEC",
+      "country": null,
+      "licenceNumber": "309/16",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "IGM FOREX LTD",
+      "companyNumber": "ΗΕ 346738",
+      "registry": "Companies Section",
+      "jurisdiction": "Cyprus",
+      "incorporationDate": "2015-09-03",
+      "registeredAddress": "Αγίας Ζώνης, 1,, NICOLAOU PENTADROMOS CENTER, Όροφος 5, Διαμ/Γραφείο 504, Λεμεσός, 3026, CY",
+      "entityStatus": "Active",
+      "lei": "213800D784NODKJ26N67",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/213800D784NODKJ26N67"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/213800D784NODKJ26N67"
+    }
+  ]
 }

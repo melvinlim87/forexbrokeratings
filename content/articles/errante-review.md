@@ -3,7 +3,7 @@ title: "Errante Review 2026: CySEC-Regulated Broker with 4 Trading Platforms Inc
 description: "Errante review 2026: CySEC (#436/23) regulated, MT4/MT5/cTrader/TradingView, $50 min deposit, 120+ instruments. Multi-platform broker analysis."
 slug: "errante-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["errante", "forex", "CFD", "review"]
 ---

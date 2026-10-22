@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * How Cashback Works — 4-step interactive diagram.
+ * How a rebate works: 4-step interactive diagram.
  *
  * Scroll-linked reveal: as the user scrolls past this section, each step
  * lights up in sequence. Numbers animate in, connecting arrows draw
@@ -27,32 +27,32 @@ const STEPS: Step[] = [
   {
     icon: UserPlus,
     kicker: 'Step 1',
-    title: 'Open an account through us',
-    body: 'Pick any broker or prop firm from our database and click "Start earning". We tag your signup so the broker knows cashback is on.',
-    accent: '#4ADE80',
+    title: 'Open an account through a partner link',
+    body: 'Pick a broker from our list and open an account through our partner link, so the broker can attribute the signup to us. Not every broker has a link.',
+    accent: '#7FA8FF',
     glow: 'rgba(74, 222, 128, 0.35)',
   },
   {
     icon: LineChart,
     kicker: 'Step 2',
-    title: 'Trade like you always do',
-    body: 'Zero restrictions, zero changes to your strategy. Trade on your own platform, with your own stops, at your own size.',
-    accent: '#22D3EE',
+    title: 'Trade as you normally would',
+    body: "You trade on the broker's own platform. Check the broker's programme terms for any conditions that apply.",
+    accent: '#64C8FF',
     glow: 'rgba(34, 211, 238, 0.35)',
   },
   {
     icon: Banknote,
     kicker: 'Step 3',
-    title: 'Broker pays us commission',
-    body: 'Every round-turn lot you trade, the broker pays us an introducer commission. We see it live in our dashboard, broken down by trade.',
-    accent: '#A78BFA',
-    glow: 'rgba(167, 139, 250, 0.35)',
+    title: 'The broker pays a partner commission',
+    body: "The broker pays a commission on the volume you trade. How it is calculated and when it is paid depends on the broker's programme.",
+    accent: '#8EA4FF',
+    glow: 'rgba(142, 164, 255, 0.35)',
   },
   {
     icon: Wallet,
     kicker: 'Step 4',
-    title: 'We pay most of it back to you',
-    body: 'You keep up to 85% of the commission. Daily, weekly, or monthly — your choice. Cash out via bank transfer, crypto, or PayPal.',
+    title: 'Part of it is returned to you',
+    body: "A rebate programme returns part of the broker's partner commission to you. Terms, payment frequency and methods are set by the broker's programme and confirmed when you join.",
     accent: '#FBBF24',
     glow: 'rgba(251, 191, 36, 0.35)',
   },
@@ -83,7 +83,7 @@ function StepCard({ step, index }: { step: Step; index: number }) {
         className="absolute -left-3 -top-3 z-10 flex h-9 w-9 items-center justify-center rounded-xl font-bold"
         style={{
           background: `linear-gradient(135deg, ${step.accent} 0%, ${step.accent}99 100%)`,
-          color: '#05070E',
+          color: '#02050A',
           boxShadow: `0 0 24px ${step.glow}`,
         }}
       >
@@ -115,7 +115,7 @@ function StepCard({ step, index }: { step: Step; index: number }) {
 
         {/* Content */}
         <div className="relative">
-          <div className="mb-1 text-[10px] font-semibold uppercase tracking-[0.16em]" style={{ color: step.accent }}>
+          <div className="mb-1 text-[13px] font-semibold" style={{ color: step.accent }}>
             {step.kicker}
           </div>
           <h3 className="mb-3 text-lg font-bold leading-snug" style={{ color: 'var(--ph-text-1)' }}>
@@ -181,18 +181,17 @@ export default function HowCashbackWorks() {
     <section ref={containerRef} className="relative z-10 mx-auto mt-24 w-full max-w-[1400px] px-6 lg:px-10">
       {/* Section header */}
       <div className="mb-14 text-center">
-        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[10px] uppercase tracking-[0.14em] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
+        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
           <Sparkles className="h-3 w-3" style={{ color: 'var(--ph-cyan)' }} />
           How it works
         </div>
         <h2 className="mx-auto max-w-3xl text-3xl font-bold tracking-tight md:text-5xl">
-          <span className="ph-gradient-text">Cashback without changing </span>
-          <span className="ph-gradient-text-brand">a single thing.</span>
+          <span className="ph-gradient-text">How a rebate works, </span>
+          <span className="ph-gradient-text-brand">step by step.</span>
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-sm md:text-base" style={{ color: 'var(--ph-text-2)' }}>
-          Most rebate services expect you to use their platform, their stop levels, their
-          restrictions. We don&apos;t. You trade exactly how you already trade — we just capture the
-          commission and pay most of it back.
+          A rebate returns part of the commission a broker pays its partners. The amount, the schedule
+          and the payment methods differ by broker, so read the programme terms before you join.
         </p>
       </div>
 
@@ -203,7 +202,7 @@ export default function HowCashbackWorks() {
           className="absolute inset-y-0 left-0 rounded-full"
           style={{
             width: progressWidth,
-            background: 'linear-gradient(90deg, #4ADE80 0%, #22D3EE 33%, #A78BFA 66%, #FBBF24 100%)',
+            background: 'linear-gradient(90deg, #7FA8FF 0%, #64C8FF 33%, #8EA4FF 66%, #FBBF24 100%)',
             boxShadow: '0 0 16px rgba(74, 222, 128, 0.4)',
           }}
         />
@@ -228,13 +227,13 @@ export default function HowCashbackWorks() {
         className="mx-auto mt-12 flex w-fit items-center gap-3 rounded-full px-5 py-3 ph-glass-strong"
       >
         <div className="flex h-8 w-8 items-center justify-center rounded-full" style={{
-          background: 'linear-gradient(135deg, #4ADE80 0%, #22D3EE 100%)',
+          background: 'linear-gradient(135deg, #7FA8FF 0%, #64C8FF 100%)',
           boxShadow: '0 0 24px rgba(74, 222, 128, 0.4)',
         }}>
-          <span className="text-xs font-bold" style={{ color: '#05070E' }}>✓</span>
+          <span className="text-[13px] font-bold" style={{ color: '#02050A' }}>✓</span>
         </div>
         <span className="text-sm font-medium" style={{ color: 'var(--ph-text-1)' }}>
-          No minimum trade size · No exclusivity · Cancel anytime
+          Rebate figures on this site are indicative estimates, not guarantees
         </span>
         <ArrowRight className="h-4 w-4" style={{ color: 'var(--ph-emerald)' }} />
       </motion.div>

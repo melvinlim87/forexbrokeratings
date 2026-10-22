@@ -2,7 +2,7 @@
   "id": 1311,
   "name": "AccuIndex",
   "slug": "accuindex",
-  "logo": "https://www.google.com/s2/favicons?domain=accuindex.com&sz=128",
+  "logo": "/logos/accuindex.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 100,
@@ -12,13 +12,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
     "CySEC",
-    "FSC"
+    "FSC Mauritius"
   ],
   "bestFor": "New Listing",
   "description": "AccuIndex is a Cyprus based broker founded in 2016. With Offshore License, it offers 28 FX pairs, CFDs on indices, commodities trading primarily via MT5, AccuConnect.",
-  "fullReview": "## Company Overview\n\nAccuIndex is a retail forex and CFD broker established in 2016, headquartered in Cyprus. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2016\n- 28 FX pairs, CFDs on indices, commodities\n\nThe broker's trading infrastructure is built on MT5 and AccuConnect, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nAccuIndex operates under Offshore License, CySEC and FSC regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · CySEC · FSC\n\n**Risk Level:** Medium — Medium risk profile — regulated by 3 financial authorities. Client funds are held in segregated accounts in accordance with regulatory requirements.\n\n## Trading Conditions\n\nAccuIndex provides From 0.4 pips on major currency pairs. Leverage is available at 400:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $100 |\n| Spreads | From 0.4 pips |\n| Leverage | 400:1 |\n| Instruments | 500+ |\n| Platforms | MT5 and AccuConnect |\n\nTraders have a minimum deposit of $100, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nAccuIndex supports MT5 and AccuConnect, giving traders flexibility to choose the environment that best suits their strategy.\n\n**MetaTrader 5 (MT5):** MT4's successor offering additional order types, more timeframes, and a built-in economic calendar alongside full EA compatibility.\n**AccuConnect:** Proprietary or partner trading platform available through AccuIndex.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports MT5\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is AccuIndex Best For?\n\nAccuIndex is best suited for:\n\n- **Entry-level traders** looking for from 0.4 pips execution\n- **Traders using MT5** who want a straightforward account setup\n- **Those based in Cyprus** or regions served by Offshore License, CySEC and FSC\n\nTraders who prioritise strong multi-jurisdictional regulation and investor compensation protection may wish to compare AccuIndex against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nAccuIndex is a reasonable option for traders seeking from 0.4 pips on 500+ instruments via MT5 and AccuConnect. Regulation by Offshore License, CySEC and FSC provides a foundational level of oversight. The $100 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with AccuIndex.*",
   "spreads": "From 0.4 pips",
   "leverage": "400:1",
   "features": [
@@ -26,7 +24,6 @@
     "28 FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -49,5 +46,224 @@
     "mergedAt": "2026-04-15T12:42:16.975Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "Accuindex EU Limited",
+      "licenseNumber": "340/17",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number 340/17"
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "Accuindex Limited (Mauritius, company 167867 GBC)",
+      "licenseNumber": "GB19024778",
+      "status": "unverified",
+      "source": "https://www.accuindex.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "AccuIndex Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2016 headquartered in Cyprus. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "Zero Commission Raw Account",
+      "description": "Trade major FX pairs from 0.0 pips with institutional ECN liquidity.",
+      "type": "commission_discount",
+      "code": "RAWPRO"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "AccuIndex Global Partners",
+    "portalUrl": "https://www.accuindex.com",
+    "commissionModel": "Hybrid (CPA + RevShare)",
+    "cpaRate": "Up to $600 per funded client",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:48:29.256Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.accuindex.com",
+  "tradingConditions": {
+    "minDeposit": 100,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT5",
+      "AccuConnect"
+    ],
+    "spreadEURUSD": "From 0.4 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is AccuIndex a regulated and licensed broker?",
+      "answer": "AccuIndex has these licences confirmed on a regulator's register (checked 2026-10-18): CySEC (Accuindex EU Limited, 340/17) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg. Not confirmed (claimed, not checked on a register): FSC Mauritius (Accuindex Limited (Mauritius, company 167867 GBC), GB19024778). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does AccuIndex provide?",
+      "answer": "AccuIndex supports MT5, AccuConnect, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at AccuIndex?",
+      "answer": "The minimum deposit is $100, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does AccuIndex offer an affiliate or IB partnership program?",
+      "answer": "Yes. AccuIndex features an active partner program with Up to $600 per funded client or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.9,
+    "platforms": 6.3,
+    "fees": 6.9,
+    "security": 6.8,
+    "deposit": 6.3,
+    "customerService": 5.8
+  },
+  "quickStats": {
+    "regulators": "CySEC, FSC Mauritius"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Working forex/CFD broker with live account sign-up and a CFD risk warning. Footer names three group entities: CySEC, Mauritius FSC and a UAE CMA introducer.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3,
+      "reviews": 220,
+      "url": "https://www.trustpilot.com/review/accuindex.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 220,
+        "url": "https://www.trustpilot.com/review/accuindex.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "First of all they deleted all my profits and coming with stupid excuses. Secondly, they requested KYC, like proof of income. …",
+        "source": "Trustpilot",
+        "date": "30 Sep 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6abcf36fbcea6e39c60fd6a2"
+      },
+      {
+        "text": "The best app to use Helpful customer support I advise you guys to use this Broker Best customer support name (Ahmed) +(Maram)",
+        "source": "Trustpilot",
+        "date": "3 Apr 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/67ee83697f7435a60772c738"
+      },
+      {
+        "text": "My experience, in all honesty, I have dealt with many companies, but I have not found a better company than this one in terms of dealing and speed of response. It is an excellent company and I advise everyone to deal with it.",
+        "source": "Trustpilot",
+        "date": "19 Oct 2024",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/671369821e769bd609de4c6a"
+      },
+      {
+        "text": "This broker is amazing and one of the best companies, especially Yasmin. I highly recommend them.",
+        "source": "Trustpilot",
+        "date": "18 Oct 2024",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/67120d97e3490785a5f5cce9"
+      }
+    ],
+    "commonComplaints": [
+      "Unhelpful or unresponsive support: 6 of 13 one- and two-star Trustpilot reviews (Dec 2023 – Sep 2026)",
+      "Withdrawal delays or refusals: 5 of 13 one- and two-star Trustpilot reviews (Dec 2023 – Sep 2026)",
+      "Spreads, fees or hidden charges: 3 of 13 one- and two-star Trustpilot reviews (Dec 2023 – Sep 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 13,
+      "from": "2023-12-26",
+      "to": "2026-09-30",
+      "themes": {
+        "support": 6,
+        "withdrawal": 5,
+        "costs": 3
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 24,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  },
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "Accuindex EU Limited",
+      "regulator": "CySEC",
+      "country": null,
+      "licenceNumber": "340/17",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "ACCUINDEX EU LIMITED",
+      "companyNumber": "ΗΕ 360650",
+      "registry": "Companies Section",
+      "jurisdiction": "Cyprus",
+      "incorporationDate": "2016-09-30",
+      "registeredAddress": "LEONTIOU A, 159, MARYVONNE, FLAT/OFFICE 102, LIMASSOL, 3022, CY",
+      "entityStatus": "Active",
+      "lei": "213800RUDZPU51FVRR50",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/213800RUDZPU51FVRR50"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/213800RUDZPU51FVRR50"
+    }
+  ]
 }

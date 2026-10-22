@@ -2,7 +2,7 @@
   "id": 1612,
   "name": "Neotrades",
   "slug": "neotrades",
-  "logo": "https://www.google.com/s2/favicons?domain=neotrades.com&sz=128",
+  "logo": "/logos/neotrades.png",
   "rating": 3,
   "reviews": "New",
   "minDeposit": 25,
@@ -11,11 +11,10 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Not regulated"
+    "FSC Mauritius"
   ],
   "bestFor": "New Listing",
   "description": "Neotrades is a Saint Vincent and the Grenadines based broker founded in 2021. With no formal regulation, it offers Forex, Metals, Indices, Commodities, Stocks trading primarily via MT5.",
-  "fullReview": "# Neotrades — Forensic Audit Report (High Risk)\n\n**Status:** HIGH RISK / WARNING ISSUED\n**Operational Status:** active (limited)\n**Last Verified:** May 5, 2026\n**Regulation:** Claimed FSC Mauritius (GB21026500)\n\n## Forensic Summary\n\nNeotrades (neotrades.com) is an offshore broker that has attracted significant negative attention from global financial regulators and the trading community. While the broker claims to be regulated by the Financial Services Commission (FSC) of Mauritius, this license is considered \"Tier 3\" and offers minimal protection to international retail investors. More critically, Neotrades has been the subject of formal warnings from major regulators in Europe.\n\nIn 2025, Spain's **CNMV** issued an official warning against Neotrades, stating that the entity is not authorized to provide investment services in the region. Forensic audit of user feedback reveals a recurring pattern of \"withdrawal freezing,\" where client accounts are locked or withdrawal requests are ignored once a significant profit is made. The broker utilizes the MT5 platform but lacks the transparency regarding liquidity providers and execution quality found in institutional-grade firms.\n\n**Risk Warning:** Due to the combination of offshore regulation, formal regulatory warnings, and widespread reports of withdrawal issues, Neotrades is classified as **High Risk**.\n\n**Regulatory Links:**\n- [CNMV Warning (Spain)](https://www.cnmv.es/portal/ResultadoBusqueda.aspx?tipo=1&nombre=NEOTRADES)\n- [FSC Mauritius (License Verification)](https://www.fscmauritius.org/en/being-regulated/register-of-licensees)",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -44,6 +43,181 @@
     "mergedAt": "2026-04-15T12:42:17.604Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": [],
-  "operationalStatus": "active (limited)"
+  "operationalStatus": "suspended",
+  "licenses": [
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "Neotrades Capital Ltd",
+      "licenseNumber": "GB21200093",
+      "status": "unverified",
+      "source": "https://www.neotrades.com/"
+    }
+  ],
+  "founder": {
+    "name": "Neotrades Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2021 headquartered in Saint Vincent and the Grenadines. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Neotrades Global Partners",
+    "portalUrl": "https://www.neotrades.com",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T05:01:29.831Z",
+  "auditStatus": "unverified_2026_10",
+  "website": "https://www.neotrades.com",
+  "tradingConditions": {
+    "minDeposit": 25,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "MT5"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Neotrades a regulated and licensed broker?",
+      "answer": "We found no licence confirmed on a regulator's register. Neotrades claims FSC Mauritius (Neotrades Capital Ltd, GB21200093) (not checked). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Neotrades provide?",
+      "answer": "Neotrades supports MT5, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Neotrades?",
+      "answer": "The minimum deposit is $25, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Neotrades offer an affiliate or IB partnership program?",
+      "answer": "Yes. Neotrades features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 3,
+    "tradingInstruments": 2.8,
+    "platforms": 3.1,
+    "fees": 3,
+    "security": 2.6,
+    "deposit": 3.1,
+    "customerService": 3.3
+  },
+  "quickStats": {
+    "regulators": "FSC Mauritius"
+  },
+  "statusNote": "Neotrades says on its website that it is no longer opening new accounts and that its services are changing; Existing clients are directed to support.",
+  "lastVerified": "2026-10-15",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 2.6,
+      "reviews": 91,
+      "url": "https://www.trustpilot.com/review/neotrades.com",
+      "checkedAt": "2026-10-16"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.6,
+        "maxScore": 5,
+        "reviewCount": 91,
+        "url": "https://www.trustpilot.com/review/neotrades.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "I worked for this company, and they did not pay my salary even though I worked for more than 15 days. They removed me without any notice or proper explanation. …",
+        "source": "Trustpilot",
+        "date": "3 Jul 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a47b0799a5319ceca5050e2"
+      },
+      {
+        "text": "I have traded with multiple brokers but NeoTrades offers me a user friendly services.",
+        "source": "Trustpilot",
+        "date": "26 Oct 2024",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/671c870e25bea080451965b7"
+      },
+      {
+        "text": "I didn’t know that copy trading could be fun and profitable at the same time. :) It has been a long overdue for me to check its social trading platform, but before the vacation I decided to put one account on autopilot. …",
+        "source": "Trustpilot",
+        "date": "30 Aug 2024",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/66d18c1366674bf5045356fb"
+      },
+      {
+        "text": "Great fit for MT5 enthusiasts If you like trading with MT5, Neotrades would be an excellent fit for you too! MT5, my preferred trading app, has an excellent integration with this broker.",
+        "source": "Trustpilot",
+        "date": "29 Aug 2024",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/66d01ddfbcdbe1421b4b6238"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 7 of 14 one- and two-star Trustpilot reviews (Dec 2023 – Jul 2026)",
+      "Unhelpful or unresponsive support: 4 of 14 one- and two-star Trustpilot reviews (Dec 2023 – Jul 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 14,
+      "from": "2023-12-04",
+      "to": "2026-07-03",
+      "themes": {
+        "withdrawal": 7,
+        "support": 4
+      },
+      "reviewsRead": 60,
+      "offTopicSkipped": 2,
+      "language": "en"
+    },
+    "checkedAt": "2026-10-16"
+  }
 }

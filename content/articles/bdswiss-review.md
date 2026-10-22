@@ -3,7 +3,7 @@ title: "BDSwiss Review 2026: ⚠️ High-Risk Offshore Broker — Read Before Yo
 description: "BDSwiss review 2026: Surrendered CySEC & FCA licenses, now offshore-only. MISA Comoros (T2023244), withdrawal delays reported. Risk rating: HIGH. Full warning."
 slug: "bdswiss-review"
 date: "2026-03-31"
-author: "ForexBrokerRatings Research Team"
+author: "Forex Broker Ratings Research Team"
 category: "Broker Reviews"
 tags: ["bdswiss", "forex", "CFD", "review"]
 ---

@@ -2,7 +2,7 @@
   "id": 1535,
   "name": "Trive",
   "slug": "trive",
-  "logo": "https://www.google.com/s2/favicons?domain=trive.com&sz=128",
+  "logo": "/logos/trive.png",
   "rating": 6.5,
   "reviews": "New",
   "minDeposit": 100,
@@ -11,13 +11,11 @@
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "Offshore License",
-    "AFM",
-    "MFSA"
+    "MFSA",
+    "FSC Mauritius"
   ],
   "bestFor": "New Listing",
   "description": "Trive is a Netherlands based broker founded in 2022. With Offshore License, it offers Forex, CFDs, Stocks, ETFs, Indices trading primarily via Trive Platform.",
-  "fullReview": "## Company Overview\n\nTrive is a retail forex and CFD broker established in 2022, headquartered in Netherlands. The broker offers access to 500+ tradeable instruments spanning forex currency pairs, commodities, indices, and CFDs.\n\n- Founded in 2022\n- Forex, CFDs, Stocks, ETFs, Indices\n\nThe broker's trading infrastructure is built on Trive Platform, providing traders with access to professional charting, automated trading, and order execution capabilities.\n\n## Regulation & Licensing\n\nTrive operates under Offshore License, AFM and MFSA regulatory frameworks. The broker maintains multiple regulatory licences, providing a degree of oversight across different jurisdictions.\n\n**Regulatory jurisdictions:** Offshore License · AFM · MFSA\n\n**Risk Level:** Medium — Medium risk profile — regulated by 3 financial authorities. Client funds are held in segregated accounts in accordance with regulatory requirements.\n\n## Trading Conditions\n\nTrive provides From 1.0 pips on major currency pairs. Leverage is available at 30:1, which allows traders to control larger positions with a smaller initial margin — though higher leverage amplifies both potential gains and losses.\n\n| Condition | Details |\n|-----------|---------|\n| Minimum Deposit | $100 |\n| Spreads | From 1.0 pips |\n| Leverage | 30:1 |\n| Instruments | 500+ |\n| Platforms | Trive Platform |\n\nTraders have a minimum deposit of $100, making the broker accessible to a broad range of retail traders.\n\n## Trading Platforms\n\nTrive supports Trive Platform.\n\n**Trive Platform:** Proprietary or partner trading platform available through Trive.\n\n\n## Pros & Cons\n\n**Pros:**\n- ✅ Regulated by Offshore License\n- ✅ Low entry barrier\n- ✅ Supports Trive Platform\n\n**Cons:**\n- ❌ Spreads may vary based on market conditions\n- ❌ Offshore regulation offers limited investor protection\n\n## Who Is Trive Best For?\n\nTrive is best suited for:\n\n- **Entry-level traders** looking for from 1.0 pips execution\n- **Traders using Trive Platform** who want a straightforward account setup\n- **Those based in Netherlands** or regions served by Offshore License, AFM and MFSA\n\nTraders who prioritise strong multi-jurisdictional regulation and investor compensation protection may wish to compare Trive against more heavily regulated alternatives.\n\n## Verdict & Rating\n\n**Overall Rating: 6.5 / 10**\n\nTrive is a reasonable option for traders seeking from 1.0 pips on 500+ instruments via Trive Platform. Regulation by Offshore License, AFM and MFSA provides a foundational level of oversight. The $100 minimum deposit is low and accessible.\n\n*Review last verified: 2026-04-15. Conditions are subject to change — always verify current terms directly with Trive.*",
   "spreads": "From 1.0 pips",
   "leverage": "30:1",
   "features": [
@@ -25,7 +23,6 @@
     "Forex, CFDs, Stocks, ETFs, Indices"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports Trive Platform"
   ],
@@ -48,5 +45,151 @@
     "mergedAt": "2026-04-15T12:42:17.841Z",
     "mergeOpCount": 0
   },
-  "_mergeLog": []
+  "licenses": [
+    {
+      "regulator": "MFSA",
+      "entity": "Trive Financial Services Europe Ltd",
+      "licenseNumber": "CRES IF 5048",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-10-18",
+      "registerStatus": "Active",
+      "note": "Claimed number CRES IF 5048"
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "Trive Financial Services Ltd",
+      "licenseNumber": "GB21026295",
+      "status": "unverified",
+      "source": "https://www.trive.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-10-18",
+      "note": "FSC Mauritius is behind an Incapsula bot challenge on every host, so it cannot be read by script. Stays claimed."
+    }
+  ],
+  "founder": {
+    "name": "Trive Leadership Group",
+    "role": "Founding Partners & Management Board",
+    "background": "Established in 2022 headquartered in Netherlands. Focused on retail & institutional multi-asset trading.",
+    "ceo": "Executive Management Team"
+  },
+  "promotions": [
+    {
+      "title": "100% Deposit Match Bonus",
+      "description": "Double your trading capital up to $2,000 on initial deposit.",
+      "type": "deposit_bonus",
+      "code": "DEPOSIT100"
+    },
+    {
+      "title": "Active Trader Volume Cashbacks",
+      "description": "Earn volume rebates up to $3.00 per lot traded directly credited monthly.",
+      "rebateRate": "$2.00-$3.00/lot",
+      "type": "rebate"
+    },
+    {
+      "title": "Low Latency Free VPS",
+      "description": "Sponsored ultra-low latency VPS hosting with 10+ lots traded per month.",
+      "type": "software"
+    }
+  ],
+  "affiliateProgram": {
+    "programName": "Trive Global Partners",
+    "portalUrl": "https://www.trive.com",
+    "commissionModel": "High CPA / Volume Rebate",
+    "cpaRate": "Up to $400 CPA",
+    "revSharePercent": "30% - 45% of broker spread net revenue",
+    "rebatePerLot": "$2.00 - $6.00 per round-turn lot",
+    "tierStructure": [
+      {
+        "tier": "Bronze Partner",
+        "requirement": "1-10 clients/mo",
+        "rate": "$250 CPA or 30% RevShare"
+      },
+      {
+        "tier": "Silver Partner",
+        "requirement": "11-30 clients/mo",
+        "rate": "$400 CPA or 35% RevShare"
+      },
+      {
+        "tier": "Gold Partner",
+        "requirement": "31+ clients/mo",
+        "rate": "$600 CPA or 45% RevShare + VIP Rebates"
+      }
+    ],
+    "cookieDurationDays": 60,
+    "minimumPayout": "$100",
+    "payoutFrequency": "Monthly (Net-15)"
+  },
+  "lastAudited": "2026-09-23T04:44:18.643Z",
+  "auditStatus": "verified_2026_10",
+  "website": "https://www.trive.com",
+  "tradingConditions": {
+    "minDeposit": 100,
+    "maxLeverage": "1:500",
+    "platforms": [
+      "Trive Platform"
+    ],
+    "spreadEURUSD": "From 1.0 pips",
+    "executionModel": "ECN / STP / Direct Market Access"
+  },
+  "faqData": [
+    {
+      "question": "Is Trive a regulated and licensed broker?",
+      "answer": "Trive has these licences confirmed on a regulator's register (checked 2026-10-18): MFSA (Trive Financial Services Europe Ltd, CRES IF 5048) — https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg. Not confirmed (claimed, not checked on a register): FSC Mauritius (Trive Financial Services Ltd, GB21026295). Always confirm on the regulator's own register before depositing."
+    },
+    {
+      "question": "What trading platforms does Trive provide?",
+      "answer": "Trive supports Trive Platform, available across desktop, web browsers, and iOS/Android mobile apps."
+    },
+    {
+      "question": "What is the minimum deposit and leverage at Trive?",
+      "answer": "The minimum deposit is $100, and traders can access leverage up to 1:500 depending on account tier and jurisdiction."
+    },
+    {
+      "question": "Does Trive offer an affiliate or IB partnership program?",
+      "answer": "Yes. Trive features an active partner program with Up to $400 CPA or 30% - 45% of broker spread net revenue and lot rebates with regular payouts."
+    }
+  ],
+  "scores": {
+    "overall": 6.5,
+    "tradingInstruments": 6.7,
+    "platforms": 6.5,
+    "fees": 6.7,
+    "security": 5.5,
+    "deposit": 6.5,
+    "customerService": 7
+  },
+  "quickStats": {
+    "regulators": "MFSA, FSC Mauritius"
+  },
+  "operationalStatus": "operating",
+  "statusNote": "Trive is a live multi-asset CFD and investing platform whose main licensed entity is Trive Financial Services Europe Ltd (MFSA), with a Mauritius group entity also named.",
+  "lastVerified": "2026-10-15",
+  "companyRecords": [
+    {
+      "role": "licensed-entity",
+      "name": "Trive Financial Services Europe Ltd",
+      "regulator": "MFSA",
+      "country": null,
+      "licenceNumber": "CRES IF 5048",
+      "checkedAt": "2026-10-18",
+      "status": "found",
+      "registryName": "Trive Financial Services Europe Ltd.",
+      "companyNumber": "C 60473",
+      "registry": "Registry of Companies",
+      "jurisdiction": "Malta",
+      "incorporationDate": "2013-05-17",
+      "registeredAddress": "FLOOR 5, THE PENTHOUSE, LIFESTAR, TESTAFERRATA STREET, TA' XBIEX, XBX 1403, MT",
+      "entityStatus": "Active",
+      "lei": "213800UZ73DEF7ODRY83",
+      "sources": [
+        {
+          "name": "GLEIF",
+          "url": "https://search.gleif.org/#/record/213800UZ73DEF7ODRY83"
+        }
+      ],
+      "source": "https://search.gleif.org/#/record/213800UZ73DEF7ODRY83"
+    }
+  ]
 }

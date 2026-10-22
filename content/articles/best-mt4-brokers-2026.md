@@ -4,7 +4,7 @@ title_tag: "Best MT4 Forex Brokers 2026 | Top 10 Ranked & Compared"
 meta_description: "Find the best MT4 forex brokers for 2026. We ranked the top 10 by spreads, execution speed, EA support & platform features. Updated comparison table."
 slug: best-mt4-brokers-2026
 date: 2026-04-01
-author: ForexBrokerRatings Team
+author: Forex Broker Ratings Team
 category: Broker Reviews
 tags: [mt4 brokers, meta trader 4, best mt4 broker, mt4 ea, mt4 forex]
 ---

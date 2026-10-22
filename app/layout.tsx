@@ -1,6 +1,7 @@
 import './globals.css';
+import '@/lib/logo-tiles.css';
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Barlow, Barlow_Condensed } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
@@ -8,24 +9,31 @@ import StickyTrustBar from '@/components/layout/sticky-trust-bar';
 import StickyBottomCTA from '@/components/layout/sticky-bottom-cta';
 import MarketTicker from '@/components/layout/market-ticker';
 import ExitIntentPopup from '@/components/home/exit-intent-popup';
+import SiteChromeWrapper from '@/components/layout/site-chrome-wrapper';
+import { AuthProvider } from '@/lib/auth-context';
+import { BrokerAuthModal } from '@/components/auth/broker-auth-modal';
+import AtlasChat from '@/components/atlas/AtlasChat';
+import { SITE_NAME, SITE_URL } from '@/lib/site.mjs';
 
 const inter = Inter({ subsets: ['latin'] });
+// Atlas instrument typeface (homepage + dark review pages).
+const atlasBody = Barlow({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-atlas', display: 'swap' });
+const atlasDisplay = Barlow_Condensed({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-atlas-display', display: 'swap' });
 
-const SITE_URL = 'https://forexbrokeratings.netlify.app';
+// One host for every canonical and absolute URL (lib/site.mjs).
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'Forex Broker Ratings 2026 | Compare & Find the Best Forex Brokers',
   description: 'Compare top forex brokers for 2026 with comprehensive ratings, reviews, and side-by-side comparisons. Find the most trusted brokers for your trading needs.',
   keywords: 'forex brokers 2026, forex trading, broker ratings, forex comparison, best forex brokers, forex broker reviews',
-  alternates: {
-    canonical: '/',
-  },
+  // No canonical here: every page would inherit it and point search engines at the home page.
+  // The home page sets its own; other pages set theirs or have none.
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: SITE_URL,
-    siteName: 'Forex Broker Ratings',
+    url: '/',
+    siteName: SITE_NAME,
     title: 'Forex Broker Ratings 2026 | Compare & Find the Best Forex Brokers',
     description: 'Compare top forex brokers for 2026 with comprehensive ratings, reviews, and side-by-side comparisons. Find the most trusted brokers for your trading needs.',
     images: [
@@ -62,26 +70,29 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
+    <html lang="en" className="dark" suppressHydrationWarning>
+      <body className={`${inter.className} ${atlasBody.variable} ${atlasDisplay.variable}`} style={{ backgroundColor: '#02050A' }}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="light"
+          defaultTheme="dark"
           enableSystem
           disableTransitionOnChange
         >
-          <div className="flex min-h-screen flex-col">
-            <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2">
-              Skip to main content
-            </a>
-            <StickyTrustBar />
-            <StickyBottomCTA />
-            <MarketTicker />
-            <Header />
-            <main id="main-content" className="flex-1">{children}</main>
-            <Footer />
-            <ExitIntentPopup />
-          </div>
+          {/* One account state, one sign-up modal and one Atlas AI chat for every page. */}
+          <AuthProvider>
+          <SiteChromeWrapper
+            stickyTrustBar={<StickyTrustBar />}
+            stickyBottomCTA={<StickyBottomCTA />}
+            marketTicker={null}
+            header={<Header />}
+            footer={<Footer />}
+            exitIntent={<ExitIntentPopup />}
+          >
+            {children}
+          </SiteChromeWrapper>
+          <BrokerAuthModal />
+          <AtlasChat />
+          </AuthProvider>
         </ThemeProvider>
       </body>
     </html>

@@ -1,206 +1,240 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { Shield, Search, Calculator, Users, Award, TrendingUp, CheckCircle2, AlertTriangle, BookOpen, FlaskConical, BarChart3, Target, Scale, Zap, FileCheck, Eye } from 'lucide-react';
+import {
+  Shield, ShieldAlert, Search, Calculator, Users, CheckCircle2, AlertTriangle, BarChart3, Target, Scale,
+  FileCheck, FlaskConical, Globe, MessageSquare, Wallet, ListChecks,
+} from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
+import risk from '@/lib/risk-report.json';
+import siteStats from '@/lib/site-stats.json';
+import { TOP_TIER_REGULATORS, exclusionCounts } from '@/lib/eligible-brokers';
+import { absoluteUrl } from '@/lib/site.mjs';
 
-const SITE_URL = 'https://forexbrokeratings.netlify.app';
+// Every claim on this page describes a step of the October 2026 verification pipeline. The file behind each one is
+// named next to it. Dates and counts come from the data files where the page can import them.
+
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const parts = (iso: string) => { const [y, m, d] = iso.split('-').map(Number); return { y, m, d }; };
+/** "15–16 October 2026" for two dates in the same month, else both dates in full. */
+function dateRange(a: string, b: string): string {
+  const [from, to] = [a, b].sort().map(parts);
+  if (from.y === to.y && from.m === to.m) {
+    return `${from.d === to.d ? from.d : `${from.d}–${to.d}`} ${MONTHS[from.m - 1]} ${from.y}`;
+  }
+  return `${from.d} ${MONTHS[from.m - 1]} ${from.y} to ${to.d} ${MONTHS[to.m - 1]} ${to.y}`;
+}
+const andList = (xs: readonly string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+
+// Licence and status checks (site-stats.json, apply-validation.js CHECKED_AT) to safety verdicts (risk-report.json).
+const CHECKED = dateRange(siteStats.checkedAt, risk.checkedAt);
+const { eligible } = exclusionCounts();
 
 export const metadata: Metadata = {
   title: 'How We Test & Rate Forex Brokers — Our Methodology | Forex Broker Ratings',
-  description: 'Learn how ForexBrokerRatings tests and scores forex brokers. Our transparent methodology covers regulation, fees, platforms, and user experience across 200+ data points.',
+  description: 'How we check and rate forex brokers: licences against regulator registers, regulator warnings, operating status, Trustpilot reviews and the rules that cap a rating.',
   alternates: {
-    canonical: `${SITE_URL}/methodology`,
+    canonical: '/methodology/',
   },
 };
 
-const SCORING_CATEGORIES = [
-  {
-    icon: Shield,
-    name: 'Regulation & Safety',
-    weight: '25%',
-    weightValue: 25,
-    color: 'text-emerald-600 dark:text-emerald-400',
-    bgColor: 'bg-emerald-50 dark:bg-emerald-900/20',
-    borderColor: 'border-emerald-200 dark:border-emerald-800',
-    description: 'The foundation of our scoring. We verify every broker\'s regulatory status directly with the issuing authority.',
-    criteria: [
-      'Tier-1 regulation (FCA, ASIC, CFTC/NFA, CySEC, MAS, IIROC, BaFin)',
-      'Tier-2 regulation (DFSA, CMA, FSCA, FSA Japan)',
-      'Client fund segregation in segregated bank accounts',
-      'Investor compensation scheme membership (FSCS, ICF)',
-      'Negative balance protection for retail clients',
-      'Regular third-party audits and financial reporting',
-      'Regulatory history — no major sanctions or fines',
-    ],
-  },
-  {
-    icon: Calculator,
-    name: 'Fees & Trading Costs',
-    weight: '25%',
-    weightValue: 25,
-    color: 'text-blue-600 dark:text-blue-400',
-    bgColor: 'bg-blue-50 dark:bg-blue-900/20',
-    borderColor: 'border-blue-200 dark:border-blue-800',
-    description: 'We calculate real-world trading costs using live spread data, not just advertised minimums.',
-    criteria: [
-      'Average EUR/USD spread on standard accounts',
-      'Raw/ECN spread + commission per round turn',
-      'Commission structure transparency',
-      'Swap/overnight financing rates',
-      'Deposit and withdrawal fees',
-      'Inactivity fees and account maintenance costs',
-      'Currency conversion spreads',
-    ],
-  },
-  {
-    icon: BarChart3,
-    name: 'Platform & Technology',
-    weight: '20%',
-    weightValue: 20,
-    color: 'text-violet-600 dark:text-violet-400',
-    bgColor: 'bg-violet-50 dark:bg-violet-900/20',
-    borderColor: 'border-violet-200 dark:border-violet-800',
-    description: 'We test every platform and tool offered — desktop, web, and mobile — on real trading accounts.',
-    criteria: [
-      'Platform variety (MT4, MT5, cTrader, TradingView, proprietary)',
-      'Mobile app quality and feature parity with desktop',
-      'Charting tools and technical analysis depth',
-      'Order types available (market, limit, stop, trailing)',
-      'Execution speed and slippage rates',
-      'API trading support (FIX, REST)',
-      'One-click trading and automation capabilities',
-    ],
-  },
-  {
-    icon: Target,
-    name: 'Instruments & Markets',
-    weight: '15%',
-    weightValue: 15,
-    color: 'text-amber-600 dark:text-amber-400',
-    bgColor: 'bg-amber-50 dark:bg-amber-900/20',
-    borderColor: 'border-amber-200 dark:border-amber-800',
-    description: 'Breadth and depth of tradeable instruments matters for portfolio diversification.',
-    criteria: [
-      'Number of forex pairs (majors, minors, exotics)',
-      'CFD availability (indices, commodities, stocks, crypto)',
-      'Real stock and ETF availability',
-      'Cryptocurrency CFDs and spot trading',
-      'Futures and options availability',
-      'Fractional share trading',
-      'Bonds and fixed income instruments',
-    ],
-  },
-  {
-    icon: Users,
-    name: 'User Experience',
-    weight: '10%',
-    weightValue: 10,
-    color: 'text-pink-600 dark:text-pink-400',
-    bgColor: 'bg-pink-50 dark:bg-pink-900/20',
-    borderColor: 'border-pink-200 dark:border-pink-800',
-    description: 'How easy is it to open an account, deposit, trade, and withdraw? We test the full lifecycle.',
-    criteria: [
-      'Account opening speed and KYC process',
-      'Deposit method variety and processing speed',
-      'Withdrawal processing time and reliability',
-      'Customer support responsiveness (live chat, email, phone)',
-      'Educational resources (webinars, courses, guides)',
-      'Research tools and market analysis',
-      'Multi-language support availability',
-    ],
-  },
-  {
-    icon: Award,
-    name: 'Reputation & Reviews',
-    weight: '5%',
-    weightValue: 5,
-    color: 'text-orange-600 dark:text-orange-400',
-    bgColor: 'bg-orange-50 dark:bg-orange-900/20',
-    borderColor: 'border-orange-200 dark:border-orange-800',
-    description: 'Real trader feedback from multiple independent sources — not just testimonials on the broker\'s website.',
-    criteria: [
-      'TrustPilot score and review volume',
-      'Forex Peace Army rating',
-      'Reddit and forum sentiment analysis',
-      'App Store and Google Play ratings',
-      'Complaint resolution rate',
-      'Industry awards and recognition',
-    ],
-  },
-];
+type Step = { title: string; description: string; icon: typeof Shield; link?: { href: string; label: string } };
 
-const REGULATOR_TIERS = [
+const PROCESS_STEPS: Step[] = [
   {
-    tier: 'Tier 1',
-    label: 'Highest Trust',
-    color: 'bg-emerald-500',
-    textColor: 'text-emerald-700 dark:text-emerald-400',
-    description: 'Strictest regulatory standards. Client funds protected by compensation schemes. Regular audits required.',
-    regulators: ['FCA (UK)', 'ASIC (Australia)', 'CFTC/NFA (USA)', 'MAS (Singapore)', 'IIROC (Canada)', 'BaFin (Germany)', 'JFSA (Japan)'],
-  },
-  {
-    tier: 'Tier 2',
-    label: 'Strong Regulation',
-    color: 'bg-blue-500',
-    textColor: 'text-blue-700 dark:text-blue-400',
-    description: 'Solid regulatory frameworks with meaningful client protections, though less stringent than Tier 1.',
-    regulators: ['CySEC (Cyprus)', 'DFSA (Dubai)', 'FSCA (South Africa)', 'CMA (Kenya)', 'FSA (Japan)', 'SFC (Hong Kong)'],
-  },
-  {
-    tier: 'Tier 3',
-    label: 'Moderate Regulation',
-    color: 'bg-amber-500',
-    textColor: 'text-amber-700 dark:text-amber-400',
-    description: 'Basic regulatory oversight. Limited client protection compared to higher tiers.',
-    regulators: ['FSC (Mauritius)', 'FSC (Belize)', 'IFSC (Belize)', 'SVG FSA', 'VFSC (Vanuatu)'],
-  },
-  {
-    tier: 'Tier 4–5',
-    label: 'Minimal Oversight',
-    color: 'bg-red-500',
-    textColor: 'text-red-700 dark:text-red-400',
-    description: 'Little to no regulatory oversight. Traders should exercise extreme caution with these jurisdictions.',
-    regulators: ['Offshore/unregulated entities', 'No client fund protection', 'No compensation scheme'],
-  },
-];
-
-const PROCESS_STEPS = [
-  {
-    step: 1,
-    title: 'Account Opening',
-    description: 'We open real trading accounts with each broker, completing the full KYC process just like any trader would.',
+    // apply-validation.js buildPatch / entityRegulationsFrom; results/curated-*.json, curated-reverify-*.json
+    title: 'Licence check',
+    description: 'Each licence a firm claims is looked up on the regulator’s register, or on the firm’s own legal page when the register blocks automated access. A match is marked confirmed and linked to its source. Licences found revoked or lapsed are labelled that way, and ones the firm doesn’t hold are removed. The rest stay marked claimed.',
     icon: FileCheck,
   },
   {
-    step: 2,
-    title: 'Data Collection',
-    description: 'Our team collects 200+ data points per broker: spreads, fees, platform features, regulation details, and more.',
+    // VALIDATION_REPORT.md: curated-01..18, curated-reverify-01..04, directory-*, research-v3/licence-crosscheck.json
+    title: 'Research passes',
+    description: 'On 15 and 16 October 2026, research passes checked the licences and status of all 137 curated reviews and checked the top 40 a second time. They also light-checked 376 directory brokers and compared the licences of 30 leading brokers with other review sites and the firms’ own pages. Every finding carries a source link. Anything that couldn’t be settled is left unconfirmed, not guessed.',
     icon: Search,
   },
   {
-    step: 3,
-    title: 'Live Trading',
-    description: 'We trade on real accounts to test execution speed, slippage, platform stability, and order processing.',
-    icon: Zap,
+    // results/site-probe.json; operationalStatus and statusNote from the research results
+    title: 'Status and website checks',
+    description: 'A live probe checked the websites of 510 listed brokers and prop firms, and research passes recorded closures, sales and rebrands with a source. Dead and parked domains are marked as such. Closed firms have their rating cut to 1.0 and are listed on Broker Watch.',
+    icon: Globe,
+    link: { href: '/watch/', label: 'Broker Watch' },
   },
   {
-    step: 4,
-    title: 'Cost Analysis',
-    description: 'We calculate actual trading costs across multiple scenarios: scalping, swing trading, and long-term positions.',
-    icon: Calculator,
+    // apply-validation.js scamFlag; fetch-regulator-warnings.js → data-validation/warnings/*.json → public/domain-index.json
+    title: 'Regulator warnings',
+    description: 'A warning from a regulator’s own notice can cap a firm’s rating and put a warning banner on its review. We also read regulators’ full warning lists: ASIC’s and CONSOB’s, and the FCA’s published warnings page by page. CySEC and the CFTC block automated reading, so their warnings appear only where our research found them. The lists power our website checker.',
+    icon: ShieldAlert,
+    link: { href: '/check/', label: 'Check a website' },
   },
   {
-    step: 5,
-    title: 'Support Testing',
-    description: 'We contact customer support via live chat, email, and phone to test response times and quality.',
-    icon: Eye,
+    // lib/risk-report.json (research-v3/lowrated-*.json, build-v3.js); apply-validation.js riskCap
+    title: 'Safety verdicts',
+    description: `Brokers with a weak rating or weak trader reviews get a closer investigation. ${risk.counts.total} have one: ${risk.counts.avoid} rated avoid, ${risk.counts.highRisk} high risk, ${risk.counts.caution} caution and ${risk.counts.weak} fine but weak. Each verdict comes with dated evidence and links.`,
+    icon: Shield,
+    link: { href: '/safety/', label: 'Why some brokers rate low' },
   },
   {
-    step: 6,
-    title: 'Scoring & Ranking',
-    description: 'Data is fed into our proprietary scoring algorithm. Scores are reviewed by our editorial team before publication.',
+    // fetch-trustpilot-reviews.js → results/reviews-01.json → userReviewsData
+    title: 'Trader reviews',
+    description: 'We read each firm’s Trustpilot profile on its own domain: the score, the review count and up to four quotes, copied word for word with their date and stars. Complaint themes are counted over the one- and two-star reviews we read. Recovery-scam posts and misposted reviews are left out. Where Trustpilot shows an alert about fabricated reviews or a regulator’s warning, we withhold the score. Collected for 222 brokers and 58 prop firms on 16 October 2026.',
+    icon: MessageSquare,
+  },
+  {
+    // text-consistency.js (alignFreeText, run by apply-validation.js) → TEXT_CONSISTENCY_REPORT.md
+    title: 'Consistency check',
+    description: 'On every data run, a script compares each review’s summary, pros and cons with its key facts: EUR/USD spread, confirmed licence count and numbers, minimum deposit, maximum leverage and founding year. Contradictions are corrected in the text. Where research disputes a recorded figure, the text leaves it out rather than repeat it.',
+    icon: ListChecks,
+  },
+  {
+    // apply-validation.js adjustRating, riskCap, rescaleScores
+    title: 'Rating rules',
+    description: 'Last, the rules below are applied the same way to every firm. They can lower a rating, never raise it.',
     icon: Scale,
+  },
+];
+
+// apply-validation.js adjustRating (closed, warnings, no confirmed licence), riskCap (safety verdicts),
+// DIRECTORY_DUPLICATE_OF and richBrokerUpdate (duplicates); research-v3/promos-*.json (promotions).
+const RULES: [string, string][] = [
+  ['Confirmed or claimed', 'A licence is “Confirmed” only when it matches the regulator’s register or the firm’s own legal page, and it links to that source. Anything else is shown as “Claimed, not yet confirmed”.'],
+  ['Closed firms', 'Firms that have closed, or whose business we can’t find, have their rating cut to 1.0, are removed from rankings and cashback tools, and keep a review page explaining what happened.'],
+  ['Regulator warnings', 'If a regulator says a firm is not authorised and the firm holds no confirmed Tier 1 licence, its rating is capped at 3.0, its claimed licences are hidden and its sign-up buttons are removed.'],
+  ['No confirmed licence', 'A firm whose licences we can’t confirm is capped at 5.5. A firm that claims no licence at all is capped at 4.5.'],
+  ['Safety verdicts', 'An “avoid” verdict caps the rating at 3.0 and “high risk” caps it at 5.5. Both take the firm out of rankings and cashback tools.'],
+  ['Changing hands', 'Firms being acquired or rebranded, or not taking new clients, carry a status banner. Firms closed to new clients drop out of rankings.'],
+  ['Promotions', 'We only list offers seen on the firm’s own site or a corroborated source, with eligibility. Bonuses from offshore entities are labelled.'],
+  ['Duplicates', 'Where we hold two pages for the same firm, the second takes the main review’s rating and trader reviews.'],
+];
+
+// The six keys of `scores` in lib/brokers-data.json and the rich dossiers. The overall rating is not a fixed
+// weighted average of them (checked 16 Oct 2026 across all 510 dossiers), so no weights are published.
+const SCORE_AREAS = [
+  {
+    icon: Shield,
+    name: 'Security and regulation',
+    color: 'text-emerald-600 dark:text-emerald-400',
+    bgColor: 'bg-emerald-50 dark:bg-emerald-900/20',
+    shows: 'The licence table, with each licence marked confirmed or claimed, its number, tier and source. Also any regulator warning and the safety verdict, if the firm has one.',
+    checked: `Checked ${CHECKED} against registers, warning lists and the firm’s legal pages.`,
+  },
+  {
+    icon: Calculator,
+    name: 'Fees',
+    color: 'text-blue-600 dark:text-blue-400',
+    bgColor: 'bg-blue-50 dark:bg-blue-900/20',
+    shows: 'EUR/USD spread and round-turn commission. A cost per standard lot (spread × $10 plus commission) appears only when both are recorded for the same account.',
+    checked: 'Not re-measured. Where our research disputes a recorded spread, the review text leaves it out.',
+  },
+  {
+    icon: BarChart3,
+    name: 'Platforms',
+    color: 'text-violet-600 dark:text-violet-400',
+    bgColor: 'bg-violet-50 dark:bg-violet-900/20',
+    shows: 'The platforms the firm offers, such as MT4, MT5, cTrader or its own.',
+    checked: 'Recorded data, corrected where a research pass found different figures.',
+  },
+  {
+    icon: Target,
+    name: 'Trading instruments',
+    color: 'text-amber-600 dark:text-amber-400',
+    bgColor: 'bg-amber-50 dark:bg-amber-900/20',
+    shows: 'How many instruments the firm offers, and which kinds.',
+    checked: 'Recorded data, corrected where a research pass found different figures.',
+  },
+  {
+    icon: Wallet,
+    name: 'Deposits and withdrawals',
+    color: 'text-pink-600 dark:text-pink-400',
+    bgColor: 'bg-pink-50 dark:bg-pink-900/20',
+    shows: 'Minimum deposit, plus withdrawal complaints from Trustpilot where enough reviewers raise them.',
+    checked: 'Review text is checked against the minimum deposit on every data run.',
+  },
+  {
+    icon: Users,
+    name: 'Customer service',
+    color: 'text-orange-600 dark:text-orange-400',
+    bgColor: 'bg-orange-50 dark:bg-orange-900/20',
+    shows: 'Support complaints from Trustpilot, where enough reviewers raise them.',
+    checked: 'We don’t contact support as part of these checks.',
+  },
+];
+
+// Mirrors REG_RULES in data-validation/scripts/apply-validation.js: the tier each licence carries on a review.
+const REGULATOR_TIERS = [
+  {
+    tier: 'Tier 1',
+    color: 'bg-emerald-500',
+    textColor: 'text-emerald-700 dark:text-emerald-400',
+    regulators: [
+      'FCA (UK)', 'ASIC (Australia)', 'NFA (US)', 'SEC/FINRA (US)', 'CIRO (Canada)', 'MAS (Singapore)', 'SFC (Hong Kong)',
+      'JFSA (Japan)', 'FMA (New Zealand)', 'FINMA (Switzerland)', 'CySEC (Cyprus)', 'BaFin (Germany)', 'CBI (Ireland)',
+      'CONSOB (Italy)', 'CNMV (Spain)', 'CMVM (Portugal)', 'HCMC (Greece)', 'KNF (Poland)', 'CSSF (Luxembourg)', 'MFSA (Malta)',
+      'Danish FSA (Denmark)', 'EFSA (Estonia)', 'Bank of Latvia (Latvia)', 'FSC (Bulgaria)', 'DFSA (Dubai)', 'FSRA (Abu Dhabi)',
+      'ISA (Israel)',
+    ],
+  },
+  {
+    tier: 'Tier 2',
+    color: 'bg-blue-500',
+    textColor: 'text-blue-700 dark:text-blue-400',
+    regulators: [
+      'FSCA (South Africa)', 'CMA (Kenya)', 'SCA (UAE)', 'SCB (Bahamas)', 'CIMA (Cayman Islands)', 'BMA (Bermuda)',
+      'JSC (Jordan)', 'CVM (Brazil)', 'AFSA (Kazakhstan)',
+    ],
+  },
+  {
+    tier: 'Tier 3',
+    color: 'bg-amber-500',
+    textColor: 'text-amber-700 dark:text-amber-400',
+    note: 'A regulator not listed here counts as Tier 3 until we add it.',
+    regulators: [
+      'FSC (Mauritius)', 'FSC (British Virgin Islands)', 'FSC (Belize)', 'FSA (Seychelles)', 'Labuan FSA (Malaysia)',
+      'VFSC (Vanuatu)', 'CBCS (Curaçao)', 'MISA (Comoros)', 'CNAD (El Salvador)',
+    ],
+  },
+  {
+    tier: 'Not a licence',
+    color: 'bg-red-500',
+    textColor: 'text-red-700 dark:text-red-400',
+    note: 'Registrations and memberships like these are not counted as a licence.',
+    regulators: [
+      'SVG FSA (St Vincent and the Grenadines)', 'Saint Lucia company registry', 'Nevis company registration',
+      'Other company or IBC registries', 'Financial Commission membership',
+    ],
+  },
+];
+
+// Sources: VALIDATION_REPORT.md "Known limits of this pass", regulator-warnings and trader-reviews hand-overs.
+const LIMITS = [
+  'None of these checks involve opening an account, placing trades or contacting support.',
+  'Some registers, including the FCA’s, ASIC’s, the FSCA’s and FSC Mauritius’s, block automated access. There we rely on the firm’s legal page or a copy of the register, which is less certain than a direct register match.',
+  'Brokers outside the 40 we checked twice still carry many licences marked claimed.',
+  'Spreads, commissions and other costs are the figures we hold. We haven’t re-measured them.',
+  'CySEC’s and the CFTC’s warning lists can’t be read automatically. Forex Peace Army blocks automated reading too, so we hold no ratings from it.',
+  'The long-form report on each review predates these checks. Where it disagrees with the licence table or status banner, trust those.',
+];
+
+const FAQS: { q: string; a: string }[] = [
+  {
+    q: 'Do you open accounts or place trades to rate a broker?',
+    a: 'No. None of the checks behind a rating use a test account, test trades or calls to support. Ratings rest on regulator registers, regulator warnings, the firm’s own legal pages, its website and its Trustpilot profile.',
+  },
+  {
+    q: 'What is the difference between a confirmed and a claimed licence?',
+    a: 'Confirmed means we matched the licence on the regulator’s register or the firm’s own legal page, and the review links to that source. Claimed means the firm says it holds the licence but we have not matched it yet.',
+  },
+  {
+    q: 'Why does a broker I know have a low rating?',
+    a: 'A rating is capped when a firm has closed, is under a regulator warning, holds no licence we can confirm, or has an avoid or high-risk safety verdict. Our safety page lists the evidence behind every verdict.',
+  },
+  {
+    q: 'When were the ratings last checked?',
+    a: `Licences, operating status and safety verdicts were checked on ${CHECKED}, and Trustpilot data on 16 October 2026. Each review shows its own last-verified date.`,
+  },
+  {
+    q: 'Does earning a commission change a rating?',
+    a: 'No. The same rules apply to every firm. Brokers we don’t recommend lose their sign-up and cashback links on our review pages, whether or not we would earn from them.',
   },
 ];
 
@@ -210,8 +244,8 @@ export default function MethodologyPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-      { '@type': 'ListItem', position: 2, name: 'How We Test', item: `${SITE_URL}/methodology` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+      { '@type': 'ListItem', position: 2, name: 'How We Test', item: absoluteUrl('/methodology/') },
     ],
   };
 
@@ -220,13 +254,24 @@ export default function MethodologyPage() {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
     name: 'How We Test & Rate Forex Brokers',
-    description: 'Our transparent methodology for testing and scoring forex brokers across 200+ data points.',
-    url: `${SITE_URL}/methodology`,
+    description: 'How Forex Broker Ratings checks and rates forex brokers: licence checks against regulator registers, operating status, regulator warnings, safety verdicts, trader reviews and the rules that cap a rating.',
+    url: absoluteUrl('/methodology/'),
     mainEntity: {
       '@type': 'Organization',
-      name: 'ForexBrokerRatings',
+      name: 'Forex Broker Ratings',
       description: 'Independent forex broker review platform',
     },
+  };
+
+  // JSON-LD: FAQPage, built from the questions shown on the page
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
   };
 
   return (
@@ -234,21 +279,22 @@ export default function MethodologyPage() {
       {/* JSON-LD */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <div className="container mx-auto px-4 py-8 max-w-5xl">
         {/* Header */}
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 rounded-full px-4 py-1.5 text-sm font-medium mb-4">
             <FlaskConical className="h-4 w-4" />
-            Editorial Methodology
+            Methodology, checked {CHECKED}
           </div>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
             How We Test & Rate Forex Brokers
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            Our ratings are built on verified data, real trading experience, and rigorous analysis. 
-            We evaluate each broker across 200+ data points and 6 scoring categories to produce 
-            unbiased, data-driven rankings you can trust.
+            Our ratings rest on records you can check for yourself: regulator registers and warning lists, each firm’s
+            own legal pages, its website and its Trustpilot profile. This page sets out the checks we run, the rules
+            that can lower a rating, and what the checks can’t tell you.
           </p>
         </div>
 
@@ -260,15 +306,14 @@ export default function MethodologyPage() {
                 <Shield className="h-6 w-6 text-emerald-600 dark:text-emerald-400" />
               </div>
               <div>
-                <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-2">Our Editorial Promise</h2>
+                <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-2">Our editorial promise</h2>
                 <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-                  Since our founding, we've maintained complete editorial independence. We may earn affiliate commissions 
-                  when you open an account through our links, but this <strong className="text-gray-900 dark:text-white">never</strong> influences 
-                  our scores, rankings, or recommendations. Our scoring methodology is transparent, data-driven, and 
-                  applied consistently across all brokers.
+                  We may earn a commission when you open an account through our links. That <strong className="text-gray-900 dark:text-white">never</strong> changes
+                  a score. The rules on this page apply the same way to every firm, and brokers we don’t recommend lose
+                  their sign-up and cashback links on our review pages, whether or not we would earn from them.
                 </p>
                 <div className="flex flex-wrap gap-3">
-                  {['No Paid Placements', 'Independent Reviews', 'Data-Driven Scores', 'Quarterly Updates'].map((badge) => (
+                  {['Sources linked', 'Confirmed and claimed licences marked', 'Same rules for every firm', `Checked ${CHECKED}`].map((badge) => (
                     <span key={badge} className="flex items-center gap-1.5 text-sm text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/20 rounded-full px-3 py-1">
                       <CheckCircle2 className="h-3.5 w-3.5" /> {badge}
                     </span>
@@ -279,53 +324,102 @@ export default function MethodologyPage() {
           </CardContent>
         </Card>
 
-        {/* How We Score */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Our Scoring System</h2>
+        {/* What we check */}
+        <section id="process" className="mb-12">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">What we check</h2>
           <p className="text-gray-600 dark:text-gray-400 mb-6">
-            Each broker is scored across 6 weighted categories. The weighted average produces a final score out of 10.
+            Each step is a script or research pass whose results are stored with their sources. Together they produce
+            the licence table, status banner, safety verdict and trader-review panel on our reviews.
           </p>
 
-          {/* Weight visualization */}
-          <div className="flex rounded-xl overflow-hidden h-4 mb-8 bg-gray-200 dark:bg-gray-800">
-            {SCORING_CATEGORIES.map((cat) => (
-              <div
-                key={cat.name}
-                className={`${cat.bgColor} border-r border-white dark:border-gray-900 last:border-r-0 relative group`}
-                style={{ width: `${cat.weightValue}%` }}
-                title={`${cat.name}: ${cat.weight}`}
-              >
-                <div className="absolute -top-8 left-1/2 -translate-x-1/2 bg-gray-900 dark:bg-white text-white dark:text-gray-900 text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-                  {cat.name} ({cat.weight})
-                </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {PROCESS_STEPS.map((step, i) => {
+              const Icon = step.icon;
+              return (
+                <Card key={step.title}>
+                  <CardContent className="p-5">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-lg flex items-center justify-center">
+                        <Icon className="h-4 w-4 text-blue-600 dark:text-blue-400" />
+                      </div>
+                      <span className="text-sm text-gray-500 dark:text-gray-400">Step {i + 1}</span>
+                    </div>
+                    <h3 className="text-base font-bold text-gray-900 dark:text-white mb-1">{step.title}</h3>
+                    <p className="text-sm text-gray-600 dark:text-gray-400">{step.description}</p>
+                    {step.link && (
+                      <Link href={step.link.href} className="mt-2 inline-block text-sm text-blue-600 dark:text-blue-400 underline">
+                        {step.link.label}
+                      </Link>
+                    )}
+                  </CardContent>
+                </Card>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Rules that override a score */}
+        <section id="verification" className="mb-12">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Rules that override a score</h2>
+          <p className="text-gray-600 dark:text-gray-400 mb-6">
+            Our data pipeline applies these rules to every review, so they hold everywhere on the site. A rule can only
+            lower a rating.
+          </p>
+          <div className="grid gap-3 md:grid-cols-2">
+            {RULES.map(([title, body]) => (
+              <div key={title} className="rounded-xl border border-gray-200 dark:border-gray-800 p-4">
+                <h3 className="font-semibold text-gray-900 dark:text-white mb-1">{title}</h3>
+                <p className="text-sm text-gray-600 dark:text-gray-400">{body}</p>
               </div>
             ))}
           </div>
 
-          <div className="grid gap-4">
-            {SCORING_CATEGORIES.map((cat) => {
-              const Icon = cat.icon;
+          <div className="mt-6 rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-900/10 p-5">
+            <h3 className="font-semibold text-gray-900 dark:text-white mb-1">Who can appear in rankings</h3>
+            <p className="text-sm text-gray-600 dark:text-gray-400">
+              Our <Link href="/rankings/" className="underline">rankings</Link> and <Link href="/best/" className="underline">best-of lists</Link> include
+              only forex brokers that are operating and taking new clients, have no avoid or high-risk verdict, and hold
+              at least one confirmed licence from {andList(TOP_TIER_REGULATORS)}. {eligible} brokers meet all three in
+              the current data.
+            </p>
+          </div>
+
+          <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">
+            See every closure, ownership change and revoked licence on <Link href="/watch/" className="underline">Broker Watch</Link>.
+          </p>
+        </section>
+
+        {/* Ratings and area scores */}
+        <section id="scores" className="mb-12">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">How ratings and area scores work</h2>
+          <p className="text-gray-600 dark:text-gray-400 mb-3">
+            Each review has an overall rating out of 10 and six area scores. These are editorial scores, not the output
+            of a formula. The overall rating is not a fixed weighted average of the six, so we don’t publish weights.
+          </p>
+          <p className="text-gray-600 dark:text-gray-400 mb-6">
+            The scores were set before the October 2026 checks, and the checks only lower them. The rules above cap the
+            rating, and when a cap pulls it more than 1.5 points below the average of the area scores, the area scores
+            are scaled down with it. The one exception is a duplicate page, which takes its main review’s rating.
+          </p>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            {SCORE_AREAS.map((area) => {
+              const Icon = area.icon;
               return (
-                <Card key={cat.name} className={`${cat.borderColor}`}>
+                <Card key={area.name}>
                   <CardContent className="p-5">
                     <div className="flex items-start gap-4">
-                      <div className={`w-10 h-10 ${cat.bgColor} rounded-lg flex items-center justify-center flex-shrink-0`}>
-                        <Icon className={`h-5 w-5 ${cat.color}`} />
+                      <div className={`w-10 h-10 ${area.bgColor} rounded-lg flex items-center justify-center flex-shrink-0`}>
+                        <Icon className={`h-5 w-5 ${area.color}`} />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-3 mb-1 flex-wrap">
-                          <h3 className="text-lg font-bold text-gray-900 dark:text-white">{cat.name}</h3>
-                          <Badge variant="outline" className={`${cat.color} border-current text-xs`}>{cat.weight} weight</Badge>
-                        </div>
-                        <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">{cat.description}</p>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                          {cat.criteria.map((c, i) => (
-                            <div key={i} className="flex items-start gap-1.5 text-xs text-gray-500 dark:text-gray-400">
-                              <CheckCircle2 className={`h-3 w-3 mt-0.5 flex-shrink-0 ${cat.color}`} />
-                              <span>{c}</span>
-                            </div>
-                          ))}
-                        </div>
+                        <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">{area.name}</h3>
+                        <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
+                          <span className="font-semibold text-gray-900 dark:text-white">On the review: </span>{area.shows}
+                        </p>
+                        <p className="text-sm text-gray-600 dark:text-gray-400">
+                          <span className="font-semibold text-gray-900 dark:text-white">How far it’s checked: </span>{area.checked}
+                        </p>
                       </div>
                     </div>
                   </CardContent>
@@ -335,12 +429,13 @@ export default function MethodologyPage() {
           </div>
         </section>
 
-        {/* Regulation Tiers */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Regulation Tier System</h2>
+        {/* Regulator tiers */}
+        <section id="tiers" className="mb-12">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">How we group regulators</h2>
           <p className="text-gray-600 dark:text-gray-400 mb-6">
-            We classify regulatory bodies into tiers based on the strength of client protections, 
-            enforcement history, and compensation schemes available.
+            Each licence on a review shows a tier. The grouping is ours, not an official one. It decides two things: a
+            regulator warning caps a rating only when the firm has no confirmed Tier 1 licence, and review text that
+            counts Tier 1 licences counts confirmed ones only. Rankings use the shorter list above.
           </p>
 
           <div className="grid gap-4">
@@ -350,11 +445,8 @@ export default function MethodologyPage() {
                   <div className="flex items-start gap-4">
                     <div className={`w-3 h-3 ${tier.color} rounded-full mt-1.5 flex-shrink-0`} />
                     <div className="flex-1">
-                      <div className="flex items-center gap-2 mb-1">
-                        <h3 className={`text-lg font-bold ${tier.textColor}`}>{tier.tier}</h3>
-                        <Badge variant="outline" className="text-xs">{tier.label}</Badge>
-                      </div>
-                      <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">{tier.description}</p>
+                      <h3 className={`text-lg font-bold mb-1 ${tier.textColor}`}>{tier.tier}</h3>
+                      {tier.note && <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">{tier.note}</p>}
                       <div className="flex flex-wrap gap-1.5">
                         {tier.regulators.map((reg) => (
                           <span key={reg} className="text-xs bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 px-2 py-0.5 rounded">
@@ -370,96 +462,47 @@ export default function MethodologyPage() {
           </div>
         </section>
 
-        {/* Our Testing Process */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Our Testing Process</h2>
-          <p className="text-gray-600 dark:text-gray-400 mb-6">
-            Every broker review follows a rigorous, repeatable process to ensure consistency and accuracy.
+        {/* Limits */}
+        <section id="limits" className="mb-12">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">What these checks can’t tell you</h2>
+          <p className="text-gray-600 dark:text-gray-400 mb-4">
+            We would rather show a gap than fill it with a guess. These are the gaps today.
           </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {PROCESS_STEPS.map((step) => {
-              const Icon = step.icon;
-              return (
-                <Card key={step.step}>
-                  <CardContent className="p-5">
-                    <div className="flex items-center gap-3 mb-3">
-                      <div className="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-lg flex items-center justify-center">
-                        <Icon className="h-4 w-4 text-blue-600 dark:text-blue-400" />
-                      </div>
-                      <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Step {step.step}</span>
-                    </div>
-                    <h3 className="text-base font-bold text-gray-900 dark:text-white mb-1">{step.title}</h3>
-                    <p className="text-sm text-gray-600 dark:text-gray-400">{step.description}</p>
-                  </CardContent>
-                </Card>
-              );
-            })}
-          </div>
+          <ul className="grid gap-2">
+            {LIMITS.map((item) => (
+              <li key={item} className="flex items-start gap-2 text-sm text-gray-600 dark:text-gray-400">
+                <AlertTriangle className="h-4 w-4 mt-0.5 flex-shrink-0 text-amber-600 dark:text-amber-400" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
         </section>
 
-        {/* Yes/No + Opinion Scoring */}
-        <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Scoring Methodology</h2>
-          <p className="text-gray-600 dark:text-gray-400 mb-6">
-            Our scoring combines objective data analysis with expert qualitative assessment.
-          </p>
-
-          <div className="grid md:grid-cols-2 gap-6">
-            <Card className="border-blue-200 dark:border-blue-800">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-2 mb-3">
-                  <CheckCircle2 className="h-5 w-5 text-blue-600 dark:text-blue-400" />
-                  <h3 className="text-lg font-bold text-gray-900 dark:text-white">Variable Scoring (Yes/No)</h3>
-                </div>
-                <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">
-                  Every broker is assessed against 130+ binary variables. Each "Yes" earns points based on 
-                  variable importance. The total is divided by maximum possible points to produce a 
-                  Variable Score (0–100%).
-                </p>
-                <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-3">
-                  <p className="text-xs text-blue-800 dark:text-blue-300">
-                    <strong>Example:</strong> "Does the broker offer negative balance protection?" — Yes = points, No = 0 points. 
-                    More critical variables (like Tier-1 regulation) earn more points than nice-to-haves.
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-violet-200 dark:border-violet-800">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-2 mb-3">
-                  <BookOpen className="h-5 w-5 text-violet-600 dark:text-violet-400" />
-                  <h3 className="text-lg font-bold text-gray-900 dark:text-white">Opinion Scoring (1–10)</h3>
-                </div>
-                <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">
-                  Our expert reviewers assign opinion scores for aspects that can't be reduced to Yes/No — 
-                  like platform usability, educational quality, or support responsiveness. Scores range 
-                  from 1 (poor) to 10 (excellent), with half-point increments.
-                </p>
-                <div className="bg-violet-50 dark:bg-violet-900/20 rounded-lg p-3">
-                  <p className="text-xs text-violet-800 dark:text-violet-300">
-                    <strong>Example:</strong> "How intuitive is the mobile trading app?" — Reviewed by our team 
-                    with 5+ years of trading experience across multiple brokers.
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
+        {/* FAQ */}
+        <section id="faq" className="mb-12">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">Questions about our ratings</h2>
+          <div className="grid gap-3">
+            {FAQS.map((f) => (
+              <div key={f.q} className="rounded-xl border border-gray-200 dark:border-gray-800 p-4">
+                <h3 className="font-semibold text-gray-900 dark:text-white mb-1">{f.q}</h3>
+                <p className="text-sm text-gray-600 dark:text-gray-400">{f.a}</p>
+              </div>
+            ))}
           </div>
         </section>
 
         {/* Transparency Note */}
-        <Card className="mb-12 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/20 dark:to-orange-950/20 border-amber-200 dark:border-amber-800">
+        <Card id="how-we-make-money" className="mb-12 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/20 dark:to-orange-950/20 border-amber-200 dark:border-amber-800">
           <CardContent className="p-6">
             <div className="flex items-start gap-3">
               <AlertTriangle className="h-5 w-5 text-amber-600 dark:text-amber-400 mt-0.5 flex-shrink-0" />
               <div>
-                <h3 className="text-base font-bold text-gray-900 dark:text-white mb-1">Affiliate Disclosure</h3>
+                <h3 className="text-base font-bold text-gray-900 dark:text-white mb-1">Affiliate disclosure</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                  Some links on our site are affiliate links. If you open an account through these links, 
-                  we may earn a commission at no extra cost to you. This does NOT affect our ratings, 
-                  scores, rankings, or recommendations. Our scoring methodology is applied uniformly 
-                  regardless of affiliate relationships. We never accept payment for higher rankings, 
+                  Some links on our site are affiliate links. If you open an account through these links,
+                  we may earn a commission at no extra cost to you. This does not affect our ratings,
+                  scores, rankings, or recommendations. Our scoring methodology is applied uniformly
+                  regardless of affiliate relationships. We never accept payment for higher rankings,
                   and all affiliate relationships are clearly disclosed.
                 </p>
               </div>
@@ -471,14 +514,14 @@ export default function MethodologyPage() {
         <div className="text-center">
           <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-3">Ready to find your broker?</h2>
           <p className="text-gray-600 dark:text-gray-400 mb-6">
-            Use our data-driven rankings and comparison tools to find the best broker for your trading style.
+            The rankings follow the rules on this page, and the compare tool uses the same checked data.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-            <Link href="/top-10" className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-medium transition-colors">
-              View Top 10 Brokers
+            <Link href="/rankings/" className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-medium transition-colors">
+              See the rankings
             </Link>
-            <Link href="/compare-tool" className="border border-gray-300 dark:border-gray-600 hover:border-blue-400 text-gray-700 dark:text-gray-300 px-6 py-3 rounded-xl font-medium transition-colors">
-              Compare Brokers
+            <Link href="/compare/" className="border border-gray-300 dark:border-gray-600 hover:border-blue-400 text-gray-700 dark:text-gray-300 px-6 py-3 rounded-xl font-medium transition-colors">
+              Compare brokers
             </Link>
           </div>
         </div>

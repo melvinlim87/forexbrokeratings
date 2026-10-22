@@ -40,10 +40,10 @@ export function PlatformBadge({ name }: { name: string }) {
   const s = getPlatformStyle(name);
   return (
     <span
-      className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[12px] font-semibold"
+      className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-semibold"
       style={{ color: s.color, background: s.bg, border: `1px solid ${s.color}33` }}
     >
-      <span className="font-mono text-[10px] font-bold opacity-70">{s.abbr}</span>
+      <span className="font-mono text-[13px] font-bold opacity-75">{s.abbr}</span>
       {name}
     </span>
   );

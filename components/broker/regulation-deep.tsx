@@ -97,7 +97,7 @@ export function RegulationDeep({ entities, brokerName }: RegulationDeepProps) {
                     <div className="flex items-center gap-1.5">
                       <span className="font-medium text-white whitespace-nowrap">{entity.name}</span>
                       <span className="text-lg mr-1">{(entity as any).flag || ''}</span>
-                      <span className="text-[10px] bg-gray-700/50 text-gray-400 px-1 py-0.5 rounded">{entity.country}</span>
+                      <span className="text-xs bg-gray-700/50 text-gray-400 px-1 py-0.5 rounded">{entity.country}</span>
                     </div>
                   </td>
                   {/* Regulator */}
@@ -139,10 +139,10 @@ export function RegulationDeep({ entities, brokerName }: RegulationDeepProps) {
       {/* Regulatory History (collapsed by default, shown inline) */}
       {entities.some(e => e.regulatoryHistory && e.regulatoryHistory.length > 0) && (
         <div className="mt-2 pt-2 border-t border-gray-800/30">
-          <div className="text-[10px] text-gray-500 uppercase tracking-wider mb-1">Regulatory History</div>
+          <div className="text-xs text-gray-500 uppercase tracking-wider mb-1">Regulatory History</div>
           <div className="flex flex-wrap gap-2">
             {entities.flatMap(e => e.regulatoryHistory || []).map((event, i) => (
-              <span key={i} className={`text-[10px] px-1.5 py-0.5 rounded font-medium ${
+              <span key={i} className={`text-xs px-1.5 py-0.5 rounded font-medium ${
                 event.type === 'fine' ? 'bg-red-500/15 text-red-400' :
                 event.type === 'warning' ? 'bg-amber-500/15 text-amber-400' :
                 'bg-emerald-500/15 text-emerald-400'

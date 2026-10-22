@@ -359,7 +359,7 @@ export default function FeaturedBrokers() {
                 {/* Award Badge for top 3 */}
                 {index < 3 && (
                   <div className="absolute top-0 right-0 z-10">
-                    <Badge className={cn("rounded-bl-lg rounded-tr-lg px-2 py-1 text-[10px] font-bold gap-1", CATEGORY_AWARDS[index].color)}>
+                    <Badge className={cn("rounded-bl-lg rounded-tr-lg px-2 py-1 text-xs font-bold gap-1", CATEGORY_AWARDS[index].color)}>
                       {(() => { const Icon = CATEGORY_AWARDS[index].icon; return <Icon className="h-3 w-3" />; })()}
                       {CATEGORY_AWARDS[index].label}
                     </Badge>
@@ -393,12 +393,12 @@ export default function FeaturedBrokers() {
                         <h3 className="text-base font-semibold text-gray-900 dark:text-white truncate">{broker.name}</h3>
                         <div className="flex items-center gap-1.5 flex-shrink-0 ml-2">
                           <ScoreRing score={broker.rating} size={40} strokeWidth={3} />
-                          <Badge variant="secondary" className="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-[10px] px-1.5 py-0">
+                          <Badge variant="secondary" className="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs px-1.5 py-0">
                             <ShieldCheck className="h-2.5 w-2.5 mr-0.5" />
                             Regulated
                           </Badge>
                           {broker.userReviewsData?.trustpilot && (
-                            <a href={broker.userReviewsData.trustpilot.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-0.5 bg-[#00b67a]/10 text-[#00b67a] rounded px-1.5 py-0.5 text-[10px] font-medium hover:bg-[#00b67a]/20 transition-colors">
+                            <a href={broker.userReviewsData.trustpilot.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-0.5 bg-[#00b67a]/10 text-[#00b67a] rounded px-1.5 py-0.5 text-xs font-medium hover:bg-[#00b67a]/20 transition-colors">
                               <Star className="h-2.5 w-2.5 fill-current" />
                               {broker.userReviewsData.trustpilot.rating}/5
                             </a>
@@ -464,7 +464,7 @@ export default function FeaturedBrokers() {
                       </div>
                       {/* Trust micro-copy near CTA — top 3 only */}
                       {index < 3 && (
-                        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1.5 text-[10px] text-gray-500 dark:text-gray-400">
+                        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1.5 text-xs text-gray-500 dark:text-gray-400">
                           <span className="flex items-center gap-0.5">
                             <ShieldCheck className="h-3 w-3 text-green-500" />
                             {broker.regulations?.[0] ?? 'Regulated'}
