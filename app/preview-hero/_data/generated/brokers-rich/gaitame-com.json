@@ -1,0 +1,104 @@
+{
+  "slug": "gaitame-com",
+  "name": "Gaitame.com (外為どっとコム)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.gaitame.com",
+  "headquarters": "Higashi-Shimbashi 2-8-1, Minato-ku, Tokyo, Japan",
+  "founded": "2002",
+  "platforms": [
+    "Rich app",
+    "web browser",
+    "smartphone app",
+    "iPad app"
+  ],
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "株式会社外為どっとコム",
+      "licenseNumber": "関東財務局長(金商)第262号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Registered"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "JFSA",
+    "platforms": "Rich app, web browser, smartphone app, iPad app"
+  },
+  "pros": [],
+  "regulations": [
+    "JFSA"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Rich app",
+          "Web browser",
+          "Smartphone app",
+          "iPad app"
+        ],
+        "source": "https://www.gaitame.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "FX",
+            "FX savings plan",
+            "CFD",
+            "binary options"
+          ]
+        },
+        "source": "https://www.gaitame.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "Quick deposit minimum JPY 1,000",
+        "source": "https://www.gaitame.com/service/common/quick-deposit/",
+        "checkedAt": "2026-11-04",
+        "quote": "1,000円以上から"
+      },
+      "psps": {
+        "value": [
+          "Quick deposit service",
+          "Bank counter/ATM transfer",
+          "Minna no Ginko account"
+        ],
+        "source": "https://www.gaitame.com/service/common/quick-deposit/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "1 lot = 1,000 currency units (implied by margin formula)",
+        "source": "https://www.gaitame.com/service/fx/rules/pair.html",
+        "checkedAt": "2026-11-04",
+        "quote": "基準レート×1,000（通貨）×保証金率"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": "2002",
+        "source": "https://www.gaitame.com/",
+        "checkedAt": "2026-11-04",
+        "quote": "2002年創業の信頼と実績"
+      },
+      "headquarters": {
+        "value": "Higashi-Shimbashi 2-8-1, Minato-ku, Tokyo",
+        "source": "https://www.gaitame.com/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

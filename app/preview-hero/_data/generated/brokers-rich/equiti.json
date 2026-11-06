@@ -22,7 +22,7 @@
     "FSCA"
   ],
   "bestFor": "New Listing",
-  "description": "Equiti Group is a multi-regulated broker headquartered in Dubai, offering competitive trading conditions across 5+ jurisdictions. Founded in 2008, Equiti provides access to 300+ instruments including forex, commodities, indices, shares, and crypto. The Standard account features spreads from 0.8 pips on EUR/USD with no minimum deposit, while the Prime/ECN account delivers raw spreads from 0.0 pips with a $3.50/lot commission. FCA, CySEC, SCA, JSC and CMA Kenya regulation provides multi-jurisdictional client protection. Localized support in 20+ languages and average execution speeds of 100ms make Equiti a solid choice for traders in the Middle East and Africa.",
+  "description": "Equiti is a multi-entity broker with confirmed licences in six jurisdictions, including the FCA and CySEC. Which entity serves you depends on where you live. Trustpilot shows 3.6 from 319 reviews as of 4 November 2026.",
   "fullReview": "Equiti Group brings strong multi-jurisdictional regulation from the FCA, CySEC, SCA, JSC and CMA Kenya, making it one of the better-regulated brokers in the Middle East and Africa regions. The no minimum deposit on Standard accounts and competitive raw spreads from 0.0 pips on ECN accounts provide good value. However, the lack of cTrader or TradingView support and limited educational resources hold it back from competing with top-tier global brokers.",
   "spreads": "From 0.4 pips",
   "leverage": "Up to 1:500",
@@ -196,47 +196,6 @@
     "spreadEURUSD": "From 0.4 pips",
     "executionModel": "ECN / STP / Direct Market Access"
   },
-  "riskAnalysisData": {
-    "tier": "A",
-    "score": 72,
-    "politicalRisk": "Low",
-    "bankruptcyRisk": "Low",
-    "fundSegregation": true,
-    "segregatedDetails": "Client funds held in segregated accounts at top-tier banks separate from company funds",
-    "tierExplanation": "Equiti is classified as Tier A (Good) based on FCA (UK), DFSA (Dubai), FSCA (South Africa), JSC (Jordan), and CMA (Kenya) regulation, strong Middle East and Africa presence, and a 15+ year operational track record since 2008.",
-    "riskFactors": [
-      {
-        "name": "Regulatory Strength",
-        "score": 75,
-        "maxScore": 100,
-        "detail": "FCA + DFSA + FSCA + JSC + CMA — multi-jurisdictional but no ASIC/CySEC"
-      },
-      {
-        "name": "Financial Stability",
-        "score": 70,
-        "maxScore": 100,
-        "detail": "15+ year track record since 2008, privately held, stable regional operations"
-      },
-      {
-        "name": "User Review Sentiment",
-        "score": 68,
-        "maxScore": 100,
-        "detail": "3.8/5 on TrustPilot with 400+ reviews; mixed Reddit sentiment"
-      },
-      {
-        "name": "Operational Track Record",
-        "score": 75,
-        "maxScore": 100,
-        "detail": "Founded 2008, clean regulatory record, 30+ industry awards"
-      },
-      {
-        "name": "Fund Safety",
-        "score": 75,
-        "maxScore": 100,
-        "detail": "Segregated client funds; FSCS £85,000 (UK); DFSA-compliant segregation (DIFC)"
-      }
-    ]
-  },
   "faqData": [
     {
       "question": "Is Equiti regulated?",
@@ -368,6 +327,17 @@
     "CMA Kenya 107"
   ],
   "regulatoryWarnings": [],
+  "regulatorNotices": [
+    {
+      "date": "2021-04-26",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists equiti.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.EQUITI.COM/ES/",
+      "kind": "unauthorised",
+      "domain": "equiti.com",
+      "fromWarningList": true
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Operating via multiple regional entities: Equiti Brokerage (Seychelles) Limited (global site), Equiti Securities Currencies Brokers LLC (UAE, CMA/ex-SCA), Equiti Group Limited (Jordan, JSC), Equiti Global Markets Ltd (CySEC), Equiti Capital UK Ltd (FCA). UK site equiticapital.co.uk returned 403 so UK footer not read.",
@@ -381,27 +351,35 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.6,
-      "reviews": 318,
+      "reviews": 319,
       "url": "https://www.trustpilot.com/review/www.equiti.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
-      "Withdrawal delays or refusals: 16 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Sep 2026)",
-      "Unhelpful or unresponsive support: 14 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Sep 2026)",
-      "Accounts blocked or profits cancelled: 7 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Sep 2026)",
-      "Reviewers alleging a scam or fraud: 7 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Sep 2026)"
+      "Withdrawal delays or refusals: 14 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)",
+      "Unhelpful or unresponsive support: 14 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 8 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)",
+      "Accounts blocked or profits cancelled: 7 of 32 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.6,
         "maxScore": 5,
-        "reviewCount": 318,
+        "reviewCount": 319,
         "url": "https://www.trustpilot.com/review/www.equiti.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "This is the worst broker ever. They have took my bonus when I needed it. No wonder rating it 3.5 in trust pilot. I do trust any broker with lower the 4 start reviews are scammer so stay away from this scam broker",
+        "source": "Trustpilot",
+        "date": "30 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae4ac5513e8141ffb92f360"
+      },
       {
         "text": "I want to highly commend my account manager ( Mayar Abdelaziz) for her outstanding service. Every time I reach out for assistance. She handles my requests quickly and politely. …",
         "source": "Trustpilot",
@@ -425,32 +403,24 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ab1552d9f6772281c04685c"
-      },
-      {
-        "text": "money not deposited this broker is scam. deposit not reflected in my account.",
-        "source": "Trustpilot",
-        "date": "16 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aaad727089b0fc74e70016f"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 32,
-      "from": "2025-08-08",
-      "to": "2026-09-24",
+      "from": "2025-08-11",
+      "to": "2026-10-30",
       "themes": {
-        "withdrawal": 16,
+        "withdrawal": 14,
         "support": 14,
-        "account": 7,
-        "scam": 7
+        "scam": 8,
+        "account": 7
       },
       "reviewsRead": 60,
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSA Seychelles, SCA (UAE), CySEC, JSC, FCA, CMA Kenya, FSCA",
@@ -647,6 +617,91 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2021-04-26",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists equiti.com (the broker's website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.EQUITI.COM/ES/",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "none stated"
+          },
+          {
+            "name": "Standard",
+            "minDeposit": "$30"
+          },
+          {
+            "name": "Premier",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "Micro",
+            "minDeposit": "none stated"
+          }
+        ],
+        "source": "https://www.equiti.com/sc-en/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "TradingView",
+          "MQ WebTrader"
+        ],
+        "source": "https://www.equiti.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Equiti offers TradingView, MetaTrader 4, and MetaTrader 5"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://www.equiti.com/sc-en/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Apple Pay",
+          "Google Pay",
+          "Visa",
+          "Mastercard",
+          "Crypto",
+          "Skrill",
+          "Neteller",
+          "SenhorMoney",
+          "Mobile money (Kenya, Uganda, Tanzania)",
+          "Nigeria local bank transfer",
+          "Bank transfer",
+          "Local solutions"
+        ],
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Crypto",
+          "Skrill",
+          "Neteller",
+          "SenhorMoney",
+          "Mobile money",
+          "Bank transfer",
+          "Local solutions"
+        ],
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "EQUITI GLOBAL MARKETS LTD",
@@ -708,6 +763,226 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800VQ2ZO8P9AH9V67"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "none stated",
+          "spreadFrom": "avg 1.6 pips",
+          "commission": "$0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Equiti Seychelles entity"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$30",
+          "spreadFrom": "avg 1.4 pips",
+          "commission": "$0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Premier",
+          "minDeposit": "$100",
+          "spreadFrom": "from 0.0 pips",
+          "commission": "US$3.5 per lot per side",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Micro",
+          "minDeposit": "none stated",
+          "spreadFrom": "not stated",
+          "commission": "$0",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://www.equiti.com/sc-en/accounts/",
+      "checkedAt": "2026-11-04",
+      "quote": "Low spreads and zero commission depend on product and account type."
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Cards, wallets, Apple/Google Pay: instant; crypto: instant to 1 day; bank transfer: 1 to 5 days",
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits $0; e-wallet withdrawals 1% (capped at $30 equivalent); bank withdrawals $0 domestic, $30 international; crypto 0.5-1% may apply on low/inactive/irregular accounts",
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "Skrill",
+          "Neteller",
+          "SenhorMoney",
+          "Crypto",
+          "Bank transfer",
+          "Mobile money (KE/UG/TZ)",
+          "Nigeria bank transfer",
+          "Local solutions"
+        ],
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Straight-through processing; orders passed to a liquidity provider (Equiti Seychelles)",
+        "source": "https://eqcrm04zdocuments.blob.core.windows.net/legal-documents/56295122-8853-2c75-b009-64a67dd57e91/Equiti%20-%20Order%20Execution%20Policy.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "Equiti is a straight-through processing broker."
+      },
+      "copyTrading": {
+        "value": "Equiti Copy; Standard and Premium clients, swap-enabled accounts only; not on MT4/MT5",
+        "source": "https://www.equiti.com/sc-en/accounts/copy-trading/",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://eqcrm04zdocuments.blob.core.windows.net/legal-documents/54352de4-8504-b211-bf65-6ae85c84a8cd/Equiti%20Seychelles%20Swap%20Free%20T%26Cs%20%28November%202026%29.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "We may, at our sole discretion, agree to make a Swap Free Account available to you upon request."
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Equiti Brokerage (Seychelles) Ltd",
+            "retail": "1:2000 (Classic, Standard, Premier); 1:500 (Micro); 1:500 wh"
+          }
+        ],
+        "source": "https://www.equiti.com/sc-en/accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "No rates published; rebates vary by IB; paid half on open, half on close",
+        "source": "https://www.equiti.com/sc-en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Open partner account, share IB link; referred clients link automatically; exact terms via account manager",
+        "source": "https://www.equiti.com/sc-en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "MAM",
+          "tiered payment structures"
+        ],
+        "source": "https://www.equiti.com/sc-en/partners/",
+        "checkedAt": "2026-11-04",
+        "quote": "We offer tiered payment structures bespoke to individual partners."
+      },
+      "url": "https://www.equiti.com/sc-en/partners/"
+    },
+    "promotions": [
+      {
+        "title": "Welcome Bonus (Seychelles)",
+        "type": "bonus",
+        "terms": "100% credit on first deposit of at least USD 100, capped at USD 50,000; credit not withdrawable; leverage set to 1:500; removed on withdrawal or stop-out; one-time only",
+        "eligible": "New clients of Equiti Seychelles depositing 100 USD or more",
+        "excluded": "Swap-free accounts",
+        "validUntil": "no end date stated (effective 2026-09-28",
+        "source": "https://eqcrm04zdocuments.blob.core.windows.net/legal-documents/3645f48c-2264-d072-c640-6aba0b8f2608/ESey%20Welcome%20Bonus%20Ts%26Cs_28.09.26.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Refer a Friend",
+        "type": "referral",
+        "terms": "Referrer and friend earn up to $125 each by tier based on friend's deposit and FX/metals volume; 90-day referral period from first deposit",
+        "eligible": "Equiti clients with referral link",
+        "excluded": "Only FX and metals volume counts",
+        "validUntil": "no end date stated",
+        "source": "https://www.equiti.com/sc-en/refer-a-friend/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "parentCompany": {
+        "value": "Equiti Group",
+        "source": "https://www.equiti.com/sc-en/about-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2008",
+          "event": "Divisa Capital Group was incorporated.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2017",
+          "event": "Equiti Group Ltd acquired the Divisa Capital group of companies.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2018",
+          "event": "Divisa entities in the US, UK and Armenia were rebranded to Equiti.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2020",
+          "event": "Equiti Brokerage (Seychelles) Limited was established and later licensed by the Seychelles FSA.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2022",
+          "event": "Equiti Global Markets Ltd (CySEC) and Equiti Securities Currencies Brokers LLC (UAE SCA) were established and licensed.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-08-21",
+      "type": "closure",
+      "headline": "Equiti UK pauses onboarding of new medium and high-risk clients and acts only as a liquidity provider",
+      "summary": "The FCA-regulated Equiti UK entity paused onboarding new medium and high-risk clients and now operates as a liquidity provider; the report does not say a regulator required this.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/equiti-uk-pauses-new-medium-and-high-risk-clients-onboarding-operates-only-as-a-liquidity-provider/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

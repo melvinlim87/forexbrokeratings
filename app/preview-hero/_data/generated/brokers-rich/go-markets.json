@@ -22,7 +22,7 @@
     "FSC Mauritius"
   ],
   "bestFor": "New Listing",
-  "description": "GO Markets is an established Australian broker founded in 2006, offering a well-rounded trading experience with ASIC regulation and 20+ years of continuous compliance. The broker stands out with cTrader support — a rarity among Australian brokers — alongside the standard MT4 and MT5 platforms. The GO Plus+ account delivers raw spreads from 0.0 pips on EUR/USD with a competitive $5/lot round-turn commission, while the Standard account offers 1.0 pip spreads with zero commission. Autochartist and Trading Central provide trade idea generation, the MT4 Genesis plugin adds institutional-grade order management tools, and A-Quant AI signals offer algorithmic insights. Over 500 instruments are available including forex, indices, commodities, shares, crypto CFDs, and ETFs. VPS hosting, Islamic accounts, and a solid educational hub round out the offering.",
+  "description": "GO Markets is a Melbourne-based broker founded in 2006. Registers checked in October 2026 confirm entities with ASIC, CySEC and the Seychelles FSA. It offers MT4, MT5 and cTrader, and the Australian site lists a swap-free Islamic account.",
   "fullReview": "GO Markets has been a steady presence in the Australian brokerage scene since 2006 — one of the first online CFD brokers in Australia. The ASIC license (held since 2006) provides strong Tier-1 client protection, while CySEC and FSA Seychelles licenses serve European and international clients. The inclusion of cTrader alongside MT4 and MT5 gives traders more platform flexibility than most Australian competitors. The GO Plus+ account offers competitive raw spreads at $5/lot round-turn. The MT4 Genesis plugin is a genuine differentiator, adding institutional-grade features like enhanced order management and correlation trader. Autochartist and Trading Central integration provide solid trade analysis tools. However, the $200 minimum deposit is higher than some competitors, standard spreads are not industry-leading, and the 500+ instrument range is modest compared to brokers offering thousands. GO Markets is best suited for MT4/cTrader users who value solid regulation and educational resources.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:500",
@@ -323,27 +323,36 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.3,
-      "reviews": 757,
+      "rating": 4.2,
+      "reviews": 762,
       "url": "https://www.trustpilot.com/review/gomarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
-      "Withdrawal delays or refusals: 7 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)",
-      "Unhelpful or unresponsive support: 6 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)",
-      "Accounts blocked or profits cancelled: 4 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)"
+      "Withdrawal delays or refusals: 8 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)",
+      "Unhelpful or unresponsive support: 7 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)",
+      "Accounts blocked or profits cancelled: 4 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)",
+      "Platform, app or login problems: 3 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.3,
+        "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 757,
+        "reviewCount": 762,
         "url": "https://www.trustpilot.com/review/gomarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Title: Serious Concerns About GoMarkets – Account Suspended, Withdrawals Blocked, and No Proper Response I am extremely disappointed and have completely lost my trust in GoMarkets. …",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae01ae34af732e495268179"
+      },
       {
         "text": "You are the best Company to registe be a client. It is easy to do it. Thanks so much.",
         "source": "Trustpilot",
@@ -367,31 +376,24 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ab78e00f7ac67db0f93114d"
-      },
-      {
-        "text": "Trading is OK, but payouts are a thumbs down; there are constant delays. IB commissions for Ctrader haven't been paid out for months, supposedly due to technical problems – very bad for attracting new customers.",
-        "source": "Trustpilot",
-        "date": "22 Sep 2026",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6ab24ea83a9180a26d68140a"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 12,
       "from": "2025-10-11",
-      "to": "2026-10-16",
+      "to": "2026-10-27",
       "themes": {
-        "withdrawal": 7,
-        "support": 6,
-        "account": 4
+        "withdrawal": 8,
+        "support": 7,
+        "account": 4,
+        "platform": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 12,
+      "offTopicSkipped": 13,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "lastVerified": "2026-10-15",
   "companyRecords": [
@@ -523,6 +525,18 @@
     }
   ],
   "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "GO MARKETS PTY LTD",
+        "regulator": "ASIC",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://www.gomarkets.com/en-au/documents",
+          "checkedAt": "2026-11-04",
+          "quote": "Retail clients have negative balance protection under ASIC's CFD product-intervention order"
+        }
+      }
+    ],
     "account": {
       "platforms": {
         "value": [
@@ -596,6 +610,154 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300XZKRMJJZBCHT24"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard (AU site, GO MARKETS PTY LTD)",
+          "spreadFrom": "0.8 pips",
+          "commission": "AU$0",
+          "maxLeverage": "30:1",
+          "notes": "Min deposit not stated on page"
+        },
+        {
+          "name": "GO Plus+ (AU site)",
+          "spreadFrom": "0.0 pips",
+          "commission": "AU$3.00 per side on FX standard lot",
+          "maxLeverage": "30:1",
+          "notes": "Aimed at high-volume and EA traders"
+        },
+        {
+          "name": "Micro",
+          "minDeposit": "USD 10",
+          "commission": "No commission",
+          "maxLeverage": "500:1",
+          "notes": "Create-account link points to a .mu (Mauritius) domain; entity not stated on page"
+        },
+        {
+          "name": "GO Professional",
+          "maxLeverage": "Increased leverage (no figure)",
+          "notes": "By application, selective criteria apply"
+        }
+      ],
+      "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/account-types",
+      "checkedAt": "2026-11-04",
+      "quote": "Spreads from 0.0 pips"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits: card up to 1h, PayPal instant, Skrill/Neteller 1-2h, bank/BPAY 1-2 business days, USDT up to 30 min. Withdrawals typically processed within 24h; first withdrawal up to 3 business days.",
+        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/deposits-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "No internal GO Markets deposit fees; external charges (intermediary bank, PSP, card cash advance) may apply. No withdrawal fee specified.",
+        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/deposits-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "PayPal",
+          "Skrill",
+          "Neteller",
+          "Bank transfer",
+          "BPAY",
+          "Crypto (USDT)"
+        ],
+        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/deposits-withdrawals",
+        "checkedAt": "2026-11-04",
+        "quote": "Payment options may vary by country"
+      }
+    },
+    "tradingEnvironment": {
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/account-types",
+        "checkedAt": "2026-11-04",
+        "quote": "We also offer a swap-free Islamic account"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "GO MARKETS PTY LTD (AU site)",
+            "retail": "30:1",
+            "professional": "increased, figure not stated"
+          },
+          {
+            "entity": "Micro account (entity not stated)",
+            "retail": "500:1"
+          }
+        ],
+        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Standard tiers by referred clients/equity: FX rebate 0.2 to 0.5 pips (or 20 to 50% of commission on Plus); gold US$1 to US$3/lot; max up to US$5/lot",
+        "source": "https://www.gomarkets.com/en-au/partnership/ib-program",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "No fee to join; tier set by referred client count and equity; settlement prepaid, close-out or mixed",
+        "source": "https://www.gomarkets.com/en-au/partnership/ib-program",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "Multi-tier"
+        ],
+        "source": "https://www.gomarkets.com/en-au/partnership/ib-program",
+        "checkedAt": "2026-11-04",
+        "quote": "multi-level sub-IB options"
+      },
+      "url": "https://www.gomarkets.com/en-au/partnership/ib-program"
+    },
+    "promotions": [
+      {
+        "title": "Volume rebates up to 30%",
+        "type": "rebate",
+        "terms": "Monthly rebates of up to 30% for high-volume traders on crypto, forex, indices and commodity CFDs; full terms on linked page",
+        "eligible": "High-volume traders (threshold not stated)",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.gomarkets.com/en-au/special-offers",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Gold CFDs zero commission",
+        "type": "other",
+        "terms": "Gold CFDs with $0 commission; details on linked campaign page",
+        "eligible": "not stated",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.gomarkets.com/en-au/special-offers",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": 2006,
+        "source": "https://www.gomarkets.com/en-au/about-go-markets",
+        "checkedAt": "2026-11-04",
+        "quote": "We launched right here in Australia in 2006."
+      },
+      "headquarters": {
+        "value": "Melbourne, Australia",
+        "source": "https://www.gomarkets.com/en-au/about-go-markets",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2006",
+          "event": "Launched in Australia.",
+          "source": "https://www.gomarkets.com/en-au/about-go-markets",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

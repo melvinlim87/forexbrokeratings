@@ -230,7 +230,9 @@ html { scroll-behavior: smooth; }
 .ph-mesh-bg::before {
   content: '';
   position: absolute;
-  inset: -10%;
+  /* inset 0, not -10%: a percentage offset moves this layer's top whenever the page grows, which counts as layout
+     shift (0.19 on mobile review pages). The parent already clips. */
+  inset: 0;
   /* Atlas: one quiet arc-blue light source over a deep instrument-panel base. No motion. */
   background:
     radial-gradient(ellipse 60% 45% at 50% -10%, rgba(100, 200, 255, 0.10) 0%, transparent 60%),
@@ -266,10 +268,11 @@ html { scroll-behavior: smooth; }
 }
 
 .ph-gradient-text-brand {
-  background: linear-gradient(180deg, #A9DEFF 0%, #64C8FF 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  /* Atlas: no coloured accents in headlines (arc blue means "interactive"). The second part of a two-part
+     headline is muted steel instead, which keeps the rhythm without a highlight. */
+  background: none;
+  color: #9FB2C8;
+  -webkit-text-fill-color: #9FB2C8;
 }
 
 /* Shimmer text for big numbers */
@@ -539,7 +542,7 @@ html { scroll-behavior: smooth; }
 /*  TABLE STYLING                                                     */
 /* ================================================================ */
 
-.preview-hero-root table,
+.preview-hero-root table:not(.atlas-root table),
 .preview-hero-shell table:not(.atlas-root table) {
   background: rgba(5, 3, 20, 0.90) !important;
   border-radius: 14px;
@@ -548,19 +551,19 @@ html { scroll-behavior: smooth; }
   box-shadow: 0 0 30px rgba(100, 200, 255,0.05);
 }
 
-.preview-hero-root th,
+.preview-hero-root th:not(.atlas-root th),
 .preview-hero-shell th:not(.atlas-root th) {
   background: rgba(100, 200, 255,0.06) !important;
   color: #7A90B0 !important;
   font-size: 13px !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.06em !important;
-  text-transform: uppercase !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
   border-bottom: 1px solid rgba(100, 200, 255,0.15) !important;
   padding: 11px 16px !important;
 }
 
-.preview-hero-root td,
+.preview-hero-root td:not(.atlas-root td),
 .preview-hero-shell td:not(.atlas-root td) {
   border-bottom: 1px solid rgba(255,255,255,0.05) !important;
   color: #ffffff !important;
@@ -568,7 +571,7 @@ html { scroll-behavior: smooth; }
   padding: 10px 16px !important;
 }
 
-.preview-hero-root tr:hover td,
+.preview-hero-root tr:not(.atlas-root tr):hover td,
 .preview-hero-shell tr:not(.atlas-root tr):hover td {
   background: rgba(100, 200, 255,0.03) !important;
 }
@@ -585,6 +588,7 @@ html { scroll-behavior: smooth; }
   position: relative;
   min-height: 100vh;
   overflow-x: hidden;
+  overflow-x: clip; /* clip, not hidden: hidden makes a scroll box and breaks position: sticky inside */
   background: #02050A;
   color: #C3D0DE;
   -webkit-font-smoothing: antialiased;
@@ -700,6 +704,18 @@ html { scroll-behavior: smooth; }
   .atl-command-live, .atl-caret, .atl-rows > * { animation: none; }
 }
 
+
+/* Headings that the homepage's sticky section nav links to land below that 46px bar. */
+.atlas-root h2[id] { scroll-margin-top: 64px; }
+/* Visible keyboard focus everywhere in the dark shell (header, menu, footer, Atlas pages). */
+.preview-hero-shell :focus-visible { outline: 2px solid #64C8FF; outline-offset: 2px; }
+/* Belt and braces for reduced motion: no smooth scroll, no long transitions or entrance animations. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .preview-hero-shell *, .preview-hero-shell *::before, .preview-hero-shell *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important;
+  }
+}
 
 /* Flagship dark pages share the Atlas instrument type and drop tracked ALL-CAPS labels. */
 .preview-hero-root, .preview-hero-shell { font-family: var(--font-atlas), system-ui, sans-serif; }

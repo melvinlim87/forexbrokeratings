@@ -185,21 +185,29 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.3,
-      "reviews": 220,
+      "reviews": 216,
       "url": "https://www.trustpilot.com/review/fxview.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.3,
         "maxScore": 5,
-        "reviewCount": 220,
+        "reviewCount": 216,
         "url": "https://www.trustpilot.com/review/fxview.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Best broker with the best customer service",
+        "source": "Trustpilot",
+        "date": "30 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae495bc51edea48d4514a8e"
+      },
       {
         "text": "Highly recommend. Amazing customer service always and very good trading conditions for spreads and trade execution.",
         "source": "Trustpilot",
@@ -217,14 +225,6 @@
         "url": "https://www.trustpilot.com/reviews/6ac553c8418c6b2ba5726144"
       },
       {
-        "text": "Active customer support found the quick solution thank you",
-        "source": "Trustpilot",
-        "date": "31 Aug 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a95de915007a50fc035a478"
-      },
-      {
         "text": "THEY MARKET 1:500 BUT GIVE JUST 5% MARGIN ON US100, THAT IS 1:20 leverage in trading language, such big scamsters, shame on u guys.",
         "source": "Trustpilot",
         "date": "31 Aug 2026",
@@ -233,22 +233,18 @@
         "url": "https://www.trustpilot.com/reviews/6a95bc11630c2fda44c9d20f"
       }
     ],
-    "commonComplaints": [
-      "Unhelpful or unresponsive support: 3 of 7 one- and two-star Trustpilot reviews (Feb 2025 – Aug 2026)"
-    ],
+    "commonComplaints": [],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 7,
-      "from": "2025-02-14",
+      "criticalReviews": 6,
+      "from": "2025-02-24",
       "to": "2026-08-31",
-      "themes": {
-        "support": 3
-      },
+      "themes": {},
       "reviewsRead": 60,
       "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -292,5 +288,101 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Finvasia%20Capital%20Introduction%20To%20Financial%20Services%20L.L.C"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "RAW ECN",
+            "minDeposit": "50 USD"
+          },
+          {
+            "name": "Premium ECN",
+            "minDeposit": "5,000 USD"
+          },
+          {
+            "name": "Islamic",
+            "minDeposit": "50 USD"
+          },
+          {
+            "name": "Zero Commission",
+            "minDeposit": "50 USD"
+          }
+        ],
+        "source": "https://www.fxview.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "ActTrader",
+          "ZuluTrade"
+        ],
+        "source": "https://www.fxview.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "commodities",
+            "indices",
+            "stocks",
+            "crypto"
+          ],
+          "total": "500+"
+        },
+        "source": "https://www.fxview.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "RAW ECN",
+          "minDeposit": "50 USD",
+          "spreadFrom": "0.0 pips",
+          "commission": "2 USD per 100k per side",
+          "maxLeverage": "1000x"
+        },
+        {
+          "name": "Premium ECN",
+          "minDeposit": "5,000 USD",
+          "spreadFrom": "0.0 pips",
+          "commission": "1 USD per 100k per side",
+          "maxLeverage": "1000x"
+        },
+        {
+          "name": "Islamic",
+          "minDeposit": "50 USD",
+          "spreadFrom": "0.6 pips",
+          "commission": "swap free",
+          "maxLeverage": "1000x"
+        },
+        {
+          "name": "Zero Commission",
+          "minDeposit": "50 USD",
+          "spreadFrom": "0.6 pips",
+          "commission": "0",
+          "maxLeverage": "1000x"
+        }
+      ],
+      "source": "https://www.fxview.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Crypto",
+          "FNB",
+          "Openpayd"
+        ],
+        "source": "https://www.fxview.com/global/funding-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

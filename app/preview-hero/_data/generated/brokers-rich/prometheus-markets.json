@@ -1,0 +1,210 @@
+{
+  "slug": "prometheus-markets",
+  "name": "Prometheus Markets",
+  "type": "broker",
+  "logo": "",
+  "website": "https://prometheus-markets.com",
+  "headquarters": "Ile Du Port, Mahe, Seychelles (registered office)",
+  "founded": null,
+  "platforms": [
+    "MT4",
+    "MT5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "Prometheus Markets Ltd",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT4, MT5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Variable spreads from 0.0 pips; commission from $1.50 (ECN)",
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04",
+        "quote": "Variable spreads from 0.0 pips with transparent pricing."
+      },
+      "depositFee": {
+        "value": "Free",
+        "source": "https://www.prometheus-markets.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04",
+        "quote": "Fund your account instantly, for free."
+      },
+      "withdrawalFee": {
+        "value": "No broker fee stated; intermediary TT fees passed to client",
+        "source": "https://www.prometheus-markets.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5"
+        ],
+        "source": "https://www.prometheus-markets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Card",
+          "Bank transfer",
+          "Google Pay",
+          "Apple Pay"
+        ],
+        "source": "https://www.prometheus-markets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Bank transfer",
+          "Card"
+        ],
+        "source": "https://www.prometheus-markets.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "commodity CFDs",
+            "index CFDs",
+            "share CFDs",
+            "ETF CFDs",
+            "crypto CFDs"
+          ],
+          "total": "600+ markets"
+        },
+        "source": "https://www.prometheus-markets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Israel",
+          "Iran",
+          "North Korea"
+        ],
+        "source": "https://www.prometheus-markets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "accountTypes": {
+        "value": [
+          {
+            "name": "ECN",
+            "minDeposit": "$100 / EUR100 / GBP100"
+          }
+        ],
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "minDeposit": "$100 / EUR 100 / GBP 100",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        }
+      ],
+      "source": "https://www.prometheus-markets.com/ecn-account/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$100, EUR 100, GBP 100",
+        "source": "https://www.prometheus-markets.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Google Pay",
+          "Apple Pay"
+        ],
+        "source": "https://www.prometheus-markets.com/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN / no dealing desk",
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04",
+        "quote": "Trade without dealing desk intervention."
+      },
+      "minLot": {
+        "value": 0.01,
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04"
+      },
+      "scalping": {
+        "value": true,
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04",
+        "quote": "Fully compatible with scalping, algorithmic strategies, and news trading."
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:500"
+          }
+        ],
+        "source": "https://www.prometheus-markets.com/ecn-account/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Office 12, 3rd Floor, IMAD Complex, Ile Du Port, Mahe, Seychelles (registered office)",
+        "source": "https://www.prometheus-markets.com/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

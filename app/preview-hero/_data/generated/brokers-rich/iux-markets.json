@@ -144,21 +144,29 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.9,
-      "reviews": 954,
+      "reviews": 957,
       "url": "https://www.trustpilot.com/review/iux.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.9,
         "maxScore": 5,
-        "reviewCount": 954,
+        "reviewCount": 957,
         "url": "https://www.trustpilot.com/review/iux.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Very bad application sometimes you try to Diposit funds debit in my bank account but received in my treading account scam with me lot of times",
+        "source": "Trustpilot",
+        "date": "17 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ad2a730c5f1f9a910f285a2"
+      },
       {
         "text": "Previously, I tried to withdraw funds but was unsuccessful because the OTP could not be sent. I attempted to log out and log back in, but now I cannot access my account at all—again, due to an issue with the OTP. …",
         "source": "Trustpilot",
@@ -166,14 +174,6 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6ad0440c8f441cd6ea5ac5e8"
-      },
-      {
-        "text": "I made a deposit to this broker on 6th aug 2026 and still now i didnt get my issue resolved. …",
-        "source": "Trustpilot",
-        "date": "8 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aa0726f0fc5b1925f810875"
       },
       {
         "text": "Low spread for both gold and BTC. Easy to take profit. Over all ok good but some delay occur when close more order manually.",
@@ -193,22 +193,66 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 7 of 17 one- and two-star Trustpilot reviews (Feb 2026 – Oct 2026)",
-      "Unhelpful or unresponsive support: 6 of 17 one- and two-star Trustpilot reviews (Feb 2026 – Oct 2026)"
+      "Withdrawal delays or refusals: 7 of 16 one- and two-star Trustpilot reviews (May 2026 – Oct 2026)",
+      "Unhelpful or unresponsive support: 7 of 16 one- and two-star Trustpilot reviews (May 2026 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 4 of 16 one- and two-star Trustpilot reviews (May 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 17,
-      "from": "2026-02-07",
-      "to": "2026-10-15",
+      "criticalReviews": 16,
+      "from": "2026-05-28",
+      "to": "2026-10-29",
       "themes": {
         "withdrawal": 7,
-        "support": 6
+        "support": 7,
+        "scam": 4
       },
       "reviewsRead": 60,
       "offTopicSkipped": 19,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "WebTrade",
+          "IUX App (iOS, Android)"
+        ],
+        "source": "https://www.iux.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "120+",
+          "commodities": "4 (2 metals, 2 energies)",
+          "indices": "35+",
+          "shares": "100+",
+          "crypto": "50+"
+        },
+        "source": "https://www.iux.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$30"
+        },
+        {
+          "name": "Raw",
+          "minDeposit": "$200"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$200"
+        }
+      ],
+      "source": "https://www.iux.com/en/pricing",
+      "checkedAt": "2026-11-04"
+    }
   }
 }

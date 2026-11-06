@@ -1,0 +1,363 @@
+{
+  "slug": "spec-markets",
+  "name": "Spec Markets (formerly SpecFX)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://specmarkets.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MetaTrader 5"
+  ],
+  "licenses": [
+    {
+      "regulator": "ASIC",
+      "entity": "SPEC CAPITAL GROUP PTY LTD",
+      "licenseNumber": "700136",
+      "status": "regulated",
+      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    },
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "Spec Capitals Ltd (Mauritius, company no. 224658)",
+      "licenseNumber": "GB252045999",
+      "status": "unverified",
+      "source": "https://specmarkets.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-04",
+      "note": "the licence is stated by the broker; not confirmed on the regulator register"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "ASIC, FSC Mauritius",
+    "platforms": "MetaTrader 5"
+  },
+  "pros": [],
+  "regulations": [
+    "ASIC",
+    "FSC Mauritius"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.9,
+      "reviews": 35,
+      "url": "https://www.trustpilot.com/review/specmarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.trustpilot.com/review/specmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "The best part is, when customers profit, use hidden rules to stop them from withdrawing. The more money involved, the more hidden rules you come up with.",
+        "source": "Trustpilot",
+        "date": "4 Nov 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6aeac3974a280f9803438eb6"
+      },
+      {
+        "text": "The platform is easy to use am currently using a practice account and everything is good so far",
+        "source": "Trustpilot",
+        "date": "31 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae5a85b909c72bc014bed3d"
+      },
+      {
+        "text": "I have been trading with them for few months now, smooth experience and when you wanna talk to support you talk to humans and not AI.",
+        "source": "Trustpilot",
+        "date": "3 Sep 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a992ac1d6504d9d080d69ff"
+      },
+      {
+        "text": "The broker is very reliable, withdraw is very easy and fast",
+        "source": "Trustpilot",
+        "date": "10 Feb 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/698af713680a6f273e5300f4"
+      }
+    ],
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 3 of 4 one- and two-star Trustpilot reviews (Feb 2026 – Nov 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 4,
+      "from": "2026-02-02",
+      "to": "2026-11-04",
+      "themes": {
+        "withdrawal": 3
+      },
+      "reviewsRead": 25,
+      "offTopicSkipped": 1,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "ECN: spreads from 0.0 pips, $3.50 per lot per side; Standard: from 1.0 pips, no commission",
+        "source": "https://specmarkets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "inactivityFee": {
+        "value": "USD 5 per month after 3 months with no deposit or trading",
+        "source": "https://specmarkets.com/pdf/terms_and_conditions_en.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "monthly inactivity fee of USD 5"
+      },
+      "depositFee": {
+        "value": "0 on all listed methods",
+        "source": "https://specmarkets.com/en-us/trading/finances/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "No fee listed; merchant/handling fee may apply if withdrawing without significant trading",
+        "source": "https://specmarkets.com/en-us/trading/finances/",
+        "checkedAt": "2026-11-04"
+      },
+      "currencyConversionFee": {
+        "value": "Conversions may be subject to fees and charges",
+        "source": "https://specmarkets.com/pdf/terms_and_conditions_en.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "Such conversions may be subject to fees and charges"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "ECN",
+            "minDeposit": "USD 50"
+          },
+          {
+            "name": "Standard",
+            "minDeposit": "USD 50"
+          }
+        ],
+        "source": "https://specmarkets.com/en-us/accounts/overview/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5 (Windows, Android, Mac/iOS, web)"
+        ],
+        "source": "https://specmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Local wire",
+          "SWIFT",
+          "USDT",
+          "USDC",
+          "JCB",
+          "Visa & Mastercard"
+        ],
+        "source": "https://specmarkets.com/en-us/trading/finances/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Local wire",
+          "SWIFT",
+          "USDT",
+          "USDC",
+          "JCB",
+          "Visa & Mastercard"
+        ],
+        "source": "https://specmarkets.com/en-us/trading/finances/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "60+ pairs",
+          "other classes": "precious metals, indices, commodities, crypto CFDs, US shares (counts not stated)"
+        },
+        "source": "https://specmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Afghanistan",
+          "Australia",
+          "Belarus",
+          "Myanmar",
+          "Central African Republic",
+          "Cuba",
+          "DR Congo",
+          "Japan",
+          "Eritrea",
+          "Iran",
+          "Lebanon",
+          "Libya",
+          "Mali",
+          "Nicaragua",
+          "North Korea",
+          "Russia",
+          "Somalia",
+          "Sudan",
+          "Syria",
+          "United States",
+          "Venezuela",
+          "Yemen",
+          "Zimbabwe"
+        ],
+        "source": "https://specmarkets.com/en-us/about/legal/",
+        "checkedAt": "2026-11-04",
+        "quote": "may be updated at the Company's sole discretion"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "minDeposit": "USD 50",
+          "spreadFrom": "0.0 pips",
+          "commission": "$3.50 per lot per side",
+          "maxLeverage": "1000:1",
+          "platforms": [
+            "MT5"
+          ]
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "USD 50",
+          "spreadFrom": "1.0 pip",
+          "commission": "none",
+          "maxLeverage": "1000:1",
+          "platforms": [
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://specmarkets.com/en-us/accounts/overview/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "0 fees shown for all methods; merchant/handling fee may apply if deposit and withdraw without significant trading",
+        "source": "https://specmarkets.com/en-us/trading/finances/",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Deposits instant to 1-2 working days by method; withdrawals 1-2 working days",
+        "source": "https://specmarkets.com/en-us/trading/finances/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "JCB",
+          "USDT (TRC20/ERC20)",
+          "USDC (ERC20)",
+          "SWIFT bank wire",
+          "Local wire"
+        ],
+        "source": "https://specmarkets.com/en-us/trading/finances/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market maker (principal); market execution",
+        "source": "https://specmarkets.com/pdf/terms_and_conditions_en.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "the Company shall act as a Market Maker (principal)"
+      },
+      "minLot": {
+        "value": 0.01,
+        "source": "https://specmarkets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://specmarkets.com/pdf/terms_and_conditions_en.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "Copy Trading T & C document listed"
+      },
+      "scalping": {
+        "value": true,
+        "source": "https://specmarkets.com/",
+        "checkedAt": "2026-11-04",
+        "quote": "Scalpers, day traders"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://specmarkets.com/",
+        "checkedAt": "2026-11-04",
+        "quote": "EA support"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://specmarkets.com/",
+        "checkedAt": "2026-11-04",
+        "quote": "Islamic account page linked"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "Up to 1000:1 (forex, metals, commodities); 200:1 indices/cry"
+          }
+        ],
+        "source": "https://specmarkets.com/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Subject to approval, region, account type and partner agreement; no rates listed",
+        "source": "https://partner.specmarkets.com/en-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "Multi-level",
+          "Affiliate"
+        ],
+        "source": "https://partner.specmarkets.com/en-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://partner.specmarkets.com/en-us/"
+    },
+    "promotions": [
+      {
+        "title": "Rewards Program",
+        "type": "rebate",
+        "terms": "1 point per standard lot, points do not expire; tiers Bronze to Platinum give 5% to 20% cashback on commissions; points redeemable for cash rebates, trading credits or prizes.",
+        "excluded": "Restricted jurisdictions incl. Australia, Japan, USA",
+        "source": "https://specmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "headquarters": {
+        "value": "Spec Capitals Ltd registered office: Suite 201, The Catalyst, 40 Silicon Avenue, Ebene, Mauritius",
+        "source": "https://specmarkets.com/pdf/terms_and_conditions_en.pdf",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

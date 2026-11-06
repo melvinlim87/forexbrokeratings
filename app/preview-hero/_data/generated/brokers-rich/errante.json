@@ -18,7 +18,7 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "Errante is a CySEC-regulated broker (est. 2019) offering four platform options — MT4, MT5, cTrader, and TradingView — giving traders exceptional flexibility. The Standard account starts from 1.5 pips EUR/USD while the Raw account offers 0.0 pips with just $3/lot commission. Dual regulation via CySEC #383/20 and FSA Seychelles SD038 provides EU client protection plus offshore leverage up to 1:500.",
+  "description": "Errante serves non-EU clients through a Seychelles entity and EEA clients through a CySEC-authorised Cypriot firm, both confirmed on registers in October 2026. Trustpilot shows 4.5 from 116 reviews as of 4 November 2026.",
   "fullReview": "Errante stands out for its four platform options, which is rare among brokers at this tier. The inclusion of TradingView alongside MT4, MT5, and cTrader means traders can choose their preferred interface. CySEC regulation ensures EU client protection with segregated funds and negative balance protection, while the FSA Seychelles entity offers higher leverage for non-EU clients. The $50 minimum deposit on Standard is accessible, though Premium and VIP accounts require $1,000 and $5,000 respectively. Copy trading and VPS hosting are available. Downside: above-average Standard spreads (1.5 pips), high overnight fees, and a relatively short track record. Educational content is decent with regular webinars.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:500",
@@ -219,21 +219,37 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.5,
-      "reviews": 110,
+      "reviews": 116,
       "url": "https://www.trustpilot.com/review/errante.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.5,
         "maxScore": 5,
-        "reviewCount": 110,
+        "reviewCount": 116,
         "url": "https://www.trustpilot.com/review/errante.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "all is great. customer support is always responding in a short time, low price, great rules.",
+        "source": "Trustpilot",
+        "date": "18 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad4fe71cb853d68d4fd8d36"
+      },
+      {
+        "text": "Errante gives a high bonus and margin. Their admins are very accomodating specially Aly. Thanks aly by the way for helping me.",
+        "source": "Trustpilot",
+        "date": "16 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad296c0c6c42bbaa4e49358"
+      },
       {
         "text": "good experience and very transparent in all aspect of trading",
         "source": "Trustpilot",
@@ -241,22 +257,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ad17317087e167a671b4a61"
-      },
-      {
-        "text": "Errante is very good broker the best broker world",
-        "source": "Trustpilot",
-        "date": "15 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad14c6a828ab138337e7905"
-      },
-      {
-        "text": "The customer service is doing well and helpfull. My problem solved with the help from them",
-        "source": "Trustpilot",
-        "date": "15 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad0221a5a1bb1c2236380c0"
       },
       {
         "text": "Bonus should not be deducted when withdrawing the profit.",
@@ -268,25 +268,27 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 8 of 13 one- and two-star Trustpilot reviews (May 2022 – Sep 2026)",
-      "Spreads, fees or hidden charges: 5 of 13 one- and two-star Trustpilot reviews (May 2022 – Sep 2026)",
-      "Unhelpful or unresponsive support: 3 of 13 one- and two-star Trustpilot reviews (May 2022 – Sep 2026)"
+      "Withdrawal delays or refusals: 8 of 13 one- and two-star Trustpilot reviews (Nov 2023 – Sep 2026)",
+      "Spreads, fees or hidden charges: 4 of 13 one- and two-star Trustpilot reviews (Nov 2023 – Sep 2026)",
+      "Unhelpful or unresponsive support: 3 of 13 one- and two-star Trustpilot reviews (Nov 2023 – Sep 2026)",
+      "Reviewers alleging a scam or fraud: 3 of 13 one- and two-star Trustpilot reviews (Nov 2023 – Sep 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 13,
-      "from": "2022-05-03",
+      "from": "2023-11-29",
       "to": "2026-09-14",
       "themes": {
         "withdrawal": 8,
-        "costs": 5,
-        "support": 3
+        "costs": 4,
+        "support": 3,
+        "scam": 3
       },
       "reviewsRead": 80,
-      "offTopicSkipped": 16,
+      "offTopicSkipped": 20,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "lastVerified": "2026-10-15",
   "companyRecords": [
@@ -350,6 +352,18 @@
     }
   ],
   "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Errante Securities (Seychelles) Limited",
+        "regulator": "FSA Seychelles",
+        "segregation": {
+          "value": true,
+          "source": "https://errante.com/safety-of-funds/",
+          "checkedAt": "2026-11-04",
+          "quote": "Client funds are also kept separately from our company's operating funds."
+        }
+      }
+    ],
     "costs": {
       "depositFee": {
         "value": "0% on Standard and VIP accounts",
@@ -425,6 +439,14 @@
         "checkedAt": "2026-10-22"
       }
     },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/errante-client-portal/id1667259221",
+        "rating": 5,
+        "ratingCount": 4,
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "Errante Securities (Seychelles) Limited",
@@ -438,6 +460,149 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/2549005RVJ9B4VRLTA06"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$50 (as low as)",
+          "spreadFrom": "1.5 pips",
+          "commission": "0",
+          "maxLeverage": "up to 1000:1",
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "Min deal 0.01 lot; EA trading mentioned; 0% deposit fees; swap-free upon request"
+        },
+        {
+          "name": "Premium",
+          "commission": "0",
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "Multiple asset classes, daily market summary, personalised support; spread/leverage cells not clearly readable"
+        },
+        {
+          "name": "VIP",
+          "commission": "0",
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "0% fees on deposits and withdrawals, free VPS (needs 10 FX lots/month and net deposits of at least $5,000)"
+        },
+        {
+          "name": "Tailor Made",
+          "spreadFrom": "0.0 pips",
+          "commission": "Yes (rate not stated)",
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "Custom solutions; lower volume limits may apply"
+        }
+      ],
+      "source": "https://errante.com/account-types/",
+      "checkedAt": "2026-11-04",
+      "quote": "Standard: Trade with an EA"
+    },
+    "payments": {
+      "minWithdrawal": {
+        "value": "Bank wire 100 (EUR/USD/GBP); cards and e-wallets 20; crypto $50-$100 depending on coin",
+        "source": "https://errante.com/funding-methods/",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Deposits: cards/e-wallets instant (up to 1h), bank wire 2 working days, BTC within 2h, other crypto within 10 min. Withdrawals within 1 working day (bank wire 2 working days); processed Mon-Fri 9:00-18:00 GMT+3",
+        "source": "https://errante.com/funding-methods/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits 0%. Withdrawals: bank wire EUR5/$20/GBP10, cards 0%, e-wallets 1%, BTC 0.0001 BTC, ETH 0.0004 ETH, XRP $1, USDT $1-$5, USDC $1. Early withdrawal penalty 5% within 72h of deposit without significant trading, 3% after",
+        "source": "https://errante.com/funding-methods/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Neteller",
+          "Skrill",
+          "Volet",
+          "local e-wallets",
+          "bank wire (SWIFT/SEPA)",
+          "BTC",
+          "BinancePay",
+          "ETH",
+          "XRP",
+          "USDT",
+          "USDC"
+        ],
+        "source": "https://errante.com/funding-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 lot",
+        "source": "https://errante.com/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Margin call 100%, stop out 20% (all account types)",
+        "source": "https://errante.com/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "vps": {
+        "value": "Free VPS on VIP if 10 FX lots/month traded and net deposits at least $5,000",
+        "source": "https://errante.com/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://errante.com/account-types/",
+        "checkedAt": "2026-11-04",
+        "quote": "Trade with an EA"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Errante Securities (Seychelles) Limited (Standard account)",
+            "retail": "up to 1000:1"
+          }
+        ],
+        "source": "https://errante.com/account-types/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Introducers page names benefits (commission plans, daily commission payouts, partner portal, dedicated manager); no rates or programme types published",
+        "source": "https://errante.com/become-a-partner/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://errante.com/become-a-partner/"
+    },
+    "promotions": [
+      {
+        "title": "30% Deposit Bonus up to $2000",
+        "type": "bonus",
+        "terms": "First-time deposit bonus tiered 15% ($50-$500), 20% ($501-$1,500), 25% ($1,501-$3,000), 30% ($3,001-$7,000); account must be fully verified before crediting; profits withdrawable.",
+        "eligible": "New clients only, min deposit $50",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://errante.com/30-deposit-bonus-up-to-2000/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "headquarters": {
+        "value": "Seychelles (registered office Suite 18, Third Floor, Vairam Building, Providence, Mahe)",
+        "source": "https://errante.com/about-errante/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

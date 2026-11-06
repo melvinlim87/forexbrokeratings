@@ -23,7 +23,6 @@
     "40+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -160,19 +159,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.3,
-      "reviews": 20,
+      "rating": 2.5,
+      "reviews": 19,
       "url": "https://www.trustpilot.com/review/miltonmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.3,
+        "score": 2.5,
         "maxScore": 5,
-        "reviewCount": 20,
+        "reviewCount": 19,
         "url": "https://www.trustpilot.com/review/miltonmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -210,21 +209,21 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 3 of 5 one- and two-star Trustpilot reviews (Jan 2021 – Jun 2026)"
+      "Reviewers alleging a scam or fraud: 3 of 4 one- and two-star Trustpilot reviews (Jan 2021 – Jun 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 5,
+      "criticalReviews": 4,
       "from": "2021-01-22",
       "to": "2026-06-04",
       "themes": {
         "scam": 3
       },
-      "reviewsRead": 10,
+      "reviewsRead": 9,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -251,5 +250,58 @@
       ],
       "source": "https://search.gleif.org/#/record/213800CPBUNQNTGOI782"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "WebTrader"
+        ],
+        "source": "https://www.miltonmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "indices",
+          "commodities",
+          "shares",
+          "crypto"
+        ],
+        "source": "https://www.miltonmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Flex",
+          "minDeposit": "None"
+        },
+        {
+          "name": "Smart",
+          "minDeposit": "¥10,000"
+        },
+        {
+          "name": "Elite",
+          "minDeposit": "¥100,000"
+        }
+      ],
+      "source": "https://www.miltonmarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank Transfer",
+          "Peska",
+          "USDT (Ethereum, TRON, BEP20, Polygon, Solana)"
+        ],
+        "source": "https://www.miltonmarkets.com/funding/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

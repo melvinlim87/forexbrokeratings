@@ -23,7 +23,6 @@
     "Forex, CFDs, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -162,7 +161,7 @@
       "rating": 4,
       "reviews": 112,
       "url": "https://www.trustpilot.com/review/jpmarkets.co.za",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -171,7 +170,7 @@
         "maxScore": 5,
         "reviewCount": 112,
         "url": "https://www.trustpilot.com/review/jpmarkets.co.za",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -225,6 +224,44 @@
       "offTopicSkipped": 15,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://www.jpmarkets.co.za",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "indices",
+          "commodities",
+          "shares",
+          "crypto"
+        ],
+        "source": "https://www.jpmarkets.co.za",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Capitec Pay",
+          "Ozow",
+          "Paystack",
+          "Skrill",
+          "Peach Payments",
+          "PayGate",
+          "PayFast",
+          "LetKnowPay"
+        ],
+        "source": "https://www.jpmarkets.co.za/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

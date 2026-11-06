@@ -21,7 +21,6 @@
     "Forex, CFDs, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -142,12 +141,32 @@
   "operationalStatus": "flagged_scam",
   "statusNote": "The Elland Road Capital website blocks automated access and its latest client reviews date from June 2025, while France's AMF (November 2023) and Spain's CNMV (March 2024) list its site as unauthorised.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2024-03-06",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists ellandroadcapital.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.ellandroadcapital.com/es",
+      "kind": "unauthorised",
+      "domain": "ellandroadcapital.com",
+      "fromWarningList": true
+    },
+    {
+      "date": "2023-11-02",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists ellandroadcapital.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwellandroadcapitalcom",
+      "kind": "unauthorised",
+      "domain": "ellandroadcapital.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
       "reviews": 99,
       "url": "https://www.trustpilot.com/review/ellandroadcapital.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=44613"
@@ -207,6 +226,6 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

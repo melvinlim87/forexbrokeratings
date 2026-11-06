@@ -20,7 +20,7 @@
     "FSCA"
   ],
   "bestFor": "New Listing",
-  "description": "INFINOX is an FCA-regulated broker offering a unique combination of MetaTrader platforms and the IX Social copy trading platform. Founded in 2009 and headquartered in London, INFINOX provides access to 250+ instruments including forex, commodities, indices, shares, and crypto. The ECN account delivers raw spreads from 0.1 pips on EUR/USD with a $3.50/lot commission, while the Standard account offers spread-only pricing. Zero minimum deposit and high leverage up to 1:1000 on offshore entities make it accessible. The FCA license provides strong investor protection for UK/EU clients, though its offshore Mauritius entity, whose license we have not yet confirmed, offers less protection.",
+  "description": "Infinox has an FCA-authorised UK entity confirmed on the register in October 2026, but its global site now names other entities. It was fined by the FCA in January 2025, and Trustpilot shows 4.3 from 1,138 reviews.",
   "fullReview": "INFINOX combines FCA regulation with social trading through IX Social, making it a decent choice for traders who want to follow other traders while maintaining regulatory protection. The zero minimum deposit and competitive ECN spreads are attractive. However, limited brand awareness and basic educational content hold it back. The offshore entities lack the same regulatory protection as the FCA-regulated arm.",
   "spreads": "From 0.3 pips",
   "leverage": "Up to 1:1000",
@@ -267,21 +267,29 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.3,
-      "reviews": 1133,
+      "reviews": 1138,
       "url": "https://www.trustpilot.com/review/www.infinox.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.3,
         "maxScore": 5,
-        "reviewCount": 1133,
+        "reviewCount": 1138,
         "url": "https://www.trustpilot.com/review/www.infinox.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "First of all my broker he's such an amazing person since I opened my account he's being so much helpful in directing me on what am supposed to do and everything. …",
+        "source": "Trustpilot",
+        "date": "19 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad5cee77137e4c042e6fc29"
+      },
       {
         "text": "Great support from one of your manager Gabriel through Auto Trader Henrique. Managed to customise accordingly.",
         "source": "Trustpilot",
@@ -305,14 +313,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6a964407dab64564bcd43206"
-      },
-      {
-        "text": "Good platform to trade. Withdrawal is fast and easy. So far this broker seems legit and has very minimal issue",
-        "source": "Trustpilot",
-        "date": "20 Aug 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a863da4c987ed96cdd99fbd"
       }
     ],
     "commonComplaints": [
@@ -333,10 +333,10 @@
         "costs": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 19,
+      "offTopicSkipped": 18,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Mauritius, SCA (UAE), FCA, FSCA",
@@ -445,6 +445,17 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2025-01-27",
+        "regulator": "FCA",
+        "type": "final-notice",
+        "summary": "The FCA fined Infinox Capital Limited for failing to submit 46,053 transaction reports under UK MiFIR; a 30% settlement discount applied.",
+        "amount": "GBP 99,200",
+        "source": "https://www.fca.org.uk/publication/final-notices/infinox-2025.pdf",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "account": {
       "platforms": {
         "value": [
@@ -481,6 +492,199 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/21380029BXU3FNU2HL90"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "STP",
+          "spreadFrom": "FX majors from 0.9 pips; gold from 15 cents",
+          "commission": "none (costs built into spread)",
+          "maxLeverage": "up to 1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Min lot 0.01. Conditions may vary by entity."
+        },
+        {
+          "name": "ECN",
+          "spreadFrom": "FX majors from 0.2 pips; gold from 8 cents",
+          "commission": "fixed commission per lot (rate not stated)",
+          "maxLeverage": "up to 1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Direct access to liquidity pools; min lot 0.01. Minimum deposit not stated."
+        }
+      ],
+      "source": "https://www.infinox.com/global/en/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Pix, PayNow and crypto described as instant; no withdrawal timeframes stated",
+        "source": "https://www.infinox.com/global/en/trading/accounts/fundings",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "No fee amounts listed; broker says it keeps transaction costs to a minimum; third-party bank fees may apply",
+        "source": "https://www.infinox.com/global/en/trading/accounts/fundings",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "USDT and USDC stablecoins",
+          "Pix (Brazil)",
+          "SPEI (Mexico)",
+          "Pay by Bank (Portugal)",
+          "PayNow (Singapore)",
+          "Viet QR",
+          "Thai QR / PromptPay",
+          "FPX (Malaysia)",
+          "QRIS (Indonesia)",
+          "instant bank transfer (South Korea, Japan)",
+          "Gate to Pay e-wallet (MENA)"
+        ],
+        "source": "https://www.infinox.com/global/en/trading/accounts/fundings",
+        "checkedAt": "2026-11-04",
+        "quote": "INFINOX Services EU Limited acts as payment services provider (Cyprus)"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP: costs in spread; ECN: direct access to liquidity pools with commission",
+        "source": "https://www.infinox.com/global/en/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01",
+        "source": "https://www.infinox.com/global/en/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://www.infinox.com/global/en/account-types",
+        "checkedAt": "2026-11-04",
+        "quote": "MT4 is hedging only. MT5 offers hedging, and netting may be available."
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.infinox.com/global/en/account-types",
+        "checkedAt": "2026-11-04",
+        "quote": "Available subject to eligibility"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Rates not published; VIP rebate tiers by contact for bespoke terms",
+        "source": "https://www.infinox.com/global/en/partners-and-solutions/introducing-broker",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Earned rebates withdrawable any time with no caps; IX Partner Portal with real-time analytics",
+        "source": "https://www.infinox.com/global/en/partners-and-solutions/introducing-broker",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "multi-tier (sub-IB networks)"
+        ],
+        "source": "https://www.infinox.com/global/en/partners-and-solutions/introducing-broker",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.infinox.com/global/en/partners-and-solutions/introducing-broker"
+    },
+    "promotions": [
+      {
+        "title": "IX Loyalty Program",
+        "type": "other",
+        "terms": "Earn IX Points and IX Coins from trading, quests and milestones; Coins redeemable in the Rewards Store; boosters raise earnings up to 50%; points set loyalty tier",
+        "eligible": "Holders of a live account",
+        "excluded": "not stated on page (separate T&C PDF)",
+        "validUntil": "no end date stated",
+        "source": "https://www.infinox.com/global/en/infinox-loyalty-program",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2009",
+        "source": "https://www.infinox.com/global/en/about-us",
+        "checkedAt": "2026-11-04",
+        "quote": "Established in 2009."
+      },
+      "headquarters": {
+        "value": "Not stated; group entities registered in Mauritius, UAE, Anguilla, UK and Cyprus",
+        "source": "https://www.infinox.com/global/en/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "Not named on page",
+        "source": "https://www.infinox.com/global/en/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2009",
+          "event": "Company established.",
+          "source": "https://www.infinox.com/global/en/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2025-10-09",
+          "event": "The investor group that owns INFINOX agreed to acquire Skilling.com, which is to keep its own brand and draw on the group's technology and licences.",
+          "source": "https://fxnewsgroup.com/forex-news/retail-forex/infinox-ownership-group-acquires-cfds-broker-skilling",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2026-06-23",
+          "event": "Finance Magnates reported INFINOX was in advanced talks to buy Admirals.",
+          "source": "https://www.financemagnates.com/forex/exclusive-infinox-is-in-advanced-talks-to-buy-admirals/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-06-23",
+      "type": "acquisition",
+      "headline": "INFINOX reported in advanced talks to buy Admirals",
+      "summary": "Finance Magnates reported INFINOX was in advanced talks to buy Admirals.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/exclusive-infinox-is-in-advanced-talks-to-buy-admirals/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2025-10-09",
+      "type": "acquisition",
+      "headline": "INFINOX ownership group agrees to buy Skilling.com",
+      "summary": "The investor group that owns INFINOX agreed to acquire Skilling.com, which is to keep its own brand and draw on the group's technology and licences.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/infinox-ownership-group-acquires-cfds-broker-skilling",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2025-10-08",
+      "type": "legal",
+      "headline": "Infinox institutional arm halts new trading for several CFD brokers",
+      "summary": "Infinox's institutional division suspended new trading for several client CFD brokers and blocked withdrawals for at least one, citing a client-agreement clause during an investigation; the affected brokers denied any fraud or breach.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/exclusive-infinox-suspends-trading-services-for-multiple-cfd-brokers/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2025-01-27",
+      "type": "regulatory-action",
+      "headline": "FCA fines Infinox Capital GBP 99,200 for missing transaction reports",
+      "summary": "The FCA fined Infinox Capital Limited GBP 99,200 (after a 30% settlement discount) for failing to submit 46,053 transaction reports for its single-stock CFD desk in late 2022 and early 2023; the FCA 2025 fines list dates it 27 January 2025.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/brokers/cfds-broker-infinox-fined-99k-first-fca-action-under-uk-mifir/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

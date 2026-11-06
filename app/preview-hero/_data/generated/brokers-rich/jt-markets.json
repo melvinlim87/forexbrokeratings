@@ -1,0 +1,137 @@
+{
+  "slug": "jt-markets",
+  "name": "JT Markets",
+  "type": "broker",
+  "logo": "",
+  "website": "https://jtmarkets.trade",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MetaTrader 5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "JT Markets Ltd",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MetaTrader 5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Spread from 1.2 pips, no commission (Standard); from 0.0 pips + $3 per side (Advanced); from 0.0 + $2 per side (Elite)",
+        "source": "https://www.jtmarkets.trade/accounts",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "Advanced",
+            "minDeposit": "$1,000"
+          },
+          {
+            "name": "Elite",
+            "minDeposit": "$25,000"
+          }
+        ],
+        "source": "https://www.jtmarkets.trade/accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://www.jtmarkets.trade/",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://www.jtmarkets.trade/accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "metals",
+            "commodities"
+          ]
+        },
+        "source": "https://www.jtmarkets.trade/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$100",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Advanced",
+          "minDeposit": "$1,000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Elite",
+          "minDeposit": "$25,000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://www.jtmarkets.trade/accounts",
+      "checkedAt": "2026-11-04"
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:1000 (Standard, Advanced)"
+          }
+        ],
+        "source": "https://www.jtmarkets.trade/accounts",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Room B11, First Floor, Providence Complex, Providence, Mahe, Seychelles (registered office)",
+        "source": "https://www.jtmarkets.trade/about/regulation",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

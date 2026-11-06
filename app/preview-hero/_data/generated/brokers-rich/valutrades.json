@@ -17,7 +17,7 @@
     "FSA Seychelles"
   ],
   "bestFor": "New Listing",
-  "description": "Valutrades is a UK-headquartered ECN/STP broker founded in 2012, regulated by the FCA (#586541) for UK clients and the FSA Seychelles for international clients. The broker offers a clean, no-nonsense trading experience with MT4 and MT5, ECN execution, and competitive spreads. Valutrades provides Standard and ECN account types, with the ECN account offering raw spreads and $7/lot RT commission. The $100 minimum deposit, segregated client funds, and FSCS protection (UK clients) make it a solid choice for traders who value regulatory security and straightforward trading conditions.",
+  "description": "Valutrades is a London-headquartered broker founded in 2012 with FCA and FSA Seychelles entries confirmed on their registers in October 2026. As of November 2026 its operating status is recorded as ceased after a reported client wind-down, so check with the firm before depositing.",
   "fullReview": "Valutrades is an FCA-regulated ECN broker founded in 2012 offering straightforward trading conditions.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:500",
@@ -195,18 +195,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.5,
-      "reviews": 490,
+      "reviews": 489,
       "url": "https://www.trustpilot.com/review/www.valutrades.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.5,
         "maxScore": 5,
-        "reviewCount": 490,
+        "reviewCount": 489,
         "url": "https://www.trustpilot.com/review/www.valutrades.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -250,7 +250,7 @@
       "offTopicSkipped": 13,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FCA, FSA Seychelles",
@@ -315,6 +315,16 @@
   "enrichment": {
     "clientProtection": [
       {
+        "entity": "Valutrades (Seychelles) Limited",
+        "regulator": "FSA Seychelles",
+        "segregation": {
+          "value": true,
+          "source": "https://www.valutrades.com/product/regulation",
+          "checkedAt": "2026-11-04",
+          "quote": "All customer funds are held in segregated client money accounts in accordance with FSA rules."
+        }
+      },
+      {
         "entity": "Valutrades Limited",
         "regulator": "FCA",
         "scheme": {
@@ -325,6 +335,41 @@
         }
       }
     ],
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "No minimum deposit"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "No minimum deposit"
+          }
+        ],
+        "source": "https://www.valutrades.com/product/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.valutrades.com/product/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "JPY",
+          "EUR",
+          "GBP",
+          "AUD"
+        ],
+        "source": "https://www.valutrades.com/product/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "Valutrades Limited",
@@ -350,6 +395,97 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300GNLQPL4E42IK96"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "No minimum deposit",
+          "spreadFrom": "0.2",
+          "commission": "USD 0 per lot",
+          "maxLeverage": "Up to 1:500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "JPY",
+            "EUR",
+            "GBP",
+            "AUD"
+          ],
+          "notes": "Min lot 0.01; Seychelles entity page"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "No minimum deposit",
+          "spreadFrom": "0.0",
+          "commission": "USD 6 per lot",
+          "maxLeverage": "Up to 1:500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "JPY",
+            "EUR",
+            "GBP",
+            "AUD"
+          ],
+          "notes": "Min lot 0.01; Seychelles entity page"
+        }
+      ],
+      "source": "https://www.valutrades.com/product/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01",
+        "source": "https://www.valutrades.com/product/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "liquidityProviders": {
+        "value": "Site claims Tier 1 prime brokerage liquidity",
+        "source": "https://www.valutrades.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "vps": {
+        "value": "Site claims sub-1 ms latency from VPS to trade servers",
+        "source": "https://www.valutrades.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Valutrades (Seychelles) Limited",
+            "retail": "Up to 1:500",
+            "professional": "Not stated"
+          }
+        ],
+        "source": "https://www.valutrades.com/product/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": "2012",
+        "source": "https://www.valutrades.com/about-us",
+        "checkedAt": "2026-11-04",
+        "quote": "was established in 2012"
+      }
+    }
+  },
+  "news": [
+    {
+      "date": "2026-09-09",
+      "type": "closure",
+      "headline": "Valutrades denies it is exiting markets while it reviews its client portfolio",
+      "summary": "FCA-regulated Valutrades denied rumours of a shutdown, saying closed account applications reflect a strategic client portfolio review; it reported 2025 revenue of GBP 2.3 million and a GBP 672K net loss.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/valutrades-denies-market-exit-rumors-as-it-undergoes-strategic-client-portfolio-review/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

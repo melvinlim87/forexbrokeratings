@@ -10,7 +10,7 @@
   "tradingInstruments": 0,
   "regulations": [],
   "bestFor": "⚠️ DO NOT USE — Unverified/Non-Existent Broker",
-  "description": "⚠️ CRITICAL WARNING: EuroTrade does NOT appear to be a legitimate, active forex broker as of April 2026. Multiple independent checks across major forex review platforms, domain registries, and regulatory databases failed to identify an active forex broker operating under this name. The primary domain (eurotrade.com) is listed for sale. No regulatory registrations were found in any jurisdiction. No trading platform, conditions, or verifiable company information exists. This entry is included as a warning — traders should exercise extreme caution with any entity claiming to operate under this name.",
+  "description": "EuroTrade has no verifiable operating broker behind it: eurotrade.com was a domain-for-sale page when checked in October 2026. A separate September 2026 news item concerns the Eurotrader brand, whose link to this name is unconfirmed.",
   "fullReview": "WARNING: EuroTrade could not be verified as a legitimate forex broker. The domain eurotrade.com is listed for sale on Saw.com, and no active trading platform exists. Regulatory searches across 10 jurisdictions (FCA, ASIC, CySEC, NFA/CFTC, FSC Mauritius, SCB Bahamas, FSA Seychelles, BVI FSC, FSC Belize, VFSC Vanuatu) returned zero results. No presence was found on ForexPeaceArmy, WikiFX, BrokerChooser, ForexBrokers.com, TrustPilot, or any major review platform. No social media accounts, no customer support infrastructure, no verifiable company information. This exhibits ALL classic warning signs of a non-existent or fraudulent broker. DO NOT DEPOSIT FUNDS with any entity claiming to be EuroTrade.",
   "spreads": "N/A — No active trading platform found",
   "leverage": "N/A",
@@ -202,5 +202,28 @@
     "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
   },
   "quickStats": {},
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2026-09-17",
+        "regulator": "CySEC",
+        "type": "licence-action",
+        "summary": "CySEC announced the withdrawal of the CIF licence of Eurotrade Investments RGB Ltd (board decision of 3 August 2026) for not having two people directing the business and inadequate organisation.",
+        "source": "https://www.cysec.gov.cy/en-GB/public-info/decisions/",
+        "checkedAt": "2026-11-04"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "2026-09-17",
+      "type": "regulatory-action",
+      "headline": "CySEC revokes the EU licence of the Eurotrader brand operator; group also lost its FCA licence",
+      "summary": "CySEC revoked the authorisation of Eurotrade Investments RGB Ltd, operator of the Eurotrader CFD brand in the EU, citing failure to keep two people directing the business and inadequate organisation; the brand now appears to run from Mauritius.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/cysec-withdraws-license-of-cfds-broker-eurotrader/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

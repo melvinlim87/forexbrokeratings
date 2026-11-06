@@ -1,0 +1,76 @@
+{
+  "slug": "scope-prime",
+  "name": "Scope Prime",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.scopeprime.eu",
+  "headquarters": "Limassol, Cyprus (M. Kyprianou House, Gladstonos 116)",
+  "founded": null,
+  "platforms": [
+    "oneZero",
+    "Your Bourse",
+    "m-FINANCE",
+    "PrimXM",
+    "Gold-I",
+    "FX Cubic",
+    "Centroid Solutions",
+    "Iress",
+    "CQG"
+  ],
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "SM CAPITAL MARKETS LTD",
+      "licenseNumber": "LEI 549300SS5YL3DNCPHI21",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "CySEC",
+    "platforms": "oneZero, Your Bourse, m-FINANCE, PrimXM, Gold-I, FX Cubic, Centroid Solutions, Iress, CQG"
+  },
+  "pros": [],
+  "regulations": [
+    "CySEC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Iress DMA",
+          "CQG",
+          "TT (Trading Technologies)",
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "FIX API"
+        ],
+        "source": "https://www.scopeprime.eu/platforms",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Belgium",
+          "Switzerland"
+        ],
+        "source": "https://www.scopeprime.eu",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Limassol, Cyprus",
+        "source": "https://www.scopeprime.eu",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

@@ -185,5 +185,102 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/09137156"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Noor Capital UK Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5 (Windows, Mac, WebTrader, iOS, Android)"
+        ],
+        "source": "https://www.noorcapital.co.uk/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Wire transfer",
+          "Debit and credit cards"
+        ],
+        "source": "https://www.noorcapital.co.uk/funding-and-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Withdrawal Request Form emailed to treasury"
+        ],
+        "source": "https://www.noorcapital.co.uk/funding-and-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "assetClasses": [
+            "Forex",
+            "Indices",
+            "Commodities",
+            "Equities",
+            "ETFs",
+            "Futures"
+          ]
+        },
+        "source": "https://www.noorcapital.co.uk/",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "EUR",
+          "USD",
+          "GBP"
+        ],
+        "source": "https://www.noorcapital.co.uk/trading-account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Silver",
+          "commission": "$7 per USD 100K traded",
+          "maxLeverage": "up to 100:1"
+        },
+        {
+          "name": "Gold",
+          "commission": "$6 per USD 100K traded",
+          "maxLeverage": "up to 100:1"
+        },
+        {
+          "name": "Platinum",
+          "commission": "$5 per USD 100K traded",
+          "maxLeverage": "up to 100:1"
+        }
+      ],
+      "source": "https://www.noorcapital.co.uk/trading-account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Bank deposits 1-5 working days; card 24-48 hours; withdrawals requested before 11am UK processed within two business days",
+        "source": "https://www.noorcapital.co.uk/funding-and-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Wire transfer",
+          "Debit and credit cards"
+        ],
+        "source": "https://www.noorcapital.co.uk/funding-and-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -188,5 +188,29 @@
         }
       ]
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "TradingView",
+          "OANDA fxTrade",
+          "API",
+          "MT4"
+        ],
+        "source": "https://www.oanda.jp",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "FX",
+          "Stock index CFDs",
+          "Commodity CFDs"
+        ],
+        "source": "https://www.oanda.jp",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

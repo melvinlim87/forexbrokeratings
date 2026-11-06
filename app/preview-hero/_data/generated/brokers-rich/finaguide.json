@@ -143,21 +143,32 @@
   "operationalStatus": "flagged_scam",
   "statusNote": "France's AMF warned in November 2022 that Finaguide is not authorised to offer forex services there, and the Finaguide website no longer resolves.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2022-11-04",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists finaguide.com under “fr.finaguide.com” on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/frfinaguidecom",
+      "kind": "unauthorised",
+      "domain": "finaguide.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 1.8,
-      "reviews": 44,
+      "rating": 2,
+      "reviews": 43,
       "url": "https://www.trustpilot.com/review/finaguide.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 1.8,
+        "score": 2,
         "maxScore": 5,
-        "reviewCount": 44,
+        "reviewCount": 43,
         "url": "https://www.trustpilot.com/review/finaguide.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -201,6 +212,6 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

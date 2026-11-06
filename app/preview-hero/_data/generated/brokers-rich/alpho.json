@@ -156,19 +156,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.1,
-      "reviews": 23,
+      "rating": 3.7,
+      "reviews": 24,
       "url": "https://www.trustpilot.com/review/www.alpho.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.1,
+        "score": 3.7,
         "maxScore": 5,
-        "reviewCount": 23,
+        "reviewCount": 24,
         "url": "https://www.trustpilot.com/review/www.alpho.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -208,11 +208,11 @@
     "commonComplaints": [],
     "complaintsBasis": {
       "criticalReviews": 2,
-      "reviewsRead": 23,
+      "reviewsRead": 24,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -232,5 +232,26 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Octrado%20Ltd"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://www.alpho.com/en",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "listed",
+          "indices": "listed",
+          "commodities": "listed",
+          "shares": "listed"
+        },
+        "source": "https://www.alpho.com/en",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

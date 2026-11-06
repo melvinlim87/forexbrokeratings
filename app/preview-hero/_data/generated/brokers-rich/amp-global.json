@@ -166,72 +166,72 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.3,
-      "reviews": 1028,
+      "reviews": 1039,
       "url": "https://www.trustpilot.com/review/ampfutures.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.3,
         "maxScore": 5,
-        "reviewCount": 1028,
+        "reviewCount": 1039,
         "url": "https://www.trustpilot.com/review/ampfutures.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Really helped me make up my mind, as I've been considering AMP for a while but wasn't sure.",
+        "text": "Freddy (customer service) was excellent, knowledgable, helpful and can tell loves his work. Highly recommened! First experiance OUTSTANDING!",
         "source": "Trustpilot",
-        "date": "14 Oct 2026",
+        "date": "2 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6acfe450cb856ba8e75f3cdc"
+        "url": "https://www.trustpilot.com/reviews/6ae8b589adf4547c0d614854"
       },
       {
-        "text": "An absolute joke! I have been accepted by almost every major broker in the U.S., including Interactive Brokers, Charles Schwab, and Plus500. Yet, AMP rejected my application for absolutely no valid reason. …",
+        "text": "If I could, I would give 0 out of 5 stars right now. This is by far the worst customer service experience I have had in a long time. For six weeks, I have been trying to get my money back. …",
         "source": "Trustpilot",
-        "date": "8 Oct 2026",
+        "date": "30 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ac73b84f31344a10b672b9c"
+        "url": "https://www.trustpilot.com/reviews/6ae4f3abf2f6355f72745f3f"
       },
       {
-        "text": "Collin in Customer Service was very competent and quickly resolved the issue. …",
+        "text": "Great caring and patient tech support from AMP Collin. 1000 thanks for excellent service. Marshall",
         "source": "Trustpilot",
-        "date": "7 Oct 2026",
+        "date": "29 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac6398d0a92a0b009518274"
+        "url": "https://www.trustpilot.com/reviews/6ae37d8d3ed30a2aa7fed962"
       },
       {
-        "text": "Freddy and Galina are both great. The reps are very knowledgeable and solution oriented. Great service overall.",
+        "text": "Excellent tech support from AMP tech guys. Extra mention for Colin for being patient and professional and getting me setup. 5 stars all the way. thanks again",
         "source": "Trustpilot",
-        "date": "1 Oct 2026",
+        "date": "28 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6abecd7c9f04a67dbf799ff7"
+        "url": "https://www.trustpilot.com/reviews/6ae237d21fcd4ae711ebd434"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 6 of 11 one- and two-star Trustpilot reviews (Jul 2026 – Oct 2026)",
-      "Platform, app or login problems: 3 of 11 one- and two-star Trustpilot reviews (Jul 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 5 of 10 one- and two-star Trustpilot reviews (Jul 2026 – Oct 2026)",
+      "Platform, app or login problems: 3 of 10 one- and two-star Trustpilot reviews (Jul 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 11,
-      "from": "2026-07-08",
-      "to": "2026-10-08",
+      "criticalReviews": 10,
+      "from": "2026-07-13",
+      "to": "2026-10-30",
       "themes": {
-        "support": 6,
+        "support": 5,
         "platform": 3
       },
       "reviewsRead": 60,
       "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -258,5 +258,86 @@
       ],
       "source": "https://search.gleif.org/#/record/254900Q2TABULUJOED53"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Self Directed Trading",
+            "minDeposit": "$100 minimum balance for live data; day-trade margin per contract to trade"
+          },
+          {
+            "name": "IRA (Traditional, ROTH)",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.ampfutures.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Quantower",
+          "MetaTrader 5",
+          "MultiCharts",
+          "TradingView",
+          "CQG Desktop",
+          "CQG Mobile",
+          "TT Platform",
+          "Rithmic R | Trader",
+          "Sierra Chart",
+          "Bookmap",
+          "Collective2"
+        ],
+        "source": "https://www.ampfutures.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Wire (USD, EUR, GBP, CHF, PLN, AED, CAD, AUD, HKD, JPY, NZD, SGD)",
+          "ACH (USD)",
+          "Check (US bank, max $50,000)"
+        ],
+        "source": "https://www.ampfutures.com/client-portal/funding-instructions",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Back to original deposit bank account (closed loop policy)"
+        ],
+        "source": "https://www.ampfutures.com/client-portal/funding-instructions",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": [
+          "Futures on CME, CBOT, COMEX, NYMEX (page mentions forex and options in risk text only)"
+        ],
+        "source": "https://www.ampfutures.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank wire",
+          "ACH",
+          "Check"
+        ],
+        "source": "https://www.ampfutures.com/client-portal/funding-instructions",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Commission quote match",
+        "type": "other",
+        "terms": "AMP will match or beat a competitor's written commission quote, or alternatively 20 commission-free trades; exchange, clearing, NFA, data, platform and tech fees still apply; apply via form.",
+        "eligible": "Applicants submitting a written quote (requirements unspecified)",
+        "excluded": "Not stated",
+        "validUntil": "ongoing",
+        "source": "https://www.ampfutures.com/why-amp/commission-quote-match",
+        "checkedAt": "2026-11-04"
+      }
+    ]
+  }
 }

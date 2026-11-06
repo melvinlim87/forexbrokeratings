@@ -15,7 +15,7 @@
     "FSC Mauritius"
   ],
   "bestFor": "New Listing",
-  "description": "Land-FX (now Land Prime) is an offshore forex and CFD broker founded in 2013, headquartered in St. Vincent and the Grenadines; its Mauritius FSC license (#GB24203734) is not yet confirmed. The broker offers ECN/STP execution with raw spreads from 0.0 pips and $3/lot per side commission on ECN accounts. Standard accounts start from 1.2 pips with no commission. With a $10 minimum deposit, up to 1:2000 leverage, and both MT4 and MT5 supported, Land-FX caters to active traders seeking low-cost offshore trading. However, the broker holds no Tier-1 regulatory licenses, which is a significant consideration for risk-averse traders.",
+  "description": "Land-FX has rebranded to Land Prime and operates offshore. Its Mauritian licence is claimed and not confirmed, and its UK arm was reported cancelled by the FCA. The firm's status is marked under review.",
   "fullReview": "Land-FX is an offshore broker founded in 2013 offering ECN trading with low minimum deposits.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:2000",
@@ -194,7 +194,7 @@
       "rating": 4.6,
       "reviews": 22,
       "url": "https://www.trustpilot.com/review/www.landprime.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -203,7 +203,7 @@
         "maxScore": 5,
         "reviewCount": 22,
         "url": "https://www.trustpilot.com/review/www.landprime.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -247,7 +247,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Mauritius",
@@ -368,6 +368,115 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/2138009PQMXBEGWP5V18"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "US$10",
+          "spreadFrom": "Forex 0.9, Gold 3.0",
+          "commission": "None",
+          "maxLeverage": "2000:1",
+          "notes": "Forex, commodities, crypto, indices, stocks; negative balance recovery system"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "US$100",
+          "spreadFrom": "Forex 0, Gold 1.2",
+          "commission": "0.3 pips per side",
+          "maxLeverage": "1000:1",
+          "notes": "Forex and commodities; negative balance recovery system"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "US$10",
+          "spreadFrom": "Forex 0.9, Gold 3.0",
+          "commission": "None",
+          "maxLeverage": "2000:1",
+          "notes": "Forex and commodities; suited to beginners and EA testing per page"
+        }
+      ],
+      "source": "https://landprime.com/en-GB/account-type",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "No fee shown on any deposit method; withdrawal fees not stated",
+        "source": "https://landprime.com/en-GB/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Deposits: Sticpay instant; card, USDT, Binance Pay within 1 hour; BTC, Neteller, Skrill 1-2 hours",
+        "source": "https://landprime.com/en-GB/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Credit card",
+          "USDT",
+          "Bitcoin",
+          "Sticpay",
+          "Neteller",
+          "Skrill",
+          "Binance Pay"
+        ],
+        "source": "https://landprime.com/en-GB/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "liquidityProviders": {
+        "value": "Eight global liquidity providers (not named); technology partners Equinix, Amazon, PrimeXM",
+        "source": "https://landprime.com/en-GB/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Land Prime (SVG)",
+            "retail": "2000:1 Standard/Cent; 1000:1 ECN"
+          }
+        ],
+        "source": "https://landprime.com/en-GB/account-type",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Commissions tracked and credited daily; terms vary by region and package; rates not published",
+        "source": "https://landprime.com/en-GB/ib-program",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "multi-level rebates"
+        ],
+        "source": "https://landprime.com/en-GB/ib-program",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://landprime.com/en-GB/ib-program"
+    },
+    "background": {
+      "founded": {
+        "value": "Copyright 2013; operating as a CFD broker for 13 years per its own page",
+        "source": "https://landprime.com/en-GB/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2018",
+          "event": "Won Best Trading Environment Broker award per its own site.",
+          "source": "https://landprime.com/en-GB/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2024",
+          "event": "Won Best Forex Broker in Asia award per its own site.",
+          "source": "https://landprime.com/en-GB/about-us",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

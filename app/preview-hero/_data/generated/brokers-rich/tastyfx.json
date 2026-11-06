@@ -157,22 +157,30 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.3,
-      "reviews": 10,
+      "rating": 2.2,
+      "reviews": 11,
       "url": "https://www.trustpilot.com/review/www.tastyfx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.3,
+        "score": 2.2,
         "maxScore": 5,
-        "reviewCount": 10,
+        "reviewCount": 11,
         "url": "https://www.trustpilot.com/review/www.tastyfx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "ABSOLUTE JOKE OF A BROKER. It has predatory \"match deposit\" scheme going on that will steal your money from you, they WILL not honor their end of the bargain. …",
+        "source": "Trustpilot",
+        "date": "20 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ad7ba8fbc20c6dce3d844ad"
+      },
       {
         "text": "I applied for a standard account with TastyFx. A few days later, I received a call from a representative. …",
         "source": "Trustpilot",
@@ -190,14 +198,6 @@
         "url": "https://www.trustpilot.com/reviews/6ab412469f1ac0d02adf34d3"
       },
       {
-        "text": "This site really should be investigated. I will see where I can do this.",
-        "source": "Trustpilot",
-        "date": "30 Apr 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/69f2acec9d629b9fab2398a1"
-      },
-      {
         "text": "Waoo, this company offer the best of the best to get your feet in the forex arena. The best free tools to learn from a to z. Are you a newbie? …",
         "source": "Trustpilot",
         "date": "30 Apr 2025",
@@ -209,15 +209,15 @@
     "commonComplaints": [],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 7,
+      "criticalReviews": 8,
       "from": "2025-05-22",
-      "to": "2026-10-05",
+      "to": "2026-10-20",
       "themes": {},
-      "reviewsRead": 10,
+      "reviewsRead": 11,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -244,5 +244,86 @@
       ],
       "source": "https://search.gleif.org/#/record/213800SNU7AYB3LZ7V94"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$0"
+          },
+          {
+            "name": "Zero+",
+            "minDeposit": "$0"
+          },
+          {
+            "name": "Prime",
+            "minDeposit": "$50,000"
+          }
+        ],
+        "source": "https://www.tastyfx.com/accounts/pricing/",
+        "checkedAt": "2026-11-04",
+        "quote": "Requires $50,000 minimum deposit."
+      },
+      "platforms": {
+        "value": [
+          "tastyfx Platform",
+          "MetaTrader 5",
+          "MetaTrader 4",
+          "TradingView",
+          "ProRealTime",
+          "FIX API",
+          "Mobile App"
+        ],
+        "source": "https://www.tastyfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "85+ currency pairs"
+        },
+        "source": "https://www.tastyfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$0",
+          "spreadFrom": "0.8 pips",
+          "commission": "$0",
+          "platforms": [
+            "tastyfx",
+            "TradingView",
+            "MetaTrader 5"
+          ]
+        },
+        {
+          "name": "Zero+",
+          "minDeposit": "$0",
+          "spreadFrom": "0.0 pips",
+          "commission": "$5 per lot",
+          "platforms": [
+            "tastyfx",
+            "MetaTrader 5"
+          ]
+        },
+        {
+          "name": "Prime",
+          "minDeposit": "$50,000",
+          "spreadFrom": "0.6 pips",
+          "commission": "$0",
+          "platforms": [
+            "tastyfx",
+            "TradingView",
+            "MetaTrader 5"
+          ]
+        }
+      ],
+      "source": "https://www.tastyfx.com/accounts/pricing/",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

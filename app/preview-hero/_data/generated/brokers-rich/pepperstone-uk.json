@@ -6,8 +6,8 @@
   "rating": 8.5,
   "reviews": "verified investigation",
   "type": "broker",
-  "description": "Pepperstone UK operates under Pepperstone Limited (FCA #684312), providing UK and EEA clients with the highest level of regulatory protection. The Razor account delivers raw spreads from 0.0 pips on EUR/USD with a competitive £2.25/lot/side commission. UK-exclusive spread betting — tax-free profits with no Capital Gains Tax or Stamp Duty — is a major advantage. FSCS protection up to £85,000, guaranteed negative balance protection, and segregated funds at Tier 1 UK banks provide exceptional fund safety. MT4, MT5, TradingView integration, and the Pepperstone App cover all trading styles. Zero minimum deposit and zero fees on deposits, withdrawals, and inactivity make Pepperstone UK the gold standard for UK retail forex traders.",
-  "fullReview": "Pepperstone UK (Pepperstone Limited, FCA #684312) is arguably the best broker available to UK retail traders. FCA regulation provides the gold standard of investor protection — FSCS coverage up to £85,000, guaranteed negative balance protection, and mandatory fund segregation at Tier 1 UK banks. The Razor account's raw spreads from 0.0 pips with £2.25/lot/side commission are among the tightest available in the UK market. The UK-exclusive spread betting account allows tax-free profits — no Capital Gains Tax or Stamp Duty — which is a significant advantage over CFD trading. Four platform options (MT4, MT5, TradingView, Pepperstone App) provide unmatched flexibility. Zero minimum deposit, zero fees on deposits/withdrawals/inactivity, and clean regulatory record since 2015 round out an exceptional offering. The main limitation is ESMA leverage caps (30:1 for major forex), which experienced traders may find restrictive. However, for the vast majority of UK retail traders, Pepperstone UK is the clear #1 choice.",
+  "description": "Pepperstone UK is the UK entity of the Pepperstone group, Pepperstone Limited, which the FCA register listed as authorised on 16 October 2026. It offers spread betting and CFD accounts on MT4, MT5, cTrader and TradingView, with retail leverage up to 1:30.",
+  "fullReview": "This page covers the UK entity of the Pepperstone group. It shares a website and group with the main Pepperstone review and is likely a duplicate of that entry. The group says it was founded in Melbourne in 2010, and the UK entity has been authorised since 2015. The UK registered office is at 4th Floor, 27 Old Jewry, London. The parent is listed as Pepperstone Group Limited of Australia, which has not been re-verified.\n\nPepperstone Limited holds FCA reference 684312. The FCA register checked on 16 October 2026 showed it as authorised, with the status effective from 5 August 2015, and as a directly authorised firm rather than an appointed representative. We could not read the FCA site for firm history on 4 November 2026, so regulatory history was not checked for this entity. The listed deposit protection is FSCS cover of up to £85,000 for eligible claimants. The terms and conditions describe client money held in a segregated account. Negative balance protection is in the terms for retail clients, and clause 6.4 says it does not apply to professional clients or eligible counterparties.\n\nThe UK site offers three accounts: spread betting, Standard CFD and Razor CFD. The accounts page lists £10 against each, which may be a funding minimum, while a minimum deposit of 0 is listed for the entity. Base currencies are GBP, USD, EUR and CHF. Platforms are Pepperstone's web platform and mobile app, MT5 and cTrader on all three, and MT4 and TradingView on spread betting and Razor. Hedging is suitable on the account comparison. The page lists 93 forex pairs, 26 indices, 40 commodities, 1,162 shares and 95 ETFs, 1,444 instruments in total, with data dated 12 March 2025, so the counts may be out of date. On 4 November 2026 the Apple App Store, UK storefront, showed 4.1 from 92 ratings for the app.\n\nOn costs, spread betting has no commission and the cost is built into the spread. Standard CFD has variable spreads and no commission apart from share CFDs, which start from 0.1 percent per side on UK and European shares. Razor lists spreads from 0.0 pips on FX, plus a commission from £2.25 per lot per side on FX and spot gold. Live EUR/USD spreads were not verified. Leverage is listed as up to 1:30 for FCA retail clients. Margin call applies below 100 percent margin level, and stop out is at 50 percent or below for retail clients and 20 percent or below for professional clients. Pepperstone charges no deposit or withdrawal fees, though your bank or payment provider may. The terms allow inactivity fees after an extended period without trading, but the amount is not stated.\n\nDeposits and withdrawals use Apple Pay, Google Pay, debit or credit cards, and domestic or international bank transfer. Card and wallet deposits are immediate and bank transfer takes up to 7 working days. Card and wallet withdrawals take from the same day to 1 working day, and bank transfer withdrawals the same day to 3 working days, which is internal processing time only. No minimum withdrawal is stated. We found no PayPal, Skrill or Neteller option listed for the UK site. The homepage cites a 99.32 percent fill rate for the first quarter of 2026 with no dealer intervention, which is Pepperstone's own figure.\n\nWe found no promotions on the UK site. The partner site lists an introducing broker plan with up to 50 percent of spreads and affiliate CPA of up to USD 800, and says some programmes are not offered in the UK.\n\nNo regulatory warnings are recorded for this entity as of November 2026, and no review-site figures were available. Pepperstone UK may suit UK traders who want FCA-authorised spread betting or CFD accounts and a choice of platforms. Confirm the funding minimum and current spreads on the site before you open an account.",
   "_provenance": {
     "sources": [
       {
@@ -255,6 +255,18 @@
       {
         "entity": "Pepperstone Limited",
         "regulator": "FCA",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://eu-assets.contentstack.com/v3/assets/bltd74737b907a31bbb/blt97edea05ec6fd1d8/UK_Legal_Terms_and_Conditions.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "clause 6.4: does not apply to Professional Clients or Eligible Counterparties"
+        },
+        "segregation": {
+          "value": true,
+          "source": "https://eu-assets.contentstack.com/v3/assets/bltd74737b907a31bbb/blt97edea05ec6fd1d8/UK_Legal_Terms_and_Conditions.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "segregated client money account"
+        },
         "scheme": {
           "name": "FSCS (Financial Services Compensation Scheme)",
           "limit": "£85,000 per person, per firm",
@@ -263,6 +275,115 @@
         }
       }
     ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Razor: spread from 0.0 points plus from £2.25 per lot per side; Standard: no commission, variable spreads",
+        "source": "https://pepperstone.com/en-gb/trading/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "None from Pepperstone",
+        "source": "https://pepperstone.com/en-gb/trading/funding-methods",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "None from Pepperstone",
+        "source": "https://pepperstone.com/en-gb/trading/withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "inactivityFee": {
+        "value": "Terms allow inactivity fees after extended no trading; amount not stated",
+        "source": "https://eu-assets.contentstack.com/v3/assets/bltd74737b907a31bbb/blt97edea05ec6fd1d8/UK_Legal_Terms_and_Conditions.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "we may impose inactivity fees"
+      }
+    },
+    "account": {
+      "platforms": {
+        "value": [
+          "Pepperstone web platform",
+          "Pepperstone mobile app",
+          "MT4",
+          "MT5",
+          "cTrader",
+          "TradingView"
+        ],
+        "source": "https://pepperstone.com/en-gb/trading/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "GBP",
+          "USD",
+          "EUR",
+          "CHF"
+        ],
+        "source": "https://pepperstone.com/en-gb/trading/funding-methods",
+        "checkedAt": "2026-11-04",
+        "quote": "GBP, USD, EUR and CHF"
+      },
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Spread betting",
+            "minDeposit": "£10"
+          },
+          {
+            "name": "Standard CFD",
+            "minDeposit": "£10"
+          },
+          {
+            "name": "Razor CFD",
+            "minDeposit": "£10"
+          }
+        ],
+        "source": "https://pepperstone.com/en-gb/trading/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 93,
+          "indices": 26,
+          "commodities": 40,
+          "shares": 1162,
+          "etfs": 95,
+          "total": 1444
+        },
+        "source": "https://pepperstone.com/en-gb/trading/trading-accounts",
+        "checkedAt": "2026-11-04",
+        "quote": "data sourced 12 March 2025 (Standard/Razor CFD)"
+      },
+      "depositMethods": {
+        "value": [
+          "Apple Pay",
+          "Google Pay",
+          "Debit/credit card",
+          "Domestic bank transfer",
+          "International bank transfer"
+        ],
+        "source": "https://pepperstone.com/en-gb/trading/funding-methods",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Apple Pay",
+          "Google Pay",
+          "Debit/credit card",
+          "Domestic bank transfer",
+          "International bank transfer"
+        ],
+        "source": "https://pepperstone.com/en-gb/trading/withdrawals",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/gb/app/pepperstone-trading-app/id6445829881",
+        "rating": 4.1,
+        "ratingCount": 92,
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "Pepperstone Limited",
@@ -276,6 +397,143 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/2138005ICISK8RC2CT27"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Spread betting",
+          "minDeposit": "£10",
+          "spreadFrom": "not specified (cost built into spread)",
+          "commission": "None",
+          "platforms": [
+            "Web platform",
+            "Mobile app",
+            "MT5",
+            "MT4",
+            "TradingView",
+            "cTrader"
+          ],
+          "notes": "GBP per-point stakes."
+        },
+        {
+          "name": "Standard CFD",
+          "minDeposit": "£10",
+          "spreadFrom": "from 0.4 points on US500; variable spreads",
+          "commission": "None except share CFDs from 0.1% per side on UK and European shares",
+          "platforms": [
+            "Web platform",
+            "Mobile app",
+            "MT5",
+            "cTrader"
+          ]
+        },
+        {
+          "name": "Razor CFD",
+          "minDeposit": "£10",
+          "spreadFrom": "0.0 points on FX; 0.08 points on Spot Gold",
+          "commission": "From £2.25 per lot per side on FX and XAU/USD",
+          "platforms": [
+            "Web platform",
+            "Mobile app",
+            "MT5",
+            "MT4",
+            "TradingView",
+            "cTrader"
+          ],
+          "notes": "Account currencies per funding page: GBP, USD, EUR, CHF."
+        }
+      ],
+      "source": "https://pepperstone.com/en-gb/trading/trading-accounts",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minWithdrawal": {
+        "value": "Not stated on page",
+        "source": "https://pepperstone.com/en-gb/trading/withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Deposits: cards/wallets immediate, bank transfer up to 7 working days; withdrawals: cards/wallets same day to 1 working day, bank transfer same day to 3 working days (internal processing only)",
+        "source": "https://pepperstone.com/en-gb/trading/withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "No Pepperstone deposit or withdrawal fees; bank or payment provider may charge",
+        "source": "https://pepperstone.com/en-gb/trading/withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Apple Pay",
+          "Google Pay",
+          "Debit/credit card",
+          "Bank transfer"
+        ],
+        "source": "https://pepperstone.com/en-gb/trading/funding-methods",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Homepage cites 99.32% fill rate for Q1 2026 with no dealer intervention",
+        "source": "https://pepperstone.com/en-gb",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Margin call below 100% margin percentage; stop-out at 50% or below for Retail clients, 20% or below for Professional clients (MT5/cTrader/Pepperstone platform clauses)",
+        "source": "https://eu-assets.contentstack.com/v3/assets/bltd74737b907a31bbb/blt97edea05ec6fd1d8/UK_Legal_Terms_and_Conditions.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://pepperstone.com/en-gb/trading/trading-accounts",
+        "checkedAt": "2026-11-04",
+        "quote": "Hedging: Suitable"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "IB: up to 50% of spreads; Affiliates: up to USD 800 referral fee",
+        "source": "https://partnership.pepperstone.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Terms vary by jurisdiction; some programmes unavailable in EEA, UK or Australia; no tier table published",
+        "source": "https://partnership.pepperstone.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB (revenue share of spreads)",
+          "CPA",
+          "MAM",
+          "Hybrid (CPA plus revenue share)"
+        ],
+        "source": "https://partnership.pepperstone.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://partnership.pepperstone.com/"
+    },
+    "background": {
+      "founded": {
+        "value": "2010 (Melbourne)",
+        "source": "https://pepperstone.com/en-gb/about-us/",
+        "checkedAt": "2026-11-04",
+        "quote": "Our business was founded in Melbourne in 2010."
+      },
+      "headquarters": {
+        "value": "UK registered office: 4th Floor, 27 Old Jewry, London EC2R 8DQ",
+        "source": "https://pepperstone.com/en-gb/about-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2010",
+          "event": "Pepperstone was founded in Melbourne.",
+          "source": "https://pepperstone.com/en-gb/about-us/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

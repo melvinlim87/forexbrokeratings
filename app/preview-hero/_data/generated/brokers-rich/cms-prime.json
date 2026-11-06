@@ -23,7 +23,6 @@
     "50+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -163,7 +162,7 @@
       "rating": 4.7,
       "reviews": 25,
       "url": "https://www.trustpilot.com/review/cmsprime.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -172,10 +171,18 @@
         "maxScore": 5,
         "reviewCount": 25,
         "url": "https://www.trustpilot.com/review/cmsprime.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Best Forex Brokerage with great response from the team. Mr.kiranwala Murtaza is doing well and doing anytime support round the clock. Great withdrawals & deposit at the time. one of the best brokerage to work with.",
+        "source": "Trustpilot",
+        "date": "16 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad1e56bca07a16a0f9733db"
+      },
       {
         "text": "All the things are good but the best is the Relationship officer behaviour that's great whenever you call or msg you will get response ASAP.",
         "source": "Trustpilot",
@@ -199,14 +206,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/67593b60032e9951a341569b"
-      },
-      {
-        "text": "\"I've had an excellent experience with this broker; fast trade execution, professional support, and precise analytical tools make it a platform I highly recommend to any trader. Totally reliable and efficient!\"",
-        "source": "Trustpilot",
-        "date": "30 Sep 2024",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/66fa4bc06fdd4ed95a772d95"
       }
     ],
     "commonComplaints": [],
@@ -216,6 +215,70 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5",
+          "My CMS Hub",
+          "CMS Prime App",
+          "CMS Prime Webtrader"
+        ],
+        "source": "https://www.cmsprime.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "commodities",
+            "indices",
+            "stock CFDs",
+            "futures"
+          ],
+          "total": "2000+ markets"
+        },
+        "source": "https://www.cmsprime.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Core",
+          "minDeposit": "$0"
+        },
+        {
+          "name": "Master",
+          "minDeposit": "$5,000"
+        },
+        {
+          "name": "Signature",
+          "minDeposit": "$10,000"
+        }
+      ],
+      "source": "https://www.cmsprime.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "MasterCard",
+          "Apple Pay",
+          "G Pay",
+          "Bank Transfer",
+          "C Pay",
+          "TC Pay",
+          "Tether",
+          "UPI"
+        ],
+        "source": "https://cmsprime.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

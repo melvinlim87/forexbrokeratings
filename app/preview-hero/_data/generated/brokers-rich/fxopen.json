@@ -17,7 +17,7 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "FXOpen was founded in 2005 as one of the early MetaTrader brokers and has built a reputation as a reliable, technology-focused forex broker. The UK entity (FXOpen UK Limited, FCA #579202) provides Tier-1 regulation with FSCS protection up to £85,000 for eligible clients. FXOpen was among the first brokers to offer ECN trading through MetaTrader and continues to innovate with its TickTrader platform. The broker supports MT4, MT5, and TickTrader with ECN accounts offering spreads from 0.0 pips and $5-10/lot RT commission. Crypto accounts are also available for dedicated cryptocurrency trading.",
+  "description": "FXOpen has run ECN accounts since 2005. As of November 2026 its UK arm has closed client accounts and sought to cancel its authorisation, and the international site operates from Nevis. Check which entity would hold your account.",
   "fullReview": "FXOpen is a reliable, technology-focused forex broker founded in 2005 with FCA regulation.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:500",
@@ -52,15 +52,15 @@
     {
       "name": "FXOpen EU Ltd",
       "status": "unverified",
-      "licenseType": "",
+      "licenseType": "Cyprus Investment Firm (CIF)",
       "licenseNumber": "CySEC 194/13",
       "regulator": "CySEC",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://www.fxopen.com/en-cy/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): The register shows the company only under its former name AMB Prime Ltd and does not itself show the rename to FXOpen EU Ltd; CySEC's own register disallows automated access (robots.txt)."
+      "checkedAt": "2026-11-06",
+      "checkNote": "Could not be checked on the register (2026-11-06): ESMA register: the only matching record is AMB PRIME LTD (CySEC, Active, head office, authorised 17/04/2013, last updated 21/11/2017), the firm's former name; the register does not show the rename to FXOpen EU Ltd. The 2013 date fits 194/13, but the name is not confirmed. CySEC's own register disallows automated access."
     },
     {
       "name": "FXOpen AU Pty Ltd",
@@ -112,13 +112,12 @@
     {
       "regulator": "CySEC",
       "entity": "FXOpen EU Ltd",
-      "licenseNumber": "194/13",
+      "licenseNumber": "CySEC 194/13",
       "status": "unverified",
       "source": "https://www.fxopen.com/en-cy/",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-16",
-      "registerStatus": "Active (head office), authorised 17/04/2013",
-      "note": "The register shows the company only under its former name AMB Prime Ltd and does not itself show the rename to FXOpen EU Ltd; CySEC's own register disallows automated access (robots.txt)."
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register: the only matching record is AMB PRIME LTD (CySEC, Active, head office, authorised 17/04/2013, last updated 21/11/2017), the firm's former name; the register does not show the rename to FXOpen EU Ltd. The 2013 date fits 194/13, but the name is not confirmed. CySEC's own register disallows automated access."
     },
     {
       "regulator": "ASIC",
@@ -242,18 +241,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.7,
-      "reviews": 462,
+      "reviews": 463,
       "url": "https://www.trustpilot.com/review/www.fxopen.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.7,
         "maxScore": 5,
-        "reviewCount": 462,
+        "reviewCount": 463,
         "url": "https://www.trustpilot.com/review/www.fxopen.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -306,10 +305,10 @@
         "scam": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 11,
+      "offTopicSkipped": 12,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "lastVerified": "2026-10-15",
   "companyRecords": [
@@ -420,6 +419,16 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2024-09-04",
+        "regulator": "ASIC",
+        "type": "licence-action",
+        "summary": "ASIC cancelled the AFS licence of FXOpen AU Pty Ltd, citing inadequate human resources and supervision and failures to maintain competence and the key-person condition; the firm applied to the Tribunal for review.",
+        "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-194mr-asic-cancels-afs-licence-of-retail-otc-derivative-issuer-fxopen-au",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "costs": {
       "inactivityFee": {
         "value": "$10.00 per month on inactive accounts",
@@ -455,9 +464,8 @@
         "value": [
           "TickTrader"
         ],
-        "source": "https://www.fxopen.com/trading-accounts/",
-        "checkedAt": "2026-10-22",
-        "quote": "FXOpen's ECN account supports TickTrader platform"
+        "source": "https://fxopen.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04"
       },
       "baseCurrencies": {
         "value": [
@@ -470,8 +478,8 @@
           "SGD",
           "GLD"
         ],
-        "source": "https://www.fxopen.com/trading-accounts/",
-        "checkedAt": "2026-10-22"
+        "source": "https://fxopen.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -511,6 +519,225 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300DSGT25HI76X055"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Basic ECN",
+          "minDeposit": "$100",
+          "spreadFrom": "Floating from 0.0 pips",
+          "commission": "$3.50 per side per standard lot FX",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "TickTrader"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "AUD",
+            "CHF",
+            "EUR",
+            "GBP",
+            "JPY",
+            "SGD",
+            "GLD"
+          ],
+          "notes": "ECN, market execution"
+        },
+        {
+          "name": "Classic ECN",
+          "minDeposit": "$100 (equity from $1,000)",
+          "spreadFrom": "Floating from 0.0 pips",
+          "commission": "$2.50 per side per lot FX",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "TickTrader"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "AUD",
+            "CHF",
+            "EUR",
+            "GBP",
+            "JPY",
+            "SGD",
+            "GLD"
+          ],
+          "notes": "ECN, market execution"
+        },
+        {
+          "name": "Advanced ECN",
+          "minDeposit": "$100 (equity $25,000-$250,000)",
+          "spreadFrom": "Floating from 0.0 pips",
+          "commission": "$1.80 per side per lot FX",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "TickTrader"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "AUD",
+            "CHF",
+            "EUR",
+            "GBP",
+            "JPY",
+            "SGD",
+            "GLD"
+          ],
+          "notes": "ECN, market execution"
+        },
+        {
+          "name": "Elite ECN",
+          "minDeposit": "$100 (equity over $250,000)",
+          "spreadFrom": "Floating from 0.0 pips",
+          "commission": "$1.50 per side per lot FX",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "TickTrader"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "AUD",
+            "CHF",
+            "EUR",
+            "GBP",
+            "JPY",
+            "SGD",
+            "GLD"
+          ],
+          "notes": "ECN, market execution"
+        }
+      ],
+      "source": "https://fxopen.com/en/trading-accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Withdrawal forms received before 12:00 GMT processed the same business day; allow up to 1 hour for transfer",
+        "source": "https://fxopen.com/en/funding/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Volet"
+        ],
+        "source": "https://fxopen.com/en/funding/",
+        "checkedAt": "2026-11-04",
+        "quote": "Volet"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN, market execution",
+        "source": "https://fxopen.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01",
+        "source": "https://fxopen.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Margin call 100% / stop out 50%",
+        "source": "https://fxopen.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://fxopen.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04",
+        "quote": "Supported (general ECN feature)"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "FXOpen Markets Limited (international site)",
+            "retail": "1:500 on ECN accounts"
+          }
+        ],
+        "source": "https://fxopen.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Nine ranges: 20%, 22.5%, 25%, 27.5%, 30%, 35%, 40%, 45%, 50% commission",
+        "source": "https://www.fxopenaffiliate.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Credited daily for closed trades once total reaches $10; not available to FXOpen EU or UK clients; lifetime commission",
+        "source": "https://www.fxopenaffiliate.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "revenue share on client trading (lifetime commission)"
+        ],
+        "source": "https://www.fxopenaffiliate.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.fxopenaffiliate.com/"
+    },
+    "background": {
+      "founded": {
+        "value": "Brokerage services launched 2005",
+        "source": "https://fxopen.com/en/history/",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "FXOpen INT is a trading name of FXOpen Markets Limited (Nevis, C 42235); FXOpen UK part of FXOpen Group of Companies",
+        "source": "https://fxopen.com/en/history/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2005",
+          "event": "Launched brokerage services.",
+          "source": "https://fxopen.com/en/history/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2009",
+          "event": "Launched ECN on MT4 and PAMM technology.",
+          "source": "https://fxopen.com/en/history/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2013",
+          "event": "FXOpen UK obtained its FSA licence and opened a London office.",
+          "source": "https://fxopen.com/en/history/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2018",
+          "event": "Launched MetaTrader 5 for ECN accounts.",
+          "source": "https://fxopen.com/en/history/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2020",
+          "event": "Launched the TickTrader platform.",
+          "source": "https://fxopen.com/en/history/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2023",
+          "event": "Raised maximum leverage on forex and metal CFDs to 1:1000 and added TradingView.",
+          "source": "https://fxopen.com/en/history/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-10-22",
+      "type": "closure",
+      "headline": "FXOpen UK closes client accounts and seeks to cancel its FCA licence",
+      "summary": "FXOpen UK closed client accounts and sought cancellation of its FCA authorisation.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/fxopen-uk-closes-client-accounts-and-seeks-to-cancel-fca-licence/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

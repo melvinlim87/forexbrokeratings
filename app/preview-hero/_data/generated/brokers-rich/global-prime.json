@@ -16,7 +16,7 @@
     "VFSC"
   ],
   "bestFor": "New Listing",
-  "description": "Global Prime (est. 2010) is an Australian-founded ECN broker focused on execution quality and transparent pricing. The broker operates through Gleneagle Securities Pty Limited under VFSC (Vanuatu) regulation, offering raw spreads from 0.0 pips with a $7/lot round-turn commission. Voted #1 Rated Forex Broker by ForexPeaceArmy and Best Execution Broker 2025 by TradeProofer, Global Prime has earned a strong reputation among execution-focused traders. MT4 and MT5 are supported with fast ECN execution, no requotes, and full EA/scalping support. No minimum deposit and competitive conditions make it attractive for algorithmic and high-frequency traders.",
+  "description": "Global Prime is an Australian-run MT4 and MT5 broker with Standard and Raw accounts and no minimum deposit. It was sold to Fusion Markets in 2023, and Trustpilot shows a regulator notice on its profile.",
   "fullReview": "Global Prime has built a loyal following since 2010 by focusing relentlessly on execution quality and transparent pricing. The VFSC regulation in Vanuatu is the primary concern — it's a Tier 3 offshore jurisdiction with limited investor protection. However, the Australian corporate presence (FMGP Trading Group Pty Ltd, ABN 74 146 086 017) adds credibility. The ECN execution model delivers raw spreads from 0.0 pips with genuine no-dealing-desk intervention. Awards from ForexPeaceArmy (#1 Rated Broker) and TradeProofer (Best Execution 2025) validate the execution claims. There is no minimum deposit, and full support for EAs, scalping, and algorithmic trading makes Global Prime popular among professional retail traders. Its Australian entity holds ASIC license 385620, but clients of its Vanuatu entity get offshore-level protection. Best for experienced traders who prioritize execution quality and are comfortable with offshore regulation.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:500",
@@ -231,6 +231,17 @@
     "VFSC 40256"
   ],
   "regulatoryWarnings": [],
+  "regulatorNotices": [
+    {
+      "date": "2023-10-16",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists globalprime.com under “HTTPS://GLOBALPRIME.COM” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=GLOBALPRIME.COM",
+      "kind": "unauthorised",
+      "domain": "globalprime.com",
+      "fromWarningList": true
+    }
+  ],
   "stateStatus": "under_review",
   "operationalStatus": "acquired",
   "statusNote": "Global Prime was sold by founders Jeremy Kinstlinger and Elan Bension to rival Fusion Markets (announced 29 Nov 2023). Brand still trades; Site is now owned/operated by FMGP Trading Group Pty Ltd (Fusion Markets' ASIC licensee). Founders launched Afterprime.",
@@ -243,33 +254,25 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.7,
-      "reviews": 561,
+      "rating": 0,
+      "reviews": 565,
       "url": "https://www.trustpilot.com/review/globalprime.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=26830"
+      ]
     },
-    "commonComplaints": [
-      "Withdrawal delays or refusals: 3 of 7 one- and two-star Trustpilot reviews (Feb 2026 – Sep 2026)",
-      "Unhelpful or unresponsive support: 3 of 7 one- and two-star Trustpilot reviews (Feb 2026 – Sep 2026)"
-    ],
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 4.7,
-        "maxScore": 5,
-        "reviewCount": 561,
-        "url": "https://www.trustpilot.com/review/globalprime.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "commonComplaints": [],
+    "sources": [],
     "quotes": [
       {
-        "text": "Until date everything was fine. But they removed the crypto withdrawal option for some EU countries leaving only the bank transfer option. …",
+        "text": "I'm highly disappointed with the way I was treated by Global Prime, I'm sending notice to any trader out there to know what to expect if you while working with these broker. …",
         "source": "Trustpilot",
-        "date": "9 Sep 2026",
+        "date": "27 Oct 2026",
         "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6aa1693b29f1c29195fa17ac"
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae04656b3758dc45d09893c"
       },
       {
         "text": "The support is very efficient. They respond so quickly and proffer immediate solutions. Cecille is one of the support teams that has made my experience so great because of her expertise",
@@ -298,18 +301,15 @@
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 7,
-      "from": "2026-02-12",
-      "to": "2026-09-09",
-      "themes": {
-        "withdrawal": 3,
-        "support": 3
-      },
-      "reviewsRead": 120,
-      "offTopicSkipped": 34,
+      "criticalReviews": 6,
+      "from": "2026-05-19",
+      "to": "2026-10-27",
+      "themes": {},
+      "reviewsRead": 100,
+      "offTopicSkipped": 31,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "ASIC, VFSC",
@@ -385,6 +385,90 @@
     }
   ],
   "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "FMGP Trading Group Pty Ltd",
+        "regulator": "ASIC (AFSL 385620)",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://www.globalprime.com/company/faqs",
+          "checkedAt": "2026-11-04",
+          "quote": "Offered for Australian Retail clients only"
+        },
+        "segregation": {
+          "value": true,
+          "source": "https://www.globalprime.com/company/faqs",
+          "checkedAt": "2026-11-04",
+          "quote": "segregated Client Trust Accounts with National Australia Bank"
+        }
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Standard: spread from 0.9 pips, no commission; Raw: from 0.0 pips plus $3.50 per side (account page); FAQ states FX/metals commission from USD 7 per lot round turn",
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "AUD",
+          "GBP",
+          "EUR",
+          "CAD",
+          "SGD",
+          "JPY"
+        ],
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$0"
+          },
+          {
+            "name": "Raw",
+            "minDeposit": "$0"
+          }
+        ],
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04",
+        "quote": "zero minimum deposit requirements"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "over 250 instruments across Forex, Crypto CFDs, Indices, Commodities and US Shares"
+        },
+        "source": "https://www.globalprime.com/company/faqs",
+        "checkedAt": "2026-11-04",
+        "quote": "Over 250 instruments"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PayPal",
+          "Neteller",
+          "Skrill",
+          "Apple Pay"
+        ],
+        "source": "https://www.globalprime.com/company/faqs",
+        "checkedAt": "2026-11-04",
+        "quote": "over 20+ instant deposit methods"
+      }
+    },
     "group": [
       {
         "entity": "FMGP TRADING GROUP PTY LTD",
@@ -410,6 +494,173 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/254900O3TWYWHAB0LI75"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$0",
+          "spreadFrom": "0.9 pips",
+          "commission": "$0",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "AUD",
+            "GBP",
+            "EUR",
+            "CAD",
+            "SGD",
+            "JPY"
+          ],
+          "notes": "Min lot 0.01, max 1,000 lots; stop-out 20%; scalping, EAs, hedging allowed."
+        },
+        {
+          "name": "Raw",
+          "minDeposit": "$0",
+          "spreadFrom": "0.0 pips",
+          "commission": "$3.50 per side",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "AUD",
+            "GBP",
+            "EUR",
+            "CAD",
+            "SGD",
+            "JPY"
+          ],
+          "notes": "Min lot 0.01, max 1,000 lots; stop-out 20%; scalping, EAs, hedging allowed."
+        }
+      ],
+      "source": "https://www.globalprime.com/trading-accounts/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PayPal",
+          "Neteller",
+          "Skrill",
+          "Apple Pay"
+        ],
+        "source": "https://www.globalprime.com/company/faqs",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Live orders executed in the live market against available liquidity; specific model (ECN/STP) not named",
+        "source": "https://www.globalprime.com/company/faqs",
+        "checkedAt": "2026-11-04"
+      },
+      "liquidityProviders": {
+        "value": "Non-bank market makers and liquidity providers (not named)",
+        "source": "https://www.globalprime.com/company/faqs",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01 lot (max 1,000 lots)",
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Stop-out level 20%",
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "scalping": {
+        "value": true,
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.globalprime.com/trading-accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "VFSC entity (US shares only)",
+            "retail": "1:20"
+          }
+        ],
+        "source": "https://www.globalprime.com/company/faqs",
+        "checkedAt": "2026-11-04",
+        "quote": "For VFSC clients trading US Shares, it is 1:20."
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "IB: up to $4 per lot on Raw account, up to $6.50 per lot on Standard account; Affiliate: CPA, figures not published",
+        "source": "https://www.globalprime.com/partner-with-us/partners",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Rebates apply to FX and metals only; one programme (CPA or IB) at a time; no exclusivity",
+        "source": "https://www.globalprime.com/partner-with-us/partners",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "CPA"
+        ],
+        "source": "https://www.globalprime.com/partner-with-us/partners",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.globalprime.com/partner-with-us/partners"
+    },
+    "promotions": [
+      {
+        "title": "Refer a Friend",
+        "type": "referral",
+        "terms": "Referrer and friend share a reward of up to USD 500 depending on friend deposit and lots traded (USD 150-349 deposit and 2 lots: USD 50; USD 5,000+ and 15 lots: USD 500).",
+        "eligible": "Australian Pro clients",
+        "excluded": "Only forex and metals volume qualifies",
+        "source": "https://www.globalprime.com/partner-with-us/refer-friend",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2010",
+        "source": "https://www.globalprime.com/company/about-us",
+        "checkedAt": "2026-11-04",
+        "quote": "Global Prime was founded in 2010"
+      },
+      "headquarters": {
+        "value": "Level 10, 627 Chapel St, South Yarra 3141, Australia (FMGP Trading Group Pty Ltd footer address)",
+        "source": "https://www.globalprime.com/company/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2010",
+          "event": "Global Prime was founded, initially serving mainly institutional MT4 forex clients.",
+          "source": "https://www.globalprime.com/company/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2011",
+          "event": "The company opened to retail clients.",
+          "source": "https://www.globalprime.com/company/about-us",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

@@ -280,5 +280,80 @@
       ],
       "source": "https://search.gleif.org/#/record/549300F6G2V8LLZ9IU79"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "EC MARKETS GROUP LTD",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "STD",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "http://www.ecmarkets.sc/en-US/trade/account/overview/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "metals",
+            "oil",
+            "indices"
+          ],
+          "total": "150+"
+        },
+        "source": "http://www.ecmarkets.sc/en-US/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "STD",
+          "spreadFrom": "1.0 pips",
+          "maxLeverage": "1:1000 forex/metals, 1:400 crude oil"
+        },
+        {
+          "name": "ECN",
+          "spreadFrom": "0.0 pips",
+          "maxLeverage": "1:1000 forex/metals, 1:400 crude oil"
+        }
+      ],
+      "source": "http://www.ecmarkets.sc/en-US/trade/account/overview/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "UnionPay",
+          "OTC365Pay",
+          "Wire transfer",
+          "IndonesiaPay",
+          "MalaysiaPay",
+          "ThaiPay",
+          "VnPay",
+          "poliPay"
+        ],
+        "source": "http://www.ecmarkets.sc/en-US/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

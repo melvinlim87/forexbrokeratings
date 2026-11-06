@@ -3,7 +3,7 @@
   "name": "PrimeXBT",
   "slug": "primexbt",
   "logo": "/logos/primexbt.png",
-  "rating": 6.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 1,
   "platforms": [
@@ -18,8 +18,8 @@
     "CNAD"
   ],
   "bestFor": "New Listing",
-  "description": "PrimeXBT is a crypto-focused trading platform that offers leveraged trading on cryptocurrencies, forex, indices, and commodities with up to 1:1000 leverage on crypto and 1:200 on forex. Founded in 2018 and registered in Seychelles, PrimeXBT allows trading with BTC, USDT, or ETH account denomination — a unique feature for crypto-native traders. The Covesting copy trading module enables following strategy managers with transparent performance tracking. However, PrimeXBT holds no Tier-1 license (its confirmed license is from FSA Seychelles; its FSCA and CNAD licenses are not yet confirmed), has reports of platform crashes during high volatility, and the crypto-native model adds complexity for traditional forex traders.",
-  "fullReview": "PrimeXBT is a crypto-focused leveraged trading platform with unique BTC/USDT account denomination.",
+  "description": "PrimeXBT is a crypto and CFD margin platform offering PXTrader 2.0 and MT5. As of 16 October 2026 its Seychelles entity appears on the FSA Seychelles securities dealer list; other licences it claims could not be checked. Spreads were not verified.",
+  "fullReview": "PrimeXBT is a crypto and CFD margin trading platform that says it was founded in 2018. Its website gives a registered address in Castries, Saint Lucia, for PrimeXBT Trading Services Ltd, and as of 4 November 2026 the group trades through several entities in different countries. The parent is listed as PrimeXBT group, which we could not match to a company record.\n\nOn regulation, one licence is confirmed. As of 16 October 2026 the Seychelles Financial Services Authority list of securities dealers includes PXBT Trading Ltd, so that entity is regulated by the FSA Seychelles as a Securities Dealer. The register lists the firm but does not show a licence number, so the SD162 number the broker quotes is not visible there. GLEIF records PXBT Trading Ltd as active and incorporated on 19 April 2023, and shows no named parent beyond natural persons.\n\nThe other licences are not confirmed. The South African FSCA authorisation claimed for PrimeXBT (Pty) Ltd, number 45697, could not be checked because the register was unreachable on 16 October 2026. The FSC Mauritius licence claimed for PXBT Capital Ltd, number GB24203383, is not confirmed, because the register sits behind bot protection that we did not bypass. A CNAD licence claimed for PrimeXBT Trading Services, S.A. de C.V. in El Salvador could not be checked either, as the register host blocked our client. Treat these three as statements by the broker rather than verified permissions.\n\nWarnings are worth knowing about. The French financial markets authority lists primexbt.com on its investor warning list, dated 7 June 2021, and the Spanish securities regulator lists the domain on its warning list, dated 28 April 2020. Both entries are of the unauthorised type, and they are warnings about the website, not statements about the Seychelles entity. The broker is operating as of November 2026.\n\nAccounts and platforms are described in outline. Traders can use PXTrader 2.0, MetaTrader 5 and a mobile app for Android and iOS. The Apple App Store page showed a rating of 4.7 from 90 ratings on 4 November 2026. Listings show more than 100 instruments, including FX pairs, stock, index, commodity and crypto CFDs, plus Covesting copy trading. The minimum deposit is listed as $1, and leverage is listed as up to 1:1000, though which entity and client category it applies to was not verified. Account types and the execution model were not stated on the pages we read.\n\nCosts could not be verified. Spreads and commissions were not confirmed from an official document, so treat any headline spread as marketing until you see live pricing. On payments, the payments page lists Visa, Mastercard, UPI, Volet, PayRedeem, SWIFT, SEPA, BTC, ETH, USDT and USDC, with Fireblocks named for custody. It says most deposits and withdrawals are processed instantly on the platform side and crypto is credited after network confirmations. Deposits are described as free for most crypto and fiat, there are no platform withdrawal fees, and network or method fees may apply. Margin call and stop-out levels vary by instrument and are published in a help-centre article rather than on the fees page.\n\nPromotions as of 4 November 2026 include a Rewards Center with task-based rewards redeemable as cashback or a trading bonus, volume rewards that run from $20 at $1.5M traded up to $10,000 at $2.25B traded, and weekly trading contests with prizes up to $1,000. The partner programme page redirected to a login, so affiliate terms were not verified.\n\nOn client protection, the pages we read did not state negative balance protection or fund segregation, and the regulations page gave no client agreement links. Ask support for both in writing before depositing. We found no review-site figures for the broker in our checks.\n\nPrimeXBT may suit traders who want crypto and CFD trading on MT5 or the in-house platform and who accept that just the Seychelles entity is confirmed on a register. Traders who need a verified tier-one licence, published spreads or documented client money rules will find that this profile cannot confirm them as of November 2026.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:1000",
   "features": [
@@ -172,13 +172,13 @@
     }
   ],
   "scores": {
-    "overall": 6.5,
-    "tradingInstruments": 6.7,
-    "platforms": 6.2,
-    "fees": 6.8,
-    "security": 6.7,
-    "deposit": 6.2,
-    "customerService": 6.4
+    "overall": 3,
+    "tradingInstruments": 3.1,
+    "platforms": 2.9,
+    "fees": 3.2,
+    "security": 3.1,
+    "deposit": 2.9,
+    "customerService": 3
   },
   "entityRegulations": [
     {
@@ -236,7 +236,26 @@
   "licenseNumbers": [
     "FSA Seychelles SD162"
   ],
-  "regulatoryWarnings": [],
+  "regulatoryWarnings": [
+    {
+      "date": "2021-06-07",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists primexbt.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwprimexbtcom",
+      "kind": "unauthorised",
+      "domain": "primexbt.com",
+      "fromWarningList": true
+    },
+    {
+      "date": "2020-04-28",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists primexbt.com under “https://primexbt.com/es/” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=primexbt.com/es/",
+      "kind": "unauthorised",
+      "domain": "primexbt.com",
+      "fromWarningList": true
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Crypto/CFD margin platform (PXTrader 2.0 + MT5). Multiple entities: PXBT Trading Ltd (Seychelles FSA SD162), PrimeXBT (Pty) Ltd (FSCA South Africa 45697), PXBT Capital Ltd (FSC Mauritius, reported), El Salvador licences, and PrimeXBT Trading Services Ltd (Saint Lucia incorporation).",
@@ -250,9 +269,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 418,
+      "reviews": 417,
       "url": "https://www.trustpilot.com/review/primexbt.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -261,12 +280,28 @@
     "sources": [],
     "quotes": [
       {
-        "text": "Excellent services. Trading platform is smooth for me.",
+        "text": "Great user interface and platforms The app/charts are very interactive and truly has everything you need on both the desktop & phone. I've used numerous apps over the years, this one really has it all and can get as tailored I want",
         "source": "Trustpilot",
-        "date": "23 Sep 2026",
+        "date": "3 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab37ec10d9b131620258a03"
+        "url": "https://www.trustpilot.com/reviews/6ae9d1490be98a256796b9d1"
+      },
+      {
+        "text": "I made a deposit to my PrimeXBT account through UPI. The amount was deducted from my bank account, and the payment gateway clearly showed that the transaction was successful. …",
+        "source": "Trustpilot",
+        "date": "29 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae2f05bf614ab3b47bcda9f"
+      },
+      {
+        "text": "I contacted PrimeXBT customer support, but I haven’t received any proper response. They’ve just left me with an AI chatbot that doesn’t seem to understand the issue or know how to provide the right answers. …",
+        "source": "Trustpilot",
+        "date": "28 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae247d3ae222dc3fc82a0a5"
       },
       {
         "text": "Beaware This plate form .I deposit 950 usdt last night .today afternoon unauthorized withdrawal acceptance from the broker and my account totaly wash. …",
@@ -275,22 +310,6 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6ab2a1ed7bbb8702802a63af"
-      },
-      {
-        "text": "Don't trust this broker anymore They closed trades manually",
-        "source": "Trustpilot",
-        "date": "5 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a9c321fedd971ed9a7ee710"
-      },
-      {
-        "text": "PrimeXBT Deposit Issue. No Resolution Despite Providing Extensive Proof I had a very frustrating experience with PrimeXBT while trying to deposit funds into my trading account using UPI. …",
-        "source": "Trustpilot",
-        "date": "19 Aug 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a85d0810534548f10febf10"
       }
     ],
     "commonComplaints": [
@@ -301,7 +320,7 @@
       "platform": "Trustpilot",
       "criticalReviews": 35,
       "from": "2026-02-21",
-      "to": "2026-10-07",
+      "to": "2026-10-29",
       "themes": {
         "platform": 16,
         "support": 15
@@ -310,7 +329,7 @@
       "offTopicSkipped": 10,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSA Seychelles, FSCA, FSC Mauritius, CNAD",
@@ -413,6 +432,32 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2021-12-16",
+        "regulator": "CONSOB",
+        "type": "licence-action",
+        "summary": "CONSOB ordered PrimeXBT to stop breaching article 18 of the Consolidated Law on Finance through primexbt.com in Italy.",
+        "source": "https://www.consob.it/web/consob-and-its-activities/orders-2021",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2021-06-07",
+        "regulator": "AMF (France)",
+        "type": "public-warning",
+        "summary": "The AMF blacklisted www.primexbt.com for offering financial services without authorisation.",
+        "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwprimexbtcom",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2020-04-27",
+        "regulator": "CNMV",
+        "type": "public-warning",
+        "summary": "The CNMV warned about primexbt.com/es and the entities Prime Technologies Ltd and PrimeXBT Trading Services Ltd.",
+        "source": "https://www.cnmv.es/portal/resultadobusqueda?tipo=1&nombre=primexbt.com%2Fes%2F&lang=en",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "account": {
       "platforms": {
         "value": [
@@ -422,6 +467,14 @@
         ],
         "source": "https://www.primexbt.com",
         "checkedAt": "2026-10-22"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/za/app/primexbt-trading-trade-online/id1522267195",
+        "rating": 4.7,
+        "ratingCount": 90,
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -437,6 +490,81 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/984500D0P7B344DAEE92"
       }
-    ]
+    ],
+    "payments": {
+      "processingTimes": {
+        "value": "Most deposits and withdrawals processed instantly on the platform side; crypto credited after network confirmations",
+        "source": "https://primexbt.com/payments",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits free for most crypto and fiat; no platform withdrawal fees, network or method fees may apply",
+        "source": "https://primexbt.com/payments",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "UPI",
+          "Volet",
+          "PayRedeem",
+          "SWIFT",
+          "SEPA",
+          "BTC",
+          "ETH",
+          "USDT",
+          "USDC",
+          "Fireblocks (custody)"
+        ],
+        "source": "https://primexbt.com/payments",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "marginCallStopOut": {
+        "value": "Levels vary by instrument; published in a help-centre article, not on the fees page",
+        "source": "https://primexbt.com/fees-and-conditions",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Rewards Center",
+        "type": "bonus",
+        "terms": "Task-based rewards (e.g. add funds, first trade) redeemable as cashback or trading bonus based on fees accumulated",
+        "eligible": "Registered users",
+        "source": "https://primexbt.com/promotions",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Forex/CFD volume rewards",
+        "type": "rebate",
+        "terms": "Tiered rewards from $20 at $1.5M traded up to $10,000 at $2.25B traded",
+        "eligible": "Registered users",
+        "source": "https://primexbt.com/promotions",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Weekly Trading Contests",
+        "type": "contest",
+        "terms": "Free browser-based trading contests with prizes up to $1,000",
+        "eligible": "Open to everyone per page FAQ",
+        "source": "https://primexbt.com/promotions",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2018 (per structured data on home page)",
+        "source": "https://www.primexbt.com",
+        "checkedAt": "2026-11-04"
+      },
+      "headquarters": {
+        "value": "Castries, Saint Lucia (registered address of PrimeXBT Trading Services Ltd.)",
+        "source": "https://www.primexbt.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

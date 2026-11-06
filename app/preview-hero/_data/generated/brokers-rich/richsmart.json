@@ -6,7 +6,7 @@
   "website": "https://richsmartfx.com",
   "category": "broker",
   "type": "broker",
-  "rating": 4.5,
+  "rating": 3,
   "reviews": "2,150",
   "minDeposit": 100,
   "platforms": [
@@ -21,7 +21,7 @@
     "FSA Seychelles (SD219)"
   ],
   "bestFor": "Best for VIP APAC Traders, Gold CFD Scalping & Multi-Tier IB Network",
-  "description": "RichSmart (richsmartfx.com), also operating under the RichSmart FX brand, is a premier multi-asset CFD brokerage established in 2014. Backed by corporate affiliations with ASIC-licensed entities (AR #441277) and FSA Seychelles oversight, RichSmart caters to active traders across the Asia-Pacific region with ultra-tight gold/oil spreads, MT4/MT5 platforms, multi-currency accounts, and lucrative IB affiliate reward structures.",
+  "description": "RichSmart (richsmartfx.com), also operating under the RichSmart FX brand, is a premier multi-asset CFD brokerage established in 2014.",
   "spreads": "From 0.1 pips (ECN Raw)",
   "leverage": "Up to 1:500",
   "features": [
@@ -59,21 +59,29 @@
   "entityRegulations": [
     {
       "name": "RichSmart Global Financial Pty Ltd",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "Corporate AR",
       "licenseNumber": "ASIC AR #441277",
       "regulator": "ASIC",
       "country": "AU",
-      "flag": "AU"
+      "flag": "AU",
+      "checkNote": "Not linked to this broker’s website (2026-11-04): The number shown is the AFS licence of R S Finance Pty Ltd, not of an entity named RichSmart, and richsmartfx.com did not resolve on 4 Nov 2026.",
+      "linkage": {
+        "verdict": "not-linked",
+        "reason": "The number shown is the AFS licence of R S Finance Pty Ltd, not of an entity named RichSmart, and richsmartfx.com did not resolve on 4 Nov 2026.",
+        "source": "https://abr.business.gov.au/ABN/View?abn=35163111162",
+        "checkedAt": "2026-11-04"
+      }
     },
     {
       "name": "RichSmart Securities Ltd",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "Securities Dealer",
       "licenseNumber": "FSA Seychelles SD219",
       "regulator": "FSA",
       "country": "SC",
-      "flag": "SC"
+      "flag": "SC",
+      "checkNote": "From the original research, not checked on the register."
     }
   ],
   "companyProfileData": {
@@ -147,7 +155,14 @@
       "jurisdiction": "Australia",
       "status": "unverified",
       "tier": 1,
-      "note": "from the original research, not checked on the register"
+      "note": "from the original research, not checked on the register",
+      "linkage": {
+        "verdict": "not-linked",
+        "reason": "The number shown is the AFS licence of R S Finance Pty Ltd, not of an entity named RichSmart, and richsmartfx.com did not resolve on 4 Nov 2026.",
+        "source": "https://abr.business.gov.au/ABN/View?abn=35163111162",
+        "checkedAt": "2026-11-04"
+      },
+      "checkNote": "Not linked to this broker’s website (2026-11-04): The number shown is the AFS licence of R S Finance Pty Ltd, not of an entity named RichSmart, and richsmartfx.com did not resolve on 4 Nov 2026."
     },
     {
       "regulator": "FSA Seychelles",
@@ -156,7 +171,14 @@
       "jurisdiction": "Seychelles",
       "status": "unverified",
       "tier": 3,
-      "note": "from the original research, not checked on the register"
+      "note": "from the original research, not checked on the register",
+      "linkage": {
+        "verdict": "not-linked",
+        "reason": "No entity named RichSmart appears on the FSA Seychelles register page; the nearest entry is RS Finance Ltd with the website richsmartsy.com.",
+        "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+        "checkedAt": "2026-11-04"
+      },
+      "checkNote": "Not linked to this broker’s website (2026-11-04): No entity named RichSmart appears on the FSA Seychelles register page; the nearest entry is RS Finance Ltd with the website richsmartsy.com."
     }
   ],
   "founder": {
@@ -232,5 +254,6 @@
   "featured": true,
   "promoted": true,
   "lastAudited": "2026-09-23T04:41:18.508Z",
-  "auditStatus": "verified_tier1_registry"
+  "auditStatus": "verified_tier1_registry",
+  "regulatoryWarnings": []
 }

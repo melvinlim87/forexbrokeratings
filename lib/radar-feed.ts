@@ -40,7 +40,7 @@ type Index = {
   warned: Record<string, { w: Warning[] }>;
   regs: Record<string, { n: string; c?: string; b?: string }>;
 };
-type WatchItem = { slug: string; name: string; when: string; status: string; headline: string };
+type WatchItem = { slug: string; name: string; when: string; status: string; headline: string; date?: string; url?: string; newsType?: string };
 
 let cached: RadarFeed | null = null;
 
@@ -89,13 +89,15 @@ export function getRadarFeed(): RadarFeed {
 
   // Broker Watch: month-level dates ("Oct 2026"); placed mid-month, linked to the watch page.
   const watchBlips: Draft[] = [];
+  // Items from the news pass carry an exact date and the publisher's article link; those are used as they are.
   for (const it of watch) {
     const [mon, yr] = (it.when || '').split(' ');
-    if (!MONTHS[mon] || !/^\d{4}$/.test(yr)) continue;
-    const date = `${yr}-${String(MONTHS[mon]).padStart(2, '0')}-15`;
+    const exact = typeof it.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(it.date) ? it.date : null;
+    if (!exact && (!MONTHS[mon] || !/^\d{4}$/.test(yr))) continue;
+    const date = exact ?? `${yr}-${String(MONTHS[mon]).padStart(2, '0')}-15`;
     const age = Math.max(0, days(asOf, date));
     if (age > WINDOW) continue;
-    const closed = /ceased|closed|revoked|withdrawn|liquidat|wound|insolv/i.test(`${it.status} ${it.headline}`);
+    const closed = it.newsType === 'closure' || it.newsType === 'insolvency' || /ceased|closed|revoked|withdrawn|liquidat|wound|insolv/i.test(`${it.status} ${it.headline}`);
     watchBlips.push({
       id: `watch|${it.slug}|${it.when}`,
       kind: closed ? 'closed' : 'changed',
@@ -103,7 +105,7 @@ export function getRadarFeed(): RadarFeed {
       domains: [],
       source: 'Broker Watch',
       date,
-      url: '/watch/',
+      url: typeof it.url === 'string' && /^https?:\/\//.test(it.url) ? it.url : '/watch/',
       note: it.headline,
     });
   }

@@ -170,22 +170,30 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.9,
-      "reviews": 24,
+      "rating": 4,
+      "reviews": 25,
       "url": "https://www.trustpilot.com/review/kama-capital.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.9,
+        "score": 4,
         "maxScore": 5,
-        "reviewCount": 24,
+        "reviewCount": 25,
         "url": "https://www.trustpilot.com/review/kama-capital.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Amazing Support Team, excellent service.",
+        "source": "Trustpilot",
+        "date": "18 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad50671ad164a91cb06a29a"
+      },
       {
         "text": "Advertised 1:1000 leverage, but reduced to 1:100 before I even traded I opened an account with Kama Capital after seeing their advertisements stating that they offer leverage of up to 1:1000. …",
         "source": "Trustpilot",
@@ -209,14 +217,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6a7a439768bd9304e15ae075"
-      },
-      {
-        "text": "Kama Capital offers highly responsive customer support, available via phone, email, and live chat during their operating hours. …",
-        "source": "Trustpilot",
-        "date": "28 Feb 2025",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/67c14e1351122a730ddd6d78"
       }
     ],
     "commonComplaints": [
@@ -230,11 +230,11 @@
       "themes": {
         "withdrawal": 3
       },
-      "reviewsRead": 19,
+      "reviewsRead": 20,
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -278,5 +278,49 @@
       ],
       "source": "https://search.gleif.org/#/record/9845005C80A8CO3D0C38"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "FIX API (Institutional, HFT)"
+        ],
+        "source": "https://kama-capital.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 70,
+          "indices": 12,
+          "shares": 500
+        },
+        "source": "https://kama-capital.com",
+        "checkedAt": "2026-11-04",
+        "quote": "70+ pairs, 12+ indices, 500+ stocks (as stated; lower bounds)"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "No minimum"
+        },
+        {
+          "name": "Prime",
+          "minDeposit": "$5,000"
+        },
+        {
+          "name": "Institutional",
+          "minDeposit": "$50,000"
+        },
+        {
+          "name": "HFT",
+          "minDeposit": "On request"
+        }
+      ],
+      "source": "https://kama-capital.com",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

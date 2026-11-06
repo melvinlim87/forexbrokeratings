@@ -60,7 +60,7 @@ const countryBrokerData: CountryBroker[] = [
     slug: 'australia',
     brokers: [
       { name: 'Pepperstone', slug: 'pepperstone', rating: 9.6, logo: '/logos/pepperstone.png', bestFor: 'Best for Low-Cost ECN & Copy Trading', affiliateUrl: 'https://www.pepperstone.com' },
-      { name: 'IC Markets', slug: 'ic-markets', rating: 9.0, logo: '/logos/icmarkets.png', bestFor: 'Best for Professional Traders & Scalping', affiliateUrl: 'https://www.icmarkets.com' },
+      { name: 'IC Markets', slug: 'ic-markets', rating: 9.0, logo: '/logos/ic-markets.png', bestFor: 'Best for Professional Traders & Scalping', affiliateUrl: 'https://www.icmarkets.com' },
       { name: 'Fusion Markets', slug: 'fusion-markets', rating: 7.3, logo: '/logos/fusionmarkets.png', bestFor: 'Best for Lowest Costs & Platform Choice', affiliateUrl: 'https://www.fusionmarkets.com' },
     ],
   },

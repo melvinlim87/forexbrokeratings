@@ -1,0 +1,121 @@
+{
+  "slug": "oval-markets",
+  "name": "Oval Markets",
+  "type": "broker",
+  "logo": "",
+  "website": "https://ovalmarkets.com",
+  "headquarters": "Mont Fleuri, Mahe, Seychelles (registered office)",
+  "founded": null,
+  "platforms": [
+    "MT4"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "Oval Ltd",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT4"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Oval Ltd",
+        "regulator": "FSA Seychelles",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://ovalmarkets.com/wp-content/uploads/2025/12/Oval-Client-Agreement.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "As a retail client, we shall provide you with Negative Balance Protection."
+        },
+        "segregation": {
+          "value": true,
+          "source": "https://ovalmarkets.com/wp-content/uploads/2025/12/Oval-Client-Agreement.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "The client money is kept segregated from any account holding money belonging to the Company."
+        }
+      }
+    ],
+    "costs": {
+      "inactivityFee": {
+        "value": "Account inactive after 180 days; after 3 months unanswered contact, monthly fee of SOFR 30 day rate plus three basis points",
+        "source": "https://ovalmarkets.com/wp-content/uploads/2025/12/Oval-Client-Agreement.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "monthly inactivity fee to your account equivalent to SOFR 30 day rate published for such calendar month plus three basis points"
+      }
+    },
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4"
+        ],
+        "source": "https://ovalmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Iran",
+          "North Korea",
+          "United Kingdom",
+          "European Union"
+        ],
+        "source": "https://ovalmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "WhatsApp",
+            "Contact form"
+          ],
+          "hours": "24/5"
+        },
+        "source": "https://ovalmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex CFDs",
+            "indices CFDs",
+            "commodities CFDs (incl. metals, energy)"
+          ]
+        },
+        "source": "https://ovalmarkets.com/products/trading-conditions/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Execution-only (no advice or discretionary management)",
+        "source": "https://ovalmarkets.com/products/trading-conditions/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Suite 3, Jivan's Complex, Global Village, Mont Fleuri, Mahe, Seychelles",
+        "source": "https://ovalmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

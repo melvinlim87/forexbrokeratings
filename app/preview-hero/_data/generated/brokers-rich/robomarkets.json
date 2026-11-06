@@ -187,7 +187,7 @@
       "rating": 3.6,
       "reviews": 15,
       "url": "https://www.trustpilot.com/review/www.robomarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -196,7 +196,7 @@
         "maxScore": 5,
         "reviewCount": 15,
         "url": "https://www.trustpilot.com/review/www.robomarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -244,7 +244,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -328,6 +328,82 @@
         }
       ],
       "source": "https://search.gleif.org/#/record/213800WQ1ZQSIZ7ES904"
+    }
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Pro",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "ProCent",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Invest",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.robomarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "RoboMarkets Platform",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.robomarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "metals",
+            "oil",
+            "crypto",
+            "stocks",
+            "etfs"
+          ],
+          "stocksEtfsInvestAccount": "12,000+ on 17 exchanges"
+        },
+        "source": "https://www.robomarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Skrill",
+          "Neteller",
+          "Visa/MasterCard/JCB",
+          "STICPAY",
+          "QR & Vouchers",
+          "Local bank transfer"
+        ],
+        "source": "https://robomarkets.com/global-en/conditions/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  },
+  "news": [
+    {
+      "date": "2026-08-24",
+      "type": "regulatory-action",
+      "headline": "RoboMarkets settles with CySEC for EUR 100,000 over retail CFD rules",
+      "summary": "RoboMarkets paid EUR 100,000 to settle with CySEC over retail CFD rules.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/robomarkets-pays-100k-in-cysec-settlement-over-retail-cfd-rules/",
+      "checkedAt": "2026-11-04"
     }
   ]
 }

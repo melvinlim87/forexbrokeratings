@@ -1,563 +1,332 @@
 'use client';
 
 /**
- * 3-way compare — pick up to 3 entities (brokers, prop firms, or mixed)
- * and render a side-by-side comparison grid.
+ * Compare up to three brokers or prop firms side by side, in the Atlas style.
  *
- * Empty slots show a big dashed "+" that opens an entity picker.
- * Each populated slot renders a compact card with the row headers on
- * the left (sticky) matching every slot's field.
+ * One table: the row labels stay pinned on the left while the columns scroll on narrow screens.
+ * Licences are split by status (mint = confirmed on the regulator's register, amber = only claimed).
+ * Best in row is marked in the Atlas accent with a text label, never in the status colours.
  */
 
 import { LogoMark } from '@/components/logo-mark';
 import Link from 'next/link';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import {
-  ArrowLeft,
-  Plus,
-  Search,
-  X,
-  Shield,
-  Target,
-  Star,
-  Check,
-  Minus,
-  Sparkles,
-  ExternalLink,
-  Trophy,
-} from 'lucide-react';
-import {
-  BROKERS,
-  PROP_FIRMS,
-  initialsOf,
-  isImageLogo,
-  type BrokerEntity,
-  type PropFirmEntity,
-} from '../_data/entities';
+import { Plus, Search, X } from 'lucide-react';
+import { BROKERS, PROP_FIRMS, type BrokerEntity, type PropFirmEntity } from '../_data/entities';
 import { brokerPath, firmPath } from '@/lib/routes';
 
-type Slot = (BrokerEntity | PropFirmEntity) | null;
+type Ent = BrokerEntity | PropFirmEntity;
+type Slot = Ent | null;
+type Group = 'trust' | 'terms' | 'cashback';
 
-/* ------------------------------------------------------------------
- * Field definitions
- *
- * The grid renders these rows. Each row has an "accessor" that pulls
- * a value out of a broker or prop firm entity. When an entity doesn't
- * have the field, it renders a tasteful "—".
- * ------------------------------------------------------------------ */
-
+type Cell = string | { confirmed: string[]; claimed: string[] };
 type FieldRow = {
   label: string;
-  group: 'trust' | 'terms' | 'cashback' | 'access';
-  get: (e: BrokerEntity | PropFirmEntity) => string | null;
-  highlight?: 'best-high' | 'best-low'; // comparison hint
+  group: Group;
+  get: (e: Ent, confirmed: Record<string, string[]>) => Cell | null;
+  /** Numeric value for best-in-row; higher wins. */
+  score?: (e: Ent) => number | null;
 };
 
-function formatBrokerRate(b: BrokerEntity): string {
-  if (!b.rebateRates.length) return '—';
-  const best = Math.max(...b.rebateRates.map((r) => r.ratePerLot));
-  return `$${best.toFixed(2)}/lot`;
+const DASH = 'None listed';
+
+function bestRate(b: BrokerEntity): number {
+  return b.rebateRates.length ? Math.max(...b.rebateRates.map((r) => r.ratePerLot)) : 0;
 }
 
-function brokerRateValue(b: BrokerEntity): number {
-  if (!b.rebateRates.length) return 0;
-  return Math.max(...b.rebateRates.map((r) => r.ratePerLot));
-}
-
-function propFirmTopSaving(f: PropFirmEntity): string {
+function propFirmTopSaving(f: PropFirmEntity): number | null {
   const biggest = f.accountSizes[f.accountSizes.length - 1];
   const tier = f.pricing[biggest];
-  if (!tier) return '—';
-  return `$${tier.standard - tier.discounted + tier.additionalRebate}`;
+  return tier ? tier.standard - tier.discounted + tier.additionalRebate : null;
 }
 
 const FIELDS: FieldRow[] = [
-  // Trust group
+  { label: 'Rating', group: 'trust', get: (e) => `${e.trustScore.toFixed(1)} out of 10`, score: (e) => e.trustScore },
+  { label: 'Founded', group: 'trust', get: (e) => e.founded ?? null },
+  { label: 'Headquarters', group: 'trust', get: (e) => e.headquarters ?? null },
   {
-    label: 'Trust score',
+    label: 'Licences',
     group: 'trust',
-    highlight: 'best-high',
-    get: (e) => e.trustScore.toFixed(1) + '/10',
+    get: (e, confirmed) => {
+      if (e.type !== 'broker') return null;
+      const c = confirmed[e.slug] ?? [];
+      return { confirmed: c, claimed: e.jurisdictions.filter((j) => !c.includes(j)) };
+    },
   },
+  { label: 'Min. deposit', group: 'terms', get: (e) => {
+    if (e.type !== 'broker') return null;
+    const d = e.minDeposit as number | null; // null: no deposit in the data, shown as "None listed"
+    return d === null ? null : d === 0 ? 'No minimum' : `$${d.toLocaleString('en-US')}`;
+  } },
+  { label: 'Account types', group: 'terms', get: (e) => (e.type === 'broker' && e.accountTypes.length ? e.accountTypes.join(', ') : null) },
+  { label: 'Platforms', group: 'terms', get: (e) => (e.type === 'broker' && e.platforms.length ? e.platforms.join(', ') : null) },
+  { label: 'Evaluation', group: 'terms', get: (e) => (e.type === 'prop-firm' ? e.evaluationModel : null) },
+  { label: 'Profit split', group: 'terms', get: (e) => (e.type === 'prop-firm' ? e.profitSplit : null) },
+  { label: 'Account sizes', group: 'terms', get: (e) => (e.type === 'prop-firm' ? e.accountSizes.map((s) => `$${(s / 1000).toFixed(0)}K`).join(', ') : null) },
   {
-    label: 'Founded',
-    group: 'trust',
-    get: (e) => e.founded ?? '—',
-  },
-  {
-    label: 'Headquarters',
-    group: 'trust',
-    get: (e) => e.headquarters ?? '—',
-  },
-  {
-    label: 'Regulators',
-    group: 'trust',
-    get: (e) =>
-      e.type === 'broker'
-        ? e.jurisdictions.length > 0
-          ? e.jurisdictions.join(', ')
-          : '—'
-        : '—',
-  },
-  // Terms group
-  {
-    label: 'Min deposit',
-    group: 'terms',
-    get: (e) => (e.type === 'broker' ? (e.minDeposit === 0 ? 'No minimum' : `$${e.minDeposit}`) : '—'),
-  },
-  {
-    label: 'Account types',
-    group: 'terms',
-    get: (e) => (e.type === 'broker' ? e.accountTypes.join(', ') : '—'),
-  },
-  {
-    label: 'Platforms',
-    group: 'terms',
-    get: (e) => (e.type === 'broker' ? (e.platforms.length > 0 ? e.platforms.join(', ') : '—') : '—'),
-  },
-  {
-    label: 'Evaluation',
-    group: 'terms',
-    get: (e) => (e.type === 'prop-firm' ? e.evaluationModel : '—'),
-  },
-  {
-    label: 'Profit split',
-    group: 'terms',
-    get: (e) => (e.type === 'prop-firm' ? e.profitSplit : '—'),
-  },
-  {
-    label: 'Account sizes',
-    group: 'terms',
-    get: (e) =>
-      e.type === 'prop-firm' ? e.accountSizes.map((s) => `$${(s / 1000).toFixed(0)}K`).join(', ') : '—',
-  },
-  // Cashback group
-  {
-    label: 'Best rebate',
+    label: 'Cashback, indicative',
     group: 'cashback',
-    highlight: 'best-high',
-    get: (e) => (e.type === 'broker' ? formatBrokerRate(e) : propFirmTopSaving(e)),
-  },
-  {
-    label: 'Rebate model',
-    group: 'cashback',
-    get: (e) => (e.type === 'broker' ? 'per lot' : 'discount + rebate'),
+    get: (e) => {
+      if (e.type === 'broker') { const r = bestRate(e); return r > 0 ? `$${r.toFixed(2)} a lot` : null; }
+      const s = propFirmTopSaving(e);
+      return s === null ? null : `$${s.toLocaleString('en-US')} saved on the largest account`;
+    },
+    score: (e) => (e.type === 'broker' ? bestRate(e) || null : null),
   },
 ];
 
-const GROUP_LABELS: Record<FieldRow['group'], { label: string; color: string }> = {
-  trust: { label: 'Trust and identity', color: '#7FA8FF' },
-  terms: { label: 'Terms and conditions', color: '#64C8FF' },
-  cashback: { label: 'Cashback', color: '#8EA4FF' },
-  access: { label: 'Access', color: '#FBBF24' },
-};
+const DEFAULT = ['pepperstone', 'ic-markets', 'ig'];
 
-/* ------------------------------------------------------------------
- * Main component
- * ------------------------------------------------------------------ */
+const GROUP_LABELS: Record<Group, string> = { trust: 'Trust and identity', terms: 'Terms and conditions', cashback: 'Cashback' };
 
-export default function CompareClient() {
-  const [slots, setSlots] = useState<Slot[]>([null, null, null]);
+export default function CompareClient({ confirmed = {} }: { confirmed?: Record<string, string[]> }) {
+  // Server-render the default trio so the table doesn't jump when the client fills it in.
+  const [slots, setSlots] = useState<Slot[]>(() => {
+    const all: Ent[] = [...BROKERS, ...PROP_FIRMS];
+    return DEFAULT.map((s) => all.find((e) => e.slug === s) ?? null);
+  });
   const [pickerForSlot, setPickerForSlot] = useState<number | null>(null);
   const [query, setQuery] = useState('');
   const pickerRef = useRef<HTMLInputElement>(null);
+  const opener = useRef<HTMLElement | null>(null);
 
-  // Start with something to compare: ?a=&b=&c= slugs from the link (or ?brokers=a,b from the retired
-  // /compare-tool/, which 301s here with its query string), else three popular brokers.
+  // Start with ?a=&b=&c= slugs from the link (or ?brokers=a,b from the retired /compare-tool/), else three popular brokers.
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
     const listed = ['a', 'b', 'c'].map((k) => p.get(k)).filter(Boolean) as string[];
     const wanted = listed.length ? listed : (p.get('brokers') ?? '').split(',').filter(Boolean).slice(0, 3);
-    const all: Array<BrokerEntity | PropFirmEntity> = [...BROKERS, ...PROP_FIRMS];
-    const pick = (wanted.length ? wanted : ['pepperstone', 'ic-markets', 'ig']).map((s) => all.find((e) => e.slug === s) ?? null);
+    const all: Ent[] = [...BROKERS, ...PROP_FIRMS];
+    if (!wanted.length) return;
+    const pick = wanted.map((s) => all.find((e) => e.slug === s) ?? null);
     if (pick.some(Boolean)) setSlots([pick[0] ?? null, pick[1] ?? null, pick[2] ?? null]);
   }, []);
 
   useEffect(() => {
-    if (pickerForSlot !== null) {
-      setTimeout(() => pickerRef.current?.focus(), 50);
-    }
+    if (pickerForSlot === null) return;
+    pickerRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') closePicker(); };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
   }, [pickerForSlot]);
 
-  function setSlot(slotIdx: number, entity: BrokerEntity | PropFirmEntity | null) {
-    setSlots((prev) => {
-      const next = [...prev];
-      next[slotIdx] = entity;
-      return next;
-    });
+  function openPicker(i: number, el: HTMLElement) { opener.current = el; setPickerForSlot(i); }
+  function closePicker() { setPickerForSlot(null); setQuery(''); opener.current?.focus(); }
+  function setSlot(i: number, entity: Ent | null) {
+    setSlots((prev) => { const next = [...prev]; next[i] = entity; return next; });
     setPickerForSlot(null);
     setQuery('');
   }
 
-  const activeSlots = slots.filter((s): s is BrokerEntity | PropFirmEntity => s !== null);
+  const active = slots.filter((s): s is Ent => s !== null);
 
-  // For "best" highlighting — compute winners per row
-  const rowWinners = useMemo(() => {
-    const winners: Record<number, number> = {};
-    FIELDS.forEach((field, fieldIdx) => {
-      if (!field.highlight || activeSlots.length < 2) return;
-      // Only compare broker-specific fields (rates) among populated broker slots
-      if (field.label === 'Best rebate') {
-        let bestIdx = -1;
-        let bestVal = -Infinity;
-        slots.forEach((slot, i) => {
-          if (!slot) return;
-          const val = slot.type === 'broker' ? brokerRateValue(slot) : 0;
-          if (val > bestVal) {
-            bestVal = val;
-            bestIdx = i;
-          }
-        });
-        if (bestIdx >= 0) winners[fieldIdx] = bestIdx;
-      } else if (field.label === 'Trust score') {
-        let bestIdx = -1;
-        let bestVal = -Infinity;
-        slots.forEach((slot, i) => {
-          if (!slot) return;
-          if (slot.trustScore > bestVal) {
-            bestVal = slot.trustScore;
-            bestIdx = i;
-          }
-        });
-        if (bestIdx >= 0) winners[fieldIdx] = bestIdx;
-      }
-    });
-    return winners;
-  }, [slots, activeSlots.length]);
+  const winners = useMemo(() => {
+    const w: Record<string, number> = {};
+    if (active.length < 2) return w;
+    for (const f of FIELDS) {
+      if (!f.score) continue;
+      const vals = slots.map((s) => (s ? f.score!(s) : null));
+      const nums = vals.filter((v): v is number => v !== null);
+      if (nums.length < 2) continue;
+      const top = Math.max(...nums);
+      // Only a clear winner: a tie marks nothing.
+      if (nums.filter((v) => v === top).length === 1) w[f.label] = vals.indexOf(top);
+    }
+    return w;
+  }, [slots, active.length]);
 
-  // Picker filtered list
   const pickerResults = useMemo(() => {
-    const all: Array<BrokerEntity | PropFirmEntity> = [...BROKERS, ...PROP_FIRMS];
-    if (!query) return all.sort((a, b) => b.trustScore - a.trustScore).slice(0, 50);
-    const q = query.toLowerCase();
+    const all: Ent[] = [...BROKERS, ...PROP_FIRMS];
+    const q = query.trim().toLowerCase();
     return all
-      .filter((e) => e.name.toLowerCase().includes(q) || e.slug.includes(q))
+      .filter((e) => !q || e.name.toLowerCase().includes(q) || e.slug.includes(q))
       .sort((a, b) => b.trustScore - a.trustScore)
       .slice(0, 50);
   }, [query]);
 
+  const rows = FIELDS.filter((f) => active.length === 0 || active.some((s) => f.get(s, confirmed) !== null));
+
   return (
-    <div className="preview-hero-root relative isolate min-h-screen overflow-hidden">
-      <div className="ph-mesh-bg" />
+    <div className="atlas-root font-atlas" style={{ minHeight: 0 }}>
+      <div className="atl-backdrop" />
+      <div className="relative z-10 mx-auto max-w-[1100px] px-4 pb-14 pt-8 md:px-8 md:pt-12">
+        <nav aria-label="Breadcrumb" className="mb-4 text-[14px] text-atl-steel">
+          <Link href="/" className="hover:text-atl-ice">Home</Link>
+          <span aria-hidden="true" className="mx-2">/</span>
+          <span aria-current="page" className="text-atl-ice">Compare</span>
+        </nav>
 
-      <div className="relative z-10 mx-auto max-w-[1400px] px-6 pb-24 pt-8 lg:px-10 lg:pt-10">
-        {/* Breadcrumb + title */}
-        <motion.div
-          initial={{ opacity: 0, y: -8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4 }}
-          className="mb-6 flex items-center gap-3 text-[13px]"
-          style={{ color: 'var(--ph-text-3)' }}
-        >
-          <Link
-            href='/'
-            className="ph-focus-ring inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 ph-glass transition-colors hover:text-white"
-          >
-            <ArrowLeft className="h-3 w-3" />
-            Home
-          </Link>
-          <span className="opacity-50">/</span>
-          <span style={{ color: 'var(--ph-text-1)' }}>Compare</span>
-        </motion.div>
-
-        <motion.header
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="mb-10 text-center"
-        >
-          <p className="mb-3 inline-flex items-center gap-1.5 text-[14px]" style={{ color: 'var(--ph-text-2)' }}>
-            <Sparkles className="h-3.5 w-3.5" style={{ color: 'var(--ph-cyan)' }} />
-            Compare up to three
+        <header className="mb-8 [&>p]:max-w-3xl">
+          <h1 className="font-display text-[40px] font-semibold leading-[1.05] text-atl-ice md:text-[52px]">Compare brokers and prop firms</h1>
+          <p className="mt-3 text-[16px] leading-relaxed text-[#B3C3D6]">
+            Put up to three side by side, and mix brokers with prop firms if you like. Every value comes from the same record as
+            the review. A licence is confirmed only when we matched it on the regulator&apos;s own register.
           </p>
-          <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
-            <span className="ph-gradient-text">Compare forex brokers </span>
-            <span className="ph-gradient-text-brand">and prop firms</span>
-          </h1>
-          <p className="mx-auto mt-3 max-w-2xl text-sm md:text-base" style={{ color: 'var(--ph-text-2)' }}>
-            Pick up to three. Brokers and prop firms can be mixed, and the best value in each row is
-            highlighted in green. Every value comes from the same record as the review.
-          </p>
-        </motion.header>
+        </header>
 
-        {/* Slot header row */}
-        <div className="mb-3 grid gap-4 md:grid-cols-[220px_1fr_1fr_1fr]">
-          <div className="hidden md:block" />
-          {slots.map((slot, i) => (
-            <SlotHeader
-              key={i}
-              slot={slot}
-              slotIdx={i}
-              onPick={() => setPickerForSlot(i)}
-              onClear={() => setSlot(i, null)}
-            />
-          ))}
-        </div>
-
-        {/* Comparison grid */}
-        <div className="overflow-x-auto rounded-3xl ph-glass-strong p-3 md:p-5"><div className="min-w-[680px]">
-          {(['trust', 'terms', 'cashback'] as const).map((group, groupIdx) => {
-            const groupMeta = GROUP_LABELS[group];
-            // Hide rows that are empty for every pick (e.g. broker-only rows when comparing prop firms).
-            const groupFields = FIELDS.map((f, idx) => ({ ...f, idx })).filter(
-              (f) => f.group === group && (activeSlots.length === 0 || activeSlots.some((s) => f.get(s) !== '—'))
-            );
-            if (groupFields.length === 0) return null;
-            return (
-              <div key={group} className={groupIdx > 0 ? 'mt-6' : ''}>
-                <div
-                  className="mb-2 flex items-center gap-2 text-[15px] font-semibold"
-                  style={{ color: groupMeta.color }}
-                >
-                  <div className="h-1 w-6 rounded-full" style={{ background: groupMeta.color }} />
-                  {groupMeta.label}
-                </div>
-                <div className="overflow-hidden rounded-2xl" style={{
-                  background: 'rgba(255,255,255,0.015)',
-                  border: '1px solid var(--ph-border-subtle)',
-                }}>
-                  {groupFields.map((field, fieldIdx) => (
-                    <div
-                      key={field.idx}
-                      className={`grid grid-cols-[150px_repeat(3,minmax(0,1fr))] md:grid-cols-[220px_repeat(3,minmax(0,1fr))] items-stretch text-sm ${
-                        fieldIdx !== groupFields.length - 1 ? 'border-b' : ''
-                      }`}
-                      style={{ borderColor: 'var(--ph-border-subtle)' }}
-                    >
-                      <div
-                        className="px-4 py-3 text-[14px]"
-                        style={{ color: 'var(--ph-text-3)' }}
-                      >
-                        {field.label}
-                      </div>
-                      {slots.map((slot, slotIdx) => {
-                        const value = slot ? field.get(slot) : null;
-                        const isWinner = rowWinners[field.idx] === slotIdx && activeSlots.length >= 2;
+        <div className="atl-panel overflow-x-auto" data-overflow-ok>
+          <table className="w-full min-w-[640px] border-collapse text-left text-[14px]">
+            <caption className="sr-only">Side-by-side comparison</caption>
+            <thead>
+              <tr>
+                <th scope="col" className="sticky left-0 z-10 w-[108px] bg-[#070D18] p-3 align-bottom text-[13px] font-normal text-atl-steel md:w-[190px] md:p-4">
+                  <span className="sr-only">Field</span>
+                </th>
+                {slots.map((slot, i) => (
+                  <th key={i} scope="col" className="border-l border-atl-line p-3 align-top font-normal md:p-4">
+                    <SlotHeader slot={slot} onPick={(el) => openPicker(i, el)} onClear={() => setSlot(i, null)} />
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            {(['trust', 'terms', 'cashback'] as Group[]).map((g) => {
+              const groupRows = rows.filter((r) => r.group === g);
+              if (!groupRows.length) return null;
+              return (
+                <tbody key={g}>
+                  <tr>
+                    <th colSpan={4} scope="colgroup" className="border-t border-atl-line bg-[rgba(100,200,255,0.04)] px-3 py-2 text-[14px] font-semibold text-atl-ice md:px-4">
+                      <span className="sticky left-3 md:left-4">{GROUP_LABELS[g]}</span>
+                    </th>
+                  </tr>
+                  {groupRows.map((f) => (
+                    <tr key={f.label} className="border-t border-atl-line">
+                      <th scope="row" className="sticky left-0 z-10 bg-[#070D18] p-3 align-top text-[13.5px] font-normal text-atl-steel md:px-4">{f.label}</th>
+                      {slots.map((slot, i) => {
+                        const v = slot ? f.get(slot, confirmed) : null;
+                        const win = winners[f.label] === i;
                         return (
-                          <div
-                            key={slotIdx}
-                            className="relative flex items-center gap-2 border-l px-4 py-3 text-[13px]"
-                            style={{
-                              borderColor: 'var(--ph-border-subtle)',
-                              background: isWinner ? 'rgba(74, 222, 128, 0.06)' : 'transparent',
-                              color: value && value !== '—' ? 'var(--ph-text-1)' : 'var(--ph-text-4)',
-                            }}
-                          >
-                            <span className="truncate">{value ?? '—'}</span>
-                            {isWinner && (
-                              <span
-                                className="flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full"
-                                style={{
-                                  background: 'rgba(74, 222, 128, 0.18)',
-                                  color: 'var(--ph-emerald)',
-                                }}
-                                aria-label="Best in row"
-                              >
-                                <Check className="h-2.5 w-2.5" strokeWidth={3} />
-                              </span>
-                            )}
-                          </div>
+                          <td key={i} className={`border-l border-atl-line p-3 align-top md:px-4 ${win ? 'bg-[rgba(100,200,255,0.07)]' : ''}`}>
+                            <CellView v={slot ? v : null} empty={!slot} />
+                            {win && <span className="mt-1 block text-[12.5px] text-atl-arc">Best in this row</span>}
+                          </td>
                         );
                       })}
-                    </div>
+                    </tr>
                   ))}
-                </div>
-              </div>
-            );
-          })}
-        </div></div>
-
-        {/* Action CTAs per populated slot */}
-        {activeSlots.length > 0 && (
-          <div className="mt-6 grid gap-4 md:grid-cols-[220px_1fr_1fr_1fr]">
-            <div className="hidden md:block" />
-            {slots.map((slot, i) => (
-              <div key={i}>
-                {slot ? (
-                  <Link
-                    href={
-                      slot.type === 'broker'
-                        ? (brokerPath(slot.slug) ?? '/brokers/')
-                        : (firmPath(slot.slug) ?? '/prop-firms/')
-                    }
-                    className="ph-focus-ring group flex items-center justify-center gap-2 rounded-2xl py-3 text-sm font-semibold transition-transform hover:scale-[1.02]"
-                    style={{
-                      background: 'linear-gradient(135deg, #7FA8FF 0%, #64C8FF 100%)',
-                      color: '#02050A',
-                      boxShadow: '0 0 32px rgba(100, 160, 255,0.3)',
-                    }}
-                  >
-                    Open {slot.name} dossier
-                    <ExternalLink className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                  </Link>
-                ) : (
-                  <div
-                    className="flex items-center justify-center rounded-2xl py-3 text-[13px]"
-                    style={{
-                      background: 'rgba(255,255,255,0.02)',
-                      border: '1px dashed var(--ph-border-subtle)',
-                      color: 'var(--ph-text-4)',
-                    }}
-                  >
-                    Empty slot
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        )}
+                </tbody>
+              );
+            })}
+            {active.length > 0 && (
+              <tfoot>
+                <tr className="border-t border-atl-line">
+                  <td className="sticky left-0 z-10 bg-[#070D18] p-3 md:px-4" />
+                  {slots.map((slot, i) => (
+                    <td key={i} className="border-l border-atl-line p-3 md:px-4">
+                      {slot && (
+                        <Link href={slot.type === 'broker' ? (brokerPath(slot.slug) ?? '/brokers/') : (firmPath(slot.slug) ?? '/prop-firms/')} className="atl-btn w-full">
+                          Read the review<span className="sr-only">: {slot.name}</span>
+                        </Link>
+                      )}
+                    </td>
+                  ))}
+                </tr>
+              </tfoot>
+            )}
+          </table>
+        </div>
+        <p className="mt-3 text-[13px] text-atl-steel md:hidden">Swipe the table sideways to see every column.</p>
       </div>
 
-      {/* Entity picker modal */}
-      <AnimatePresence>
-        {pickerForSlot !== null && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-start justify-center px-4 pt-20"
-            style={{ background: 'rgba(5, 7, 14, 0.75)', backdropFilter: 'blur(8px)' }}
-            onClick={() => setPickerForSlot(null)}
+      {pickerForSlot !== null && (
+        <div className="fixed inset-0 z-50 flex items-start justify-center bg-[rgba(2,5,10,0.78)] px-4 pt-16 backdrop-blur-sm" onClick={closePicker}>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Choose a broker or prop firm"
+            className="atl-panel w-full max-w-xl overflow-hidden bg-[#060C16]"
+            onClick={(e) => e.stopPropagation()}
           >
-            <motion.div
-              initial={{ opacity: 0, y: -12, scale: 0.98 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: -12, scale: 0.98 }}
-              transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-              className="w-full max-w-2xl overflow-hidden rounded-2xl ph-glass-strong"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <div className="flex items-center gap-3 border-b px-5 py-4" style={{ borderColor: 'var(--ph-border-subtle)' }}>
-                <Search className="h-4 w-4" style={{ color: 'var(--ph-text-2)' }} />
-                <input
-                  ref={pickerRef}
-                  type="text"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search brokers and prop firms..."
-                  className="flex-1 bg-transparent text-sm outline-none placeholder:text-slate-500"
-                  style={{ color: 'var(--ph-text-1)' }}
-                />
-                <button
-                  type="button"
-                  onClick={() => setPickerForSlot(null)}
-                  className="ph-focus-ring rounded-lg p-1 transition-colors hover:bg-white/5"
-                  aria-label="Close picker"
-                >
-                  <X className="h-4 w-4" style={{ color: 'var(--ph-text-3)' }} />
-                </button>
-              </div>
-
-              <div className="max-h-[60vh] overflow-y-auto p-2">
-                {pickerResults.map((e) => (
+            <div className="flex items-center gap-3 border-b border-atl-line px-4 py-2">
+              <Search className="h-4 w-4 shrink-0 text-atl-steel" aria-hidden="true" />
+              <input
+                ref={pickerRef}
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                aria-label="Search brokers and prop firms"
+                placeholder="Search brokers and prop firms"
+                className="h-11 flex-1 bg-transparent text-[15px] text-atl-ice outline-none placeholder:text-atl-steel"
+              />
+              <button type="button" onClick={closePicker} className="atl-icon-btn" aria-label="Close">
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+            <ul className="max-h-[60vh] overflow-y-auto p-1.5">
+              {pickerResults.map((e) => (
+                <li key={e.type + ':' + e.slug}>
                   <button
-                    key={e.type + ':' + e.slug}
                     type="button"
                     onClick={() => setSlot(pickerForSlot, e)}
-                    className="flex w-full items-center gap-3 rounded-xl p-2.5 text-left transition-colors hover:bg-white/5"
+                    className="flex w-full items-center gap-3 rounded-md p-2 text-left hover:bg-white/5"
                   >
-                    <LogoMark logo={e.logo} name={e.name} logoColor={e.logoColor} size={40} />
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-2">
-                        <span className="truncate text-sm font-medium" style={{ color: 'var(--ph-text-1)' }}>
-                          {e.name}
-                        </span>
-                        <span
-                          className="rounded-full px-1.5 py-0.5 text-[12px] font-semibold"
-                          style={{
-                            background: e.type === 'broker' ? 'rgba(100, 160, 255,0.1)' : 'rgba(142, 164, 255,0.1)',
-                            color: e.type === 'broker' ? 'var(--ph-emerald)' : 'var(--ph-violet)',
-                          }}
-                        >
-                          {e.type === 'broker' ? 'Broker' : 'Firm'}
-                        </span>
-                      </div>
-                      <div className="truncate text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-                        Trust {e.trustScore.toFixed(1)}
-                      </div>
-                    </div>
+                    <LogoMark logo={e.logo} name={e.name} logoColor={e.logoColor} size={36} radius={8} />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-[15px] text-atl-ice">{e.name}</span>
+                      <span className="block text-[13px] text-atl-steel">{e.type === 'broker' ? 'Broker' : 'Prop firm'}, rated {e.trustScore.toFixed(1)}</span>
+                    </span>
                   </button>
-                ))}
-              </div>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+                </li>
+              ))}
+              {pickerResults.length === 0 && <li className="p-4 text-[14px] text-atl-steel">Nothing matches that name.</li>}
+            </ul>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
 
-/* ------------------------------------------------------------------
- * Slot header
- * ------------------------------------------------------------------ */
+function CellView({ v, empty }: { v: Cell | null; empty: boolean }) {
+  if (empty) return <span className="text-atl-steel">Empty</span>;
+  if (v === null) return <span className="text-atl-steel">{DASH}</span>;
+  if (typeof v === 'string') return <span className="text-atl-ice">{v}</span>;
+  if (!v.confirmed.length && !v.claimed.length) return <span className="text-atl-steel">{DASH}</span>;
+  return (
+    <div className="space-y-1.5 text-[13.5px]">
+      {v.confirmed.length > 0 && (
+        <p className="text-atl-mint">
+          <span aria-hidden="true" className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-atl-mint align-middle" />
+          Confirmed: {v.confirmed.join(', ')}
+        </p>
+      )}
+      {v.claimed.length > 0 && (
+        <p className="text-atl-amber">
+          <span aria-hidden="true" className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-atl-amber align-middle" />
+          Claimed: {v.claimed.join(', ')}
+        </p>
+      )}
+    </div>
+  );
+}
 
-function SlotHeader({
-  slot,
-  slotIdx,
-  onPick,
-  onClear,
-}: {
-  slot: Slot;
-  slotIdx: number;
-  onPick: () => void;
-  onClear: () => void;
-}) {
+function SlotHeader({ slot, onPick, onClear }: { slot: Slot; onPick: (el: HTMLElement) => void; onClear: () => void }) {
   if (!slot) {
     return (
       <button
         type="button"
-        onClick={onPick}
-        className="ph-focus-ring flex min-h-[120px] w-full flex-col items-center justify-center gap-2 rounded-2xl text-sm transition-colors hover:bg-white/[0.02]"
-        style={{
-          background: 'rgba(255,255,255,0.01)',
-          border: '1px dashed var(--ph-border-subtle)',
-          color: 'var(--ph-text-3)',
-        }}
+        onClick={(e) => onPick(e.currentTarget)}
+        className="flex min-h-[92px] w-full flex-col items-center justify-center gap-1.5 rounded-lg border border-dashed border-atl-strong text-[14px] text-atl-steel transition-colors hover:border-atl-arc hover:text-atl-ice"
       >
-        <div
-          className="flex h-10 w-10 items-center justify-center rounded-full"
-          style={{ background: 'rgba(255,255,255,0.04)' }}
-        >
-          <Plus className="h-5 w-5" />
-        </div>
-        <span className="font-medium">Add a broker or firm</span>
+        <Plus className="h-5 w-5" aria-hidden="true" />
+        Add a broker or firm
       </button>
     );
   }
-
   return (
-    <div className="relative rounded-2xl ph-glass p-4">
-      <button
-        type="button"
-        onClick={onClear}
-        className="ph-focus-ring absolute right-2 top-2 rounded-lg p-1 transition-colors hover:bg-white/5"
-        aria-label="Remove"
-      >
-        <X className="h-3 w-3" style={{ color: 'var(--ph-text-3)' }} />
-      </button>
-
-      <div className="flex items-center gap-3">
-        <LogoMark logo={slot.logo} name={slot.name} logoColor={slot.logoColor} size={48} />
-        <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-1.5">
-            <span className="truncate text-sm font-bold" style={{ color: 'var(--ph-text-1)' }}>
-              {slot.name}
-            </span>
-            {slot.type === 'broker' ? (
-              <Shield className="h-3 w-3 flex-shrink-0" style={{ color: 'var(--ph-emerald)' }} />
-            ) : (
-              <Target className="h-3 w-3 flex-shrink-0" style={{ color: 'var(--ph-violet)' }} />
-            )}
-          </div>
-          <div className="flex items-center gap-1 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-            <Star className="h-2.5 w-2.5" style={{ color: '#FBBF24' }} fill="#FBBF24" />
-            <span className="ph-money">{slot.trustScore.toFixed(1)}</span>
-            <span className="opacity-40">/</span>
-            <span>{slot.type === 'broker' ? 'Broker' : 'Prop firm'}</span>
-          </div>
-        </div>
+    <div className="flex min-h-[92px] flex-col gap-2">
+      <div className="flex items-start justify-between gap-2">
+        <LogoMark logo={slot.logo} name={slot.name} logoColor={slot.logoColor} size={40} radius={8} />
+        <button type="button" onClick={onClear} className="atl-icon-btn -mr-2 -mt-2 h-10 w-10" aria-label={`Remove ${slot.name}`}>
+          <X className="h-4 w-4" aria-hidden="true" />
+        </button>
       </div>
+      <div>
+        <div className="text-[15px] font-semibold leading-tight text-atl-ice">{slot.name}</div>
+        <div className="text-[13px] text-atl-steel">{slot.type === 'broker' ? 'Broker' : 'Prop firm'}</div>
+      </div>
+      <button type="button" onClick={(e) => onPick(e.currentTarget)} className="-mb-2 -mt-1 inline-flex min-h-[40px] items-center self-start text-[13px] text-atl-arc hover:underline">
+        Change
+      </button>
     </div>
   );
 }

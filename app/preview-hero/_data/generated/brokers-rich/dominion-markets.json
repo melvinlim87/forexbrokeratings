@@ -24,7 +24,6 @@
     "200+ currency pairs, indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -174,7 +173,7 @@
       "rating": 0,
       "reviews": 326,
       "url": "https://www.trustpilot.com/review/www.dominionmarkets.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -183,20 +182,20 @@
     "sources": [],
     "quotes": [
       {
+        "text": "**Terrible Experience with Dominion Markets – Withdrawal Issues** Walid approached me to sign up. I have been with Dominion market about a year Very disappointing experience with Dominion Markets. …",
+        "source": "Trustpilot",
+        "date": "24 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6adc003fae81643e0594f33d"
+      },
+      {
         "text": "Dominion market is very good firm literally I'm so impressed Inka honor bhi bht acha hai",
         "source": "Trustpilot",
         "date": "13 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ace43e168ae951aa0bf80ed"
-      },
-      {
-        "text": "I have an active Dominion acount, but after realizing what SCAMMERS they are, I wouldn't even bother finishing evaluation phase, non the less funding phase. …",
-        "source": "Trustpilot",
-        "date": "4 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ac17fa1a3946ee8862008a9"
       },
       {
         "text": "Kyc issue alot and i submit the correct with my face and without not aprove or system stuck They said 100$ for all i didnt get any",
@@ -216,21 +215,21 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 15 of 27 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)"
+      "Reviewers alleging a scam or fraud: 13 of 26 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 27,
+      "criticalReviews": 26,
       "from": "2026-06-04",
-      "to": "2026-10-04",
+      "to": "2026-10-24",
       "themes": {
-        "scam": 15
+        "scam": 13
       },
       "reviewsRead": 60,
       "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -263,5 +262,73 @@
         }
       ]
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard STP",
+            "minDeposit": "50 USD"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "100 USD"
+          },
+          {
+            "name": "ECN Institutional",
+            "minDeposit": "20,000 USD"
+          },
+          {
+            "name": "Islamic",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.dominionmarkets.com/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "cTrader"
+        ],
+        "source": "https://www.dominionmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "crypto",
+            "shares"
+          ],
+          "total": "200+"
+        },
+        "source": "https://www.dominionmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard STP",
+          "minDeposit": "50 USD"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "100 USD"
+        },
+        {
+          "name": "ECN Institutional",
+          "minDeposit": "20,000 USD",
+          "platforms": [
+            "MetaTrader 5"
+          ]
+        }
+      ],
+      "source": "https://www.dominionmarkets.com/accounts/",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

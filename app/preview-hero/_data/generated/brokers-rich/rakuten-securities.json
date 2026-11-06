@@ -158,5 +158,34 @@
   },
   "operationalStatus": "operating",
   "statusNote": "Rakuten Securities runs live FX trading (楽天FX, Rakuten MT4) under JFSA registration 関東財務局長（金商）第195号.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Rakuten MT4",
+          "Market Speed FX",
+          "iSPEED FX",
+          "Rakuten FX smartphone/PC apps"
+        ],
+        "source": "https://www.rakuten-sec.co.jp/web/fx/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "FX dedicated account"
+        },
+        {
+          "name": "General account (総合口座)"
+        },
+        {
+          "name": "Rakuten MT4 account"
+        }
+      ],
+      "source": "https://www.rakuten-sec.co.jp/web/fx/",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

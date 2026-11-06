@@ -25,7 +25,6 @@
     "50+ FX pairs, CFDs on indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -183,18 +182,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.4,
-      "reviews": 1014,
+      "reviews": 1017,
       "url": "https://www.trustpilot.com/review/onequity.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.4,
         "maxScore": 5,
-        "reviewCount": 1014,
+        "reviewCount": 1017,
         "url": "https://www.trustpilot.com/review/onequity.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -246,7 +245,7 @@
       "offTopicSkipped": 19,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -273,5 +272,103 @@
       ],
       "source": "https://search.gleif.org/#/record/984500C645E6411DA829"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "OnEquity App",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://onequity.com/trading/accounts/standard/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "commodities",
+          "shares",
+          "indices",
+          "crypto"
+        ],
+        "source": "https://www.onequity.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Plus",
+          "minDeposit": "25 USD",
+          "spreadFrom": "1.5 pip",
+          "commission": "$0",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "JPY"
+          ]
+        },
+        {
+          "name": "Prime",
+          "minDeposit": "1,000 USD",
+          "spreadFrom": "0.4 pip",
+          "commission": "$5 per lot",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "JPY"
+          ]
+        },
+        {
+          "name": "Elite",
+          "minDeposit": "5,000 USD",
+          "spreadFrom": "0.0 pip",
+          "commission": "$5 per lot",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "JPY"
+          ]
+        }
+      ],
+      "source": "https://onequity.com/trading/accounts/standard/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PIX/TED",
+          "Swiffy",
+          "Ozow",
+          "KoraPay",
+          "Skrill",
+          "Neteller",
+          "FairPay",
+          "Payretailers",
+          "Crypto",
+          "Wire transfer"
+        ],
+        "source": "https://onequity.com/trading/accounts/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -1,0 +1,224 @@
+{
+  "slug": "rannforex",
+  "name": "RannForex",
+  "type": "broker",
+  "logo": "",
+  "website": "https://rann.forex",
+  "headquarters": "Mahe, Seychelles (Mont Fleuri)",
+  "founded": null,
+  "platforms": [
+    "MT5",
+    "FIX"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "RannForex Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT5, FIX"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "RannForex Limited",
+        "regulator": "FSA Seychelles",
+        "segregation": {
+          "value": false,
+          "source": "https://rann.forex/en/agreement/",
+          "checkedAt": "2026-11-04",
+          "quote": "will not be kept in segregated accounts from the Company's corporate accounts"
+        }
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "MT5.PRO: $20 per million USD commission (~$2/lot per side); MT5.ZERO: $0 FX commission, moved to spread",
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "Bank 0%, Crypto 0.5%, Volet 1%",
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "Bank 0%, Crypto 0.5%, Volet 1%",
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "MT5.PRO",
+            "minDeposit": "$2"
+          },
+          {
+            "name": "MT5.ZERO",
+            "minDeposit": "$2"
+          },
+          {
+            "name": "FIX Protocol",
+            "minDeposit": "$500"
+          }
+        ],
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT5",
+          "FIX Protocol"
+        ],
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank wire transfer",
+          "Crypto (B2BinPay)",
+          "Volet"
+        ],
+        "source": "https://rann.forex/en/deposit/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Bank",
+          "Crypto",
+          "Volet"
+        ],
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Online chat",
+            "Email"
+          ]
+        },
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 49,
+          "metals": 5,
+          "energies": 3,
+          "indices": 11
+        },
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04",
+        "quote": "49 Forex instruments, 5 Metals, 3 Energies, 11 Indices"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "MT5.PRO",
+          "minDeposit": "$2.00",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT5"
+          ]
+        },
+        {
+          "name": "MT5.ZERO",
+          "minDeposit": "$2.00",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT5"
+          ]
+        },
+        {
+          "name": "FIX Protocol",
+          "minDeposit": "$500.00",
+          "maxLeverage": "1:100",
+          "platforms": [
+            "FIX"
+          ]
+        }
+      ],
+      "source": "https://rann.forex",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$2.00 (MT5.PRO, MT5.ZERO)",
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "B2BinPay",
+          "Volet",
+          "Bank wire"
+        ],
+        "source": "https://rann.forex/en/deposit/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": 0.01,
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04",
+        "quote": "Accounting: Hedging, netting"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://rann.forex/en/platforms/",
+        "checkedAt": "2026-11-04",
+        "quote": "Automated trading, using Expert Advisors."
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:500 (MT5.PRO, MT5.ZERO); 1:100 (FIX Protocol)"
+          }
+        ],
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Block B, Global Village, Jivan's Complex, Mont Fleuri, Mahe, Seychelles",
+        "source": "https://rann.forex",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

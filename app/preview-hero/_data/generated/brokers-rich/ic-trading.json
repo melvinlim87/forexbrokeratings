@@ -15,8 +15,8 @@
   "commissionRt": 7,
   "executionType": "ECN/STP",
   "parentCompany": "IC Trading Group",
-  "description": "IC Trading is an online brokerage that lists an FSC Mauritius license (GB21026834), which we have not yet confirmed. IC Trading is not on the CySEC register; licence #362/18 belongs to IC Markets (EU) Ltd. Founded in 2019, the broker offers ECN/STP execution with spreads from 0.1 pips on EUR/USD and $3.50/side commission on ECN accounts. IC Trading provides MT4 and MT5 with segregated client funds, negative balance protection for EU clients, and a range of instruments including forex, metals, energies, indices, stocks, and crypto. The $200 minimum deposit is competitive.",
-  "fullReview": "IC Trading is an ECN broker that lists an FSC Mauritius license, which we have not yet confirmed; it is not on the CySEC register.",
+  "description": "IC Trading says it holds an FSC Mauritius licence, which is claimed and could not be confirmed because the register was blocked. IOSCO I-SCAN reports that Japan's financial regulator lists it among unregistered entities. Spreads and fees were not verified as of November 2026.",
+  "fullReview": "IC Trading is the brand behind ictrading.com. It was founded in 2019 and lists a Port Louis address, taken from its Trustpilot contact details. It is described as a separate brand from IC Markets, belonging to the same group as Raw Trading Ltd, per daytrading.com. Because that link comes from a third-party site, it is unconfirmed. IC Trading is not on the CySEC register.\n\nThe licence situation is unconfirmed. IC Trading says it holds an FSC Mauritius licence, number GB21026834, which is claimed and not confirmed. The only source for that number is the Spotware partner page for IC Trading, not the regulator. The register could not be checked on 16 October 2026 because Incapsula bot protection blocked it, and we did not try to bypass it. This means the licence is a claim, and we cannot say the broker is regulated.\n\nThe entity name is also unclear. The Spotware page names Raw Trading (Mauritius) Ltd, while daytrading.com and IOSCO's I-SCAN use Capital Point Trading Ltd. GLEIF shows an active company called Capital Point Trading Ltd, number C187004, incorporated on 15 April 2022 and registered at an address in Ebene, Mauritius. The licensed name is recorded as differing from the name now on the registry, which is an earlier name. GLEIF holds no information on the ownership of that company.\n\nThere is also a regulatory notice to consider. IOSCO's I-SCAN, record id 38296, lists Capital Point Trading Ltd, also written as Raw Trading Ltd, with the service name IC Trading, among unregistered entities reported by Japan's Financial Services Agency, with a Mauritius address. The I-SCAN page returned a 403 error when we tried to open it, so the details come from a search snippet and from daytrading.com, and the date of the notice is unverified. We report only what those sources say. Please check the I-SCAN record yourself.\n\nIC Trading lists the trading platforms as MT4, MT5 and cTrader, a minimum deposit of 200 dollars, leverage of up to 1:500, and about 250 instruments. The execution type is listed as ECN/STP. These figures come from earlier material and were not confirmed from the broker's current documents. Spreads and commissions were not verified. When we tried to read ictrading.com on 4 November 2026, pages on accounts, regulation, about us and markets loaded only headings, because the content is rendered by the browser, and robots.txt allows crawling, so nothing was bypassed. As a result we have no verified account types, payment methods, withdrawal terms, client fund protection, promotions or partner programme details.\n\nWe have no dated review-site figures for this broker, so we do not quote any. It appears to be operating.\n\nIn practice, IC Trading is a broker where the main due diligence questions are still open. Before opening an account, a trader would want to read the legal documents on the site to see which legal entity the client agreement is with, find that entity on the regulator's register directly, and review the I-SCAN record. It may suit experienced traders who are comfortable with offshore brokers and who will check these points themselves. It is not a fit for anyone who needs a confirmed licence from a major regulator or a compensation scheme.",
   "tradingInstruments": 250,
   "platforms": [
     "MT4",
@@ -187,22 +187,46 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.6,
-      "reviews": 606,
+      "rating": 4.5,
+      "reviews": 610,
       "url": "https://www.trustpilot.com/review/ictrading.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.6,
+        "score": 4.5,
         "maxScore": 5,
-        "reviewCount": 606,
+        "reviewCount": 610,
         "url": "https://www.trustpilot.com/review/ictrading.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "I faced a problem with my trading platform. Everything was solved easily",
+        "source": "Trustpilot",
+        "date": "2 Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae868650ce18adb0045f903"
+      },
+      {
+        "text": "Very sattisfied with this Forex broker, have good and fast execution.",
+        "source": "Trustpilot",
+        "date": "2 Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/6ae836ce18e3fd44c5654fa1"
+      },
+      {
+        "text": "I have submitted the requested documents more than three times, yet IC Trading keeps repeating the same requests instead of resolving my withdrawal problem. …",
+        "source": "Trustpilot",
+        "date": "28 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae1272e5582b9587aa94b40"
+      },
       {
         "text": "Very smooth and great trading conditions. Never had a problem with deposits and withdrawals.",
         "source": "Trustpilot",
@@ -210,48 +234,26 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6a438210d446928442d870d2"
-      },
-      {
-        "text": "It's so difficult to work with them. Their response is slow, the call center people are not helpful, high commissions.",
-        "source": "Trustpilot",
-        "date": "18 Jun 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a33be4dff0ed32675b10c4c"
-      },
-      {
-        "text": "Hello is perfect, all time great and fast support.",
-        "source": "Trustpilot",
-        "date": "11 May 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a018025d831b38183418856"
-      },
-      {
-        "text": "The support was great, Irimia helped me step-by-step, not only tell me the problem but waited until it get fixed!",
-        "source": "Trustpilot",
-        "date": "5 May 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69fa311ca98c7f1bf18589de"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 3 of 9 one- and two-star Trustpilot reviews (Feb 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 4 of 10 one- and two-star Trustpilot reviews (Feb 2026 – Oct 2026)",
+      "Withdrawal delays or refusals: 3 of 10 one- and two-star Trustpilot reviews (Feb 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 9,
+      "criticalReviews": 10,
       "from": "2026-02-26",
-      "to": "2026-10-11",
+      "to": "2026-10-28",
       "themes": {
-        "support": 3
+        "support": 4,
+        "withdrawal": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 15,
+      "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Mauritius",

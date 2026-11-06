@@ -1,3 +1,4 @@
+import { fitMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -42,7 +43,7 @@ const FAQS = [
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMetadata({
   title: 'Top 10 Forex Brokers 2026 — Ranked & Reviewed by Experts',
   description:
     'Our expert-ranked list of the 10 best forex brokers in 2026. Compare regulation, spreads, platforms, and fees. Independently tested with real trading data.',
@@ -54,7 +55,7 @@ export const metadata: Metadata = {
     url: absoluteUrl('/top-10-forex-brokers-2026/'),
     type: 'article',
   },
-};
+}, '/top-10-forex-brokers-2026/');
 
 export default function Top10ForexBrokers2026() {
   const topBrokers = getTopBrokers(10);
@@ -78,12 +79,6 @@ export default function Top10ForexBrokers2026() {
         provider: {
           '@type': 'Organization',
           name: broker.name,
-        },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: broker.rating,
-          bestRating: 10,
-          ratingCount: parseInt(broker.reviews.replace(/,/g, '')) || 100,
         },
       },
     })),

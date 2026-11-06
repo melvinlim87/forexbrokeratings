@@ -12,8 +12,8 @@
   "tradingInstruments": 105,
   "regulations": [],
   "bestFor": "New Listing",
-  "description": "LMFX is a high-leverage broker offering up to 1:1000 on Premium accounts with just $50 minimum deposit. Founded in 2015, LMFX targets traders in Asia, Africa, and the Middle East. The Zero Fix account delivers spreads from 0.1 pips with $7/lot RT commission. Three account types (Premium, Fix, Zero Fix) cater to different strategies. Regular deposit bonuses and promotions are key attractions. However, we found no evidence of a valid licence: the FSC Mauritius number it was listed with is not a licence number.",
-  "fullReview": "LMFX has maintained operations since 2015, primarily targeting markets where high leverage is valued. The 1:1000 leverage on Premium accounts and regular bonus promotions are the main draws. The Zero Fix account offers competitive 0.1 pip spreads. However, no licence could be confirmed, so regulatory protection is minimal, the 200+ instrument range is limited, and there is no investor compensation scheme. Best for experienced traders in offshore-friendly jurisdictions who understand the risks of high-leverage trading.",
+  "description": "LMFX is a forex and CFD broker offering MT4, a listed $50 minimum deposit and leverage up to 1:1000. As of November 2026 no licence is confirmed, a Spanish warning exists and its operating status could not be checked.",
+  "fullReview": "LMFX is listed as a forex and CFD broker founded in 2015, with Global Trade Partners Ltd as parent company and a registered base in Skopje, North Macedonia. We could not check its website. On 4 November 2026 lmfx.com returned an HTTP 403 error, and an earlier check found Trustpilot blocked as well, so current operating status is unconfirmed and we list the state as under review. Everything below comes from older data and third-party sources and has not been re-verified on the broker's site.\n\nOn regulation, no licence for LMFX is confirmed as of November 2026, and it is shown as unregulated. A company-record check on 18 October 2026 found no GLEIF record for Global Trade Partners Ltd, and the national registry was not searched. The latest independent review we found, from DailyForex and updated in April 2022, and the WikiFX profile both describe LMFX as unregulated. Those are third-party opinions, not a register check. The broker has said it keeps client funds segregated, but that claim is not independently verified, and we hold no information on an investor compensation scheme.\n\nThere are regulator cautions. The Spanish securities regulator has listed lmfx.com on its investor warning list as an unauthorised firm, with the entry dated 6 October 2020. WikiFX also records a 2020 listing among unauthorised firms by the same regulator. No other regulator warnings are recorded.\n\nThe listed trading set-up, which we could not confirm on the website, is MetaTrader 4 and about 105 instruments covering forex, metals, indices and commodities. Leverage of up to 1:1000 is listed. The minimum deposit is listed at $50. Base currencies were listed as USD and EUR, and the broker was described as targeting Asia, Africa and the Middle East, while not serving the United States, the EU and EEA, the United Kingdom or Australia. Earlier descriptions mention Premium, Fix and Zero Fix accounts, but without an official fee document we did not verify spreads or commissions.\n\nOn fees, earlier descriptions suggest that deposits are free, that withdrawals beyond the first each month carry a charge, and that an inactivity fee and a currency conversion cost apply. We could not confirm any of these on the broker's own documents, so check the fee schedule before depositing.\n\nThere are no promotions or introducing broker programmes listed that we could verify. Earlier descriptions say deposit bonuses were popular, but we could not see current terms. We hold no Trustpilot figures for LMFX because that page was not readable.\n\nWho it suits: nobody can be pointed to this broker with confidence until its status and licensing are clarified. A trader who still considers it should first confirm that the site works and that withdrawals are processed, keep any balance small, and consider brokers whose licence appears on a regulator's own register.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:1000",
   "features": [
@@ -167,6 +167,15 @@
       "issuer": "CNMV (Spain)",
       "summary": "Listed among unauthorised firms",
       "source": "https://www.wikifx.com/en/dealer/6591273978.html"
+    },
+    {
+      "date": "2020-10-06",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists lmfx.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.LMFX.COM/",
+      "kind": "unauthorised",
+      "domain": "lmfx.com",
+      "fromWarningList": true
     }
   ],
   "stateStatus": "under_review",
@@ -203,5 +212,17 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Global%20Trade%20Partners%20Ltd"
     }
-  ]
+  ],
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2020-10-05",
+        "regulator": "CNMV",
+        "type": "public-warning",
+        "summary": "The CNMV warned about WWW.LMFX.COM in its warned-companies register (entry dated 5 October 2020).",
+        "source": "https://www.cnmv.es/portal/resultadobusqueda?tipo=1&nombre=WWW.LMFX.COM%2F&lang=en",
+        "checkedAt": "2026-11-04"
+      }
+    ]
+  }
 }

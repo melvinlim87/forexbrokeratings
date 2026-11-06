@@ -145,30 +145,22 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.5,
-      "reviews": 33,
+      "rating": 3.9,
+      "reviews": 26,
       "url": "https://www.trustpilot.com/review/www.avfxcapital.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.5,
+        "score": 3.9,
         "maxScore": 5,
-        "reviewCount": 33,
+        "reviewCount": 26,
         "url": "https://www.trustpilot.com/review/www.avfxcapital.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
-      {
-        "text": "My experience for AVFX Capital is good platform and very nice service I worked from two years No problem anything Deposit and withdrawal is good Thanks AVFX",
-        "source": "Trustpilot",
-        "date": "26 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab729ea5399f094ca3dc74b"
-      },
       {
         "text": "Hello everyone my name is Babita Mera pichale 3 salo ka anubhav raha hai. main es broker ke sath sahi se traiding kar rahi hun. mujhe es broker se samay per withdrawals milte hai. …",
         "source": "Trustpilot",
@@ -178,12 +170,12 @@
         "url": "https://www.trustpilot.com/reviews/6ab5e5629e33fec2686a1213"
       },
       {
-        "text": "mera name ravindra singh yadav hai aur mai pichhle 3 sal se is broker ke sath kam kar rha hu yah broker bahut imandar h mera bahut accha anubhav raha h",
+        "text": "Payouts on time , one the best brokers in the region & very fair spreads and execution time.",
         "source": "Trustpilot",
-        "date": "25 Sep 2026",
+        "date": "23 Aug 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab5dcecd8f43df99583ad6d"
+        "url": "https://www.trustpilot.com/reviews/6a8a6a5e0daf5dca41d84e74"
       },
       {
         "text": "This company is a complete scam and feels like they are looting people without any accountability. …",
@@ -192,6 +184,14 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/69e0bcebec63238d0d21dbc5"
+      },
+      {
+        "text": "The company have very great-full service , with perfect team to manage all the services",
+        "source": "Trustpilot",
+        "date": "3 Nov 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/690840c99835eda1e5ffabd5"
       }
     ],
     "commonComplaints": [],
@@ -201,10 +201,98 @@
       "from": "2022-09-21",
       "to": "2026-04-16",
       "themes": {},
-      "reviewsRead": 30,
+      "reviewsRead": 26,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "MT4",
+          "cTrader",
+          "AVFX Wallet"
+        ],
+        "source": "https://www.avfxcapital.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "100+",
+          "metals": "10+",
+          "shares": "200+",
+          "commodities": "15+",
+          "indices": "20+",
+          "crypto": "30+",
+          "energies": "8+",
+          "etfs": "40+"
+        },
+        "source": "https://www.avfxcapital.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PayPal",
+          "Bank Wire",
+          "Perfect Money",
+          "WebMoney",
+          "Bitcoin",
+          "Ethereum",
+          "USDT"
+        ],
+        "source": "https://www.avfxcapital.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Mini",
+          "minDeposit": "$10"
+        },
+        {
+          "name": "Classic",
+          "minDeposit": "$500"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$1,000"
+        },
+        {
+          "name": "ECN Pro",
+          "minDeposit": "$2,000"
+        },
+        {
+          "name": "Raw Spread",
+          "minDeposit": "$3,000"
+        },
+        {
+          "name": "Swap-Free",
+          "minDeposit": "$5,000"
+        }
+      ],
+      "source": "https://www.avfxcapital.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PayPal",
+          "Perfect Money",
+          "WebMoney",
+          "bank wire",
+          "crypto"
+        ],
+        "source": "https://www.avfxcapital.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

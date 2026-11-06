@@ -157,12 +157,32 @@
   },
   "statusNote": "Live FCA-regulated brokerage site presenting ongoing services (spread betting, CFDs, futures, equities, FX). Legal entity is London Capital Group Ltd.",
   "lastVerified": "2026-10-15",
+  "regulatorNotices": [
+    {
+      "date": "2024-03-06",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists lcg.com under “https://www.lcg.com/” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.lcg.com/",
+      "kind": "unauthorised",
+      "domain": "lcg.com",
+      "fromWarningList": true
+    },
+    {
+      "date": "2024-01-23",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists lcg.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwlcgcom",
+      "kind": "unauthorised",
+      "domain": "lcg.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
       "reviews": 84,
       "url": "https://www.trustpilot.com/review/lcg.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=44710"
@@ -224,7 +244,7 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -243,6 +263,31 @@
         }
       ],
       "source": "https://search.gleif.org/#/search/simple=LONDON%20CAPITAL%20GROUP%20LIMITED"
+    }
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "LONDON CAPITAL GROUP LIMITED",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "2026-08-19",
+      "type": "acquisition",
+      "headline": "Matt Basi and Dave Worsfold become owners of London Capital Group",
+      "summary": "The pair bought their stakes in London Capital Group from the FlowBank creditors' representative.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/matt-basi-and-dave-worsfold-become-owners-of-london-capital-group/",
+      "checkedAt": "2026-11-04"
     }
   ]
 }

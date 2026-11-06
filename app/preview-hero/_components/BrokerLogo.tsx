@@ -9,6 +9,7 @@
 import { useState } from 'react';
 import { initialsOf, bestLogoUrl } from '../_data/entities';
 import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
+import { smallLogo, useSmallLogo } from '@/lib/logo-small';
 
 export function BrokerLogo({
   logo,
@@ -17,6 +18,7 @@ export function BrokerLogo({
   size = 68,
   className = '',
   logoTile,
+  lazy = false,
 }: {
   logo: string | null;
   name: string;
@@ -24,11 +26,15 @@ export function BrokerLogo({
   size?: number;
   className?: string;
   logoTile?: string | null;
+  /** Below the fold (e.g. alternatives): load lazily. The hero logo stays eager, since it is part of the first paint. */
+  lazy?: boolean;
 }) {
   const normalized = logo === '/logos/etoro.svg' ? '/logos/etoro.png' : logo;
   const src = bestLogoUrl(normalized);
   const [failed, setFailed] = useState(false);
+  const [fullSize, setFullSize] = useState(false); // the small copy did not load: use the original
   const showImage = !!src && !failed;
+  const sm = !fullSize && useSmallLogo(size) ? smallLogo(src) : null;
 
   return (
     <div
@@ -45,13 +51,19 @@ export function BrokerLogo({
     >
       {showImage ? (
         // eslint-disable-next-line @next/next/no-img-element
+        <picture>
+          {sm && <source srcSet={sm.webp} type="image/webp" />}
         <img
-          src={src!}
+          src={sm ? sm.fallback : src!}
           alt={`${name} logo`}
+          width={size - 4}
+          height={size - 4}
+          decoding="async"
           className="h-full w-full object-contain select-none transition-transform duration-200 hover:scale-105"
-          loading="eager"
-          onError={() => setFailed(true)}
+          loading={lazy ? 'lazy' : 'eager'}
+          onError={() => (sm ? setFullSize(true) : setFailed(true))}
         />
+        </picture>
       ) : (
         <div
           className="h-full w-full flex items-center justify-center font-black tracking-wider text-white"

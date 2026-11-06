@@ -143,12 +143,32 @@
   "operationalStatus": "operating",
   "statusNote": "Live cTrader, ActTrader and MT5 broker site for GCI Financial Limited, incorporated in Saint Lucia.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2013-09-11",
+      "issuer": "OSC (Canada (Ontario))",
+      "summary": "OSC (Canada (Ontario)) lists gcitrading.com under “G6 Trading doing business as www.gcitrading.com” on its investor warning list.",
+      "source": "https://www.iosco.org/i-scan/?id=3146",
+      "kind": "unauthorised",
+      "domain": "gcitrading.com",
+      "fromWarningList": true
+    },
+    {
+      "date": "2010-12-01",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists gcitrading.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/gci-financial-limited",
+      "kind": "unauthorised",
+      "domain": "gcitrading.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
       "reviews": 3,
       "url": "https://www.trustpilot.com/review/gcitrading.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=42393"
@@ -172,6 +192,86 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "cTrader",
+          "ActTrader",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.gcitrading.com/en/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "60+",
+          "indices": "15+",
+          "shares and etfs": "500+"
+        },
+        "source": "https://www.gcitrading.com/en/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "USDT",
+          "USDC",
+          "BTC",
+          "ETH",
+          "bank wire (EUR, USD)"
+        ],
+        "source": "https://www.gcitrading.com/en/start-trading/how-to-deposit/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "cTrader",
+          "minDeposit": "$500",
+          "platforms": [
+            "cTrader"
+          ]
+        },
+        {
+          "name": "MetaTrader 4 & 5",
+          "minDeposit": "$500",
+          "platforms": [
+            "MetaTrader 4",
+            "MetaTrader 5"
+          ]
+        },
+        {
+          "name": "ActTrader",
+          "minDeposit": "$500",
+          "platforms": [
+            "ActTrader"
+          ]
+        }
+      ],
+      "source": "https://www.gcitrading.com/en/compare-accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$500 first deposit; bank wire 2,000 USD/EUR per transfer",
+        "source": "https://www.gcitrading.com/en/start-trading/how-to-deposit/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "USDT",
+          "USDC",
+          "BTC",
+          "ETH",
+          "bank wire"
+        ],
+        "source": "https://www.gcitrading.com/en/start-trading/how-to-deposit/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

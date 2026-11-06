@@ -1,3 +1,4 @@
+import { fitMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -9,7 +10,7 @@ import { getTopBrokers } from '@/lib/brokers';
 import { absoluteUrl } from '@/lib/site.mjs';
 import { brokerPath } from '@/lib/routes';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMetadata({
   alternates: { canonical: '/best/beginner-brokers/' },
   title: 'Best Forex Brokers for Beginners 2026 | Top 10 Starter Brokers',
   description: 'Start forex trading with the best beginner-friendly brokers in 2026. Low deposits, demo accounts, educational resources, and easy-to-use platforms.',
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
     description: 'Start forex trading with the best beginner-friendly brokers. Low deposits, demo accounts, and educational resources.',
     type: 'website',
   },
-};
+}, '/best/beginner-brokers/');
 
 function getBeginnerBrokers() {
   const allBrokers = getTopBrokers(81);
@@ -45,12 +46,6 @@ export default function BeginnerBrokersPage() {
         name: broker.name,
         url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
         description: `${broker.bestFor} — Min deposit: $${broker.minDeposit}`,
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: broker.rating,
-          bestRating: 10,
-          reviewCount: broker.reviews,
-        },
       },
     })),
   };

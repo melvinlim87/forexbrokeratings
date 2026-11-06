@@ -191,37 +191,37 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.7,
-      "reviews": 158,
+      "rating": 2.6,
+      "reviews": 159,
       "url": "https://www.trustpilot.com/review/doto.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.7,
+        "score": 2.6,
         "maxScore": 5,
-        "reviewCount": 158,
+        "reviewCount": 159,
         "url": "https://www.trustpilot.com/review/doto.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Worst service and worst customer service. If you deposit money that comes within seconds and if you want a withdrawal that comes in 5 days if you are lucky and in some cases you just have to wait. What scamsters.",
+        "text": "Stay away from doto and its AI trading option. I traded using its ai feature and account wiped out in 3 days. Thank God it was demo account",
         "source": "Trustpilot",
-        "date": "28 Sep 2026",
+        "date": "29 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aba3edf13bb1df9a9e94f97"
+        "url": "https://www.trustpilot.com/reviews/6ae38a6b756b4a70ada38735"
       },
       {
-        "text": "Stole my money. I deposited 200$ to get the 100% bonus but my trading account still 0$. For the last month their support team keep saying to be patient while they investigating. …",
+        "text": "Do not trust the bonus DOTO broker gives you,it's not real. When i deposited $30,$16 was given to me as bonus which totals $46 trading funds. …",
         "source": "Trustpilot",
-        "date": "24 Sep 2026",
+        "date": "27 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ab46353ec962d49e12db81d"
+        "url": "https://www.trustpilot.com/reviews/6ae0d4f7af5241e5e617b76d"
       },
       {
         "text": "Like any trading platform, Doto is not without limitations. New traders should understand that using a trading application does not guarantee profits. …",
@@ -241,25 +241,25 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 12 of 24 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
-      "Withdrawal delays or refusals: 11 of 24 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
-      "Spreads, fees or hidden charges: 5 of 24 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)"
+      "Reviewers alleging a scam or fraud: 13 of 25 one- and two-star Trustpilot reviews (Mar 2025 – Nov 2026)",
+      "Withdrawal delays or refusals: 10 of 25 one- and two-star Trustpilot reviews (Mar 2025 – Nov 2026)",
+      "Spreads, fees or hidden charges: 5 of 25 one- and two-star Trustpilot reviews (Mar 2025 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 24,
+      "criticalReviews": 25,
       "from": "2025-03-03",
-      "to": "2026-09-28",
+      "to": "2026-11-03",
       "themes": {
-        "scam": 12,
-        "withdrawal": 11,
+        "scam": 13,
+        "withdrawal": 10,
         "costs": 5
       },
       "reviewsRead": 60,
       "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -310,5 +310,36 @@
       ],
       "source": "https://search.gleif.org/#/record/254900IV5GPR6K9JMW78"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Doto Platform",
+          "MetaTrader 5",
+          "MetaTrader 4"
+        ],
+        "source": "https://doto.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "15 USD",
+        "source": "https://doto.com/payment-methods",
+        "checkedAt": "2026-11-04",
+        "quote": "as little as a 15 USD deposit"
+      },
+      "psps": {
+        "value": [
+          "bank cards",
+          "cryptocurrency",
+          "local payment systems",
+          "e-wallets"
+        ],
+        "source": "https://doto.com/payment-methods",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

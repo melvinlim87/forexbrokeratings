@@ -1,0 +1,162 @@
+{
+  "slug": "orbi-trade",
+  "name": "ORBI Trade",
+  "type": "broker",
+  "logo": "",
+  "website": "https://orbitrades.com",
+  "headquarters": "Office 12, IMAD Complex, Ile Du Port, Mahe, Seychelles (Seychelles office)",
+  "founded": null,
+  "platforms": [
+    "MT5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "ORBI TRADE INTERNATIONAL",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Spread from 0.8 (unit not stated); commission $3 per 0.1 lot (Professional, Sharia), $2.50 (Signature)",
+        "source": "https://orbitrades.com/what-you-get/flexible-account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Professional",
+            "minDeposit": "$1,000"
+          },
+          {
+            "name": "Sharia (Islamic)",
+            "minDeposit": "$2,500"
+          },
+          {
+            "name": "Signature",
+            "minDeposit": "$35,000"
+          }
+        ],
+        "source": "https://orbitrades.com/what-you-get/flexible-account",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://orbitrades.com",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States"
+        ],
+        "source": "https://orbitrades.com/legal-documents",
+        "checkedAt": "2026-11-04",
+        "quote": "We do not sell our service in USA."
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "WhatsApp +62 811-182-182",
+            "Phone +248 422-6276",
+            "Phone +1 (737) 232-2299",
+            "Email info@orbitrades.com"
+          ]
+        },
+        "source": "https://orbitrades.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "metals",
+            "commodities",
+            "stocks",
+            "indices",
+            "crypto"
+          ]
+        },
+        "source": "https://orbitrades.com/what-you-get/flexible-account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Professional",
+          "minDeposit": "$1,000"
+        },
+        {
+          "name": "Sharia",
+          "minDeposit": "$2,500"
+        },
+        {
+          "name": "Signature",
+          "minDeposit": "$35,000"
+        }
+      ],
+      "source": "https://orbitrades.com/what-you-get/flexible-account",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$50 (general figure)",
+        "source": "https://orbitrades.com/what-you-get/flexible-account",
+        "checkedAt": "2026-11-04",
+        "quote": "Minimum Deposit $50"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 (Professional, Signature); 0.1 (Sharia)",
+        "source": "https://orbitrades.com/what-you-get/flexible-account",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://orbitrades.com/what-you-get/flexible-account",
+        "checkedAt": "2026-11-04",
+        "quote": "Free (swap-free)"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:200"
+          }
+        ],
+        "source": "https://orbitrades.com/what-you-get/flexible-account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Office 12, 3rd floor, IMAD Complex, Ile Du Port, Mahe, Seychelles",
+        "source": "https://orbitrades.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

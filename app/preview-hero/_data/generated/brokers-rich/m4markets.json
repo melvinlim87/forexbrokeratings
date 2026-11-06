@@ -17,7 +17,7 @@
     "DFSA"
   ],
   "bestFor": "New Listing",
-  "description": "M4Markets is a Seychelles-based forex and CFD broker founded in 2020, regulated by the FSA Seychelles (SD035), with a group entity licensed by the DFSA (F007051) and a CySEC license (301/16) that we have not yet confirmed. The broker positions itself as a technology-forward platform offering up to 1:5000 leverage and a $5 minimum deposit on Standard accounts. M4Markets provides three account tiers (Standard, Premium, Elite) with MT4 and MT5 support, Islamic accounts, and 250+ trading instruments. The broker has maintained a clean record with no known regulatory warnings as of March 2026. M4Markets primarily serves emerging markets across Asia, Africa, and the Middle East.",
+  "description": "M4Markets offers MT4 and MT5 through a group of entities. Its FSA Seychelles listing and DFSA authorisation were confirmed on registers in October 2026; the CySEC licence is claimed and not confirmed.",
   "fullReview": "M4Markets is a Seychelles-based broker founded in 2020 offering high leverage and low minimum deposits.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:5000",
@@ -67,12 +67,12 @@
     {
       "regulator": "CySEC",
       "entity": "Harindale Ltd (m4markets.eu)",
-      "licenseNumber": "301/16",
+      "licenseNumber": "CySEC 301/16",
       "status": "unverified",
       "source": "https://www.m4markets.com/legal-documents",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-16",
-      "note": "The register's only record for this LEI carries a different firm's name, so it cannot confirm Harindale Ltd; CySEC's own register disallows automated access (robots.txt)."
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 6 Nov 2026): no entity named Harindale. The register's only record for the firm's LEI carries a different firm's name. CySEC's own register disallows automated access."
     },
     {
       "regulator": "DFSA",
@@ -186,15 +186,15 @@
     {
       "name": "Harindale Ltd (m4markets.eu)",
       "status": "unverified",
-      "licenseType": "",
+      "licenseType": "Cyprus Investment Firm (CIF)",
       "licenseNumber": "CySEC 301/16",
       "regulator": "CySEC",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://www.m4markets.com/legal-documents",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): The register's only record for this LEI carries a different firm's name, so it cannot confirm Harindale Ltd; CySEC's own register disallows automated access (robots.txt)."
+      "checkedAt": "2026-11-06",
+      "checkNote": "Could not be checked on the register (2026-11-06): ESMA register (name search, 6 Nov 2026): no entity named Harindale. The register's only record for the firm's LEI carries a different firm's name. CySEC's own register disallows automated access."
     },
     {
       "name": "Oryx Finance Ltd",
@@ -234,18 +234,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3,
-      "reviews": 150,
+      "reviews": 149,
       "url": "https://www.trustpilot.com/review/m4markets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3,
         "maxScore": 5,
-        "reviewCount": 150,
+        "reviewCount": 149,
         "url": "https://www.trustpilot.com/review/m4markets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -258,12 +258,12 @@
         "url": "https://www.trustpilot.com/reviews/6ad0436fe8ce37aa062db508"
       },
       {
-        "text": "Chutiya broker, scam broker, white label broker",
+        "text": "0 if I can **Warning Notice** Please be extremely cautious when dealing with M4Markets. …",
         "source": "Trustpilot",
-        "date": "12 Sep 2026",
+        "date": "7 Sep 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aa4e5385261666da15b423f"
+        "url": "https://www.trustpilot.com/reviews/6a9f06419e2767fcb017bc03"
       },
       {
         "text": "I've had a very good experience with M4Markets. The trading platform is stable, orders are executed quickly, and there's minimal slippage even during periods of high market volatility. …",
@@ -283,23 +283,23 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 12 of 22 one- and two-star Trustpilot reviews (May 2023 – Oct 2026)",
-      "Reviewers alleging a scam or fraud: 12 of 22 one- and two-star Trustpilot reviews (May 2023 – Oct 2026)"
+      "Withdrawal delays or refusals: 12 of 21 one- and two-star Trustpilot reviews (May 2023 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 11 of 21 one- and two-star Trustpilot reviews (May 2023 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 22,
+      "criticalReviews": 21,
       "from": "2023-05-12",
       "to": "2026-10-15",
       "themes": {
         "withdrawal": 12,
-        "scam": 12
+        "scam": 11
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 10,
+      "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSA Seychelles, CySEC, DFSA",
@@ -400,6 +400,24 @@
     }
   ],
   "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Trinota Markets (Global) Limited",
+        "regulator": "FSA Seychelles",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://m4markets.com/wp-content/uploads/2026/08/TMGL_Client-Services-Agreement_August-2026.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "ensuring that a Client's losses cannot exceed the total funds available"
+        },
+        "segregation": {
+          "value": true,
+          "source": "https://m4markets.com/wp-content/uploads/2026/08/TMGL_Client-Services-Agreement_August-2026.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "segregated Client bank account"
+        }
+      }
+    ],
     "account": {
       "accountTypes": {
         "value": [
@@ -457,6 +475,223 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/984500ME00TB649A4630"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$5",
+          "spreadFrom": "From 1.1 pips",
+          "commission": "$0 forex/metals",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "JPY"
+          ],
+          "notes": "Margin call/stop out 100%/20%; swap-free available; min lot 0.01"
+        },
+        {
+          "name": "Raw Spread",
+          "minDeposit": "$500",
+          "spreadFrom": "From 0.0 pips",
+          "commission": "$7 forex/metals",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "JPY"
+          ],
+          "notes": "Margin call/stop out 100%/40%; swap-free available; min lot 0.01"
+        },
+        {
+          "name": "Premium",
+          "minDeposit": "$10,000",
+          "spreadFrom": "From 0.0 pips",
+          "commission": "$5 forex/metals",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "JPY"
+          ],
+          "notes": "Margin call/stop out 100%/40%; swap-free available; min lot 0.01"
+        },
+        {
+          "name": "Dynamic Leverage",
+          "minDeposit": "$5",
+          "spreadFrom": "From 1.6 pips",
+          "commission": "$0",
+          "maxLeverage": "1:5000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Margin call/stop out 100%/30%; swap-free available; min lot 0.01"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$5 (selected providers)",
+          "spreadFrom": "From 1.6 pips",
+          "commission": "$0",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "JPY"
+          ],
+          "notes": "Margin call/stop out 100%/20%; swap-free available; min lot 0.01"
+        }
+      ],
+      "source": "https://m4markets.com/accounts/trading-accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits wire 1-3 business days, most online instant; withdrawals wire 1-5 business days, online instant to 1-5 days; usually processed within 24 working hours",
+        "source": "https://m4markets.com/accounts/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "No deposit or withdrawal fee shown; 3% administrative fee on withdrawals if no trading activity after a deposit",
+        "source": "https://m4markets.com/accounts/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "minWithdrawal": {
+        "value": "Wire 100; online methods from 10 to 50 (500 CNY method)",
+        "source": "https://m4markets.com/accounts/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Wire transfer",
+          "Unnamed online payment solutions (10 methods, providers not named on page)"
+        ],
+        "source": "https://m4markets.com/accounts/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01",
+        "source": "https://m4markets.com/accounts/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "100% margin call; stop out 20% Standard/Cent, 30% Dynamic Leverage, 40% Raw Spread/Premium",
+        "source": "https://m4markets.com/accounts/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": false,
+        "source": "https://m4markets.com/wp-content/uploads/2026/08/TMGL_Client-Services-Agreement_August-2026.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "Hedging positions in Swap-free Account(s) is forbidden"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://m4markets.com/accounts/trading-accounts/",
+        "checkedAt": "2026-11-04",
+        "quote": "Available to all our account types"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Trinota Markets (Global) Limited",
+            "retail": "1:5000 Dynamic Leverage; 1:1000 Standard/Cent; 1:500 Raw/Pre"
+          }
+        ],
+        "source": "https://m4markets.com/accounts/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Free registration; IB application and agreement; profile verification required; commissions credited after trades close; rates not published",
+        "source": "https://m4markets.com/partnerships/introducing-brokers/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB"
+        ],
+        "source": "https://m4markets.com/partnerships/introducing-brokers/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://m4markets.com/partnerships/introducing-brokers/"
+    },
+    "promotions": [
+      {
+        "title": "50% Credit Bonus",
+        "type": "bonus",
+        "terms": "50% credit on each deposit up to $10,000; bonus becomes withdrawable after 1 lot traded",
+        "eligible": "Verified live account holders on MT4/MT5",
+        "source": "https://m4markets.com/promotions/all-promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Refer a Friend",
+        "type": "referral",
+        "terms": "$5 per lot traded by a referred friend on a Standard account",
+        "eligible": "Clients whose friends open and trade a live account",
+        "source": "https://m4markets.com/promotions/all-promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Loyalty Program",
+        "type": "other",
+        "terms": "Rewards and levels earned through trading activity in the client area",
+        "eligible": "New and existing clients",
+        "source": "https://m4markets.com/promotions/all-promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "GOLD3X Live",
+        "type": "other",
+        "terms": "MT5 instrument tracking about 3x gold moves; positions close at end of each weekly cycle",
+        "eligible": "India",
+        "source": "https://m4markets.com/promotions/all-promotions/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2019",
+        "source": "https://m4markets.com/about/about-m4markets/",
+        "checkedAt": "2026-11-04",
+        "quote": "Founded in 2019"
+      },
+      "parentCompany": {
+        "value": "Co-brand of group entities Trinota Markets (Global) Ltd, Oryx Finance Ltd, Harindale Ltd and VHTM Services Ltd; no single parent named",
+        "source": "https://m4markets.com/about/about-m4markets/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2019",
+          "event": "M4Markets was founded.",
+          "source": "https://m4markets.com/about/about-m4markets/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

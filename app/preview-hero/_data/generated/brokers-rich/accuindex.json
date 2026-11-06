@@ -173,7 +173,7 @@
       "rating": 3,
       "reviews": 220,
       "url": "https://www.trustpilot.com/review/accuindex.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -182,7 +182,7 @@
         "maxScore": 5,
         "reviewCount": 220,
         "url": "https://www.trustpilot.com/review/accuindex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -238,7 +238,7 @@
       "offTopicSkipped": 24,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -265,5 +265,72 @@
       ],
       "source": "https://search.gleif.org/#/record/213800RUDZPU51FVRR50"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "$5,000"
+          },
+          {
+            "name": "Raw",
+            "minDeposit": "$25,000"
+          },
+          {
+            "name": "Copy Trading",
+            "minDeposit": "$100"
+          }
+        ],
+        "source": "https://www.accuindex.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "WebTrader",
+          "AccuConnect (copy trading)"
+        ],
+        "source": "https://www.accuindex.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "300+",
+          "forex": "30+ pairs",
+          "stocks": 27,
+          "futures": 6,
+          "classes": [
+            "indices",
+            "energies",
+            "metals"
+          ]
+        },
+        "source": "https://www.accuindex.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/accuindex/id1463075321",
+        "rating": 1,
+        "ratingCount": 1,
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "AccuPay wallet (cards and wallets; specific methods not named)"
+        ],
+        "source": "https://www.accuindex.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -1,0 +1,105 @@
+{
+  "slug": "traders-securities-min-fx",
+  "name": "Traders Securities (トレイダーズ証券) / Min-FX",
+  "type": "broker",
+  "logo": "",
+  "website": "https://min-fx.jp",
+  "headquarters": "Ebisu Garden Place Tower 28F, Shibuya-ku, Tokyo, Japan",
+  "founded": "1999",
+  "platforms": [
+    "FX Trader (app and desktop)",
+    "Web Trader",
+    "TradingView"
+  ],
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "トレイダーズ証券株式会社",
+      "licenseNumber": "関東財務局長(金商)第123号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Registered"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "JFSA",
+    "platforms": "FX Trader (app and desktop), Web Trader, TradingView"
+  },
+  "pros": [],
+  "regulations": [
+    "JFSA"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "FX Trader (app)",
+          "FX Trader",
+          "Web Trader",
+          "TradingView"
+        ],
+        "source": "https://min-fx.jp",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "FX",
+            "system trade",
+            "binary options",
+            "crypto assets"
+          ]
+        },
+        "source": "https://min-fx.jp",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id930795050",
+        "rating": 4.1,
+        "ratingCount": 407,
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "1,000 currency units (HUF/JPY: 10,000)",
+        "source": "https://min-fx.jp/",
+        "checkedAt": "2026-11-04",
+        "quote": "1,000通貨OK"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "トレイダーズ証券株式会社",
+            "retail": "25x"
+          }
+        ],
+        "source": "https://min-fx.jp/",
+        "checkedAt": "2026-11-04",
+        "quote": "最大レバレッジ25倍"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": "1999-11 (平成11年11月)",
+        "source": "https://min-fx.jp/company/outline/",
+        "checkedAt": "2026-11-04",
+        "quote": "平成11年11月"
+      },
+      "headquarters": {
+        "value": "〒150-6028 東京都渋谷区恵比寿4丁目20-3 恵比寿ガーデンプレイスタワー28階",
+        "source": "https://min-fx.jp/company/outline/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

@@ -194,74 +194,74 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.7,
-      "reviews": 9940,
+      "reviews": 9976,
       "url": "https://www.trustpilot.com/review/www.octabroker.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.7,
         "maxScore": 5,
-        "reviewCount": 9940,
+        "reviewCount": 9976,
         "url": "https://www.trustpilot.com/review/www.octabroker.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Fantastic I'm working with octa past 5 years till now working fine no issues",
+        "text": "I am extremely disappointed with Octa's withdrawal process. …",
         "source": "Trustpilot",
-        "date": "13 Oct 2026",
+        "date": "31 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae59d0afccdd62509c6cc12"
+      },
+      {
+        "text": "i have deposited but still not received every time when i recharged always not received on time",
+        "source": "Trustpilot",
+        "date": "28 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae198aebc84a15a855588bf"
+      },
+      {
+        "text": "Pay out service is very delayed please improve the payout system",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ace4467bb9d9565b13fd929"
+        "url": "https://www.trustpilot.com/reviews/6ae07c598ba10bcc582e3e5b"
       },
       {
-        "text": "I am writing to express my serious disappointment and frustration with OctaFX regarding my deposit of **₦359,000**, which has still not been credited to my trading account. …",
+        "text": "Good , thanks for investigating and giving my money",
         "source": "Trustpilot",
-        "date": "13 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ace3e935cfa81c10498a56e"
-      },
-      {
-        "text": "All other service is good except customer support which is very weak",
-        "source": "Trustpilot",
-        "date": "13 Oct 2026",
+        "date": "24 Oct 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6acdb0f3f4c10308545e0410"
-      },
-      {
-        "text": "Octa is a scam Broker. Please don’t invest your money on this camp platform. They are just here to scam you of your money. I have made a withdrawal of $359 from their platform. …",
-        "source": "Trustpilot",
-        "date": "12 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6accb9a986bf587a7fd7e1d9"
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6adc32c567a55bbc04bf0b1c"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 13 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Withdrawal delays or refusals: 8 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Platform, app or login problems: 6 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+      "Withdrawal delays or refusals: 11 of 17 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 6 of 17 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 5 of 17 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 21,
-      "from": "2026-09-29",
-      "to": "2026-10-14",
+      "criticalReviews": 17,
+      "from": "2026-10-12",
+      "to": "2026-11-02",
       "themes": {
-        "support": 13,
-        "withdrawal": 8,
-        "platform": 6
+        "withdrawal": 11,
+        "support": 6,
+        "scam": 5
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 13,
+      "offTopicSkipped": 18,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -288,5 +288,24 @@
       ],
       "source": "https://search.gleif.org/#/record/2138004G54OD2XQM6182"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Elev8 mobile trading app"
+        ],
+        "source": "https://elev8.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$25",
+        "source": "https://elev8.com",
+        "checkedAt": "2026-11-04",
+        "quote": "$25"
+      }
+    }
+  }
 }

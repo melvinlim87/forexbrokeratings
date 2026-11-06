@@ -194,21 +194,37 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4,
-      "reviews": 111,
+      "reviews": 117,
       "url": "https://www.trustpilot.com/review/trading.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4,
         "maxScore": 5,
-        "reviewCount": 111,
+        "reviewCount": 117,
         "url": "https://www.trustpilot.com/review/trading.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "I like this broker so far, everything is perfect. Their support team is good and fast 👌",
+        "source": "Trustpilot",
+        "date": "22 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad9534e17c4e0f521314552"
+      },
+      {
+        "text": "The platform is easy to use and offers a great variety of ETFs and shares. It has everything I need as an investor, and I feel comfortable trusting them with my money. So far, so good.",
+        "source": "Trustpilot",
+        "date": "17 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad358175b746bad26f4cb32"
+      },
       {
         "text": "I'm still new here but so far very nice platform and they gave me a bonus on my deposit.",
         "source": "Trustpilot",
@@ -216,22 +232,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6accdd09c6792cd2ebf1e748"
-      },
-      {
-        "text": "Great app for beginners all the way to experienced traders",
-        "source": "Trustpilot",
-        "date": "2 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6abfe13d0af920d0d1dec56c"
-      },
-      {
-        "text": "I wish I knew a bit more about forex before I signed up but it's a great platform I need to get better at US dollar vs euro. …",
-        "source": "Trustpilot",
-        "date": "30 Aug 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6a94a020283a5aa0a72261f6"
       },
       {
         "text": "Minimum trading 1.000£? Not for me. Thanks!",
@@ -258,10 +258,10 @@
         "costs": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 14,
+      "offTopicSkipped": 12,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -364,5 +364,19 @@
       ],
       "source": "https://search.gleif.org/#/record/98450001A36WFLA79A61"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "TRADING.COM MARKETS UK LIMITED",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ]
+  }
 }

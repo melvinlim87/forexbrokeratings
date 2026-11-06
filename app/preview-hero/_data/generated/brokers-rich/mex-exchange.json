@@ -161,7 +161,7 @@
       "rating": 1.5,
       "reviews": 83,
       "url": "https://www.trustpilot.com/review/mexexchange.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -170,7 +170,7 @@
         "maxScore": 5,
         "reviewCount": 83,
         "url": "https://www.trustpilot.com/review/mexexchange.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -224,7 +224,7 @@
       "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -251,5 +251,19 @@
       ],
       "source": "https://search.gleif.org/#/record/549300SSCUL8BCGVWQ69"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MEX ECN",
+          "MEX PB",
+          "MEX Technologies",
+          "MB.IO"
+        ],
+        "source": "https://multibank.exchange",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

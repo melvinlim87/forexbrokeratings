@@ -15,7 +15,7 @@
     "FCA"
   ],
   "bestFor": "High-Leverage Traders & MT4/MT5 Users",
-  "description": "TIOmarkets is a forex and CFD broker founded in 2019, operating under TradeCrowd Group Ltd with regulation from FSC Mauritius (#GB21027351) and FSCA South Africa (#FSP 53426). The broker stands out for offering unlimited leverage on Standard accounts — a rare industry feature. Three account types cater to different styles: Standard ($20 min, commission-free, spreads from 1.1 pips), Raw ($250 min, $6/lot, spreads from 0.0 pips), and VIP Black ($1,000 min, commission-free, spreads from 0.3 pips). Both MT4 and MT5 are supported with copy trading functionality. A 30% unlimited loyalty deposit bonus on Standard accounts adds value. However, the lack of top-tier regulation and limited educational resources are drawbacks.",
+  "description": "The broker stands out for offering unlimited leverage on Standard accounts — a rare industry feature. Three account types cater to different styles: Standard ($20 min, commission-free, spreads from 1.1 pips), Raw ($250 min, $6/lot, spreads from 0.0 pips), and VIP Black ($1,000 min, commission-free, spreads from 0.3 pips). Both MT4 and MT5 are supported with copy trading functionality. A 30% unlimited loyalty deposit bonus on Standard accounts adds value. However, the lack of top-tier regulation and limited educational resources are drawbacks.",
   "spreads": "From 0.0 pips (Raw); 0.3 pips (VIP Black); 1.1 pips (Standard)",
   "leverage": "Unlimited (Standard); 1:500 (Raw/VIP Black)",
   "features": [
@@ -62,21 +62,23 @@
   "entityRegulations": [
     {
       "name": "TradeCrowd Group Ltd",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "Investment Dealer License",
       "licenseNumber": "FSC Mauritius #GB21027351",
       "regulator": "FSC Mauritius",
       "country": "MU",
-      "flag": "🇲🇺"
+      "flag": "🇲🇺",
+      "checkNote": "From the original research, not checked on the register."
     },
     {
       "name": "TradeCrowd SA (PTY) Ltd",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "Authorized Financial Services Provider",
       "licenseNumber": "FSCA #FSP 53426",
       "regulator": "FSCA",
       "country": "ZA",
-      "flag": "🇿🇦"
+      "flag": "🇿🇦",
+      "checkNote": "From the original research, not checked on the register."
     }
   ],
   "companyProfileData": {
@@ -113,34 +115,35 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.4,
-      "reviews": 733,
+      "rating": 0,
+      "reviews": 739,
       "url": "https://www.trustpilot.com/review/tiomarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=15650"
+      ]
     },
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 4 of 9 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
-      "Withdrawal delays or refusals: 3 of 9 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
-      "Unhelpful or unresponsive support: 3 of 9 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)"
+      "Reviewers alleging a scam or fraud: 3 of 7 one- and two-star Trustpilot reviews (Feb 2026 – Sep 2026)"
     ],
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 4.4,
-        "maxScore": 5,
-        "reviewCount": 733,
-        "url": "https://www.trustpilot.com/review/tiomarkets.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
-        "text": "It was a good experience with quick, helpful, and sorted service",
+        "text": "Great support,always quick answer and they look forward what you ask from them. Thanks. Been here for years now.",
         "source": "Trustpilot",
-        "date": "15 Oct 2026",
+        "date": "27 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad0bb606ac2db600289910e"
+        "url": "https://www.trustpilot.com/reviews/6ae0b45de103502e0496c9bd"
+      },
+      {
+        "text": "⭐⭐⭐⭐⭐ I had a wonderful experience with TIO Markets customer support. The assistants were extremely kind, patient, professional, and helpful. …",
+        "source": "Trustpilot",
+        "date": "26 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6adf4f0ad926769f8eb355ea"
       },
       {
         "text": "Very good quick helpful service and sorted quickly.",
@@ -149,14 +152,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6acbfac0caf160f6637b3e0f"
-      },
-      {
-        "text": "Excellent customer service, requests are actioned quickly and professionaly. Thanks TIO Markets!",
-        "source": "Trustpilot",
-        "date": "6 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac47eea8de955e4ca5310b5"
       },
       {
         "text": "Dear TioMarket, I’m not sure if I’m the only one facing this issue on your platform on MY5, but I believe you really need to improve your service on MT5. …",
@@ -169,19 +164,17 @@
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 9,
-      "from": "2025-12-20",
+      "criticalReviews": 7,
+      "from": "2026-02-05",
       "to": "2026-09-05",
       "themes": {
-        "scam": 4,
-        "withdrawal": 3,
-        "support": 3
+        "scam": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 14,
+      "offTopicSkipped": 18,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "faqData": [
     {
@@ -362,6 +355,17 @@
   "operationalStatus": "operating",
   "statusNote": "TIO Markets still runs a UK entity that is FCA-authorised for UK clients. Its Cypriot licence is reported as under review, and no DFSA licence was found.",
   "lastVerified": "2026-10-15",
+  "regulatorNotices": [
+    {
+      "date": "2021-01-25",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists tiomarkets.com under “HTTPS://TIOMARKETS.COM” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=TIOMARKETS.COM",
+      "kind": "unauthorised",
+      "domain": "tiomarkets.com",
+      "fromWarningList": true
+    }
+  ],
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -390,6 +394,49 @@
         }
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/06592025"
+    }
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "TIO Markets UK Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "2026-10-30",
+      "type": "regulatory-action",
+      "headline": "CySEC decision withdraws the CIF licence of TioMarkets CY Ltd",
+      "summary": "CySEC's decisions list shows a 30 October 2026 decision withdrawing the CIF licence of TioMarkets CY Ltd (board decision of 28 October 2026).",
+      "publisher": "CySEC",
+      "url": "https://www.cysec.gov.cy/en-GB/public-info/decisions/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-10-30",
+      "type": "regulatory-action",
+      "headline": "CySEC ends TIOmarkets' CIF authorisation at the company's request",
+      "summary": "CySEC is cancelling TIOmarkets' 2023 Cyprus licence at the company's request after it decided to leave Cyprus.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/cysec-ends-tiomarkets-cif-authorisation-following-company-request/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-10-30",
+      "type": "regulatory-action",
+      "headline": "CySEC withdraws the Cyprus investment firm authorisation of TioMarkets CY Ltd",
+      "summary": "CySEC withdrew the CIF authorisation of TioMarkets CY Ltd.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/regulatory/cysec-withdraws-cyprus-investment-firm-authorization-of-tiomarkets-cy-ltd/",
+      "checkedAt": "2026-11-04"
     }
   ]
 }

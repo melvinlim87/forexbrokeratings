@@ -64,12 +64,6 @@ export default function Top10Page() {
           '@type': 'Organization',
           name: broker.name,
         },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: broker.rating,
-          bestRating: 10,
-          ratingCount: parseInt(broker.reviews.replace(/,/g, '')) || 100,
-        },
       },
     })),
   };

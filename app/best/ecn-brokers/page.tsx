@@ -1,3 +1,4 @@
+import { fitMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -9,7 +10,7 @@ import { getTopBrokers } from '@/lib/brokers';
 import { absoluteUrl } from '@/lib/site.mjs';
 import { brokerPath } from '@/lib/routes';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMetadata({
   alternates: { canonical: '/best/ecn-brokers/' },
   title: 'Best ECN Brokers 2026 | Top 10 ECN Forex Brokers Ranked',
   description: 'Compare the 10 best ECN forex brokers in 2026. Raw spreads from 0.0 pips, direct market access, and no dealing desk execution. Expert-tested rankings.',
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
     description: 'Compare the 10 best ECN forex brokers in 2026. Raw spreads from 0.0 pips, direct market access, and no dealing desk execution.',
     type: 'website',
   },
-};
+}, '/best/ecn-brokers/');
 
 function getEcnBrokers() {
   const allBrokers = getTopBrokers(81);
@@ -45,12 +46,6 @@ export default function EcnBrokersPage() {
         name: broker.name,
         url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
         description: broker.bestFor,
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: broker.rating,
-          bestRating: 10,
-          reviewCount: broker.reviews,
-        },
       },
     })),
   };

@@ -1,3 +1,4 @@
+import { fitMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import {
@@ -30,13 +31,13 @@ const andList = (xs: readonly string[]) => (xs.length < 2 ? xs.join('') : `${xs.
 const CHECKED = dateRange(siteStats.checkedAt, risk.checkedAt);
 const { eligible } = exclusionCounts();
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMetadata({
   title: 'How We Test & Rate Forex Brokers — Our Methodology | Forex Broker Ratings',
   description: 'How we check and rate forex brokers: licences against regulator registers, regulator warnings, operating status, Trustpilot reviews and the rules that cap a rating.',
   alternates: {
     canonical: '/methodology/',
   },
-};
+}, '/methodology/');
 
 type Step = { title: string; description: string; icon: typeof Shield; link?: { href: string; label: string } };
 
@@ -289,7 +290,7 @@ export default function MethodologyPage() {
             Methodology, checked {CHECKED}
           </div>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
-            How We Test & Rate Forex Brokers
+            How we test and rate brokers
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto leading-relaxed">
             Our ratings rest on records you can check for yourself: regulator registers and warning lists, each firm’s

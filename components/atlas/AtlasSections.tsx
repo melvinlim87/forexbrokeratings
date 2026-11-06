@@ -17,7 +17,16 @@ type BP = { title: string; type: string; until: string | null; eligibility: stri
 type BO = { slug: string; name: string; rating: number | null; page: boolean; promos: BP[] };
 type RB = { slug: string; name: string; severity: string; why: string[]; one: string; page: boolean; confidence: string; evidence: { type: string; date: string }[] };
 
-const live = offers as unknown as { checkedAt: string; brokers: BO[]; props: PO[] };
+const rawOffers = offers as unknown as { checkedAt: string; brokers: BO[]; props: PO[] };
+// Drop anything whose stated end date is before today (the build or request date, never before the check).
+const NOW = new Date().toISOString().slice(0, 10);
+const TODAY = NOW > rawOffers.checkedAt ? NOW : rawOffers.checkedAt;
+const notEnded = (until: string | null) => !until || until >= TODAY;
+const live = {
+  checkedAt: rawOffers.checkedAt,
+  props: rawOffers.props.map((f) => ({ ...f, codes: f.codes.filter((c) => notEnded(c.until)) })),
+  brokers: rawOffers.brokers.map((b) => ({ ...b, promos: b.promos.filter((p) => notEnded(p.until)) })),
+};
 const rep = risk as unknown as { counts: { total: number; avoid: number; highRisk: number }; brokers: RB[] };
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -48,8 +57,8 @@ export function LiveOffers() {
         </div>
         <Link href="/promotions/" className="atl-link text-[14px]">All {total} offers</Link>
       </div>
-      <div className="grid gap-4 lg:grid-cols-2">
-        <div className="atl-panel p-4 md:p-5">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        <div className="atl-panel min-w-0 p-4 md:p-5">
           <h3 className="text-[15px] font-semibold text-atl-ice">Prop-firm codes</h3>
           <ul className="mt-2 divide-y divide-atl-line">
             {codes.map(({ f, c }) => (
@@ -63,7 +72,7 @@ export function LiveOffers() {
             ))}
           </ul>
         </div>
-        <div className="atl-panel p-4 md:p-5">
+        <div className="atl-panel min-w-0 p-4 md:p-5">
           <h3 className="text-[15px] font-semibold text-atl-ice">Broker offers</h3>
           <ul className="mt-2 divide-y divide-atl-line">
             {brokerOffers.map(({ b, p }) => (
@@ -102,7 +111,7 @@ export function AvoidShelf() {
         </div>
         <Link href="/safety/" className="atl-link text-[14px]">See all {rep.counts.total}</Link>
       </div>
-      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {picks.map((b) => {
           const e = b.evidence[0];
           return (
@@ -138,7 +147,7 @@ export function AtlasFaq() {
     mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
   };
   return (
-    <section aria-labelledby="faq-title" className="grid gap-8 md:grid-cols-[1fr_2fr]">
+    <section aria-labelledby="faq-title" className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_2fr]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <div>
         <h2 id="faq-title" className="font-display text-[30px] font-semibold leading-tight text-atl-ice">Questions traders ask</h2>

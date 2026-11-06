@@ -159,7 +159,7 @@
       "rating": 2.7,
       "reviews": 7,
       "url": "https://www.trustpilot.com/review/www.utrada.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -168,7 +168,7 @@
         "maxScore": 5,
         "reviewCount": 7,
         "url": "https://www.trustpilot.com/review/www.utrada.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -196,7 +196,7 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -223,5 +223,59 @@
       ],
       "source": "https://search.gleif.org/#/record/254900SEP4H96PSZ0A31"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "UT App"
+        ],
+        "source": "https://www.utrada.com/en/accounts",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Ultra",
+          "minDeposit": "$500",
+          "spreadFrom": "0.0 pips",
+          "commission": "USD 7 per lot",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Premium",
+          "minDeposit": "$250",
+          "spreadFrom": "1.2 pips",
+          "commission": "USD 0",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$100",
+          "spreadFrom": "1.8 pips",
+          "commission": "USD 0",
+          "maxLeverage": "1:500"
+        }
+      ],
+      "source": "https://www.utrada.com/en/accounts",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Tether",
+          "Alipay",
+          "Skrill",
+          "Bank Transfer"
+        ],
+        "source": "https://www.utrada.com/en",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

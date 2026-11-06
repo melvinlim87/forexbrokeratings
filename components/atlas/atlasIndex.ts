@@ -38,6 +38,29 @@ export function useAtlasIndex(eager = true) {
   return { idx, error };
 }
 
+/**
+ * True when the device should get the static drawings instead of WebGL: phone-width screens, touch-first
+ * devices, low memory or few CPU cores, data saver, reduced motion, or `?reduced=1` / `?lite=1`.
+ * Starts as null (unknown) so nothing heavy mounts before the check runs.
+ */
+export function useLite(): boolean | null {
+  const [lite, setLite] = useState<boolean | null>(null);
+  useEffect(() => {
+    const nav = navigator as Navigator & { deviceMemory?: number; connection?: { saveData?: boolean } };
+    const params = new URLSearchParams(window.location.search);
+    const narrow = window.matchMedia('(max-width: 767px)');
+    const coarse = window.matchMedia('(pointer: coarse) and (hover: none)').matches;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const weak = (typeof nav.deviceMemory === 'number' && nav.deviceMemory < 4) || (nav.hardwareConcurrency || 8) <= 4;
+    const update = () => setLite(narrow.matches || coarse || reduced || weak || !!nav.connection?.saveData
+      || params.get('reduced') === '1' || params.get('lite') === '1');
+    update();
+    narrow.addEventListener('change', update);
+    return () => narrow.removeEventListener('change', update);
+  }, []);
+  return lite;
+}
+
 /** True when motion should stay still: reduced-motion, `?reduced=1`, or a low-memory device. */
 export function useStill() {
   const [still, setStill] = useState(false);

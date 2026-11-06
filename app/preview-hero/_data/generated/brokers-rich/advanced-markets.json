@@ -176,7 +176,7 @@
       "rating": 2.1,
       "reviews": 9,
       "url": "https://www.trustpilot.com/review/advancedmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -185,7 +185,7 @@
         "maxScore": 5,
         "reviewCount": 9,
         "url": "https://www.trustpilot.com/review/advancedmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -229,7 +229,7 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -249,5 +249,42 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Advanced%20Markets%20(UK)%20Limited"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Advanced Markets (UK) Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "Fortex 6"
+        ],
+        "source": "https://advancedmarkets.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Advanced Markets supports Fortex 6, MetaTrader 4 and MetaTrader 5 platforms"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 63,
+          "indices": 13,
+          "commodities": 9,
+          "crypto": 5
+        },
+        "source": "https://advancedmarkets.com/contract-conditions/",
+        "checkedAt": "2026-11-04",
+        "quote": "counted from contract tables: 63 FX pairs, 13 cash index/oil CFDs, 3 commodity CFDs plus 6 spot metals, 5 crypto CFDs; futures also listed"
+      }
+    }
+  }
 }

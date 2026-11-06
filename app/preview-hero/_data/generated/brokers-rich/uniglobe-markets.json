@@ -143,12 +143,32 @@
   "quickStats": {},
   "statusNote": "Live broker site with account registration and deposit/withdrawal pages. Footer names Uniglobe Markets Ltd with a Saint Lucia registered address; No regulator is named.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2020-02-27",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists uniglobemarkets.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwuniglobemarketscomlangfr-uniglobe-markets-ltd",
+      "kind": "unauthorised",
+      "domain": "uniglobemarkets.com",
+      "fromWarningList": true
+    },
+    {
+      "date": "2020-02-10",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists uniglobemarkets.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.uniglobemarkets.com",
+      "kind": "unauthorised",
+      "domain": "uniglobemarkets.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 70,
+      "reviews": 71,
       "url": "https://www.trustpilot.com/review/uniglobemarkets.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.fca.org.uk/news/warnings/uniglobe-markets"
@@ -156,6 +176,14 @@
     },
     "sources": [],
     "quotes": [
+      {
+        "text": "Trading is okay, but withdrawals and payouts take too long. Customer support needs improvement regarding critical issues. Be cautious and test with small amounts.",
+        "source": "Trustpilot",
+        "date": "17 Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/6ad1f51b4d27780dda24eea5"
+      },
       {
         "text": "Very helpful and professional. Never faced issue in managing my team trades. Great Ib structure and team support",
         "source": "Trustpilot",
@@ -171,14 +199,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6a9e73479235823297ebfce6"
-      },
-      {
-        "text": "Good experience trading from last 4 years ....fast deposit na fwithdrawal",
-        "source": "Trustpilot",
-        "date": "29 Jul 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a6a2557931246a0e90553af"
       },
       {
         "text": "I Depost here a small amount they said not received waiting since 4 hours very poor platform.",
@@ -204,10 +224,103 @@
         "withdrawal": 10,
         "support": 8
       },
-      "reviewsRead": 57,
+      "reviewsRead": 58,
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://www.uniglobemarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank transfer",
+          "Visa",
+          "Mastercard",
+          "Maestro",
+          "Perfect Money",
+          "Neteller",
+          "Skrill",
+          "WebMoney",
+          "Revolut",
+          "Wise"
+        ],
+        "source": "https://www.uniglobemarkets.com/funding-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Micro",
+          "minDeposit": "$100",
+          "spreadFrom": "1.5",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Islamic",
+          "minDeposit": "$100",
+          "spreadFrom": "1.3",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Fixed Spread",
+          "minDeposit": "$100",
+          "spreadFrom": "0.5",
+          "maxLeverage": "1:200"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$500",
+          "spreadFrom": "1.2",
+          "maxLeverage": "1:300"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$1,000",
+          "spreadFrom": "0.0-0.3",
+          "maxLeverage": "1:200"
+        },
+        {
+          "name": "ECN Elite",
+          "minDeposit": "$10,000",
+          "spreadFrom": "0.0-0.3",
+          "maxLeverage": "1:100"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "$50,000",
+          "spreadFrom": "0.0-0.3",
+          "maxLeverage": "1:100"
+        }
+      ],
+      "source": "https://www.uniglobemarkets.com/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Maestro",
+          "Perfect Money",
+          "Neteller",
+          "Skrill",
+          "WebMoney",
+          "Revolut",
+          "Wise",
+          "Bank transfer"
+        ],
+        "source": "https://www.uniglobemarkets.com/funding-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

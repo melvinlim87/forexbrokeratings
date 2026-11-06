@@ -166,7 +166,7 @@
       "rating": 4.3,
       "reviews": 18,
       "url": "https://www.trustpilot.com/review/vpfx.net",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -175,7 +175,7 @@
         "maxScore": 5,
         "reviewCount": 18,
         "url": "https://www.trustpilot.com/review/vpfx.net",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -219,7 +219,7 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -263,5 +263,102 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=VPFX%20Financial%20Services%20LLC"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "MAM/PAMM"
+        ],
+        "source": "https://www.vpfx.net",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP",
+          "AED",
+          "IDR"
+        ],
+        "source": "https://www.vpfx.net/deposit-funds/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank wire transfer",
+          "Mastercard",
+          "Visa",
+          "Skrill",
+          "Neteller",
+          "FasaPay"
+        ],
+        "source": "https://www.vpfx.net/deposit-funds/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$100 (or equivalent)",
+          "spreadFrom": "1.2",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "$10,000 (or equivalent)",
+          "spreadFrom": "0.8",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        },
+        {
+          "name": "Elite",
+          "minDeposit": "$25,000 (or equivalent)",
+          "spreadFrom": "0.0",
+          "maxLeverage": "1:200",
+          "platforms": [
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        }
+      ],
+      "source": "https://www.vpfx.net/account-type/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Skrill",
+          "Neteller",
+          "FasaPay",
+          "Bank wire transfer"
+        ],
+        "source": "https://www.vpfx.net/deposit-funds/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

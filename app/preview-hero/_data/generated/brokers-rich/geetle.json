@@ -143,12 +143,23 @@
   "operationalStatus": "unknown",
   "statusNote": "Geetle is listed by BrokersView as an unregulated Taiwan-targeted broker (Geetle Ltd), but geetle.com does not resolve and no closure notice was found.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2023-11-28",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists geetle.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/crypto-assets-derivatives/geetlecom",
+      "kind": "unauthorised",
+      "domain": "geetle.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 167,
+      "reviews": 165,
       "url": "https://www.trustpilot.com/review/geetle.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=44636"
@@ -172,6 +183,6 @@
       "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

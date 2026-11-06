@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
+import { smallLogo, useSmallLogo } from '@/lib/logo-small';
 
 function initialsOf(name: string): string {
   const words = name.replace(/[^a-zA-Z0-9 ]/g, ' ').trim().split(/\s+/).filter(Boolean);
@@ -17,8 +18,10 @@ export function LogoMark({
   logoTile?: string | null; className?: string; shadow?: string;
 }) {
   const [failed, setFailed] = useState(false);
+  const [fullSize, setFullSize] = useState(false); // the small copy did not load: use the original
   const src = logo === '/logos/etoro.svg' ? '/logos/etoro.png' : logo;
   const showImage = !!src && !failed;
+  const sm = !fullSize && useSmallLogo(size) ? smallLogo(src) : null;
   // Vector wordmarks are wide (about 3:1): a wider tile keeps the mark readable at icon size.
   const wide = showImage && /\.svg$/.test(src!);
   return (
@@ -36,13 +39,19 @@ export function LogoMark({
     >
       {showImage ? (
         // eslint-disable-next-line @next/next/no-img-element
+        <picture>
+          {sm && <source srcSet={sm.webp} type="image/webp" />}
         <img
-          src={src!}
+          src={sm ? sm.fallback : src!}
           alt={`${name} logo`}
+          width={(wide ? Math.round(size * 1.75) : size) - 4}
+          height={size - 4}
+          decoding="async"
           className="h-full w-full select-none object-contain"
           loading="lazy"
-          onError={() => setFailed(true)}
+          onError={() => (sm ? setFullSize(true) : setFailed(true))}
         />
+        </picture>
       ) : (
         <div
           className="flex h-full w-full items-center justify-center font-black tracking-wider text-white"

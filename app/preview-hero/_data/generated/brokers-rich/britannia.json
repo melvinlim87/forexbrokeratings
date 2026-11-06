@@ -183,5 +183,19 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/01969442"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "BRITANNIA GLOBAL MARKETS LIMITED",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ]
+  }
 }

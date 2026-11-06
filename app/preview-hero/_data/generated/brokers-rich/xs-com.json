@@ -229,18 +229,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.9,
-      "reviews": 391,
+      "reviews": 397,
       "url": "https://www.trustpilot.com/review/xs.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.9,
         "maxScore": 5,
-        "reviewCount": 391,
+        "reviewCount": 397,
         "url": "https://www.trustpilot.com/review/xs.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -278,25 +278,25 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 15 of 19 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
-      "Reviewers alleging a scam or fraud: 5 of 19 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
-      "Unhelpful or unresponsive support: 4 of 19 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)"
+      "Withdrawal delays or refusals: 14 of 19 one- and two-star Trustpilot reviews (Apr 2025 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 6 of 19 one- and two-star Trustpilot reviews (Apr 2025 – Nov 2026)",
+      "Unhelpful or unresponsive support: 5 of 19 one- and two-star Trustpilot reviews (Apr 2025 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 19,
-      "from": "2025-03-30",
-      "to": "2026-09-05",
+      "from": "2025-04-27",
+      "to": "2026-11-03",
       "themes": {
-        "withdrawal": 15,
-        "scam": 5,
-        "support": 4
+        "withdrawal": 14,
+        "scam": 6,
+        "support": 5
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 8,
+      "offTopicSkipped": 9,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -405,5 +405,87 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=XS%20COM%20FINANCIAL%20CONSULTATION%20L.L.C"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "XS Trading App"
+        ],
+        "source": "https://www.xs.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "Forex",
+          "Metals",
+          "Shares",
+          "Energy",
+          "Futures",
+          "Crypto CFDs",
+          "Indices"
+        ],
+        "source": "https://www.xs.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Cent",
+          "minDeposit": "No minimum deposit",
+          "platforms": [
+            "MT5"
+          ]
+        },
+        {
+          "name": "Micro",
+          "minDeposit": "No minimum deposit",
+          "platforms": [
+            "MT5"
+          ]
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "No minimum deposit",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        },
+        {
+          "name": "Elite",
+          "minDeposit": "$500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://www.xs.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Visa & MasterCard",
+          "Skrill",
+          "Neteller"
+        ],
+        "source": "https://www.xs.com/en/accounts/funding-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

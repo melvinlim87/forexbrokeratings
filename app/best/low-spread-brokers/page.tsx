@@ -1,3 +1,4 @@
+import { fitMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -9,7 +10,7 @@ import { getTopBrokers } from '@/lib/brokers';
 import { absoluteUrl } from '@/lib/site.mjs';
 import { brokerPath } from '@/lib/routes';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMetadata({
   alternates: { canonical: '/best/low-spread-brokers/' },
   title: 'Lowest Spread Forex Brokers 2026 | Top 10 Tight Spread Brokers',
   description: 'Find the forex brokers with the lowest EUR/USD spreads in 2026. Compare raw spreads from 0.0 pips across the top 10 low-cost brokers.',
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
     description: 'Find the forex brokers with the lowest EUR/USD spreads in 2026. Raw spreads from 0.0 pips.',
     type: 'website',
   },
-};
+}, '/best/low-spread-brokers/');
 
 function getLowSpreadBrokers() {
   const allBrokers = getTopBrokers(81);
@@ -45,12 +46,6 @@ export default function LowSpreadBrokersPage() {
         name: broker.name,
         url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
         description: `${broker.bestFor} — EUR/USD spread: ${broker.avgSpreadEurUsd} pips`,
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: broker.rating,
-          bestRating: 10,
-          reviewCount: broker.reviews,
-        },
       },
     })),
   };

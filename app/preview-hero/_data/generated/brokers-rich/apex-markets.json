@@ -144,9 +144,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 742,
+      "reviews": 745,
       "url": "https://www.trustpilot.com/review/apexmarkets.io",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -156,12 +156,28 @@
         "platform": "Trustpilot",
         "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 742,
+        "reviewCount": 745,
         "url": "https://www.trustpilot.com/review/apexmarkets.io",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "They made the process of getting my account active a very easy process",
+        "source": "Trustpilot",
+        "date": "2 Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae8b8731a125916ddb162ef"
+      },
+      {
+        "text": "Quick and easy sign up and verification process and deposit process was smooth on top of that customer is quite good and very responsive i was quite surprised when I got calls about my verification process I like it. …",
+        "source": "Trustpilot",
+        "date": "29 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae36402e32c005fd99d45c9"
+      },
       {
         "text": "Yesterday, while I was relaxing and doing some charcoal sketching, I received an email that completely changed my day. I had invested a large part of my savings in what I believed was a genuine investment opportunity. …",
         "source": "Trustpilot",
@@ -177,22 +193,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6aa846d32fe081ecbd60950c"
-      },
-      {
-        "text": "Great Experience easy deposit as well as easy withdrawals and customer service is always there to assist me when needed.",
-        "source": "Trustpilot",
-        "date": "11 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aa4201e0d95e87ff5beb5e2"
-      },
-      {
-        "text": "It’s a great means of making money.I had lost hope in several aspects of my life but when I was introduced to Apex I believe it’s going to change my life for good. My friends has great testimonials too.",
-        "source": "Trustpilot",
-        "date": "13 Aug 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a7e0eae64e2d3df5f3a0ea9"
       }
     ],
     "commonComplaints": [
@@ -216,6 +216,54 @@
       "offTopicSkipped": 18,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "Web Trader"
+        ],
+        "source": "https://app.apexmarkets.io/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "100+",
+          "shares": "2000+",
+          "commodities": "30+",
+          "indices": "18+",
+          "metals": "10+"
+        },
+        "source": "https://app.apexmarkets.io/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Bank wire transfer"
+        ],
+        "source": "https://app.apexmarkets.io/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$10",
+        "source": "https://app.apexmarkets.io/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "bank wire transfer"
+        ],
+        "source": "https://app.apexmarkets.io/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

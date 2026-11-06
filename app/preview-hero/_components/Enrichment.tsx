@@ -53,7 +53,10 @@ const GOOD = 'rgba(16,185,129,0.14)', WARN = 'rgba(245,158,11,0.14)', BAD = 'rgb
 export default function EnrichmentSections({ data, brokerName }: { data?: Enrichment; brokerName: string }) {
   if (!data) return null;
   const costs = Object.entries(data.costs || {});
-  const account = Object.entries(data.account || {});
+  // Instruments, platforms and payment methods are shown in the research sections (components/atlas/review/ResearchSections.tsx);
+  // account types too when the detailed table exists.
+  const shownElsewhere = new Set<string>(['instrumentCounts', 'instrumentClasses', 'platforms', 'depositMethods', 'withdrawalMethods', ...((data as { accountTypesDetail?: unknown }).accountTypesDetail ? ['accountTypes'] : [])]);
+  const account = Object.entries(data.account || {}).filter(([k]) => !shownElsewhere.has(k));
   const apps = Object.entries(data.apps || {});
   const prot = (data.clientProtection || []).filter((p) => p.scheme || p.negativeBalanceProtection || p.segregation);
   const group = (data.group || []).filter((g) => g.direct?.lei || g.ultimate?.lei);

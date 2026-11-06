@@ -23,7 +23,6 @@
     "50 FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by CySEC",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -159,9 +158,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 354,
+      "reviews": 369,
       "url": "https://www.trustpilot.com/review/www.fxglobe.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.fca.org.uk/news/warnings/fx-globe-international"
@@ -170,28 +169,28 @@
     "sources": [],
     "quotes": [
       {
+        "text": "Fx Globe has to be one of the best brokers i’ve worked with, the service is top notch and the payments are straight in the account within a day. …",
+        "source": "Trustpilot",
+        "date": "3 Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae9f6ab902146bf71677fec"
+      },
+      {
+        "text": "Taynara, did amazing job, with precision and had a good sense of humor Thank You team FX",
+        "source": "Trustpilot",
+        "date": "22 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ada4c84aaadf0f7944112ad"
+      },
+      {
         "text": "I Got referred by Sham Idrees . I have got very amazing promotion 1st time i ever seen this kind of bonus. And the btoker is trusted . And mr jake also very caring and always there to help thanks overall 👍",
         "source": "Trustpilot",
         "date": "8 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ac72aca19726d748e625e63"
-      },
-      {
-        "text": "They were very patient with me as I was very lay back. It took a very long hours on the first day. They were still willing / ready to continue/ complete. It was me that gave up. Promised to continue the next day. …",
-        "source": "Trustpilot",
-        "date": "30 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6abcc331a4c5a20bb896fb37"
-      },
-      {
-        "text": "Just started with Fxglobe and found Jake very prompt and helpful in the Admin set-up, looking forward to doing more business in the future.",
-        "source": "Trustpilot",
-        "date": "4 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a9a98756645f238dc439901"
       },
       {
         "text": "I have been trading for nearly 5 months and they are ignoring my withdrawal requests.. Apparently my account has been flagged because I’m winning on gold trades and not losing! …",
@@ -203,24 +202,107 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 8 of 17 one- and two-star Trustpilot reviews (Sep 2024 – Jun 2026)",
-      "Unhelpful or unresponsive support: 8 of 17 one- and two-star Trustpilot reviews (Sep 2024 – Jun 2026)",
-      "Reviewers alleging a scam or fraud: 4 of 17 one- and two-star Trustpilot reviews (Sep 2024 – Jun 2026)"
+      "Withdrawal delays or refusals: 8 of 15 one- and two-star Trustpilot reviews (Oct 2024 – Jun 2026)",
+      "Unhelpful or unresponsive support: 7 of 15 one- and two-star Trustpilot reviews (Oct 2024 – Jun 2026)",
+      "Reviewers alleging a scam or fraud: 4 of 15 one- and two-star Trustpilot reviews (Oct 2024 – Jun 2026)",
+      "Platform, app or login problems: 3 of 15 one- and two-star Trustpilot reviews (Oct 2024 – Jun 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 17,
-      "from": "2024-09-05",
+      "criticalReviews": 15,
+      "from": "2024-10-21",
       "to": "2026-06-12",
       "themes": {
         "withdrawal": 8,
-        "support": 8,
-        "scam": 4
+        "support": 7,
+        "scam": 4,
+        "platform": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 4,
+      "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Pathfinder",
+            "minDeposit": "$250/€250/£250"
+          },
+          {
+            "name": "Navigator",
+            "minDeposit": "$2,500/€2,500/£2,500"
+          },
+          {
+            "name": "Infinity",
+            "minDeposit": "$25,000/€25,000/£25,000"
+          },
+          {
+            "name": "Summit",
+            "minDeposit": "$75,000/€75,000/£75,000"
+          }
+        ],
+        "source": "https://www.fxglobe.com/trading/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5",
+          "Web Trader",
+          "BlackArrow",
+          "Social trading platform"
+        ],
+        "source": "https://www.fxglobe.com/trading/trading-platforms/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "SEPA",
+          "SWIFT",
+          "Mastercard/Visa/Maestro",
+          "Neteller",
+          "Skrill",
+          "PIX/TED",
+          "South Africa EFT / Africa solutions",
+          "Crypto (Bitcoin, USDT ERC-20, USDT TRC-20)"
+        ],
+        "source": "https://www.fxglobe.com/trading/deposits/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "note": "CFD classes: forex, indices, shares, futures, commodities"
+        },
+        "source": "https://www.fxglobe.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "fees": {
+        "value": "Deposits free (FS International); first deposit minimum $250 or equivalent",
+        "source": "https://www.fxglobe.com/trading/deposits/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Maestro",
+          "Neteller",
+          "Skrill",
+          "SEPA",
+          "SWIFT",
+          "PIX",
+          "Bitcoin",
+          "USDT"
+        ],
+        "source": "https://www.fxglobe.com/trading/deposits/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

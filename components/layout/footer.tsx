@@ -170,23 +170,13 @@ export default function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/about" className="text-base text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary">
+                <Link href="/about/" className="text-base text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary">
                   About Us
                 </Link>
               </li>
               <li>
                 <Link href="/methodology" className="text-base text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary">
                   How We Rate
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className="text-base text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary">
-                  Contact
-                </Link>
-              </li>
-              <li>
-                <Link href="/privacy" className="text-base text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary">
-                  Privacy Policy
                 </Link>
               </li>
             </ul>

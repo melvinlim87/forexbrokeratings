@@ -1,0 +1,139 @@
+{
+  "slug": "securcap",
+  "name": "SECURCAP",
+  "type": "broker",
+  "logo": "",
+  "website": "https://securcap.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MT5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "Securcap Securities Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Securcap Securities Limited",
+        "regulator": "FSA Seychelles",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://securcap.com/TradingConditions",
+          "checkedAt": "2026-11-04",
+          "quote": "you can never lose more than you deposited"
+        }
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Live Account spread from 3 pips; Premium from 1 pip",
+        "source": "https://securcap.com/Accounts",
+        "checkedAt": "2026-11-04",
+        "document": "account page"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Live Account",
+            "minDeposit": "$200"
+          },
+          {
+            "name": "Premium Account",
+            "minDeposit": "$10.000"
+          }
+        ],
+        "source": "https://securcap.com/Accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT5 (Windows, macOS)",
+          "Android Trader",
+          "iOS Trader"
+        ],
+        "source": "https://securcap.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://securcap.com/Accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "96+",
+          "classes": [
+            "currencies",
+            "commodities",
+            "stock indices",
+            "bonds"
+          ]
+        },
+        "source": "https://securcap.com",
+        "checkedAt": "2026-11-04",
+        "quote": "96+ tradable instruments"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Live Account",
+          "minDeposit": "$200",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Premium Account",
+          "minDeposit": "$10,000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://securcap.com/Accounts",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$200 (Live Account)",
+        "source": "https://securcap.com/Accounts",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 (1000 units FX)",
+        "source": "https://securcap.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

@@ -224,19 +224,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.2,
-      "reviews": 6,
+      "rating": 4,
+      "reviews": 4,
       "url": "https://www.trustpilot.com/review/amana.app",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.2,
+        "score": 4,
         "maxScore": 5,
-        "reviewCount": 6,
+        "reviewCount": 4,
         "url": "https://www.trustpilot.com/review/amana.app",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -247,22 +247,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6a842a97c482f850fbf408ab"
-      },
-      {
-        "text": "US stock, MENA, crypto, CFD all available in 1 place, the best broker ever.",
-        "source": "Trustpilot",
-        "date": "23 Jun 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a3a2873532c02c8bb713d77"
-      },
-      {
-        "text": "I have been using Amana more than 2 years for stock market and so far all good.",
-        "source": "Trustpilot",
-        "date": "23 Jun 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a3a2523de8e2fcb9afd0e63"
       },
       {
         "text": "Your broker's helpful and supportive, assistants are also to answer on time. Thanks a lot.",
@@ -276,11 +260,11 @@
     "commonComplaints": [],
     "complaintsBasis": {
       "criticalReviews": 0,
-      "reviewsRead": 6,
+      "reviewsRead": 4,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -348,5 +332,22 @@
       ],
       "source": "https://search.gleif.org/#/record/254900YO3XKP0C4ZY729"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://amana.app/my",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "Gold and silver, MENA stocks, US stocks and ETFs, EU and UK stocks, currencies, indices, commodities, 325+ cryptocurrencies",
+        "source": "https://amana.app/my",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

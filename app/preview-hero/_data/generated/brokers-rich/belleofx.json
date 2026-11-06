@@ -3,7 +3,7 @@
   "name": "BelleoFX",
   "slug": "belleofx",
   "logo": "/logos/belleofx.png",
-  "rating": 5.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 50,
   "platforms": [
@@ -22,7 +22,6 @@
     "50+ FX pairs, CFDs on indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -155,12 +154,23 @@
   "operationalStatus": "operating",
   "statusNote": "Live MT5 broker site; The BelleoFX brand belongs to Belleo Markets (Mauritius), with no closure or warning seen.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2025-02-06",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists belleofx.com under “https://belleofx.com/es” on its investor warning list.",
+      "source": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=belleofx.com/es",
+      "kind": "unauthorised",
+      "domain": "belleofx.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 156,
+      "reviews": 153,
       "url": "https://www.trustpilot.com/review/www.belleofx.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: the company displayed Trustpilot content in a misleading way."
@@ -185,41 +195,123 @@
         "url": "https://www.trustpilot.com/reviews/6a82e6963e2c1e62cee74924"
       },
       {
-        "text": "Bello FX, is not at all trustworthy it seems they are well organized Mafia, with RM and IBs. you can't withdraw the funds at all. I tries to call them many time and no one picks the call. …",
-        "source": "Trustpilot",
-        "date": "11 Aug 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a7aeae7991fae5d417a9e1b"
-      },
-      {
         "text": "My trading experience improved so much after using BelleoFX Go mobile trading app. The reason: Pretty simple yet feature rich interface. BelleoFX is great for 2 reasons. …",
         "source": "Trustpilot",
         "date": "9 Apr 2025",
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/67f6900714ea2012f67f0fd5"
+      },
+      {
+        "text": "My experience is really amazing based on their forex brokerage services. I am using their platform for 8 months and so far I have no complaint with them. Their super fast app is exactly what I was looking for. …",
+        "source": "Trustpilot",
+        "date": "5 Apr 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/67f0643b592de56e26ebe699"
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 21 of 37 one- and two-star Trustpilot reviews (Oct 2024 – Sep 2026)",
-      "Withdrawal delays or refusals: 16 of 37 one- and two-star Trustpilot reviews (Oct 2024 – Sep 2026)",
-      "Platform, app or login problems: 10 of 37 one- and two-star Trustpilot reviews (Oct 2024 – Sep 2026)"
+      "Reviewers alleging a scam or fraud: 20 of 34 one- and two-star Trustpilot reviews (Oct 2024 – Sep 2026)",
+      "Withdrawal delays or refusals: 15 of 34 one- and two-star Trustpilot reviews (Oct 2024 – Sep 2026)",
+      "Platform, app or login problems: 10 of 34 one- and two-star Trustpilot reviews (Oct 2024 – Sep 2026)",
+      "Unhelpful or unresponsive support: 7 of 34 one- and two-star Trustpilot reviews (Oct 2024 – Sep 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 37,
+      "criticalReviews": 34,
       "from": "2024-10-27",
       "to": "2026-09-16",
       "themes": {
-        "scam": 21,
-        "withdrawal": 16,
-        "platform": 10
+        "scam": 20,
+        "withdrawal": 15,
+        "platform": 10,
+        "support": 7
       },
       "reviewsRead": 60,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "BelleoFX Go",
+          "WebTrader"
+        ],
+        "source": "https://www.belleofx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "stocks",
+            "indices",
+            "commodities"
+          ],
+          "total": "1000+ instruments"
+        },
+        "source": "https://www.belleofx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Swap Free",
+          "minDeposit": "$1,000"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$50"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$10"
+        },
+        {
+          "name": "Zero Spread",
+          "minDeposit": "$1,000"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$10,000"
+        },
+        {
+          "name": "PAMM",
+          "minDeposit": "$2,000"
+        },
+        {
+          "name": "100% Bonus",
+          "minDeposit": "$500"
+        }
+      ],
+      "source": "https://www.belleofx.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Skrill",
+          "Mastercard",
+          "Payop",
+          "Maestro",
+          "FasaPay",
+          "Bitcoin",
+          "Visa",
+          "Bank Transfer",
+          "Neteller",
+          "Kora",
+          "JetonBank",
+          "Payok"
+        ],
+        "source": "https://www.belleofx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

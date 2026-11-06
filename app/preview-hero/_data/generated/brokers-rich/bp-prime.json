@@ -161,7 +161,7 @@
       "rating": 3.2,
       "reviews": 1,
       "url": "https://www.trustpilot.com/review/bpprime.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -170,7 +170,7 @@
         "maxScore": 5,
         "reviewCount": 1,
         "url": "https://www.trustpilot.com/review/bpprime.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [],
@@ -181,7 +181,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -212,5 +212,19 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/08823678"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Black Pearl Securities Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ]
+  }
 }

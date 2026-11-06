@@ -1,0 +1,83 @@
+{
+  "slug": "gmo-gaika",
+  "name": "GMO Gaika (外貨ex)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.gaikaex.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "Web",
+    "Mobile app"
+  ],
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "ＧＭＯ外貨株式会社",
+      "licenseNumber": "関東財務局長(金商)第271号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Registered"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "JFSA",
+    "platforms": "Web, Mobile app"
+  },
+  "pros": [],
+  "regulations": [
+    "JFSA"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "instrumentCounts": {
+        "value": {
+          "forex": 24,
+          "cfd": 23,
+          "note": "24 FX currency pairs, 23 CFDs, 8 binary-option pairs"
+        },
+        "source": "https://www.gaikaex.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Quick deposit (internet banking, partner banks)",
+          "Bank transfer to dedicated account"
+        ],
+        "source": "https://www.gaikaex.com/gaikaex/information/quick/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Gaika ex (FX)",
+          "Gaika ex CFD",
+          "Option app"
+        ],
+        "source": "https://www.gaikaex.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "Trading possible from about JPY 2,000 (site caption, not a formal minimum)",
+        "source": "https://www.gaikaex.com",
+        "checkedAt": "2026-11-04",
+        "quote": "約2,000円からFX取引可能"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": "Service launched 2003 by CA Capital (CyberAgent group); GMO Gaika is a GMO Internet Group member",
+        "source": "https://www.gaikaex.com/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

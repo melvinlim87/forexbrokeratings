@@ -164,7 +164,7 @@
       "rating": 1.3,
       "reviews": 143,
       "url": "https://www.trustpilot.com/review/forextb.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -173,7 +173,7 @@
         "maxScore": 5,
         "reviewCount": 143,
         "url": "https://www.trustpilot.com/review/forextb.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -229,7 +229,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -256,5 +256,94 @@
       ],
       "source": "https://search.gleif.org/#/record/259400ACN0TJL6FUD677"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Basic",
+            "minDeposit": "EUR 250"
+          },
+          {
+            "name": "Gold",
+            "minDeposit": "EUR 25,000"
+          },
+          {
+            "name": "Platinum",
+            "minDeposit": "EUR 100,000"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "EUR 250,000"
+          }
+        ],
+        "source": "https://www.forextb.com/eu/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Web Trader (desktop)",
+          "Customised web platform (mobile/tablet)"
+        ],
+        "source": "https://www.forextb.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Wire transfer (min EUR 500)",
+          "Perfect Money (min EUR 250)",
+          "Credit/debit cards"
+        ],
+        "source": "https://www.forextb.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "Over 300 assets: forex, commodities, stocks, indices, cryptocurrencies",
+        "source": "https://www.forextb.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Basic",
+          "minDeposit": "EUR 250",
+          "spreadFrom": "EUR/USD 3.0 pips",
+          "maxLeverage": "Retail 1:30; Professional up to 1:400"
+        },
+        {
+          "name": "Gold",
+          "minDeposit": "EUR 25,000",
+          "spreadFrom": "EUR/USD 2.7 pips",
+          "maxLeverage": "Retail 1:30; Professional up to 1:400"
+        },
+        {
+          "name": "Platinum",
+          "minDeposit": "EUR 100,000",
+          "spreadFrom": "EUR/USD 2.1 pips",
+          "maxLeverage": "Retail 1:30; Professional up to 1:400"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "EUR 250,000",
+          "spreadFrom": "EUR/USD 1.6 pips",
+          "maxLeverage": "Retail 1:30; Professional up to 1:400"
+        }
+      ],
+      "source": "https://www.forextb.com/eu/account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Wire transfer",
+          "Perfect Money",
+          "Credit/debit cards"
+        ],
+        "source": "https://www.forextb.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

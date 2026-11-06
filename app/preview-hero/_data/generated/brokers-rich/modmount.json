@@ -170,9 +170,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 304,
+      "reviews": 298,
       "url": "https://www.trustpilot.com/review/modmountltd.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -181,12 +181,12 @@
     "sources": [],
     "quotes": [
       {
-        "text": "The Modmount platform claims that the losses stem from natural fluctuations in the financial market. This argument does not hold up against the documentary evidence. …",
+        "text": "The proposal presented is unacceptable and contrary to the fundamental principles of consumer law. …",
         "source": "Trustpilot",
-        "date": "23 Jun 2026",
+        "date": "18 Jun 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a39f4e8eaeec8d53c8f191a"
+        "url": "https://www.trustpilot.com/reviews/6a3326c0ab3a5ee5e3ad0b0f"
       },
       {
         "text": "I joined Modmount after seeing a highly respected journalist in my area recommended an investment for $250 and in a very short time, you are reaping significant benefits. …",
@@ -214,23 +214,23 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 16 of 39 one- and two-star Trustpilot reviews (Jun 2025 – Jun 2026)",
-      "Reviewers alleging a scam or fraud: 16 of 39 one- and two-star Trustpilot reviews (Jun 2025 – Jun 2026)"
+      "Withdrawal delays or refusals: 17 of 41 one- and two-star Trustpilot reviews (Apr 2025 – Jun 2026)",
+      "Reviewers alleging a scam or fraud: 17 of 41 one- and two-star Trustpilot reviews (Apr 2025 – Jun 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 39,
-      "from": "2025-06-10",
-      "to": "2026-06-23",
+      "criticalReviews": 41,
+      "from": "2025-04-25",
+      "to": "2026-06-18",
       "themes": {
-        "withdrawal": 16,
-        "scam": 16
+        "withdrawal": 17,
+        "scam": 17
       },
       "reviewsRead": 60,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -281,5 +281,48 @@
       ],
       "source": "https://search.gleif.org/#/record/2549009MMS5GQY4HX419"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Webtrader"
+        ],
+        "source": "https://www.modmountltd.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "indices",
+          "commodities",
+          "shares",
+          "crypto"
+        ],
+        "source": "https://www.modmountltd.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic"
+        },
+        {
+          "name": "Silver"
+        },
+        {
+          "name": "Gold"
+        },
+        {
+          "name": "Platinum"
+        },
+        {
+          "name": "VIP"
+        }
+      ],
+      "source": "https://www.modmountltd.com",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

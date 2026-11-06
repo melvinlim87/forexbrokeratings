@@ -153,23 +153,29 @@
   },
   "statusNote": "Tifia reportedly ceased operations on 30 May 2022 and its website is now unreachable; Its Vanuatu licence is reported as revoked.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2019-10-21",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists tifia.com under “HTTPS://TIFIA.COM” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=TIFIA%20MARKETS%20LTD",
+      "kind": "unauthorised",
+      "domain": "tifia.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2,
+      "rating": 0,
       "reviews": 22,
       "url": "https://www.trustpilot.com/review/tifia.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=8975"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 2,
-        "maxScore": 5,
-        "reviewCount": 22,
-        "url": "https://www.trustpilot.com/review/tifia.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "These guys scammed loads of Nigerians including myself by infiltrating the market under a pseudo company called Flotrade. It's so sad but i pray nemesis catch up with them soon.",
@@ -219,6 +225,6 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

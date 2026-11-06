@@ -95,7 +95,7 @@ function hydrateBroker(b: BrokerEntity): Result {
     logoColor: b.logoColor,
     trustScore: b.trustScore,
     href: (brokerPath(b.slug) ?? '/brokers/'),
-    subtitle: b.jurisdictions.slice(0, 3).join(' · ') || b.headquarters || '—',
+    subtitle: b.jurisdictions.slice(0, 3).join(', ') || b.headquarters || 'No licence listed',
     matchScore: 0,
   };
 }
@@ -109,7 +109,7 @@ function hydratePropFirm(f: PropFirmEntity): Result {
     logoColor: f.logoColor,
     trustScore: f.trustScore,
     href: (firmPath(f.slug) ?? '/prop-firms/'),
-    subtitle: `${f.evaluationModel} · ${f.profitSplit}`,
+    subtitle: [f.evaluationModel, f.profitSplit].filter(Boolean).join(', '),
     matchScore: 0,
   };
 }
@@ -129,6 +129,9 @@ export default function SearchClient() {
   // Autofocus on mount + re-focus on Escape → clear
   useEffect(() => {
     inputRef.current?.focus();
+    // /search/?q=term (the WebSite SearchAction target) pre-fills the box.
+    const q = new URLSearchParams(window.location.search).get('q');
+    if (q) setQuery(q.slice(0, 100));
   }, []);
 
   // Filtered + scored results
@@ -226,7 +229,7 @@ export default function SearchClient() {
             <span className="ph-gradient-text-brand">prop firm.</span>
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-sm" style={{ color: 'var(--ph-text-2)' }}>
-            {BROKERS.length + PROP_FIRMS.length} entities indexed · type to filter · ↑↓ to navigate · ↵ to open
+            {BROKERS.length + PROP_FIRMS.length} brokers and prop firms. Type to filter; use the arrow keys and Enter to open one.
           </p>
         </motion.div>
 
@@ -302,7 +305,7 @@ export default function SearchClient() {
           ))}
           <div className="ml-auto text-[13px] uppercase tracking-[0.12em]" style={{ color: 'var(--ph-text-3)' }}>
             {results.length} {results.length === 1 ? 'result' : 'results'}
-            {query && ` · ${brokerCount} brokers · ${firmCount} firms`}
+            {query && `, ${brokerCount} brokers and ${firmCount} firms`}
           </div>
         </motion.div>
 

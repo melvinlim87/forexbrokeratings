@@ -37,13 +37,9 @@ function getPlatformStyle(name: string): { abbr: string; color: string; bg: stri
 }
 
 export function PlatformBadge({ name }: { name: string }) {
-  const s = getPlatformStyle(name);
+  // Atlas: colour means status (confirmed, claimed, warned), so platforms are plain neutral chips.
   return (
-    <span
-      className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-semibold"
-      style={{ color: s.color, background: s.bg, border: `1px solid ${s.color}33` }}
-    >
-      <span className="font-mono text-[13px] font-bold opacity-75">{s.abbr}</span>
+    <span className="inline-flex items-center rounded-full border border-atl-line bg-white/[0.03] px-3 py-1 text-[13px] font-medium text-atl-ice">
       {name}
     </span>
   );

@@ -24,7 +24,6 @@
     "Forex, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by SERC",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -166,5 +165,53 @@
   },
   "operationalStatus": "operating",
   "statusNote": "Goldwell Capital's goldwellcap.com.kh site is live with sign-up links, but goldwellcapital.com shows only a coming-soon page and one third-party source reports its Cambodian licence as revoked.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Popular Plan",
+            "minDeposit": "USD 100"
+          }
+        ],
+        "source": "https://www.goldwellcap.com.kh/trading-accounts/",
+        "checkedAt": "2026-11-04",
+        "quote": "USD 100 Min Deposit"
+      },
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://www.goldwellcap.com.kh/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "assetClasses": [
+            "Forex",
+            "Gold"
+          ]
+        },
+        "source": "https://www.goldwellcap.com.kh/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Popular Plan",
+          "minDeposit": "USD 100",
+          "spreadFrom": "Floating",
+          "commission": "15$/LOT",
+          "maxLeverage": "1:100",
+          "platforms": [
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://www.goldwellcap.com.kh/trading-accounts/",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

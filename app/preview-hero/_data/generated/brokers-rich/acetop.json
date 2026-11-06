@@ -22,7 +22,6 @@
     "30+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by SCB",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -140,5 +139,39 @@
   "quickStats": {},
   "operationalStatus": "operating",
   "statusNote": "Live spot gold and CFD trading site (page heading names ACETOP LIMITED). Licensing not confirmed from the footer.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5 desktop",
+          "MT5 mobile (iOS/Android)",
+          "MT5 web",
+          "Acetop APP"
+        ],
+        "source": "https://www.acetop.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "commodities": 2
+        },
+        "source": "https://www.acetop.com/products/trading_specifications.html",
+        "checkedAt": "2026-11-04",
+        "quote": "gold XAUUSD and silver XAGUSD CFDs"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Thanksgiving gold/silver bonus",
+        "type": "bonus",
+        "terms": "Deposit of $400 earns a $400 bonus tier (tiers up to $30,000 by balance), credited at $2 per lot of gold/silver traded each day, plus spread rebate up to $26 per lot; balance must stay at tier level, withdrawing early forfeits the unearned remainder; 30-day claim period from registration.",
+        "eligible": "All real Acetop clients who register in the window",
+        "excluded": "No country exclusions listed for the bonus; CFD trading not offered to residents of US, Hong Kong, Taiwan and other jurisdictions; multi-account, scalping and A/B-book abuse can be rejected",
+        "validUntil": "2026-11-30",
+        "source": "https://www.acetopsvip.com/promotions/202611_Bonus.html",
+        "checkedAt": "2026-11-04"
+      }
+    ]
+  }
 }

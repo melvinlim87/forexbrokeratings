@@ -168,30 +168,22 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 1.9,
-      "reviews": 29,
+      "rating": 1.8,
+      "reviews": 26,
       "url": "https://www.trustpilot.com/review/riverquode.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 1.9,
+        "score": 1.8,
         "maxScore": 5,
-        "reviewCount": 29,
+        "reviewCount": 26,
         "url": "https://www.trustpilot.com/review/riverquode.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
-      {
-        "text": "This company can improve if their brokers will not fool the clients by telling them that they get big money finally they lost all their capital after some amount profit or win.",
-        "source": "Trustpilot",
-        "date": "12 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6accff7111e272b040e42747"
-      },
       {
         "text": "Hi, It’s a SCAM. I requested to withdraw my $250 by providing my bank QR code but they did not transfer my $250 to me. …",
         "source": "Trustpilot",
@@ -209,30 +201,38 @@
         "url": "https://www.trustpilot.com/reviews/69fb62c5caab0e77fffe3e5c"
       },
       {
-        "text": "The platform is enjoyable to use but there are still areas that could be improved",
+        "text": "Know what you are investing & do not put your trust in Riverquode advisors/ acc managers. They boasted they made profitable trades to you but once they recommend your trades all you see are red & loses. …",
         "source": "Trustpilot",
-        "date": "15 Apr 2026",
+        "date": "10 Mar 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/69afcdc716025b1211ae0d93"
+      },
+      {
+        "text": "Decent but not perfect. It’s reliable and I appreciate the fast order execution, but compared to a couple of other brokers I’ve tried, the platform feels a bit basic. …",
+        "source": "Trustpilot",
+        "date": "29 Aug 2025",
         "sentiment": "mixed",
         "stars": 3,
-        "url": "https://www.trustpilot.com/reviews/69df75dca1fd0d45f9e58236"
+        "url": "https://www.trustpilot.com/reviews/68b1bf5bd054896348f933d5"
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 4 of 8 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)"
+      "Reviewers alleging a scam or fraud: 3 of 6 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 8,
+      "criticalReviews": 6,
       "from": "2026-03-02",
-      "to": "2026-10-15",
+      "to": "2026-10-10",
       "themes": {
-        "scam": 4
+        "scam": 3
       },
-      "reviewsRead": 13,
-      "offTopicSkipped": 1,
+      "reviewsRead": 9,
+      "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -259,5 +259,49 @@
       ],
       "source": "https://search.gleif.org/#/record/213800D784NODKJ26N67"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "WebTrader",
+          "Riverquode mobile app"
+        ],
+        "source": "https://www.riverquode.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "indices",
+          "shares",
+          "commodities",
+          "crypto"
+        ],
+        "source": "https://www.riverquode.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic"
+        },
+        {
+          "name": "Silver"
+        },
+        {
+          "name": "Gold"
+        },
+        {
+          "name": "Platinum"
+        },
+        {
+          "name": "VIP"
+        }
+      ],
+      "source": "https://www.riverquode.com",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

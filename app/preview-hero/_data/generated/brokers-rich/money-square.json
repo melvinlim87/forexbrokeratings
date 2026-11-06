@@ -1,0 +1,76 @@
+{
+  "slug": "money-square",
+  "name": "Money Square (マネースクエア)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.m2j.co.jp",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "Toraripi web trading screen",
+    "Toraripi app (iOS/Android)"
+  ],
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "株式会社マネースクエア",
+      "licenseNumber": "関東財務局長(金商)第2797号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Registered"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "JFSA",
+    "platforms": "Toraripi web trading screen, Toraripi app (iOS/Android)"
+  },
+  "pros": [],
+  "regulations": [
+    "JFSA"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Toraripi web trade screen",
+          "Toraripi app (Google Play, App Store)"
+        ],
+        "source": "https://www.m2j.co.jp",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "FX currency pairs",
+            "CFD stock indices"
+          ]
+        },
+        "source": "https://www.m2j.co.jp",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "Quick deposit minimum JPY 10,000; bank transfer minimum not stated",
+        "source": "https://www.m2j.co.jp/m2jfx-guide/deposit-withdraw",
+        "checkedAt": "2026-11-04",
+        "quote": "クイック入金サービスでは10,000円からお振込みいただけます"
+      },
+      "psps": {
+        "value": [
+          "Quick deposit (internet banking: Japan Post Bank, MUFG, SMBC, Mizuho, Rakuten Bank, PayPay Bank, Docomo SMTB Net Bank, Seven Bank, Resona, Aeon Bank)",
+          "Bank transfer"
+        ],
+        "source": "https://www.m2j.co.jp/m2jfx-guide/deposit-withdraw",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

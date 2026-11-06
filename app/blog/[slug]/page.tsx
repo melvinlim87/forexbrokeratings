@@ -10,6 +10,7 @@ import remarkGfm from 'remark-gfm';
 import SidebarTopBrokers from '@/components/widgets/sidebar-top-brokers';
 import BlogSchema from '@/components/seo/blog-schema';
 import Breadcrumbs from '@/components/breadcrumbs';
+import { buildMetadata } from '@/lib/seo';
 import siteStats from '@/lib/site-stats.json';
 
 // UTC so a build in any timezone prints the same day.
@@ -49,11 +50,14 @@ export async function generateMetadata({ params }: ArticlePageProps) {
   try {
     const article = await getArticleBySlug(params.slug);
     return {
-      title: `${article.title} | Forex Broker Ratings`,
-      description: article.excerpt,
-      alternates: {
-        canonical: `/blog/${params.slug}/`,
-      },
+      ...buildMetadata({
+        path: `/blog/${params.slug}/`,
+        title: article.title,
+        description: article.excerpt,
+        type: 'article',
+        published: article.date,
+        modified: article.date,
+      }),
       // Drafts only exist on the dev server; keep them out of any index if one is ever shown.
       ...(article.draft ? { robots: { index: false, follow: false } } : {}),
     };

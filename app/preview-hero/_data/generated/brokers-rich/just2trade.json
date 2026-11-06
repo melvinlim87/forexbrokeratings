@@ -18,7 +18,7 @@
     "FINRA"
   ],
   "bestFor": "New Listing",
-  "description": "Just2Trade is a FINRA (#11826) and CySEC (#281/15) regulated broker offering 128,000+ instruments, 10ms execution, 0.0 pips ECN + $3/lot, and up to 1:2000 leverage. Best MT5 Broker (2025), Best Mobile Platform (2024). 0% withdrawal fees for 6 Asian countries (same-day).",
+  "description": "Best MT5 Broker (2025), Best Mobile Platform (2024). 0% withdrawal fees for 6 Asian countries (same-day).",
   "spreads": "From 0.2 pips",
   "leverage": "200:1",
   "features": [
@@ -26,7 +26,6 @@
     "70+ FX pairs, stocks, ETFs, options, futures, bonds"
   ],
   "pros": [
-    "Regulated by CySEC",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -183,7 +182,7 @@
       "rating": 2.9,
       "reviews": 3,
       "url": "https://www.trustpilot.com/review/j2t.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -192,7 +191,7 @@
         "maxScore": 5,
         "reviewCount": 3,
         "url": "https://www.trustpilot.com/review/j2t.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -212,6 +211,94 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Forex and CFD Standard",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "Forex ECN",
+            "minDeposit": "$200"
+          },
+          {
+            "name": "MT5 Global",
+            "minDeposit": "$100"
+          }
+        ],
+        "source": "https://j2t.com/solutions/forex/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "CQG",
+          "Sterling Trader Pro",
+          "Web trader"
+        ],
+        "source": "https://j2t.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "UnionPay"
+        ],
+        "source": "https://j2t.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "Forex, CFDs, stocks, futures, bonds, IPO, options, metals, indices, commodities (no counts)",
+        "source": "https://j2t.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Forex and CFD Standard",
+          "minDeposit": "$100",
+          "spreadFrom": "0.5",
+          "commission": "0",
+          "maxLeverage": "up to 1:500"
+        },
+        {
+          "name": "Forex ECN",
+          "minDeposit": "$200",
+          "spreadFrom": "0",
+          "commission": "Up to $3 per lot",
+          "maxLeverage": "up to 1:500"
+        },
+        {
+          "name": "MT5 Global",
+          "minDeposit": "$100",
+          "spreadFrom": "0",
+          "commission": "Up to $2 per lot",
+          "maxLeverage": "up to 1:500",
+          "platforms": [
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://j2t.com/solutions/forex/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "UnionPay"
+        ],
+        "source": "https://j2t.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

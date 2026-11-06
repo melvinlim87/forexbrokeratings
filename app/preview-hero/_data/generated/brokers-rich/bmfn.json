@@ -24,7 +24,6 @@
     "40+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -150,7 +149,7 @@
       "rating": 3.3,
       "reviews": 1,
       "url": "https://www.trustpilot.com/review/bmfn.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -159,7 +158,7 @@
         "maxScore": 5,
         "reviewCount": 1,
         "url": "https://www.trustpilot.com/review/bmfn.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -179,6 +178,30 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "indices",
+            "equities",
+            "etfs",
+            "commodities"
+          ]
+        },
+        "source": "https://bmfn.com/trading-conditions.html",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$100 initial investment (\"as little as\")",
+        "source": "https://www.bmfn.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

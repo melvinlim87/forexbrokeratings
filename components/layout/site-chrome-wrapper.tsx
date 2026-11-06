@@ -32,7 +32,7 @@ const TABS: [RegExp, string][] = [
 ];
 
 // The Atlas pages (app/(atlas)) use the dark shell.
-const ATLAS = /^\/(brokers|prop-firms|compare|promotions|safety|check|watch|news|search)(\/|$)/;
+const ATLAS = /^\/(brokers|prop-firms|compare|promotions|safety|check|watch|news|search|about)(\/|$)/;
 
 export default function SiteChromeWrapper({ children }: SiteChromeWrapperProps) {
   const pathname = usePathname() || '/';

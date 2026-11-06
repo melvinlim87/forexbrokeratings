@@ -3,7 +3,7 @@
   "name": "Alpari",
   "slug": "alpari",
   "logo": "/logos/alpari.png",
-  "rating": 5.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 50,
   "platforms": [
@@ -17,8 +17,8 @@
     "FSC Mauritius"
   ],
   "bestFor": "New Listing",
-  "description": "Alpari is one of the longest-operating forex brokers, founded in 1998 with a 25+ year track record. While it has lost its FCA and ASIC licenses historically, it now operates via FSC Mauritius and FSA Seychelles. ECN spreads start from 0.4 pips with $6/lot commission, and the Pro account offers 0.0 pip spreads. Copy trading (Alpari CopyTrade) is available. High leverage up to 1:1000 and multiple account types cater to different trader profiles.",
-  "fullReview": "Alpari's 25+ year history is impressive, but the current regulatory situation is concerning. The loss of FCA and ASIC licenses means Alpari now operates under offshore registration (MISA in Comoros; its FSC Mauritius licence is not yet confirmed), which significantly reduces client protection. It's not available in any major jurisdiction (EU, US, UK, Australia). That said, the ECN execution is solid, and the Pro account offers genuinely tight spreads. Copy trading via Alpari CopyTrade works well. The $50 minimum deposit on Standard is accessible, but the Pro account requires $25,000. Regular contests and promotions add engagement. Best for traders in regions where Alpari operates and who prioritize brand familiarity over regulatory security.",
+  "description": "Alpari trades as Parlance Trading Ltd. Its Comoros (MISA) and Mauritius licences are claimed and could not be checked on a register as of October 2026, and it does not serve EU or UK clients. Spreads were not independently verified.",
+  "fullReview": "Alpari is a brand founded in 1998 that now operates as a trading name of Parlance Trading Ltd, registered in Fomboni on the island of Mohéli in the Comoros. Finance Magnates reported in July 2025 that the brand had left Exinity Group and was being managed by Parlance Trading. The firm's own site lists restricted regions that include the EU and EEA, the UK, the United States, Australia, Japan and Canada.\n\nRegulation needs careful reading. The broker says Parlance Trading holds licence T2023236 from the Mwali International Services Authority (MISA) in the Comoros, and that Alpari Limited holds Financial Services Commission Mauritius licence C113012295, and both are claimed and could not be confirmed from a regulator register when we checked in October 2026. The registrar sites showed a Cloudflare challenge or used bot protection, and we did not bypass either. Two warnings also appear in the sources we read. A warning notice was published by the Spanish securities regulator on 27 December 2021, listing alpari.com. A secondary site, daytrading.com, reports that the Central Bank of the Comoros said MISA licences have no legal effect; that is a single secondary source and we have not confirmed it. No investor compensation scheme was found in the pages we read, and the risk disclosure is silent on segregation of client funds.\n\nFour account types were listed on 4 November 2026. Micro starts at 30 USD on MT4. Standard starts at 100 USD on MT4 and MT5. ECN starts at 300 USD on MT4, and Pro ECN starts at 500 USD on MT4 and MT5. Leverage is listed as up to 1:1000. The stated margin call and stop out levels are 50% and 20% for Micro and Standard and 80% and 50% for ECN and Pro ECN. Alpari's headline minimum deposit is 50 USD, which does not match the account page figures, so check the current figure. Platforms are MetaTrader 4, MetaTrader 5, the Alpari Trading App and a desktop option. The App Store page for the app showed a rating of 5 from 6 ratings on 4 November 2026, which is too few ratings to say much.\n\nOn costs, spreads are listed from 0.0 pips (Pro), 0.4 pips (ECN) and 1.2 pips (Standard). The account page lists no commission on Micro, Standard and ECN, while Pro ECN charges commission that varies by product, for example 2.5 USD per lot on forex and 0.03% on crypto. These are the broker's own published figures and we have not tested live spreads, so spreads were not verified independently. The deposit and withdrawal page says fees are deducted from the amount, with the schedule shown in the client area. An inactivity fee of 10 EUR, USD or GBP per month applies after three months without trading, and a withdrawal after no trading may incur banking fees or 3%. Deposits are instant if no extra verification is needed, while withdrawal times vary by method and country and are not specified. Listed payment methods are Visa, Mastercard, bank wire, local bank transfer and cryptocurrency (Bitcoin named), plus unnamed e-wallets and local providers.\n\nPromotions on 4 November 2026 include a welcome bonus where a first deposit of 50 USD or more with a promo code earns reward points worth up to 500 USD, a refer-a-friend offer of up to 100 USD per referral, and a CAD points boost. Terms and end dates are mostly not stated. The partner page describes an IB programme and a strategy manager (PAMM) option with no published rates, and it excludes residents of several countries including the EU and UK.\n\nWe have no dated review-site figures for Alpari, so we make no claim about client satisfaction. Hedging, scalping, expert advisor rules, Islamic accounts and the execution model were not found on the pages we read. Alpari may suit traders outside the restricted regions who accept an offshore licence that is not confirmed on a register and who check withdrawal conditions before depositing.",
   "spreads": "From 0.3 pips",
   "leverage": "Up to 1:1000",
   "features": [
@@ -132,47 +132,6 @@
     "spreadEURUSD": "From 0.3 pips",
     "executionModel": "ECN / STP / Direct Market Access"
   },
-  "riskAnalysisData": {
-    "tier": "B",
-    "score": 52,
-    "politicalRisk": "Low",
-    "bankruptcyRisk": "Low-Medium",
-    "fundSegregation": true,
-    "segregatedDetails": "Client funds held in segregated accounts with Tier 1 banks; FSC Mauritius requires segregation",
-    "tierExplanation": "Alpari is classified as Tier B (Moderate) — while it has lost its FCA and ASIC licenses, the 25+ year operating history, strong brand recognition, and FSC Mauritius regulation provide a reasonable foundation. The lack of top-tier regulation prevents a higher rating.",
-    "riskFactors": [
-      {
-        "name": "Regulatory Strength",
-        "score": 40,
-        "maxScore": 100,
-        "detail": "FSC Mauritius and FSA Seychelles licenses — Tier 2 at best; historical FCA/ASIC licenses lapsed"
-      },
-      {
-        "name": "Financial Stability",
-        "score": 65,
-        "maxScore": 100,
-        "detail": "25+ year track record since 1998, survived multiple market crises including 2015 SNB event; strong brand"
-      },
-      {
-        "name": "User Review Sentiment",
-        "score": 50,
-        "maxScore": 100,
-        "detail": "Generally positive in CIS markets; mixed globally; some withdrawal complaints but not systematic"
-      },
-      {
-        "name": "Operational Track Record",
-        "score": 70,
-        "maxScore": 100,
-        "detail": "One of the longest-operating brokers (since 1998); consistent operations across multiple jurisdictions"
-      },
-      {
-        "name": "Fund Safety",
-        "score": 45,
-        "maxScore": 100,
-        "detail": "Segregated accounts at Tier 1 banks; no investor compensation scheme available"
-      }
-    ]
-  },
   "faqData": [
     {
       "question": "Is Alpari a legitimate broker?",
@@ -192,13 +151,13 @@
     }
   ],
   "scores": {
-    "overall": 5.5,
-    "tradingInstruments": 5.7,
-    "platforms": 5.3,
-    "fees": 5.5,
-    "security": 5.7,
-    "deposit": 5.3,
-    "customerService": 5.5
+    "overall": 3,
+    "tradingInstruments": 3.1,
+    "platforms": 2.9,
+    "fees": 3,
+    "security": 3.1,
+    "deposit": 2.9,
+    "customerService": 3
   },
   "entityRegulations": [
     {
@@ -234,6 +193,15 @@
       "issuer": "Central Bank of the Comoros (as reported by daytrading.com)",
       "summary": "Central bank reportedly stated MISA is not a legitimate structure and its licences have no legal effect. Single secondary source, unverified.",
       "source": "https://www.daytrading.com/alpari-vs-scope-markets"
+    },
+    {
+      "date": "2021-12-27",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists alpari.com under “HTTPS://ALPARI.COM/ES/” on its investor warning list.",
+      "source": "https://www.iosco.org/i-scan/?id=19644",
+      "kind": "unauthorised",
+      "domain": "alpari.com",
+      "fromWarningList": true
     }
   ],
   "stateStatus": "active",
@@ -248,9 +216,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 290,
+      "reviews": 291,
       "url": "https://www.trustpilot.com/review/alpari.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -305,10 +273,10 @@
         "withdrawal": 9
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 8,
+      "offTopicSkipped": 9,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "MISA, FSC Mauritius",
@@ -369,6 +337,17 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2010-05-05",
+        "regulator": "FSA (now FCA, UK)",
+        "type": "final-notice",
+        "summary": "The FSA fined Alpari (UK) Limited for breaches of Principle 3 (management and control) between 2006 and 2008.",
+        "amount": "GBP 140,000",
+        "source": "https://www.fca.org.uk/publication/final-notices/alpari.pdf",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "account": {
       "accountTypes": {
         "value": [
@@ -402,6 +381,169 @@
         "source": "https://alpari.com",
         "checkedAt": "2026-10-22"
       }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Micro",
+          "minDeposit": "$30",
+          "spreadFrom": "1.2 pips (comparison table; Micro section says 1.5 pips)",
+          "commission": "None",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "Margin call 50%, stop out 20%"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$100",
+          "spreadFrom": "1.2 pips",
+          "commission": "None",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Margin call 50%, stop out 20%"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$300",
+          "spreadFrom": "0.8 pips",
+          "commission": "None",
+          "maxLeverage": "1:3000",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "Margin call 80%, stop out 50%"
+        },
+        {
+          "name": "Pro ECN",
+          "minDeposit": "$500",
+          "spreadFrom": "0.0 pips",
+          "commission": "Forex $2.5 per lot; metals $18 per million; indices/commodities/crosses CFDs/gold index $25 per million; crypto 0.03%; stock CFDs $0.02 per share per side; ETF ",
+          "maxLeverage": "1:3000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Margin call 80%, stop out 50%; stocks and ETFs on MT5"
+        }
+      ],
+      "source": "https://alpari.com/en/trading-accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits instant if no extra verification; withdrawal times vary by method, verification and country (not specified). Back office Mon-Fri 06:00-20:00 GMT+2, Sun 09:00-18:00 GMT+2",
+        "source": "https://alpari.com/en/trading-terms/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposit and withdrawal fees deducted from the amount (schedule in MyAlpari); currency conversion applies if currencies differ; inactivity fee 10 EUR/USD/GBP per month after 3 months without trading; withdrawal after no trading may be charged banking fees or 3%",
+        "source": "https://alpari.com/en/trading-terms/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "bank wire",
+          "local bank transfer",
+          "e-wallets (unnamed)",
+          "cryptocurrency (Bitcoin named)",
+          "local payment providers (unnamed)"
+        ],
+        "source": "https://alpari.com/en/trading-terms/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "No minimum requirement; commissions paid regularly into Partner Portal; no rates published on page; services not provided to residents of USA, Japan, Canada, North Korea, EU, UK, Myanmar, Azerbaijan, Syria, Sudan, Cuba",
+        "source": "https://alpari.com/en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "Strategy manager (PAMM)"
+        ],
+        "source": "https://alpari.com/en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://alpari.com/en/partners/"
+    },
+    "promotions": [
+      {
+        "title": "Welcome Bonus",
+        "type": "bonus",
+        "terms": "First deposit of $50 or more with a promo code earns Reward points matched at 2,000 Tier points per $50, up to $500; points usable as trading funds or withdrawable.",
+        "eligible": "New sign-ups; further criteria in linked T&Cs",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://alpari.com/en/promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Refer a Friend",
+        "type": "referral",
+        "terms": "Up to 50,000 Reward points ($100) per successful referral, friend also earns.",
+        "eligible": "not stated",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://alpari.com/en/promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "CAD Points Boost",
+        "type": "other",
+        "terms": "Triple Tier points when trading Canadian dollar pairs.",
+        "eligible": "Traders of CAD pairs",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://alpari.com/en/promotions/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "1998",
+        "source": "https://alpari.com/en/about/",
+        "checkedAt": "2026-11-04",
+        "quote": "Alpari opens its doors on December 24."
+      },
+      "headquarters": {
+        "value": "Address given: Bonovo Road, Fomboni, Island of Moheli, Comoros Union (trading name of Parlance Trading Ltd, HY00423015)",
+        "source": "https://alpari.com/en/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "1998-12-24",
+          "event": "Alpari opened as a small dealing centre.",
+          "source": "https://alpari.com/en/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2025-07-07",
+          "event": "The Alpari brand was removed from Exinity Group and is now managed by Parlance Trading.",
+          "source": "https://www.financemagnates.com/forex/exclusive-alpari-brand-quietly-leaves-exinity-group/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
     }
-  }
+  },
+  "news": [
+    {
+      "date": "2025-07-07",
+      "type": "rebrand",
+      "headline": "Alpari brand quietly leaves Exinity and is now managed by Parlance Trading",
+      "summary": "The Alpari brand was removed from Exinity Group and is now managed by Parlance Trading.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/exclusive-alpari-brand-quietly-leaves-exinity-group/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

@@ -147,7 +147,7 @@
       "rating": 3.7,
       "reviews": 1,
       "url": "https://www.trustpilot.com/review/forexee.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -156,7 +156,7 @@
         "maxScore": 5,
         "reviewCount": 1,
         "url": "https://www.trustpilot.com/review/forexee.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [],
@@ -167,6 +167,62 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Windows",
+          "iOS",
+          "Android",
+          "Web Terminal"
+        ],
+        "source": "https://forex.ee/trading-conditions/",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "RUB",
+          "JPY",
+          "AUD",
+          "BTC"
+        ],
+        "source": "https://forex.ee/trading-conditions/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Basic ECN",
+          "minDeposit": "USD 100",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "RUB",
+            "JPY",
+            "AUD",
+            "BTC"
+          ]
+        },
+        {
+          "name": "Advanced ECN",
+          "minDeposit": "USD 1,000",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "RUB",
+            "JPY",
+            "AUD",
+            "BTC"
+          ]
+        }
+      ],
+      "source": "https://forex.ee/trading-conditions/",
+      "checkedAt": "2026-11-04"
+    }
   }
 }

@@ -23,7 +23,6 @@
     "Forex, Metals, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by ASIC",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -156,29 +155,37 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.9,
-      "reviews": 30,
+      "rating": 2.8,
+      "reviews": 32,
       "url": "https://www.trustpilot.com/review/kvbplus.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.9,
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 30,
+        "reviewCount": 32,
         "url": "https://www.trustpilot.com/review/kvbplus.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Does your company have any relation to KVB PRIME? I need some assistance",
+        "text": "Unfortunately, my experience with this company has been very disappointing. I made a deposit based on their claim that it would take a maximum of 10 minutes to be processed. …",
         "source": "Trustpilot",
-        "date": "7 Oct 2026",
+        "date": "29 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ac5f802be573963f0553583"
+        "url": "https://www.trustpilot.com/reviews/6ae310c9268d0028546d9893"
+      },
+      {
+        "text": "Idk how they work with brokers,but in Myanmar, the brokers take spread unfairly. It's impossible for the scalper to trade with Burmese brokers. How could they are able to work with brokers like that. …",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "negative",
+        "stars": 2,
+        "url": "https://www.trustpilot.com/reviews/6ae089397f33341e0c7bebea"
       },
       {
         "text": "very low spread in xau usd, no slippage or manipulation,wish they continue like this",
@@ -195,31 +202,159 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6aba8d584ef2375051681b08"
-      },
-      {
-        "text": "This broker is a trash. Somebody added withdrawal wallet on my account without notification on my end. My balance was withdrawn. I have filed a complaint, but they have no response. They are all useless.",
-        "source": "Trustpilot",
-        "date": "8 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a4d9a92e03acb6a8c9ca54f"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 3 of 8 one- and two-star Trustpilot reviews (Feb 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 4 of 8 one- and two-star Trustpilot reviews (Feb 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 8,
       "from": "2026-02-26",
-      "to": "2026-10-07",
+      "to": "2026-10-29",
       "themes": {
-        "support": 3
+        "support": 4
       },
-      "reviewsRead": 22,
+      "reviewsRead": 23,
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Cent",
+            "minDeposit": "USD 10"
+          },
+          {
+            "name": "Classic",
+            "minDeposit": "USD 30"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "USD 2,000"
+          },
+          {
+            "name": "Plus",
+            "minDeposit": "USD 2,000"
+          }
+        ],
+        "source": "https://www.kvbplus.com/en/trading/account-type",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "KVB App",
+          "ActsTrade",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.kvbplus.com/en/trading/account-type",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "listed",
+          "commodities": "listed",
+          "indices": "listed",
+          "shares": "listed",
+          "crypto": "listed"
+        },
+        "source": "https://www.kvbplus.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Trade more than 100 financial products"
+      },
+      "depositMethods": {
+        "value": [
+          "Local bank transfer (payment gateway)",
+          "Cryptocurrency (USDT ERC20/TRC20)"
+        ],
+        "source": "https://www.kvbplus.com/en/trading/payment",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Bank transfer",
+          "Cryptocurrency"
+        ],
+        "source": "https://www.kvbplus.com/en/trading/payment",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Cent",
+          "minDeposit": "USD 10",
+          "spreadFrom": "1.2 pips",
+          "maxLeverage": "1:1000"
+        },
+        {
+          "name": "Classic",
+          "minDeposit": "USD 30",
+          "spreadFrom": "1.2 pips",
+          "maxLeverage": "1:1000"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "USD 2,000",
+          "spreadFrom": "0.7 pips",
+          "maxLeverage": "1:1000"
+        },
+        {
+          "name": "Plus",
+          "minDeposit": "USD 2,000",
+          "spreadFrom": "0.0 pips",
+          "maxLeverage": "1:1000"
+        }
+      ],
+      "source": "https://www.kvbplus.com/en/trading/account-type",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits credited instantly; withdrawals typically within 2 hours; 24h wait after deposit before withdrawal",
+        "source": "https://www.kvbplus.com/en/trading/payment",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "No KVB deposit fee; withdrawal fees not listed",
+        "source": "https://www.kvbplus.com/en/trading/payment",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Local bank transfer",
+          "USDT crypto"
+        ],
+        "source": "https://www.kvbplus.com/en/trading/payment",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Switch Bonus",
+        "type": "bonus",
+        "terms": "Advertised as up to $2,000 for traders switching to KVB; detailed conditions not shown on the page read.",
+        "eligible": "Not stated on page read",
+        "excluded": "KVB does not serve residents of the US and Malaysia (general site notice)",
+        "validUntil": "ongoing",
+        "source": "https://kvbplus.live/en/campaign/switch-bonus",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Lucky Draw",
+        "type": "contest",
+        "terms": "Spin-to-reveal reward campaign advertising earnings up to $1,000; entry mechanics not shown on the page read.",
+        "eligible": "Not stated on page read",
+        "excluded": "KVB does not serve residents of the US and Malaysia (general site notice)",
+        "validUntil": "ongoing",
+        "source": "https://kvbplus.live/en/campaign/lucky-draw",
+        "checkedAt": "2026-11-04"
+      }
+    ]
   }
 }

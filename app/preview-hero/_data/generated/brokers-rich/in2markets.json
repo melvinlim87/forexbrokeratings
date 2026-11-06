@@ -1,0 +1,93 @@
+{
+  "slug": "in2markets",
+  "name": "In2Markets",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.in2markets.com",
+  "headquarters": "Paphos, Cyprus (contact address)",
+  "founded": null,
+  "platforms": [],
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "IN2MARKETS LTD",
+      "licenseNumber": "LEI 549300QHKOVUB370OO57",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "CySEC"
+  },
+  "pros": [],
+  "regulations": [
+    "CySEC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "withdrawalFee": {
+        "value": "0.15%, minimum EUR 2.50 per transaction",
+        "source": "https://in2markets.com/self-trading/fees?hsLang=en",
+        "checkedAt": "2026-11-04",
+        "quote": "a fee of 0.15% applies, with a minimum of €2.50 per transaction"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Conservative Growth (portfolio strategy)",
+            "minDeposit": "EUR 10,000"
+          },
+          {
+            "name": "Dynamic Growth (portfolio strategy)",
+            "minDeposit": "EUR 10,000"
+          },
+          {
+            "name": "Daytrading Professional (portfolio strategy)",
+            "minDeposit": "EUR 2,000"
+          }
+        ],
+        "source": "https://www.in2markets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Phone +357 26 221007",
+            "Phone +31 20 303 95 63",
+            "Email info@in2markets.com"
+          ]
+        },
+        "source": "https://www.in2markets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "10 (Daytrading Professional strategy)"
+          }
+        ],
+        "source": "https://www.in2markets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Demokratias Avenue 12, Office #2, 8028 Paphos, Cyprus",
+        "source": "https://www.in2markets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

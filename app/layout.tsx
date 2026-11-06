@@ -14,9 +14,14 @@ import { AuthProvider } from '@/lib/auth-context';
 import { BrokerAuthModal } from '@/components/auth/broker-auth-modal';
 import AtlasChat from '@/components/atlas/AtlasChat';
 import { SITE_NAME, SITE_URL } from '@/lib/site.mjs';
+import { JsonLd } from '@/components/seo/json-ld';
+import AutoBreadcrumbs from '@/components/seo/auto-breadcrumbs';
+import { siteGraph } from '@/lib/seo';
 
 const inter = Inter({ subsets: ['latin'] });
 // Atlas instrument typeface (homepage + dark review pages).
+// Keep 'swap': 'optional' was tried on 4 Nov to cut font-swap layout shift, but first visits then rendered in an
+// unrelated fallback face. In production next/font preloads both files, which keeps the swap shift small.
 const atlasBody = Barlow({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-atlas', display: 'swap' });
 const atlasDisplay = Barlow_Condensed({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-atlas-display', display: 'swap' });
 
@@ -24,8 +29,8 @@ const atlasDisplay = Barlow_Condensed({ subsets: ['latin'], weight: ['500', '600
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Forex Broker Ratings 2026 | Compare & Find the Best Forex Brokers',
-  description: 'Compare top forex brokers for 2026 with comprehensive ratings, reviews, and side-by-side comparisons. Find the most trusted brokers for your trading needs.',
+  title: 'Forex Broker Ratings 2026: Compare Forex Brokers',
+  description: 'Compare top forex brokers for 2026 with ratings, licence checks, reviews and side-by-side comparisons.',
   keywords: 'forex brokers 2026, forex trading, broker ratings, forex comparison, best forex brokers, forex broker reviews',
   // No canonical here: every page would inherit it and point search engines at the home page.
   // The home page sets its own; other pages set theirs or have none.
@@ -34,8 +39,8 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: '/',
     siteName: SITE_NAME,
-    title: 'Forex Broker Ratings 2026 | Compare & Find the Best Forex Brokers',
-    description: 'Compare top forex brokers for 2026 with comprehensive ratings, reviews, and side-by-side comparisons. Find the most trusted brokers for your trading needs.',
+    title: 'Forex Broker Ratings 2026: Compare Forex Brokers',
+    description: 'Compare top forex brokers for 2026 with ratings, licence checks, reviews and side-by-side comparisons.',
     images: [
       {
         url: '/og-image.png',
@@ -47,8 +52,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Forex Broker Ratings 2026 | Compare & Find the Best Forex Brokers',
-    description: 'Compare top forex brokers for 2026 with comprehensive ratings, reviews, and side-by-side comparisons.',
+    title: 'Forex Broker Ratings 2026: Compare Forex Brokers',
+    description: 'Compare top forex brokers for 2026 with ratings, licence checks, reviews and side-by-side comparisons.',
     images: ['/og-image.png'],
   },
   robots: {
@@ -71,7 +76,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
+      <head>
+        {/* Country flags on review pages load from flagcdn.com: open the connection early. */}
+        <link rel="preconnect" href="https://flagcdn.com" />
+      </head>
       <body className={`${inter.className} ${atlasBody.variable} ${atlasDisplay.variable}`} style={{ backgroundColor: '#02050A' }}>
+        {/* Organization + WebSite (with the /search/ SearchAction) on every page. */}
+        <JsonLd data={siteGraph()} />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"

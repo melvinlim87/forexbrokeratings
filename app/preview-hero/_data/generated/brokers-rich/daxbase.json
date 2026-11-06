@@ -140,5 +140,74 @@
   "quickStats": {},
   "operationalStatus": "operating",
   "statusNote": "Active broker site taking account sign-ups; Footer names DX Base LTD (Majuro, Marshall Islands) with no regulator or licence number.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2020-04-16",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists daxbase.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwdaxbasecomfr",
+      "kind": "unauthorised",
+      "domain": "daxbase.com",
+      "fromWarningList": true
+    },
+    {
+      "date": "2020-03-24",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists daxbase.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.daxbase.com/es/",
+      "kind": "unauthorised",
+      "domain": "daxbase.com",
+      "fromWarningList": true
+    }
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "MT5 WebTrader"
+        ],
+        "source": "https://www.daxbase.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "listed",
+          "crypto": "listed",
+          "commodities": "listed",
+          "futures": "listed",
+          "indices": "listed",
+          "shares": "listed"
+        },
+        "source": "https://www.daxbase.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bitcoin",
+          "Tether",
+          "USD",
+          "Ethereum",
+          "Polygon",
+          "Solana"
+        ],
+        "source": "https://www.daxbase.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bitcoin",
+          "Tether",
+          "Ethereum",
+          "Polygon",
+          "Solana"
+        ],
+        "source": "https://www.daxbase.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -23,7 +23,6 @@
     "FX pairs, Crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -149,7 +148,7 @@
       "rating": 3.6,
       "reviews": 9,
       "url": "https://www.trustpilot.com/review/bithoven.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -161,7 +160,7 @@
         "maxScore": 5,
         "reviewCount": 9,
         "url": "https://www.trustpilot.com/review/bithoven.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -213,6 +212,44 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Web Trader"
+        ],
+        "source": "https://www.bithoven.com/en/trading_account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "Depends on payment system"
+        }
+      ],
+      "source": "https://www.bithoven.com/en/trading_account",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Coinatri",
+          "Visa/Mastercard",
+          "Perfect Money",
+          "Advcash",
+          "Crypto",
+          "Bank Lokal Indonesia",
+          "Asia Banks",
+          "Payment Asia",
+          "VN PAY"
+        ],
+        "source": "https://www.bithoven.com/en/payment_methods",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

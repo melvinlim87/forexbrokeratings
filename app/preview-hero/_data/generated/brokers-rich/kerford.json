@@ -23,7 +23,6 @@
     "Forex, CFDs, Commodities"
   ],
   "pros": [
-    "Regulated by FCA",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -142,5 +141,26 @@
   },
   "quickStats": {},
   "statusNote": "The KerfordFX website is live with demo and live account links and quotes, but it names no legal entity, regulator or licence in the footer.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "AX1 Trader",
+          "MetaTrader 4",
+          "Mobile trading apps"
+        ],
+        "source": "https://www.kerfordfx.com/platforms/meta-trader-for-pc.php",
+        "checkedAt": "2026-11-04",
+        "quote": "Kerford offers you the Meta Trader 4 platform"
+      },
+      "instrumentCounts": {
+        "value": {
+          "note": "Forex, CFDs, metals & bullion, options; over 65 products"
+        },
+        "source": "https://www.kerfordfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

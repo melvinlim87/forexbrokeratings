@@ -178,5 +178,52 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=TOPONE%20MARKETS%20LIMITED"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "TOPONE MARKETS iOS app",
+          "TOPONE MARKETS Android app",
+          "WebTrader"
+        ],
+        "source": "https://www.toponemarkets.com/trading-apps",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://www.toponemarkets.com/account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "minDeposit": "20 USD",
+          "spreadFrom": "0.6 pip",
+          "maxLeverage": "1:100 / 1:200",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Islamic",
+          "minDeposit": "20 USD",
+          "spreadFrom": "0.6 pip",
+          "maxLeverage": "1:100 / 1:200",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "High Leverage"
+        }
+      ],
+      "source": "https://www.toponemarkets.com/account",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

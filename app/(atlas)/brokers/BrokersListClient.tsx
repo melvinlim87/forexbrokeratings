@@ -1,16 +1,14 @@
 'use client';
 
 /**
- * Brokers listing client — searchable, sortable, filterable grid of all 500+ brokers.
- * Matches the preview-hero dark glass theme.
+ * Brokers listing client: a searchable, sortable, filterable grid of every listed broker, in the Atlas style.
+ * Licences are split by status: mint = confirmed on the regulator's own register, amber = only claimed.
  */
 
 import { LogoMark } from '@/components/logo-mark';
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-import { motion } from 'framer-motion';
-import { Search, Star, Shield, TrendingUp, Zap, GraduationCap, Award, ChevronRight, SlidersHorizontal } from 'lucide-react';
+import { Search, ChevronRight } from 'lucide-react';
 
 type HeroBroker = {
   slug: string;
@@ -19,8 +17,11 @@ type HeroBroker = {
   logoColor: string;
   /** null = the data holds no rating: shown as "Not rated", sorted after every rated broker. */
   rating: number | null;
-  minDeposit: number;
+  /** null = no minimum deposit in the data: shown as "Not listed", left out of the deposit sort and filter. */
+  minDeposit: number | null;
   jurisdictions: string[];
+  /** Regulators whose register we matched a licence on. */
+  confirmed?: string[];
   platforms: string[];
   accountTypes: string[];
   rebateRates: Array<{ accountType: string; instrumentClass: string; ratePerLot: number }>;
@@ -31,285 +32,227 @@ type HeroBroker = {
   affiliateUrl: string | null;
 };
 
-const SORT_OPTIONS = [
-  { value: 'rating',   label: 'Top Rated' },
-  { value: 'rebate',   label: 'Highest Cashback' },
-  { value: 'deposit',  label: 'Lowest Deposit' },
-  { value: 'name',     label: 'A → Z' },
+type SortKey = 'rating' | 'rebate' | 'deposit' | 'name';
+
+const SORT_OPTIONS: { value: SortKey; label: string }[] = [
+  { value: 'rating', label: 'Top rated' },
+  { value: 'rebate', label: 'Highest cashback' },
+  { value: 'deposit', label: 'Lowest deposit' },
+  { value: 'name', label: 'Name, A to Z' },
 ];
 
 const FILTER_OPTIONS = [
-  { value: 'all',        label: 'All Brokers',   icon: null },
-  { value: 'top',        label: 'Rating ≥ 8',    icon: Star },
-  { value: 'ecn',        label: 'ECN / cTrader', icon: Zap },
-  { value: 'beginner',   label: 'Low Deposit',   icon: GraduationCap },
-  { value: 'regulated',  label: 'FCA / ASIC',    icon: Shield },
+  { value: 'all', label: 'All brokers' },
+  { value: 'confirmed', label: 'Confirmed licence' },
+  { value: 'top', label: 'Rated 8 or more' },
+  { value: 'ecn', label: 'cTrader' },
+  { value: 'beginner', label: 'Deposit $50 or less' },
+  { value: 'regulated', label: 'FCA or ASIC confirmed' },
 ];
 
 function getBestRebate(broker: HeroBroker): number {
   if (!broker.rebateRates?.length) return 0;
-  return Math.max(...broker.rebateRates.map(r => r.ratePerLot));
-}
-
-function initials(name: string): string {
-  return name.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  return Math.max(...broker.rebateRates.map((r) => r.ratePerLot));
 }
 
 const PAGE_SIZE = 48;
 
 export default function BrokersListClient({ brokers }: { brokers: HeroBroker[] }) {
   const [search, setSearch] = useState('');
-  const [sort, setSort] = useState<'rating' | 'rebate' | 'deposit' | 'name'>('rating');
+  const [sort, setSort] = useState<SortKey>('rating');
   const [filter, setFilter] = useState('all');
   const [page, setPage] = useState(1);
+
+  const confirmedCount = useMemo(() => brokers.filter((b) => (b.confirmed ?? []).length > 0).length, [brokers]);
 
   const filtered = useMemo(() => {
     let list = brokers;
 
-    // Text search
     if (search.trim()) {
       const q = search.toLowerCase();
-      list = list.filter(b =>
-        b.name.toLowerCase().includes(q) ||
-        (b.headquarters || '').toLowerCase().includes(q) ||
-        b.platforms.some(p => p.toLowerCase().includes(q))
+      list = list.filter(
+        (b) =>
+          b.name.toLowerCase().includes(q) ||
+          (b.headquarters || '').toLowerCase().includes(q) ||
+          b.platforms.some((p) => p.toLowerCase().includes(q)) ||
+          b.jurisdictions.some((j) => j.toLowerCase().includes(q)),
       );
     }
 
-    // Category filter
-    if (filter === 'top')       list = list.filter(b => b.rating !== null && b.rating >= 8);
-    if (filter === 'ecn')       list = list.filter(b => b.platforms.includes('cTrader'));
-    if (filter === 'beginner')  list = list.filter(b => b.minDeposit <= 50);
-    if (filter === 'regulated') list = list.filter(b => b.jurisdictions.some(j => /FCA|ASIC/i.test(j)));
+    if (filter === 'confirmed') list = list.filter((b) => (b.confirmed ?? []).length > 0);
+    if (filter === 'top') list = list.filter((b) => b.rating !== null && b.rating >= 8);
+    if (filter === 'ecn') list = list.filter((b) => b.platforms.includes('cTrader'));
+    if (filter === 'beginner') list = list.filter((b) => b.minDeposit !== null && b.minDeposit <= 50);
+    if (filter === 'regulated') list = list.filter((b) => (b.confirmed ?? []).some((j) => /^(FCA|ASIC)$/i.test(j)));
 
-    // Sort
-    if (sort === 'rating')  list = [...list].sort((a, b) => (b.rating ?? -1) - (a.rating ?? -1));
-    if (sort === 'rebate')  list = [...list].sort((a, b) => getBestRebate(b) - getBestRebate(a));
-    if (sort === 'deposit') list = [...list].sort((a, b) => a.minDeposit - b.minDeposit);
-    if (sort === 'name')    list = [...list].sort((a, b) => a.name.localeCompare(b.name));
+    if (sort === 'rating') list = [...list].sort((a, b) => (b.rating ?? -1) - (a.rating ?? -1));
+    if (sort === 'rebate') list = [...list].sort((a, b) => getBestRebate(b) - getBestRebate(a));
+    // Brokers with no listed deposit go last, never first as if they had none.
+    if (sort === 'deposit') list = [...list].sort((a, b) => (a.minDeposit ?? Infinity) - (b.minDeposit ?? Infinity));
+    if (sort === 'name') list = [...list].sort((a, b) => a.name.localeCompare(b.name));
 
     return list;
   }, [brokers, search, sort, filter]);
 
-  // Reset to page 1 whenever filter/search changes
   const pagedList = filtered.slice(0, page * PAGE_SIZE);
-  const hasMore = pagedList.length < filtered.length;
+  const remaining = filtered.length - pagedList.length;
 
   return (
-    <div className="relative isolate min-h-screen">
-      <div className="ph-mesh-bg" />
+    <div className="atlas-root font-atlas">
+      <div className="atl-backdrop" />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 py-12 md:px-8">
-
-        {/* Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="mb-10 text-center"
-        >
-          <div className="mb-3 text-[13px] font-semibold uppercase tracking-[0.18em]" style={{ color: 'var(--ph-emerald)' }}>
-            {brokers.length}+ verified brokers
-          </div>
-          <h1 className="mb-4 text-4xl font-bold tracking-tight md:text-5xl" style={{ color: 'var(--ph-text-1)' }}>
-            Forex Broker Reviews
-          </h1>
-          <p className="mx-auto max-w-2xl text-[16px] leading-relaxed" style={{ color: 'var(--ph-text-2)' }}>
-            Independent ratings, cashback rates, and deep-dive regulation analysis — updated regularly.
+      <div className="relative z-10 mx-auto max-w-[1240px] px-4 pb-16 pt-8 md:px-8 md:pt-12">
+        <header className="mb-8 [&>p]:max-w-3xl">
+          <h1 className="font-display text-[40px] font-semibold leading-[1.05] text-atl-ice md:text-[52px]">Forex brokers</h1>
+          <p className="mt-3 text-[16px] leading-relaxed text-[#B3C3D6]">
+            Ratings, costs and licences for every broker we list. A licence shows as confirmed only when we matched it on
+            the regulator&apos;s own register; otherwise it shows as claimed. Cashback rates are indicative.
           </p>
-        </motion.div>
+          <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-3 text-[14px]">
+            <div>
+              <dt className="text-atl-steel">Brokers listed</dt>
+              <dd className="tnum font-display text-[28px] font-semibold text-atl-ice">{brokers.length}</dd>
+            </div>
+            <div>
+              <dt className="text-atl-steel">With a register-confirmed licence</dt>
+              <dd className="tnum font-display text-[28px] font-semibold text-atl-mint">{confirmedCount}</dd>
+            </div>
+          </dl>
+        </header>
 
-        {/* Search + controls */}
-        <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          {/* Search */}
-          <div className="relative flex-1 max-w-md">
-            <Search
-              className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2"
-              style={{ color: 'var(--ph-text-3)' }}
-            />
+        {/* Search + sort */}
+        <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="atl-command relative max-w-md flex-1">
+            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-atl-steel" aria-hidden="true" />
             <input
-              type="text"
-              placeholder="Search broker, platform, country…"
+              type="search"
+              aria-label="Search brokers"
+              placeholder="Search by broker, platform, regulator or country"
               value={search}
-              onChange={e => { setSearch(e.target.value); setPage(1); }}
-              className="w-full rounded-2xl py-3 pl-10 pr-4 text-[14px] outline-none transition-colors ph-glass"
-              style={{
-                color: 'var(--ph-text-1)',
-                background: 'rgba(255,255,255,0.04)',
-                border: '1px solid var(--ph-border-subtle)',
-              }}
+              onChange={(e) => { setSearch(e.target.value); setPage(1); }}
+              className="h-12 w-full rounded-xl bg-transparent pl-10 pr-4 text-[15px] text-atl-ice placeholder:text-atl-steel focus:outline-none"
             />
           </div>
-
-          {/* Sort */}
-          <div className="flex items-center gap-2">
-            <SlidersHorizontal className="h-4 w-4 flex-shrink-0" style={{ color: 'var(--ph-text-3)' }} />
+          <label className="flex items-center gap-2 text-[14px] text-atl-steel">
+            Sort by
             <select
               value={sort}
-              onChange={e => { setSort(e.target.value as any); setPage(1); }}
-              className="rounded-xl py-2 pl-3 pr-8 text-[13px] outline-none ph-glass"
-              style={{
-                color: 'var(--ph-text-1)',
-                background: 'rgba(255,255,255,0.06)',
-                border: '1px solid var(--ph-border-subtle)',
-              }}
+              onChange={(e) => { setSort(e.target.value as SortKey); setPage(1); }}
+              className="h-11 rounded-lg border border-atl-line bg-[#060C16] px-3 text-[14px] text-atl-ice"
             >
-              {SORT_OPTIONS.map(o => (
-                <option key={o.value} value={o.value}>{o.label}</option>
-              ))}
+              {SORT_OPTIONS.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
             </select>
-          </div>
+          </label>
         </div>
 
-        {/* Category pills */}
-        <div className="mb-8 flex flex-wrap gap-2">
-          {FILTER_OPTIONS.map(({ value, label, icon: Icon }) => (
+        {/* Filters */}
+        <div className="mb-6 flex flex-wrap gap-2" role="group" aria-label="Filter brokers">
+          {FILTER_OPTIONS.map(({ value, label }) => (
             <button
               key={value}
+              type="button"
+              aria-pressed={filter === value}
               onClick={() => { setFilter(value); setPage(1); }}
-              className="flex items-center gap-1.5 rounded-full px-4 py-1.5 text-[13px] font-medium transition-colors"
-              style={{
-                background: filter === value ? 'linear-gradient(135deg, #7FA8FF, #A9BCFF)' : 'rgba(255,255,255,0.06)',
-                color: filter === value ? '#02050A' : 'var(--ph-text-2)',
-                border: filter === value ? 'none' : '1px solid var(--ph-border-subtle)',
-              }}
+              className={`atl-chip ${filter === value ? 'atl-chip-on' : ''}`}
             >
-              {Icon && <Icon className="h-3.5 w-3.5" />}
               {label}
             </button>
           ))}
         </div>
 
-        {/* Results count */}
-        <div className="mb-6 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-          Showing {Math.min(pagedList.length, filtered.length)} of {filtered.length} brokers
-        </div>
+        <p className="mb-4 text-[14px] text-atl-steel" aria-live="polite">
+          Showing <span className="tnum text-atl-ice">{pagedList.length}</span> of <span className="tnum text-atl-ice">{filtered.length}</span> brokers
+        </p>
 
-        {/* Broker grid */}
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {pagedList.map((broker, i) => (
-            <BrokerCard key={broker.slug} broker={broker} index={i} />
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {pagedList.map((broker) => (
+            <li key={broker.slug} className="h-full">
+              <BrokerCard broker={broker} />
+            </li>
           ))}
-        </div>
+        </ul>
 
-        {/* Load more */}
-        {hasMore && (
+        {remaining > 0 && (
           <div className="mt-10 flex justify-center">
-            <button
-              onClick={() => setPage(p => p + 1)}
-              className="rounded-2xl px-8 py-3 text-[14px] font-semibold transition-colors ph-glass"
-              style={{ color: 'var(--ph-text-1)', border: '1px solid var(--ph-border-subtle)' }}
-            >
-              Load more — {filtered.length - pagedList.length} remaining
+            <button type="button" onClick={() => setPage((p) => p + 1)} className="atl-btn px-6">
+              Show more <span className="ml-1.5 tnum font-normal text-atl-steel">({remaining} left)</span>
             </button>
           </div>
         )}
 
         {filtered.length === 0 && (
-          <div className="py-20 text-center" style={{ color: 'var(--ph-text-3)' }}>
-            No brokers match your search. Try clearing filters.
-          </div>
+          <div className="py-20 text-center text-atl-steel">No brokers match. Try a shorter search or clear the filter.</div>
         )}
       </div>
     </div>
   );
 }
 
-/* ------------------------------------------------------------------ */
-/* Broker card                                                          */
-/* ------------------------------------------------------------------ */
-
-function BrokerCard({ broker, index }: { broker: HeroBroker; index: number }) {
+function BrokerCard({ broker }: { broker: HeroBroker }) {
   const bestRebate = getBestRebate(broker);
   const rating = broker.rating;
-  const ratingColor = rating === null ? 'var(--ph-text-3)' : rating >= 8 ? 'var(--ph-emerald)' : rating >= 6 ? 'var(--ph-cyan)' : '#F87171';
+  const confirmed = broker.confirmed ?? [];
+  const claimed = broker.jurisdictions.filter((j) => !confirmed.includes(j));
+  const country = broker.headquarters?.split(',').pop()?.trim();
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 16 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.3, delay: Math.min(index, 12) * 0.04 }}
+    <Link
+      href={`/brokers/${broker.slug}/`}
+      className="atl-panel group flex h-full flex-col gap-3 p-4 transition-colors hover:border-atl-strong"
     >
-      <Link
-        href={`/brokers/${broker.slug}/`}
-        className="group flex flex-col gap-3 rounded-2xl p-4 transition-all ph-glass hover:border-white/20"
-        style={{ border: '1px solid var(--ph-border-subtle)' }}
-      >
-        {/* Logo + rating */}
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <LogoMark logo={broker.logo} name={broker.name} logoColor={broker.logoColor} size={40} />
-            <div>
-              <div className="line-clamp-1 text-[14px] font-semibold" style={{ color: 'var(--ph-text-1)' }}>
-                {broker.name}
-              </div>
-              {broker.headquarters && (
-                <div className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-                  {broker.headquarters.split(',').pop()?.trim()}
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Rating badge */}
-          <div
-            className={`flex h-9 flex-shrink-0 items-center justify-center rounded-xl text-[13px] font-bold ${rating === null ? 'px-2.5' : 'w-9'}`}
-            style={{ background: `${ratingColor}18`, border: `1px solid ${ratingColor}44`, color: ratingColor }}
-          >
-            {rating === null ? 'Not rated' : rating.toFixed(1)}
+      <div className="flex items-start justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-3">
+          <LogoMark logo={broker.logo} name={broker.name} logoColor={broker.logoColor} size={40} radius={8} />
+          <div className="min-w-0">
+            <div className="truncate text-[15px] font-semibold text-atl-ice">{broker.name}</div>
+            {country && <div className="truncate text-[13px] text-atl-steel">{country}</div>}
           </div>
         </div>
-
-        {/* Key stats */}
-        <div className="grid grid-cols-2 gap-2">
-          <div className="rounded-lg p-2 text-center ph-glass">
-            <div className="text-[13px] uppercase tracking-[0.1em]" style={{ color: 'var(--ph-text-3)' }}>
-              Min. Deposit
-            </div>
-            <div className="mt-0.5 text-[13px] font-semibold" style={{ color: 'var(--ph-text-1)' }}>
-              {broker.minDeposit === 0 ? 'None' : `$${broker.minDeposit}`}
-            </div>
-          </div>
-          <div className="rounded-lg p-2 text-center ph-glass">
-            <div className="text-[13px] uppercase tracking-[0.1em]" style={{ color: 'var(--ph-text-3)' }}>
-              Cashback
-            </div>
-            <div className="mt-0.5 text-[13px] font-semibold" style={{ color: 'var(--ph-emerald)' }}>
-              {bestRebate > 0 ? `$${bestRebate.toFixed(1)}/lot` : '—'}
-            </div>
-          </div>
+        <div className="shrink-0 text-right">
+          {rating === null ? (
+            <span className="text-[13px] text-atl-steel">Not rated</span>
+          ) : (
+            <span className="tnum font-display text-[22px] font-semibold leading-none text-atl-ice">
+              {rating.toFixed(1)}<span className="text-[13px] font-normal text-atl-steel">/10</span>
+            </span>
+          )}
         </div>
+      </div>
 
-        {/* Platforms */}
-        {broker.platforms.length > 0 && (
-          <div className="flex flex-wrap gap-1">
-            {broker.platforms.slice(0, 3).map(p => (
-              <span
-                key={p}
-                className="rounded-md px-1.5 py-0.5 text-[13px] font-medium"
-                style={{ background: 'rgba(255,255,255,0.06)', color: 'var(--ph-text-3)' }}
-              >
-                {p}
-              </span>
-            ))}
-          </div>
-        )}
-
-        {/* Arrow */}
-        <div className="flex items-center justify-between pt-1">
-          <div className="flex gap-1">
-            {broker.jurisdictions.slice(0, 2).map(j => (
-              <span key={j} className="text-[13px]" style={{ color: 'var(--ph-text-4)' }}>
-                {j}
-              </span>
-            ))}
-          </div>
-          <ChevronRight
-            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-            style={{ color: 'var(--ph-text-3)' }}
-          />
+      <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-atl-line bg-[rgba(120,190,255,0.14)] text-[13px]">
+        <div className="bg-[#060C16] px-3 py-2">
+          <dt className="text-atl-steel">Min. deposit</dt>
+          <dd className={`tnum mt-0.5 font-semibold ${broker.minDeposit === null ? 'text-atl-steel' : 'text-atl-ice'}`}>{broker.minDeposit === null ? 'Not listed' : broker.minDeposit === 0 ? 'None' : `$${broker.minDeposit.toLocaleString('en-US')}`}</dd>
         </div>
-      </Link>
-    </motion.div>
+        <div className="bg-[#060C16] px-3 py-2">
+          <dt className="text-atl-steel">Cashback</dt>
+          <dd className="tnum mt-0.5 font-semibold text-atl-ice">{bestRebate > 0 ? `$${bestRebate.toFixed(2)} a lot` : 'None'}</dd>
+        </div>
+      </dl>
+
+      {broker.platforms.length > 0 && (
+        <p className="line-clamp-1 text-[13px] text-[#B3C3D6]">{broker.platforms.slice(0, 3).join(', ')}</p>
+      )}
+
+      <div className="mt-auto flex items-end justify-between gap-2 border-t border-atl-line pt-3">
+        <div className="flex min-w-0 flex-wrap gap-1.5 text-[12.5px]">
+          {confirmed.slice(0, 3).map((r) => (
+            <span key={r} className="inline-flex items-center gap-1 rounded border border-[rgba(67,217,163,0.35)] px-1.5 py-0.5 text-atl-mint">
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-atl-mint" />
+              {r}
+              <span className="sr-only"> licence confirmed</span>
+            </span>
+          ))}
+          {confirmed.length === 0 && claimed.length > 0 && (
+            <span className="inline-flex items-center gap-1 rounded border border-[rgba(255,179,71,0.35)] px-1.5 py-0.5 text-atl-amber">
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-atl-amber" />
+              Claimed: {claimed.slice(0, 2).join(', ')}
+            </span>
+          )}
+          {confirmed.length === 0 && claimed.length === 0 && <span className="text-atl-steel">No licence on file</span>}
+        </div>
+        <ChevronRight aria-hidden="true" className="h-4 w-4 shrink-0 text-atl-steel transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none" />
+      </div>
+    </Link>
   );
 }

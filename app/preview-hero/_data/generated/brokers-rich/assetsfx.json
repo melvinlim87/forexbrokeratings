@@ -145,19 +145,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.5,
-      "reviews": 175,
+      "rating": 3.2,
+      "reviews": 171,
       "url": "https://www.trustpilot.com/review/assetsfx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.5,
+        "score": 3.2,
         "maxScore": 5,
-        "reviewCount": 175,
+        "reviewCount": 171,
         "url": "https://www.trustpilot.com/review/assetsfx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -195,22 +195,99 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 11 of 16 one- and two-star Trustpilot reviews (Nov 2025 – Oct 2026)",
-      "Withdrawal delays or refusals: 8 of 16 one- and two-star Trustpilot reviews (Nov 2025 – Oct 2026)"
+      "Reviewers alleging a scam or fraud: 12 of 17 one- and two-star Trustpilot reviews (Nov 2025 – Oct 2026)",
+      "Withdrawal delays or refusals: 9 of 17 one- and two-star Trustpilot reviews (Nov 2025 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 16,
+      "criticalReviews": 17,
       "from": "2025-11-17",
-      "to": "2026-10-14",
+      "to": "2026-10-21",
       "themes": {
-        "scam": 11,
-        "withdrawal": 8
+        "scam": 12,
+        "withdrawal": 9
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 12,
+      "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://assetsfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "crypto": "listed",
+          "forex": "listed",
+          "shares": "listed",
+          "metals": "listed",
+          "indices": "listed",
+          "commodities": "listed"
+        },
+        "source": "https://assetsfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "Skrill",
+          "PayPal",
+          "Neteller",
+          "Swish"
+        ],
+        "source": "https://assetsfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard"
+        },
+        {
+          "name": "ECN"
+        },
+        {
+          "name": "ECN Pro"
+        },
+        {
+          "name": "Zero ECN"
+        }
+      ],
+      "source": "https://assetsfx.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$10",
+        "source": "https://assetsfx.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Start with $10"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "Skrill",
+          "PayPal",
+          "Neteller",
+          "Swish"
+        ],
+        "source": "https://assetsfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

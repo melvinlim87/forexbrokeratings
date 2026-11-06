@@ -162,7 +162,7 @@
       "rating": 3.4,
       "reviews": 114,
       "url": "https://www.trustpilot.com/review/purple-trading.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -171,7 +171,7 @@
         "maxScore": 5,
         "reviewCount": 114,
         "url": "https://www.trustpilot.com/review/purple-trading.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -225,7 +225,7 @@
       "offTopicSkipped": 10,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -251,6 +251,119 @@
         }
       ],
       "source": "https://search.gleif.org/#/record/213800T8I5VC4HS1GR60"
+    }
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "ECN",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "STP",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Managed account",
+            "minDeposit": "mini version: invest as little as 100 EUR"
+          },
+          {
+            "name": "PRO",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.purple-trading.com/types-of-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "TradingView",
+          "cTrader",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.purple-trading.com/types-of-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa/Mastercard cards",
+          "Domestic bank transfer (CZK, PLN)",
+          "SEPA (EUR)",
+          "International bank transfer"
+        ],
+        "source": "https://www.purple-trading.com/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Credit card",
+          "Domestic bank transfer / SEPA",
+          "International bank transfer"
+        ],
+        "source": "https://www.purple-trading.com/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": [
+          "Forex",
+          "Indices",
+          "Commodities",
+          "Stocks",
+          "Clash CFDs",
+          "Virtual currency pair CFDs"
+        ],
+        "source": "https://www.purple-trading.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "spreadFrom": "0.3 pip (fees table; FAQ says 0.1 pip)",
+          "commission": "5-10 USD/lot"
+        },
+        {
+          "name": "STP",
+          "spreadFrom": "1.3 pip",
+          "commission": "0"
+        }
+      ],
+      "source": "https://www.purple-trading.com/types-of-accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "Cards free; SEPA/domestic transfer free; international transfer 0.5% (min EUR 5, max EUR 100)",
+        "source": "https://www.purple-trading.com/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "TrustPay",
+          "Emerchantpay",
+          "Unlimit EU",
+          "Bank transfer/SEPA"
+        ],
+        "source": "https://www.purple-trading.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  },
+  "news": [
+    {
+      "date": "2025-06-23",
+      "type": "regulatory-action",
+      "headline": "CySEC fines Purple Trading operator EUR 150,000 over conflicts of interest and CFD marketing",
+      "summary": "CySEC fined L.F. Investment Ltd, operator of Purple Trading, EUR 150,000 over conflicts of interest and CFD marketing.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/purple-trading-operator-hit-with-e150k-cysec-fine-for-conflicts-of-interest-cfds-marketing/",
+      "checkedAt": "2026-11-04"
     }
   ]
 }

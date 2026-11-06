@@ -167,7 +167,7 @@
       "rating": 4.5,
       "reviews": 187,
       "url": "https://www.trustpilot.com/review/smartfx.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -179,7 +179,7 @@
         "maxScore": 5,
         "reviewCount": 187,
         "url": "https://www.trustpilot.com/review/smartfx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -223,7 +223,7 @@
       "offTopicSkipped": 12,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -250,5 +250,42 @@
       ],
       "source": "https://search.gleif.org/#/record/894500CN53HN28Y9O284"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://smartfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Skrill",
+          "Neteller",
+          "USDT transfer",
+          "Forex wire transfer"
+        ],
+        "source": "https://smartfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Skrill",
+          "Neteller",
+          "USDT transfer",
+          "Forex wire transfer"
+        ],
+        "source": "https://smartfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

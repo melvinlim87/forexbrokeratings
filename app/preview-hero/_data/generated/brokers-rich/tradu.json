@@ -19,8 +19,8 @@
     "FSA Seychelles"
   ],
   "bestFor": "Best for Lowest Trading Fees & Multi-Asset Access",
-  "description": "Tradu is a next-generation multi-asset broker backed by Jefferies Financial Group, offering 13,000+ instruments across forex, stocks, ETFs, crypto, and more. Founded by the Stratos Group and powered by Jefferies' institutional infrastructure, Tradu earned the #1 Trading Fees ranking for 2026 with average EUR/USD spreads of just 0.43 pips. The platform integrates TipRanks for analyst insights, offers fractional share trading, and crypto staking. Regulation through FCA and ASIC provides Tier-1 client protection.",
-  "fullReview": "Tradu represents the new breed of fintech brokers backed by institutional-grade infrastructure. The Jefferies Financial Group backing provides credibility and deep liquidity. The 0.43 pip average EUR/USD spread is industry-leading, and 13,000+ instruments cover virtually every tradable asset. TipRanks integration brings professional analyst data directly into the platform.",
+  "description": "Tradu is a Stratos Group brand that reportedly stopped onboarding in 2026. Its UK entity applied to cancel FCA authorisation on 15 October 2026, so check its status before opening an account.",
+  "fullReview": "Read this review with its status in mind: as of November 2026 the Tradu brand is in transition. It reportedly halted new client onboarding in 2026 and began migrating users back to FXCM. Finance Magnates reported on 6 October 2026 that FXCM's UK client book is being sold to Trade Nation, with completion expected in late November 2026. On 9 October 2026 FastBull BrokersView reported that AvaTrade has agreed to buy the majority of FXCM Group's business, which it said also covers operations tied to the Tradu brand. The future of the Tradu brand is not stated in the reports we read.\n\nTradu is a brand of Stratos Group, which is described as owned by Jefferies Financial Group, founded in 2022 and headquartered in London. Its UK entity is Stratos Markets Limited (FRN 217689, formerly Forex Capital Markets Limited). On 16 October 2026 the FCA register showed it as Authorised with the sub-status applied to cancel since 15 October 2026, so the firm has asked to give up its authorisation. The register also records a GBP 4 million FCA penalty from 2014. We found no current regulatory warning against the brand.\n\nOther entities: Stratos Trading Pty Limited holds ASIC licence 309763 and was confirmed as a current licensee. Stratos Europe Limited, formerly FXCM EU Ltd, is an active investment firm on the ESMA register, and its number is matched only by authorisation date. Stratos Systems Limited is listed by the Seychelles FSA as a securities dealer, and the register does not show the scope of its permissions. The broker says it holds an FSCA licence, which is claimed and not confirmed on the register.\n\nOn conditions, the broker lists a minimum deposit of USD 50, a proprietary app for web and mobile, and TradingView. A Malaysia platform page did not mention MT4 or MT5, and the platform list does not include them. The broker cites over 13,000 tradable assets, including over 8,000 US-listed equities. It quotes EUR/USD spreads from 0.43 pips with no commission, but we have no key information document or official cost table behind this, so spreads are not verified. Maximum leverage is quoted as up to 1:200 without specifying which entity or client type it applies to. Payment logos on the Malaysia site show Visa, Mastercard, Google Pay and Skrill; we could not confirm withdrawal terms or fees.\n\nFor protection, the FCA entity is covered by the FSCS up to GBP 85,000 per person per firm (checked 22 October 2026). How that applies while the authorisation is being cancelled and the client book is sold has not been verified, and the transfer terms matter more to existing clients than the scheme limit alone.\n\nOn reviews, Trustpilot shows 4.7 out of 5 from 264 reviews as of 4 November 2026, but only 7 of those were posted in the last 12 months, so the score reflects an older period. Six critical reviews between October 2024 and January 2026 included three citing platform or login problems and three in which reviewers alleged fraud; these are reviewer claims and not findings.\n\nBroker data was last verified on 15 October 2026, before the cancellation filing was visible. In practice, new traders should confirm which entity would hold their account, and existing clients should read any migration notices from the firm.",
   "spreads": "From 0.43 pips",
   "leverage": "Up to 1:200",
   "features": [
@@ -202,9 +202,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.7,
-      "reviews": 265,
+      "reviews": 264,
       "url": "https://www.trustpilot.com/review/www.tradu.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Platform, app or login problems: 3 of 6 one- and two-star Trustpilot reviews (Oct 2024 – Jan 2026)",
@@ -215,9 +215,9 @@
         "platform": "Trustpilot",
         "score": 4.7,
         "maxScore": 5,
-        "reviewCount": 265,
+        "reviewCount": 264,
         "url": "https://www.trustpilot.com/review/www.tradu.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -267,7 +267,7 @@
       "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "faqData": [
     {
@@ -577,10 +577,20 @@
     "account": {
       "instrumentCounts": {
         "value": {
-          "note": "over 13,000 assets incl. over 8,000 US-listed equities"
+          "total": 13000,
+          "usListedEquities": 8000
         },
-        "source": "https://www.tradu.com/my/",
-        "checkedAt": "2026-10-22"
+        "source": "https://www.tradu.com/my/platform/",
+        "checkedAt": "2026-11-04",
+        "quote": "Over 13,000 tradable assets, including over 8,000 listed US equities"
+      },
+      "platforms": {
+        "value": [
+          "Tradu proprietary app (web and mobile)"
+        ],
+        "source": "https://www.tradu.com/my/platform/",
+        "checkedAt": "2026-11-04",
+        "quote": "MT4/MT5 not mentioned on the Malaysia platform page"
       }
     },
     "group": [
@@ -644,6 +654,60 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/5493000HONI78W9M7I21"
       }
-    ]
-  }
+    ],
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Google Pay",
+          "Skrill"
+        ],
+        "source": "https://www.tradu.com/my/",
+        "checkedAt": "2026-11-04",
+        "quote": "Payment logos shown in footer (Malaysia site)"
+      }
+    },
+    "background": {
+      "parentCompany": {
+        "value": "Tradu is a group of entities: Stratos Systems Limited (Seychelles securities dealer), Stratos Tech Limited (virtual assets) and Stratos Global LLC (FX/CFDs)",
+        "source": "https://www.tradu.com/my/general-business-terms/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2026-10-06",
+          "event": "Finance Magnates coverage cited by a search summary reports Tradu stopped new onboarding and is moving users to FXCM as FXCM's UK client book is sold to Trade Nation.",
+          "source": "https://www.financemagnates.com/forex/exclusive-trade-nation-acquires-fxcms-uk-client-book/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2026-10-09",
+          "event": "AvaTrade's agreed takeover of most of FXCM Group's business also covers operations tied to the Tradu brand, which Stratos Group runs.",
+          "source": "https://www.fastbull.com/brokersview/news/avatradeacquiresmajorityfxcmbusinessbrandrights-327290",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-10-09",
+      "type": "acquisition",
+      "headline": "AvaTrade deal covers the Tradu brand run by Stratos Group",
+      "summary": "AvaTrade's agreed takeover of most of FXCM Group's business also covers operations tied to the Tradu brand, which Stratos Group runs.",
+      "publisher": "FastBull BrokersView",
+      "url": "https://www.fastbull.com/brokersview/news/avatradeacquiresmajorityfxcmbusinessbrandrights-327290",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-10-06",
+      "type": "closure",
+      "headline": "Tradu reportedly halts onboarding and moves users back to FXCM",
+      "summary": "Finance Magnates coverage cited by a search summary reports Tradu stopped new onboarding and is moving users to FXCM as FXCM's UK client book is sold to Trade Nation.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/exclusive-trade-nation-acquires-fxcms-uk-client-book/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

@@ -1,0 +1,179 @@
+{
+  "slug": "econnex",
+  "name": "Econnex",
+  "type": "broker",
+  "logo": "",
+  "website": "https://econnexltd.com",
+  "headquarters": "Mahe, Seychelles (registered address)",
+  "founded": null,
+  "platforms": [
+    "Web portal",
+    "Econnex Trading app"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "ECONNEX LTD",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "Web portal, Econnex Trading app"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Standard: from 1.2, zero commission; Pro/VIP: from 0.00, $2.5 commission per side",
+        "source": "https://econnexltd.com/tradingAccountTypes",
+        "checkedAt": "2026-11-04",
+        "document": "account types page"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "$50,000"
+          }
+        ],
+        "source": "https://econnexltd.com/tradingAccountTypes",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "totalInstruments": "2000+",
+          "classes": [
+            "forex",
+            "stocks",
+            "indices",
+            "commodities",
+            "crypto",
+            "metals"
+          ]
+        },
+        "source": "https://econnexltd.com",
+        "checkedAt": "2026-11-04",
+        "quote": "2000+ trading instruments"
+      },
+      "platforms": {
+        "value": [
+          "Econnex Trading Platform (desktop, web, mobile)"
+        ],
+        "source": "https://econnexltd.com/tradingAccountTypes",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Phone",
+            "Email",
+            "WhatsApp"
+          ],
+          "hours": "24/7"
+        },
+        "source": "https://econnexltd.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Our support team is available 24/7 by phone, email and WhatsApp"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Russia",
+          "Myanmar",
+          "United States",
+          "Canada",
+          "United Kingdom",
+          "Australia",
+          "North Korea",
+          "Sudan",
+          "Syria",
+          "Iran",
+          "Cuba"
+        ],
+        "source": "https://econnexltd.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$100"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$100"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "$50,000"
+        }
+      ],
+      "source": "https://econnexltd.com/tradingAccountTypes",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$100",
+        "source": "https://econnexltd.com/tradingAccountTypes",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01",
+        "source": "https://econnexltd.com/tradingAccountTypes",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://econnexltd.com",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://econnexltd.com/tradingAccountTypes",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:1000"
+          }
+        ],
+        "source": "https://econnexltd.com/tradingAccountTypes",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "9A, CT House Building, Providence, Mahe, Seychelles (registered address)",
+        "source": "https://econnexltd.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

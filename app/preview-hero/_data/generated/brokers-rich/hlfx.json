@@ -1,0 +1,67 @@
+{
+  "slug": "hlfx",
+  "name": "HLFX",
+  "type": "broker",
+  "logo": "",
+  "website": "https://hlfx.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "cTrader"
+  ],
+  "licenses": [
+    {
+      "regulator": "VFSC",
+      "entity": "HLFX LIMITED",
+      "licenseNumber": "700287",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "VFSC",
+    "platforms": "cTrader"
+  },
+  "pros": [],
+  "regulations": [
+    "VFSC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "cTrader"
+        ],
+        "source": "https://hlfx.com",
+        "checkedAt": "2026-11-04",
+        "quote": "HLFX chooses cTrader as its preferred trading platform"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Vanuatu",
+          "United States",
+          "Iran",
+          "North Korea",
+          "Myanmar"
+        ],
+        "source": "https://hlfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "1st Floor Govant Building, 1276 Kumul Highway, Port Vila, Vanuatu (registered office)",
+        "source": "https://hlfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

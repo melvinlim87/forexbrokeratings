@@ -6,7 +6,7 @@
   "rating": null,
   "reviews": "verified investigation",
   "type": "broker",
-  "description": "Admiral Markets (now Admirals) is a multi-regulated broker established in 2001 with 6 regulatory licenses (FCA, CySEC, ASIC, EFSA, FSA Mauritius, JSC). Offering 8,000+ instruments including real shares and CFDs through MT4/MT5 enhanced with the proprietary MetaTrader Supreme Edition plugin. Winner of Best Forex Broker (FinanceFeeds 2023).",
+  "description": "Offering 8,000+ instruments including real shares and CFDs through MT4/MT5 enhanced with the proprietary MetaTrader Supreme Edition plugin. Winner of Best Forex Broker (FinanceFeeds 2023).",
   "entityRegulations": [
     {
       "name": "Financial Conduct Authority (FCA)",
@@ -66,26 +66,34 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 2169,
+      "reviews": 2166,
       "url": "https://www.trustpilot.com/review/admiralmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
-      "Spreads, fees or hidden charges: 5 of 12 one- and two-star Trustpilot reviews (Jan 2026 – Jun 2026)",
-      "Withdrawal delays or refusals: 4 of 12 one- and two-star Trustpilot reviews (Jan 2026 – Jun 2026)",
-      "Reviewers alleging a scam or fraud: 3 of 12 one- and two-star Trustpilot reviews (Jan 2026 – Jun 2026)"
+      "Spreads, fees or hidden charges: 5 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
+      "Withdrawal delays or refusals: 4 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
+      "Reviewers alleging a scam or fraud: 3 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 2169,
+        "reviewCount": 2166,
         "url": "https://www.trustpilot.com/review/admiralmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Easy and diversified withdrawal options with great services and trust",
+        "source": "Trustpilot",
+        "date": "24 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6adc599a368686f12f898fec"
+      },
       {
         "text": "So far everything good. Had to contact support once and they fixed it fast. No issues since",
         "source": "Trustpilot",
@@ -109,20 +117,12 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6a2683390f0aa0ecb15f3fd4"
-      },
-      {
-        "text": "Overall I was satisfied dealing with this broker. But one thing, the payment of dividends sometimes be delayed without any explanation every time I was sending email reminding them to payy dividend. This repeats several times.",
-        "source": "Trustpilot",
-        "date": "11 May 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6a023c6d908206a8ea1263be"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 12,
-      "from": "2026-01-17",
+      "from": "2025-10-16",
       "to": "2026-06-23",
       "themes": {
         "costs": 5,
@@ -130,10 +130,10 @@
         "scam": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 8,
+      "offTopicSkipped": 7,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "operationalStatus": "operating",
   "minDeposit": 1,
@@ -278,5 +278,62 @@
       ],
       "source": "https://search.gleif.org/#/record/213800TU7QJ3Q3MSHJ49"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "Admirals Platform (web)",
+          "MetaTrader WebTrader",
+          "Admirals mobile app"
+        ],
+        "source": "https://admiralmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "MasterCard",
+          "Bank transfer",
+          "Skrill",
+          "Neteller",
+          "Crypto"
+        ],
+        "source": "https://admiralmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Trading account"
+          },
+          {
+            "name": "Zero.MT4 / Zero.MT5"
+          },
+          {
+            "name": "Investment account (stocks and ETFs)"
+          },
+          {
+            "name": "Islamic account"
+          }
+        ],
+        "source": "https://admiralmarkets.com/start-trading/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "6,900+ instruments: forex CFDs, index and commodity CFDs, stock and ETF CFDs, real stocks and ETFs, crypto CFDs",
+        "source": "https://admiralmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "fees": {
+        "value": "Account opening free; inactivity fee 10 EUR/month after 24 months without transactions; currency conversion 0.30% on foreign-currency stock/ETF trades",
+        "source": "https://admiralmarkets.com/start-trading/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

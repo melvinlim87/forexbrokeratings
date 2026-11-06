@@ -168,19 +168,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.4,
-      "reviews": 5,
+      "rating": 3.6,
+      "reviews": 6,
       "url": "https://www.trustpilot.com/review/emsbrokers.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.4,
+        "score": 3.6,
         "maxScore": 5,
-        "reviewCount": 5,
+        "reviewCount": 6,
         "url": "https://www.trustpilot.com/review/emsbrokers.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -208,7 +208,7 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -227,6 +227,116 @@
         }
       ],
       "source": "https://search.gleif.org/#/search/simple=FXNET%20LTD"
+    }
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "EMS Basic",
+            "minDeposit": "€200"
+          },
+          {
+            "name": "EMS Trader",
+            "minDeposit": "€2,000"
+          },
+          {
+            "name": "EMS Gold",
+            "minDeposit": "€10,000"
+          },
+          {
+            "name": "EMS Premium RAW",
+            "minDeposit": "€50,000"
+          }
+        ],
+        "source": "https://www.emsbrokers.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://www.emsbrokers.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "EUR",
+          "PLN",
+          "USD",
+          "CZK"
+        ],
+        "source": "https://www.emsbrokers.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank transfer",
+          "Bank card"
+        ],
+        "source": "https://www.emsbrokers.com/en/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "note": "CFD classes: currencies, metals, commodities, shares, indices, cryptocurrencies"
+        },
+        "source": "https://www.emsbrokers.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "EMS Basic",
+          "spreadFrom": "1.7 pips",
+          "commission": "no"
+        },
+        {
+          "name": "EMS Trader",
+          "spreadFrom": "1.4 pips",
+          "commission": "no"
+        },
+        {
+          "name": "EMS Gold",
+          "spreadFrom": "1 pip",
+          "commission": "no"
+        },
+        {
+          "name": "EMS Premium RAW",
+          "spreadFrom": "0 pips",
+          "commission": "yes"
+        }
+      ],
+      "source": "https://www.emsbrokers.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "Bank transfer: bank charges; card: up to 3%",
+        "source": "https://www.emsbrokers.com/en/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Bank card (Visa/Mastercard)"
+        ],
+        "source": "https://www.emsbrokers.com/en/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  },
+  "news": [
+    {
+      "date": "2025-11-11",
+      "type": "regulatory-action",
+      "headline": "EMS Brokers operator FXNet fined EUR 225,000",
+      "summary": "FXNet, the operator of EMS Brokers, was fined EUR 225,000.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/ems-brokers-operator-fxnet-fined-e225000/",
+      "checkedAt": "2026-11-04"
     }
   ]
 }

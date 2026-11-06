@@ -15,7 +15,7 @@ export default function LatestNewsStrip() {
         <h2 id="news-title" className="font-display text-[30px] font-semibold leading-tight text-atl-ice">Latest high-impact news</h2>
         <Link href="/news/" className="atl-link text-[14px]">All market news</Link>
       </div>
-      <ol className="grid gap-3 md:grid-cols-3">
+      <ol className="grid grid-cols-1 gap-3 md:grid-cols-3">
         {items.map((i) => (
           <li key={i.id} className="atl-panel flex flex-col p-4">
             <time dateTime={i.publishedAt} className="tnum text-[13px] text-atl-steel">{i.publishedAtKind === 'observed' ? 'First seen ' : ''}{newsTime(i.publishedAt)}</time>

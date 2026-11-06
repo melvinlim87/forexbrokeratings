@@ -158,7 +158,7 @@
       "rating": 3.3,
       "reviews": 93,
       "url": "https://www.trustpilot.com/review/tnfx.co",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -167,7 +167,7 @@
         "maxScore": 5,
         "reviewCount": 93,
         "url": "https://www.trustpilot.com/review/tnfx.co",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -225,6 +225,90 @@
       "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "Web Terminal"
+        ],
+        "source": "https://tnfx.co",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://tnfx.co/withdrawal-and-deposit-methods/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "Bank transfer",
+          "Payeer",
+          "SticPay",
+          "WebMoney"
+        ],
+        "source": "https://tnfx.co/withdrawal-and-deposit-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Turbo",
+          "minDeposit": "$100"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$100",
+          "commission": "None",
+          "maxLeverage": "1:500 forex and metals; 1:100 indices and energy",
+          "platforms": [
+            "MetaTrader 4",
+            "MetaTrader 5"
+          ]
+        },
+        {
+          "name": "Zero",
+          "minDeposit": "$500"
+        },
+        {
+          "name": "VIP"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$100"
+        }
+      ],
+      "source": "https://tnfx.co",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Neteller",
+          "Skrill",
+          "PayPal",
+          "Visa",
+          "Mastercard",
+          "Bank transfer",
+          "Sticpay",
+          "Payeer",
+          "WebMoney",
+          "PayRetailers",
+          "Sham Cash",
+          "ZainCash",
+          "Qi Card"
+        ],
+        "source": "https://tnfx.co",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

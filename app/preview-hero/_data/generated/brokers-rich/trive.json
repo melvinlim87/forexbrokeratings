@@ -191,5 +191,69 @@
       ],
       "source": "https://search.gleif.org/#/record/213800UZ73DEF7ODRY83"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Trive Trader",
+          "Trive Investor",
+          "TradingView",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.trive.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "commodities",
+          "indices",
+          "shares"
+        ],
+        "source": "https://www.trive.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "spreadFrom": "0.8",
+          "commission": "commission free",
+          "maxLeverage": "1:30"
+        },
+        {
+          "name": "Prime",
+          "spreadFrom": "0.3",
+          "commission": "commission free",
+          "maxLeverage": "1:30"
+        },
+        {
+          "name": "Prime Plus",
+          "spreadFrom": "0.1",
+          "commission": "5 EUR/lot",
+          "maxLeverage": "up to 1:30"
+        },
+        {
+          "name": "Investment (stocks)",
+          "commission": "commission free"
+        }
+      ],
+      "source": "https://www.trive.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "E-wallet (withdrawal)",
+          "Debit/credit card (withdrawal)"
+        ],
+        "source": "https://www.trive.com/trading-account-types",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

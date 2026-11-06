@@ -22,7 +22,6 @@
     "FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports Capitalix Platform"
   ],
@@ -157,9 +156,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 340,
+      "reviews": 325,
       "url": "https://www.trustpilot.com/review/capitalix.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -201,23 +200,23 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 26 of 41 one- and two-star Trustpilot reviews (Jun 2024 – May 2026)",
-      "Withdrawal delays or refusals: 15 of 41 one- and two-star Trustpilot reviews (Jun 2024 – May 2026)"
+      "Reviewers alleging a scam or fraud: 28 of 43 one- and two-star Trustpilot reviews (May 2024 – May 2026)",
+      "Withdrawal delays or refusals: 16 of 43 one- and two-star Trustpilot reviews (May 2024 – May 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 41,
-      "from": "2024-06-04",
+      "criticalReviews": 43,
+      "from": "2024-05-21",
       "to": "2026-05-26",
       "themes": {
-        "scam": 26,
-        "withdrawal": 15
+        "scam": 28,
+        "withdrawal": 16
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 6,
+      "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -237,5 +236,69 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=4Square%20SY%20Ltd"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Capitalix platform",
+          "Mobile app"
+        ],
+        "source": "https://www.capitalix.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "crypto",
+            "stocks",
+            "metals",
+            "commodities",
+            "indices"
+          ],
+          "total": "350+ assets"
+        },
+        "source": "https://www.capitalix.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Silver",
+          "minDeposit": "250 EUR/USD (general minimum)"
+        },
+        {
+          "name": "Gold",
+          "minDeposit": "250 EUR/USD (general minimum)"
+        },
+        {
+          "name": "Platinum",
+          "minDeposit": "250 EUR/USD (general minimum)"
+        }
+      ],
+      "source": "https://www.capitalix.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "250 EUR/USD",
+        "source": "https://www.capitalix.com",
+        "checkedAt": "2026-11-04",
+        "quote": "The minimum deposit is 250 EUR/250 USD."
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Maestro",
+          "SWIFT wire",
+          "SEPA wire"
+        ],
+        "source": "https://www.capitalix.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

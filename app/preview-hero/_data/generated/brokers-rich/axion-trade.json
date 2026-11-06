@@ -1,0 +1,200 @@
+{
+  "slug": "axion-trade",
+  "name": "Axion Trade",
+  "type": "broker",
+  "logo": "",
+  "website": "https://axiontrade.net",
+  "headquarters": "Providence, Mahe, Seychelles",
+  "founded": null,
+  "platforms": [
+    "Axion Mirror"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "Axion Trade Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "Axion Mirror"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "regulatoryWarnings": [
+    {
+      "date": "2023-05-03",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists axiontrade.net under “HTTPS://AXIONTRADE.NET/” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=AXIONTRADE.NET/",
+      "kind": "unauthorised",
+      "domain": "axiontrade.net",
+      "fromWarningList": true
+    }
+  ],
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 0,
+      "reviews": 1,
+      "url": "https://www.trustpilot.com/review/axiontrade.net",
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=24793"
+      ]
+    },
+    "sources": [],
+    "quotes": [
+      {
+        "text": "I deposited funds into my account but cannot log in. I tried contacting customer service and sending emails, yet there is no response from anyone. My money is trapped in the account. Please resolve this urgently.",
+        "source": "Trustpilot",
+        "date": "27 Aug 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a8ffb54c10f997f92640633"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 1,
+      "reviewsRead": 1,
+      "offTopicSkipped": 0,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Axion Trade Limited",
+        "regulator": "FSA Seychelles",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://axiontrade.net/en/account/standard-account",
+          "checkedAt": "2026-11-04",
+          "quote": "Negative balance protection: Yes"
+        }
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Standard account: variable spread, commission None",
+        "source": "https://axiontrade.net/en/account/standard-account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "USD 100"
+          },
+          {
+            "name": "Raw"
+          },
+          {
+            "name": "Pro"
+          },
+          {
+            "name": "Institutional"
+          },
+          {
+            "name": "Islamic"
+          },
+          {
+            "name": "Nano"
+          },
+          {
+            "name": "X300"
+          },
+          {
+            "name": "Elite"
+          },
+          {
+            "name": "VIP"
+          }
+        ],
+        "source": "https://axiontrade.net",
+        "checkedAt": "2026-11-04",
+        "quote": "ECN: Raw, Pro, Institutional; Classic: Standard, Islamic, Nano; Fixed Spread: X300, Elite, VIP"
+      },
+      "platforms": {
+        "value": [
+          "Axion Mirror"
+        ],
+        "source": "https://axiontrade.net/en/account/standard-account",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "commodities",
+            "indices",
+            "stocks"
+          ]
+        },
+        "source": "https://axiontrade.net/en/account/standard-account",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "live chat",
+            "email support@axiontrade.net",
+            "phone +2484379846"
+          ]
+        },
+        "source": "https://axiontrade.net",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "USD 100"
+        }
+      ],
+      "source": "https://axiontrade.net/en/account/standard-account",
+      "checkedAt": "2026-11-04"
+    },
+    "tradingEnvironment": {
+      "islamicAccount": {
+        "value": true,
+        "source": "https://axiontrade.net",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "Up to 1:500 (Standard)"
+          }
+        ],
+        "source": "https://axiontrade.net/en/account/standard-account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Office No. A19B, Plot No. V16050/V16051, Providence, Mahe, Seychelles (office address)",
+        "source": "https://axiontrade.net",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

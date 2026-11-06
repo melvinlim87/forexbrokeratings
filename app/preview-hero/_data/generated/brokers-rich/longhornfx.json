@@ -184,10 +184,10 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.3,
-      "reviews": 128,
+      "rating": 4.2,
+      "reviews": 133,
       "url": "https://www.trustpilot.com/review/lhfx.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -195,62 +195,135 @@
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.3,
+        "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 128,
+        "reviewCount": 133,
         "url": "https://www.trustpilot.com/review/lhfx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "This is Scam broker they have not paying my money.. …",
+        "text": "Another fake broker out there, huge spreads, delayed withdraws. Still waiting for my crypto withdraw after a 40 minutes. No live support on the site, terrible stay away from it.",
         "source": "Trustpilot",
-        "date": "13 Oct 2026",
+        "date": "4 Nov 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ace64a1ba03ff02ce135a79"
+        "url": "https://www.trustpilot.com/reviews/6aea7109c078e3ac456110ef"
       },
       {
-        "text": "Excellent customer support.fast deposit and withdrawal. Perfect raw ecn spread account",
+        "text": "could not have had a better broker. i get my withdrawals on time support is quick to answer I can't ask for more i never had any issues",
         "source": "Trustpilot",
-        "date": "10 Sep 2026",
+        "date": "3 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aa3086ec5d451f904ed52ae"
+        "url": "https://www.trustpilot.com/reviews/6ae9b2c661a6af1914a16d4e"
       },
       {
-        "text": "It was easy to add and take money out so I really like it",
+        "text": "The company kept their word and did what they said they'll do. Payment received. Thanks",
         "source": "Trustpilot",
-        "date": "5 Sep 2026",
+        "date": "1 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a9b5e1947b295d8697eee81"
+        "url": "https://www.trustpilot.com/reviews/6ae73b951736497a3e1314d8"
       },
       {
-        "text": "been using LHFX for some time now and never had an issue with withdrawals or anything else. they respond super fast to any issue that I may have. thank you LHFX 🙏🏽",
+        "text": "Super fast withdrawal from a company you can trust with competitive fees, spreads, and exchange. I wanted to put 4 stars out of modesty but they have recently impressed me once again. Well done LHFX",
         "source": "Trustpilot",
-        "date": "4 Sep 2026",
+        "date": "20 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a9b3acc4e51181eb0ed2d4d"
+        "url": "https://www.trustpilot.com/reviews/6ad73420816b078e2088d011"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 5 of 7 one- and two-star Trustpilot reviews (Jan 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 7 of 9 one- and two-star Trustpilot reviews (Jan 2026 – Nov 2026)",
+      "Withdrawal delays or refusals: 3 of 9 one- and two-star Trustpilot reviews (Jan 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 3 of 9 one- and two-star Trustpilot reviews (Jan 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 7,
+      "criticalReviews": 9,
       "from": "2026-01-29",
-      "to": "2026-10-13",
+      "to": "2026-11-04",
       "themes": {
-        "support": 5
+        "support": 7,
+        "withdrawal": 3,
+        "scam": 3
       },
       "reviewsRead": 60,
       "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "LHFX WebTrader"
+        ],
+        "source": "https://lhfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 41,
+          "metals_energy": 8,
+          "indices": 13,
+          "shares": 75,
+          "crypto": 14
+        },
+        "source": "https://lhfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bitcoin",
+          "Ethereum",
+          "USDT",
+          "USDC",
+          "Solana",
+          "TRON",
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "QRIS",
+          "Pix",
+          "GCash",
+          "VietQR",
+          "Nequi",
+          "Yape"
+        ],
+        "source": "https://lhfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "Crypto from US$10; card from US$20",
+        "source": "https://lhfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "QRIS",
+          "Pix",
+          "GCash",
+          "VietQR",
+          "Nequi",
+          "Yape",
+          "crypto"
+        ],
+        "source": "https://lhfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

@@ -1,17 +1,18 @@
 // Compare page: 3-way side-by-side for brokers and/or prop firms, with popular head-to-heads
 // (pre-built pairs, as ForexBrokers.com and FXEmpire offer) and a plain explanation of each row group.
 
+import { buildMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import CompareClient from '@/app/preview-hero/_components/CompareClient';
 import { comparePath } from '@/lib/routes';
+import brokersData from '@/lib/brokers-data.json';
 
-export const metadata: Metadata = {
-  title: 'Compare Forex Brokers and Prop Firms Side by Side (2026)',
-  description: 'Put up to three brokers or prop firms side by side: confirmed licences, costs, platforms, cashback and prop-firm prices from our verified registry.',
-  alternates: { canonical: '/compare/' },
-  robots: { index: true, follow: true },
-};
+export const metadata: Metadata = buildMetadata({
+  path: '/compare/',
+  title: 'Compare Forex Brokers and Prop Firms Side by Side',
+  description: 'Put up to three brokers or prop firms side by side: confirmed licences, costs, platforms, cashback and prop-firm prices.',
+});
 
 const PAIRS: [string, string, string, string][] = [
   ['pepperstone', 'Pepperstone', 'ic-markets', 'IC Markets'],
@@ -25,16 +26,23 @@ const PAIRS: [string, string, string, string][] = [
 ];
 
 const GROUPS: [string, string][] = [
-  ['Trust and identity', 'Our trust score, when the firm was founded, where it is based and which regulators it lists. Each review shows which licences we confirmed on a register and which are only claimed.'],
+  ['Trust and identity', 'Our rating, when the firm was founded, where it is based, and its licences: confirmed on the regulator’s register, or only claimed by the firm.'],
   ['Terms and conditions', 'Minimum deposit, account types and platforms for brokers; the evaluation model, profit split and account sizes for prop firms.'],
   ['Cashback', 'For brokers, the best indicative rebate per standard lot. For prop firms, the saving on the largest account from the discount plus our rebate.'],
-  ['Best in row', 'Where a row has a clear winner, such as the highest trust score or rebate, it is highlighted so you can see it at a glance.'],
+  ['Best in row', 'Where a row has one clear winner, such as the highest rating or rebate, the cell is marked. A tie marks nothing.'],
 ];
+
+// Regulators whose register we matched each broker's licence on; everything else it lists is only claimed.
+const CONFIRMED: Record<string, string[]> = Object.fromEntries(
+  (brokersData as unknown as { slug: string; entityRegulations?: { regulator: string; status: string }[] }[])
+    .map((b) => [b.slug, Array.from(new Set((b.entityRegulations ?? []).filter((e) => e.status === 'regulated').map((e) => e.regulator)))])
+    .filter(([, r]) => (r as string[]).length > 0),
+);
 
 export default function ComparePage() {
   return (
     <>
-      <CompareClient />
+      <CompareClient confirmed={CONFIRMED} />
       <div className="atlas-root font-atlas" style={{ minHeight: 0 }}>
         <div className="relative z-10 mx-auto max-w-[1100px] space-y-14 px-4 pb-24 md:px-8">
           <section aria-labelledby="pairs-title">
@@ -48,15 +56,15 @@ export default function ComparePage() {
               ))}
             </ul>
           </section>
-          <section aria-labelledby="rows-title" className="grid gap-8 border-t border-atl-line pt-10 md:grid-cols-[1fr_2fr]">
+          <section aria-labelledby="rows-title" className="grid grid-cols-1 gap-8 border-t border-atl-line pt-10 md:grid-cols-[1fr_2fr]">
             <div>
               <h2 id="rows-title" className="font-display text-[28px] font-semibold leading-tight text-atl-ice">What we compare</h2>
               <p className="mt-2 text-[14px] text-atl-steel">
-                Every value comes from the same verified record used on the reviews, so a comparison never disagrees with a review.{' '}
+                Every value comes from the same record used on the reviews, so a comparison never disagrees with a review.{' '}
                 <Link href="/methodology/" className="atl-link">How we test</Link>
               </p>
             </div>
-            <dl className="grid gap-5 sm:grid-cols-2">
+            <dl className="grid grid-cols-1 gap-5 sm:grid-cols-2">
               {GROUPS.map(([t, d]) => (
                 <div key={t}>
                   <dt className="text-[16px] font-semibold text-atl-ice">{t}</dt>

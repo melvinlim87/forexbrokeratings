@@ -26,8 +26,8 @@
     "SCA (UAE)"
   ],
   "bestFor": "New Listing",
-  "description": "Tradeview Markets (est. 2004) is a multi-jurisdictional ECN broker offering 1,000+ instruments across forex, stocks, futures, and crypto. Regulated in Labuan (LFSA) and Malta (MFSA), with Cayman (CIMA) and Mauritius (FSC) licenses not yet confirmed, Tradeview provides access to 8 trading platforms including MT4, MT5, cTrader, and the proprietary EQView for equity trading. The Innovative Liquidity Connector (ILC) account delivers institutional-grade execution with 0.0 pip spreads. Founded by Tim Furey, the company has grown to nearly 200 staff and emphasizes transparency, technology, and deep liquidity.",
-  "fullReview": "Tradeview Markets has been a quietly strong player in the multi-platform ECN space since 2004. The MFSA (Malta) license provides a meaningful EU regulatory foothold, while an LFSA (Labuan) license covers international clients; its CIMA (Cayman Islands) and FSC Mauritius licenses are not yet confirmed. The standout feature is the Innovative Liquidity Connector (ILC) — true ECN execution with no markup, no last-look, and BBO aggregation from multiple liquidity providers. The $100 minimum deposit makes it accessible, while the range of 8 platforms (MT4, MT5, cTrader, Currenex, EQView, and more) caters to every trading style. EQView for fractional equity trading is a smart addition. CommuniTraders copy trading and cTrader Copy provide social trading options. Best for traders who prioritize execution quality and platform choice over brand recognition.",
+  "description": "Entities in Labuan and Malta are confirmed on registers; the Cayman and Mauritius licences could not be checked as of November 2026.",
+  "fullReview": "Tradeview Markets describes itself as operating since 2004 in electronic market access for forex and equities, and gives its head office as Tradeview Ltd in the Cayman Islands. The broker is operating as of November 2026, with tradeviewmarkets.com as its official domain. The broker does not offer services in the United States or to US persons.\n\nTradeview works through several entities, so the regulatory position depends on which one you deal with. Registrations are confirmed from regulator-linked registers for the Labuan, Malta and UAE entities. TVM Global Limited appears on the Labuan FSA money brokers list (data uploaded 9 September 2026), although that register lists the firm and not the licence number the broker quotes (LL15870). Tradeview Europe Limited appears on the ESMA register as an active investment firm supervised by the Malta Financial Services Authority, authorised on 22 December 2020. We checked it through ESMA because the MFSA register was behind a challenge page.\n\nThe UAE entity needs care. Tradeview Financial Advisors L.L.C. is listed on the UAE regulator's register under CP-0000757, but the register notice says it holds only a Category 5 licence for introduction and promotion and is not licensed to broker derivatives, unregulated commodity contracts or spot forex. Two other licences, Tradeview Ltd with CIMA in the Cayman Islands (585163) and iLC Brokers Ltd with the FSC in Mauritius (GB20025800), could not be checked on 16 October 2026 because the registers were gated by reCAPTCHA or bot protection. Treat those two as claimed by the broker. We did not verify negative balance protection, client money segregation or compensation scheme cover for any entity, and it is not stated which entity serves which client.\n\nThere are three account models: EDGE, Classic ILC and XLev. The pages we read on 4 November 2026 do not state minimum deposits, although the listed minimum deposit is $100. Base currencies are USD, EUR and GBP. Maximum leverage differs by account model, with dynamic leverage by exposure, and leverage is listed as up to 1:500. Minimum trade size is 0.10 lot on EDGE and Classic ILC and 0.01 lot on XLev. MT4 and cTrader accounts are hedging, MT5 accounts can be netting or hedging as chosen at creation, and expert advisors and cBots run on all account models. No numeric margin call or stop-out levels are published; the rules say stop-out closes the largest loss first.\n\nPlatforms include MetaTrader 4, MetaTrader 5 and cTrader, plus Sterling Trader, Takion, EQView, DAS Trader, CQG Desktop and MultiCharts. The broker advertises more than 1,000 instruments, including 60 forex pairs and 155 futures contracts on 13 exchanges. Execution is described as ECN-style with no dealing desk, and EDGE routes through an Instant Liquidity Connector across unnamed liquidity providers, with servers in the LD4 data centre. It also lists CommuniTraders copy trading and MultiMAM managed accounts.\n\nOn costs, the pricing page gives illustrative EURUSD spreads, with a commission from $4 per round turn lot on EDGE, $5 on Classic ILC and no commission on XLev. Spreads on other instruments were not verified. The Tradeview Ltd client agreement charges $50 a month on funded accounts inactive for six months, and treats accounts inactive for a year as dormant. The client carries currency conversion costs.\n\nDeposits can be made by card or digital wallet, cryptocurrency, wire transfer, Neteller and Skrill, with availability depending on entity, account and location. Withdrawals go to a bank account, card, or an alternative method such as Skrill, Neteller or Uphold in the same name as the trading account, and are returned by funding source. Third-party payments are not accepted. Fees are shown per method in the client area and processing times are not published.\n\nThe partner page lists introducing broker, MultiMAM, omnibus and white label options. It publishes no rates, says there is no upfront charge, and gives approval as typically 24 to 48 business hours. We found no promotions, regulatory warnings, news items or review-site figures for Tradeview.\n\nTradeview suits traders who want access to a wide set of institutional-style platforms and ECN-style pricing and who are comfortable checking which entity and regulator apply to them first.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:500",
   "features": [
@@ -35,7 +35,6 @@
     "60+ FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by CIMA",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -167,47 +166,6 @@
     "spreadEURUSD": "From 0.0 pips",
     "executionModel": "ECN / STP / Direct Market Access"
   },
-  "riskAnalysisData": {
-    "tier": "B",
-    "score": 60,
-    "politicalRisk": "Low",
-    "bankruptcyRisk": "Low-Medium",
-    "fundSegregation": true,
-    "segregatedDetails": "Client funds held in segregated accounts; regular audits conducted; MFSA entity provides EU-standard protections",
-    "tierExplanation": "Tradeview Markets is classified as Tier B (Moderate) — the MFSA Malta license provides a meaningful regulatory anchor, and the multi-jurisdictional approach shows regulatory commitment. However, the primary entity in Cayman Islands (CIMA) and lack of FCA/CySEC/ASIC limits the top-tier rating.",
-    "riskFactors": [
-      {
-        "name": "Regulatory Strength",
-        "score": 55,
-        "maxScore": 100,
-        "detail": "MFSA Malta (EU) + CIMA Cayman + LFSA Labuan + FSC Mauritius; no FCA/CySEC/ASIC but MFSA is credible"
-      },
-      {
-        "name": "Financial Stability",
-        "score": 65,
-        "maxScore": 100,
-        "detail": "20+ year track record since 2004; ~200 employees; substantial operational capacity; private company"
-      },
-      {
-        "name": "User Review Sentiment",
-        "score": 55,
-        "maxScore": 100,
-        "detail": "Generally positive for execution quality and platform options; some concerns about offshore primary entity"
-      },
-      {
-        "name": "Operational Track Record",
-        "score": 70,
-        "maxScore": 100,
-        "detail": "Founded 2004; consistent operations for 20+ years; no major regulatory actions or scandals"
-      },
-      {
-        "name": "Fund Safety",
-        "score": 55,
-        "maxScore": 100,
-        "detail": "Segregated accounts with regular audits; MFSA entity provides EU protections; no investor compensation scheme"
-      }
-    ]
-  },
   "faqData": [
     {
       "question": "Is Tradeview Markets a legitimate broker?",
@@ -320,7 +278,7 @@
       "rating": 0,
       "reviews": 434,
       "url": "https://www.trustpilot.com/review/tvmarkets.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -380,7 +338,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "CIMA, Labuan FSA, FSC Mauritius, MFSA, SCA (UAE)",
@@ -503,6 +461,108 @@
     }
   ],
   "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Illustrative EURUSD spread: EDGE 0.2 pip + from $4 round-turn commission; ILC 0.2 pip + $5; XLev 1.0 pip, no commission",
+        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/pricing.md",
+        "checkedAt": "2026-11-04",
+        "document": "pricing page"
+      },
+      "inactivityFee": {
+        "value": "$50 USD per month on funded accounts inactive 6 months (Tradeview Ltd client agreement); accounts inactive 1 year considered dormant",
+        "source": "https://documents-tradeviewmarkets.s3.us-west-1.amazonaws.com/01_Client+Agreement+EN+LTD.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "charged a monthly inactive account fee of $50.00 USD"
+      },
+      "currencyConversionFee": {
+        "value": "Client responsible for currency conversion costs; P&L converted to base currency at each close",
+        "source": "https://www.tradeviewmarkets.com/en/company/facts-policy/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "EDGE",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Classic ILC",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "XLev",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.tradeviewmarkets.com/en/edge/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "cTrader",
+          "Sterling Trader",
+          "Takion",
+          "EQView",
+          "DAS Trader",
+          "CQG Desktop",
+          "MultiCharts"
+        ],
+        "source": "https://www.tradeviewmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/account-rules.md",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "+1000 (advertised)",
+          "forex": 60,
+          "futures": "155 contracts on 13 exchanges"
+        },
+        "source": "https://docs.tradeviewmarkets.com/llms.txt",
+        "checkedAt": "2026-11-04",
+        "quote": "60 forex pairs with ECN pricing; 155 contracts on 13 exchanges (llms.txt descriptions)"
+      },
+      "depositMethods": {
+        "value": [
+          "Card or digital wallet",
+          "Cryptocurrency",
+          "Wire transfer",
+          "Neteller",
+          "Skrill"
+        ],
+        "source": "https://docs.tradeviewmarkets.com/funding-and-transfers/deposits.md",
+        "checkedAt": "2026-11-04",
+        "quote": "Available methods depend on entity, account and location"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Bank account",
+          "Credit/debit card",
+          "Alternative payment method (Skrill, Neteller, Uphold or others), same name as the trading account"
+        ],
+        "source": "https://documents-tradeviewmarkets.s3.us-west-1.amazonaws.com/09_Withdrawal+Policy.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States / US Persons"
+        ],
+        "source": "https://docs.tradeviewmarkets.com/overview/readme.md",
+        "checkedAt": "2026-11-04",
+        "quote": "Tradeview services are not offered in the United States or to US Persons"
+      }
+    },
     "group": [
       {
         "entity": "Tradeview Ltd",
@@ -552,6 +612,169 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800CJHS2WZDN8MT41"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "EDGE",
+          "minDeposit": "not stated",
+          "spreadFrom": "raw, often 0.0 pips; EURUSD illustrative 0.2 pip",
+          "commission": "from $4 per round turn per lot (varies by instrument)",
+          "maxLeverage": "1:100",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "min trade 0.10 lot (micro by permission); .edge symbols; Instant Liquidity Connector"
+        },
+        {
+          "name": "Classic ILC",
+          "minDeposit": "not stated",
+          "spreadFrom": "EURUSD illustrative 0.2 pip",
+          "commission": "$5 per round turn per lot",
+          "maxLeverage": "1:200",
+          "notes": "min trade 0.10 lot"
+        },
+        {
+          "name": "XLev",
+          "minDeposit": "not stated",
+          "spreadFrom": "EURUSD illustrative 1.0 pip",
+          "commission": "None; cost built into spread",
+          "maxLeverage": "1:400",
+          "notes": "min trade 0.01 lot"
+        }
+      ],
+      "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/pricing.md",
+      "checkedAt": "2026-11-04",
+      "quote": "leverage and lot sizes from https://www.tradeviewmarkets.com/en/edge/"
+    },
+    "payments": {
+      "fees": {
+        "value": "Fees shown per method in the client Cabinet; not published publicly",
+        "source": "https://docs.tradeviewmarkets.com/funding-and-transfers/deposits.md",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Not published; withdrawals are FIFO by funding source, third-party payments not accepted",
+        "source": "https://documents-tradeviewmarkets.s3.us-west-1.amazonaws.com/09_Withdrawal+Policy.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Skrill",
+          "Neteller",
+          "Uphold",
+          "cryptocurrency",
+          "bank wire"
+        ],
+        "source": "https://www.tradeviewmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN-style, no dealing desk claimed; EDGE Instant Liquidity Connector routes across multiple liquidity providers",
+        "source": "https://www.tradeviewmarkets.com/en/edge/",
+        "checkedAt": "2026-11-04"
+      },
+      "liquidityProviders": {
+        "value": "Unnamed 'multiple top-tier liquidity providers'",
+        "source": "https://www.tradeviewmarkets.com/en/edge/",
+        "checkedAt": "2026-11-04"
+      },
+      "serverLocations": {
+        "value": "LD4 data centre",
+        "source": "https://www.tradeviewmarkets.com/en/edge/",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01 lot XLev; 0.10 lot ILC and EDGE",
+        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/account-rules.md",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "No numeric levels published; stop-out closes largest loss first",
+        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/account-rules.md",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": "CommuniTraders copy trading and MultiMAM managed accounts",
+        "source": "https://docs.tradeviewmarkets.com/llms.txt",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/account-rules.md",
+        "checkedAt": "2026-11-04",
+        "quote": "MT4 and cTrader accounts are hedging; MT5 netting or hedging chosen at creation"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/account-rules.md",
+        "checkedAt": "2026-11-04",
+        "quote": "EAs (MT4/MT5) and cBots (cTrader) run on all account models"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "All entities (no per-entity split)",
+            "retail": "EDGE 1:100, ILC 1:200, XLev 1:400, dynamic leverage by expos",
+            "professional": "not stated"
+          }
+        ],
+        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/account-rules.md",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "No figures published; 'highly profitable rebate and commission structures'; paid daily",
+        "source": "https://www.tradeviewmarkets.com/en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "No upfront charge; approval typically 24-48 business hours; not offered to US persons; jurisdictional restrictions",
+        "source": "https://docs.tradeviewmarkets.com/introducing-broker/become-an-introducing-broker.md",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "MAM (MultiMAM)",
+          "omnibus",
+          "white label"
+        ],
+        "source": "https://www.tradeviewmarkets.com/en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.tradeviewmarkets.com/en/partners/"
+    },
+    "background": {
+      "founded": {
+        "value": "2004 (operating since)",
+        "source": "https://www.tradeviewmarkets.com/en/company/about-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "headquarters": {
+        "value": "Cayman Islands (Tradeview Ltd., 13 Genesis Close, 4th Floor, Suite 422)",
+        "source": "https://www.tradeviewmarkets.com/en/company/about-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "Not stated",
+        "source": "https://www.tradeviewmarkets.com/en/company/about-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2004",
+          "event": "Tradeview began operating in electronic market access for forex and equities.",
+          "source": "https://www.tradeviewmarkets.com/en/company/about-us/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

@@ -182,5 +182,115 @@
       ],
       "source": "https://search.gleif.org/#/record/213800D63GJ2YBQSBO66"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "USD 1,000"
+          },
+          {
+            "name": "Professional",
+            "minDeposit": "USD 3,000"
+          }
+        ],
+        "source": "https://trustcapitaltc.eu/account-types",
+        "checkedAt": "2026-11-04",
+        "quote": "Minimum Initial Deposit of $1000"
+      },
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5"
+        ],
+        "source": "https://trustcapitaltc.eu/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Google Pay",
+          "Apple Pay",
+          "Credit/Debit Cards (JCC)",
+          "Bank Transfer",
+          "Sepaga",
+          "TripleA (crypto)"
+        ],
+        "source": "https://trustcapitaltc.eu/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Google Pay",
+          "Apple Pay",
+          "Credit/Debit Cards (JCC)",
+          "Bank Transfer",
+          "Sepaga",
+          "TripleA (crypto)"
+        ],
+        "source": "https://trustcapitaltc.eu/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": [
+          "forex",
+          "metals",
+          "commodities",
+          "energy",
+          "indices",
+          "shares",
+          "cryptocurrencies",
+          "400+ instruments"
+        ],
+        "source": "https://trustcapitaltc.eu",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "USD 1,000",
+          "commission": "No commission (commission applies on Crypto and Shares CFDs)",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        },
+        {
+          "name": "Professional",
+          "minDeposit": "USD 3,000",
+          "spreadFrom": "0 pips (raw)",
+          "commission": "$3.5 per lot/side",
+          "platforms": [
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://trustcapitaltc.eu/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "Site states no fees on deposits/withdrawals by broker; card processing fees and bank-transfer fees listed on page; TripleA withdrawal 2.5%",
+        "source": "https://trustcapitaltc.eu/deposit-withdrawal",
+        "checkedAt": "2026-11-04",
+        "quote": "Trust Capital does not charge any fees on deposits or withdrawals."
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Google Pay",
+          "Apple Pay",
+          "Bank transfer",
+          "Sepaga",
+          "TripleA crypto"
+        ],
+        "source": "https://trustcapitaltc.eu/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

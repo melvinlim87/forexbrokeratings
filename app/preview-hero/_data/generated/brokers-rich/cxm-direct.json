@@ -261,5 +261,101 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=CXM%20Securities%20LLC"
     }
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "CXM Prime Ltd",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "platforms": {
+        "value": [
+          "CXM Trader",
+          "TradingView",
+          "MetaTrader 5",
+          "MetaTrader 4",
+          "CXM Hub"
+        ],
+        "source": "https://cxmys.co",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "metals",
+            "energies",
+            "indices",
+            "shares",
+            "crypto",
+            "thematic baskets"
+          ]
+        },
+        "source": "https://cxmys.co",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard"
+        },
+        {
+          "name": "Zero"
+        },
+        {
+          "name": "ECN"
+        },
+        {
+          "name": "CENT"
+        },
+        {
+          "name": "CXM Trader"
+        },
+        {
+          "name": "FIX API"
+        },
+        {
+          "name": "Islamic"
+        },
+        {
+          "name": "PAMM"
+        }
+      ],
+      "source": "https://cxmys.co",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa/Mastercard",
+          "Bank Wire",
+          "E-wallets",
+          "Crypto",
+          "Local banks"
+        ],
+        "source": "https://cxmys.co/global/en/funding/deposits/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  },
+  "news": [
+    {
+      "date": "2026-10-16",
+      "type": "acquisition",
+      "headline": "CXM Group buys TD Markets, a broker with about 50,000 CFD traders",
+      "summary": "CXM Group agreed to buy TD Markets; the brand, team and FSCA licence are set to remain in place.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/exclusive-cxm-group-buys-50k-cfd-traders-heavy-td-markets/",
+      "checkedAt": "2026-11-06"
+    }
   ]
 }

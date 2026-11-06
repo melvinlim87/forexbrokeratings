@@ -141,23 +141,38 @@
   "quickStats": {},
   "statusNote": "CySEC has suspended the Cyprus licence of Exelcius Prime, which ran the 1Market brand, so it cannot take new clients, and 1market.com now shows unrelated gambling content.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2022-11-07",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists 1market.com under “HTTPS://WWW.1MARKET.COM/” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.1MARKET.COM/",
+      "kind": "unauthorised",
+      "domain": "1market.com",
+      "fromWarningList": true
+    },
+    {
+      "date": "2022-10-19",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists 1market.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/www1marketcomfr",
+      "kind": "unauthorised",
+      "domain": "1market.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 1.4,
+      "rating": 0,
       "reviews": 67,
       "url": "https://www.trustpilot.com/review/1market.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=22765"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 1.4,
-        "maxScore": 5,
-        "reviewCount": 67,
-        "url": "https://www.trustpilot.com/review/1market.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "Most unprofessional company with mafia management that should get Karma",
@@ -211,6 +226,6 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

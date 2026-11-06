@@ -182,7 +182,7 @@
       "rating": 4.2,
       "reviews": 41,
       "url": "https://www.trustpilot.com/review/blackwellglobal.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -191,7 +191,7 @@
         "maxScore": 5,
         "reviewCount": 41,
         "url": "https://www.trustpilot.com/review/blackwellglobal.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -245,7 +245,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -265,5 +265,23 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Blackwell%20Global%20Investments%20Limited"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "WebTrader",
+          "Blackwell Invest (social trading app)"
+        ],
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "Forex (50+ pairs per homepage, 60+ per nav), indices, energies, equity CFDs, precious metals, ETFs, commodities",
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

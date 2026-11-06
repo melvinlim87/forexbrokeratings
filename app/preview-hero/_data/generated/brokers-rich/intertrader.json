@@ -3,7 +3,7 @@
   "name": "InterTrader",
   "slug": "intertrader",
   "logo": "/logos/intertrader.png",
-  "rating": 5.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 0,
   "platforms": [
@@ -23,7 +23,6 @@
     "45+ FX pairs, CFDs on stocks, indices, commodities, crypto, spread betting"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -157,47 +156,53 @@
   "operationalStatus": "operating",
   "statusNote": "Intertrader's website responds, and 2024 reviews describe it as active under Alvar Financial Services Limited; The regulatory claims conflict across sources.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2024-05-31",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists intertrader.com under “https://www.intertrader.com” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.intertrader.com",
+      "kind": "unauthorised",
+      "domain": "intertrader.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.7,
-      "reviews": 328,
+      "rating": 0,
+      "reviews": 332,
       "url": "https://www.trustpilot.com/review/www.intertrader.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=31374"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 4.7,
-        "maxScore": 5,
-        "reviewCount": 328,
-        "url": "https://www.trustpilot.com/review/www.intertrader.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
-        "text": "Not being a technical type,I had trouble logging into my account,an email asking for advice was soon returned and a phone call from Ovidiu,who patiently talked me through it,step by step... Excellent...",
+        "text": "Very quick response from Vavara at Intertrader and sorted out my issue very quickly and professionally",
         "source": "Trustpilot",
-        "date": "12 Oct 2026",
+        "date": "1 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6acd0608adc0e62735161855"
+        "url": "https://www.trustpilot.com/reviews/6ae7aab245623f434ab583ee"
       },
       {
-        "text": "The operator, Ovidiu was incredibly polite. On both the occasions in which I spoke with him, he was able to satisfy my query, and more importantly make a decision regarding my account that left me most pleased. …",
+        "text": "The support staff were very helpful and reactive especially Ovidiu. His advise save me money ;)",
         "source": "Trustpilot",
-        "date": "5 Oct 2026",
+        "date": "26 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac3a0b798505e8700bb395b"
+        "url": "https://www.trustpilot.com/reviews/6adf18b66da299635d4d2fc8"
       },
       {
-        "text": "I've just joined InterTrader and I was welcomed and supported by Ovidiu to complete my KYC. Ovidiu was most helpful and answered my questions. Thank you so much.",
+        "text": "very helpful service with clear instructions",
         "source": "Trustpilot",
-        "date": "2 Oct 2026",
+        "date": "17 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6abfd62fdec8ec6a415e60c8"
+        "url": "https://www.trustpilot.com/reviews/6ad36a4b9946f19579080ca5"
       },
       {
         "text": "I opened an account with Intertrader and experienced a deletion of $8,515 in profits on Aug. 17, 2024, from my trades. I requested a reversal, but it was not processed. …",
@@ -215,6 +220,6 @@
       "offTopicSkipped": 31,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

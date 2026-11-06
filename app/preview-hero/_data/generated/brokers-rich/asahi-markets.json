@@ -1,0 +1,111 @@
+{
+  "slug": "asahi-markets",
+  "name": "Asahi Markets (ASAHI FX)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.asahimarkets.co.jp",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MetaTrader 5"
+  ],
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "あさひマーケッツ株式会社",
+      "licenseNumber": "関東財務局長(金商)第250号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Registered"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "JFSA",
+    "platforms": "MetaTrader 5"
+  },
+  "pros": [],
+  "regulations": [
+    "JFSA"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "withdrawalFee": {
+        "value": "Free",
+        "source": "https://www.asahimarkets.co.jp/mt5/index.html",
+        "checkedAt": "2026-11-04",
+        "quote": "口座開設手数料・取引手数料・出金手数料もすべて無料です。"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Individual account",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Corporate account (法人口座)",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.asahimarkets.co.jp/mt5/index.html",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5 (PC and smartphone)"
+        ],
+        "source": "https://www.asahimarkets.co.jp",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank transfer to designated account",
+          "Quick deposit"
+        ],
+        "source": "https://www.asahimarkets.co.jp/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 32,
+          "note": "32 currency pairs, from 1,000 units"
+        },
+        "source": "https://www.asahimarkets.co.jp",
+        "checkedAt": "2026-11-04",
+        "quote": "32通貨ペアを1000通貨からお取引いただけます"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank transfer to designated account",
+          "Quick deposit"
+        ],
+        "source": "https://www.asahimarkets.co.jp",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "1,000 currency units",
+        "source": "https://www.asahimarkets.co.jp/mt5/index.html",
+        "checkedAt": "2026-11-04",
+        "quote": "32種類の通貨ペアを1000通貨からお取引いただけます。"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.asahimarkets.co.jp/mt5/index.html",
+        "checkedAt": "2026-11-04",
+        "quote": "エキスパートアドバイザー（EA）を使った自動売買が可能です。"
+      }
+    }
+  }
+}

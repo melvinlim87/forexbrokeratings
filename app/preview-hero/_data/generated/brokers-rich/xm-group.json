@@ -6,8 +6,8 @@
   "rating": 7.8,
   "reviews": "verified investigation",
   "type": "broker",
-  "description": "XM Group is one of the world's largest retail forex brokers with 10M+ clients across 190+ countries. Founded in 2009 and regulated by CySEC #120/10, ASIC #443670, and IFSC Belize, XM offers an ultra-low $5 minimum deposit on Micro and Standard accounts. Spreads start from 0.6 pips on the Ultra Low account with zero commission. The broker is known for generous deposit bonuses, a $30 no-deposit bonus for new accounts, and comprehensive educational resources including daily webinars in 20+ languages. Copy trading and MAM/PAMM accounts are available.",
-  "fullReview": "XM Group has grown to serve over 10 million clients globally, making it one of the most popular retail forex brokers. The $5 minimum deposit and $30 no-deposit bonus lower the barrier to entry for beginners. CySEC and ASIC regulation provide solid Tier-1 coverage for EU and Australian clients, though most global clients are onboarded to the IFSC Belize offshore entity. The Ultra Low account offers competitive spreads with zero commission. Educational resources are a genuine strength — daily webinars in 20+ languages, video tutorials, and market analysis help new traders learn. However, the offshore entity for most global clients, above-average standard spreads, and limited platform selection (MT4/MT5 only) are drawbacks. Best for beginners who value educational support and low entry costs.",
+  "description": "XM Group is a Cyprus-based broker founded in 2009 with entities confirmed on the CySEC, ASIC, DFSA, FSA Seychelles, FSC Belize and CMA Kenya registers in October 2026. Its site blocked our checks, so costs are unverified. The Philippine securities regulator issued a cease-and-desist order in 2025.",
+  "fullReview": "XM Group is a broker founded in 2009 and headquartered in Cyprus, with Limassol named as the city, though the city was not confirmed in 2026 sources. The parent is Trading Point Holdings Ltd, a private company, and offices are listed in Limassol, Sydney, Belize and Athens. The broker's site, xm.com, returned access errors on every page we tried, so this review rests on regulator registers and third-party sources rather than the broker's own pages.\n\nRegulation spans many entities, confirmed on regulator registers on 16 October 2026. Trading Point Of Financial Instruments Ltd is regulated by CySEC; the ESMA register lists the firm as active and the broker's quoted number 120/10 fits its 2010 authorisation, though the register does not display it. TRADING.COM MARKETS PTY LTD is regulated by ASIC under AFSL 443670, and was named Trading Point of Financial Instruments Pty Ltd until 27 November 2024. Trading Point MENA Limited is regulated by the DFSA under reference F003484, with a retail endorsement. XM (SC) Limited is regulated by the FSA Seychelles as a securities dealer, XM Global Limited by the FSC Belize under registration 8557558, and TPXMGLOBAL Kenya Limited by the CMA Kenya under licence 233. XM Financial Products Promotion L.L.C holds a Category 5 licence on the UAE register, which covers introduction and promotion and, according to the register notice, does not cover brokerage in derivatives or spot forex. Licences from the FSCA and FSC Mauritius are claimed by the broker and could not be checked, because the FSCA register was unreachable and FSC Mauritius blocks automated access.\n\nOn 7 November 2025 the Philippine securities regulator issued a cease-and-desist order against XM Group entities, reported by Manila Bulletin, citing missing local registration and a secondary licence to offer securities in that country. This is the only regulatory notice we found for XM Group, and the sources we have do not say whether it was resolved.\n\nBecause the entity matters, check which one would serve you. The listed leverage is up to 1:1000, and limits can differ by entity. We have no sourced details on compensation schemes or segregation for XM, so check the entity terms before funding.\n\nTrading terms were not verified from the broker's site. XM lists a minimum deposit of $5, a listed spread of 0.6 pips on the Ultra Low account and 1.6 pips on Standard, MT4 and MT5 plus an XM web platform and mobile app, and about 1,400 instruments across forex, stocks, indices, commodities, crypto and energies. Treat those figures as unverified as of November 2026. Payment methods, withdrawal times, account fees and a partner programme were not read. XM does not serve clients in the United States, Canada, Japan or Israel. Region-specific bonuses, including no-deposit and loyalty offers, are listed by a review site, which says they are not available to CySEC and DFSA clients and gives no live offers, so we treat them as unverified.\n\nNo review-site figures were available. XM may suit traders who want a broker with a wide spread of regulated entities, provided they confirm the entity, the leverage limit and the current account terms on the broker's own site before depositing.",
   "_provenance": {
     "sources": [
       {
@@ -609,6 +609,24 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2025-06-20",
+        "regulator": "MAS / Singapore Police Force",
+        "type": "licence-action",
+        "summary": "Singapore blocked access to the XM website for Singapore residents from 20 June 2025, finding it breached the Securities and Futures Act.",
+        "source": "https://www.mas.gov.sg/news/media-releases/2025/blocking-of-unregulated-overseas-online-trading-platforms",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2015",
+        "regulator": "ASIC",
+        "type": "sanction",
+        "summary": "ASIC announced that Trading Point of Financial Instruments Ltd (XM.com) and FIBO Group Ltd agreed to stop providing unlicensed FX services to Australians.",
+        "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2015-releases/15-233mr-two-overseas-entities-agree-to-stop-providing-unlicensed-fx-services",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "group": [
       {
         "entity": "TRADING.COM MARKETS PTY LTD",
@@ -689,5 +707,16 @@
         "source": "https://search.gleif.org/#/record/213800IBRG6KD2LQBK82"
       }
     ]
-  }
+  },
+  "news": [
+    {
+      "date": "2025-11-07",
+      "type": "warning",
+      "headline": "Philippine SEC cease-and-desist order names XM Group entities",
+      "summary": "The Philippine SEC issued a cease-and-desist order dated 7 November 2025 against XM Group entities for lacking local registration and a secondary licence to offer securities.",
+      "publisher": "Manila Bulletin",
+      "url": "https://mb.com.ph/2025/12/12/sec-issues-cease-and-desist-order-against-brokerage-firm-xm",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

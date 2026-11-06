@@ -183,5 +183,45 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/06707165"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "CPT MARKETS UK LIMITED",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4"
+        ],
+        "source": "https://www.cptmarkets.co.uk",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "offered as CFD",
+          "indices": "offered as CFD",
+          "commodities": "offered as CFD"
+        },
+        "source": "https://www.cptmarkets.co.uk",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/cpt-markets/id6745247237",
+        "rating": 5,
+        "ratingCount": 3,
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

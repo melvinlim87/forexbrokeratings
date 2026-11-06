@@ -15,7 +15,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUp, Mic, MicOff, Volume2, VolumeX, X } from 'lucide-react';
 import { AtlasBlock } from './AtlasBlocks';
 import { ask, buildAliases, EXAMPLES, type Answer, type AtlasIndex } from './engine';
-import { loadAtlasIndex, useStill } from './atlasIndex';
+import { loadAtlasIndex, useLite, useStill } from './atlasIndex';
 import type { CoreReg, CoreState } from './AtlasCore';
 
 const AtlasCore = dynamic(() => import('./AtlasCore'), { ssr: false, loading: () => null });
@@ -39,6 +39,7 @@ const ALERT_TONE: Record<string, string> = { flagged_scam: 'bg-atl-red', ceased:
 
 export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, alerts }: ConsoleProps) {
   const still = useStill();
+  const lite = useLite();
   const [idx, setIdx] = useState<AtlasIndex | null>(null);
   const [loadError, setLoadError] = useState(false);
   const [q, setQ] = useState('');
@@ -223,9 +224,9 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
 
         {/* Centre: the core and the command line */}
         <div className="order-1 flex flex-col items-center lg:order-2">
-          <div className="relative aspect-square w-full max-w-[560px]">
+          <div className="relative aspect-square w-full max-w-[300px] sm:max-w-[460px] lg:max-w-[560px]">
             {/* Static instrument drawing: shows before WebGL and is the fallback without it. */}
-            {coreOk !== true && (
+            {(coreOk !== true || lite !== false) && (
               <svg viewBox="0 0 400 400" className="absolute inset-0 h-full w-full" aria-hidden="true">
                 <defs><radialGradient id="atl-halo"><stop offset="0" stopColor="#64C8FF" stopOpacity=".22" /><stop offset="1" stopColor="#64C8FF" stopOpacity="0" /></radialGradient></defs>
                 <circle cx="200" cy="200" r="190" fill="url(#atl-halo)" />
@@ -238,7 +239,7 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
                 </g>
               </svg>
             )}
-            {coreOk !== false && (
+            {coreOk !== false && lite === false && (
               <AtlasCore state={core} regs={regs} highlight={highlight} still={still} onReady={setCoreOk} />
             )}
             <p className="pointer-events-none absolute inset-x-0 bottom-[6%] text-center text-[13px] text-atl-steel" aria-live="polite">

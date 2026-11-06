@@ -16,8 +16,8 @@
     "FSA Seychelles"
   ],
   "bestFor": "New Listing",
-  "description": "NordFX (est. 2008) is a long-established offshore broker offering forex and CFD trading via MT4 and MT5. With an $10 minimum deposit and leverage up to 1:1000, it's accessible for traders with limited capital. However, regulation is limited to St. Lucia IBC and SVG registration — neither provides meaningful regulatory oversight for forex trading. The 18+ year track record provides some credibility, but the lack of Tier 1 regulation remains a significant concern.",
-  "fullReview": "NordFX has been operating since 2008, giving it an 18+ year track record that provides some credibility. The $10 minimum deposit and 1:1000 leverage make it accessible. However, the regulatory situation is concerning — NordFX operates under St. Lucia IBC registration and SVG registration, neither of which provides meaningful forex broker regulation. There is no Tier 1 or Tier 2 regulatory oversight. The instrument range is limited (~100), and platform options are restricted to MT4/MT5. Best for traders in developing markets who prioritize low costs over regulatory protection.",
+  "description": "NordFX offers MT4 and MT5 from offshore entities. Its FSA Seychelles listing was confirmed on the register in October 2026; the FSC Mauritius licence is claimed and not confirmed, and a former CySEC licence was revoked.",
+  "fullReview": "NordFX says it was founded in 2008. Its site describes NordFX LTD as part of Nord Group, with a registered office in Rodney Bay, Saint Lucia, and a second company, Nord Premium LTD, in Ebene, Mauritius. The broker serves clients through offshore entities, and does not accept residents of the USA, Canada, the EU or Japan. That is worth stating up front because the group has changed structure over time.\n\nThe history matters. NFX Capital CY Ltd, later named Inveza Capital Ltd, held a CySEC licence numbered 209/13, which was revoked; the entity lost its authorisation in 2022. In December 2023 the Vanuatu operator moved to Saint Lucia, and Finance Magnates reported that FinTelegram, a private research site, rated the move Red Compliance and said clients contract with an unregulated offshore entity. NordFX LTD in Saint Lucia is a registration only, not a financial licence.\n\nThe confirmed item is Maximus Global Limited, which is listed on the FSA Seychelles Securities Dealer list, checked on 16 October 2026, with the trade names MGX BROKERS and NordFX and the domain nordfx.sc. The list shows the firm and does not show licence numbers. Nord Premium LTD says it holds an FSC Mauritius licence, which is claimed and not confirmed because that register is blocked to automated checks. A third-party aggregator also reports that NordFX appears on Malaysia's Securities Commission investor alert list and the Reserve Bank of India alert list; we have not checked either list at source.\n\nThe broker offers four accounts. MT4 Pro is the entry account, at the minimum deposit of 10, and the MT4 Zero, MT5 Pro and MT5 Zero accounts need larger deposits. Pro accounts are listed without commission, and Zero accounts charge a commission on each side of a trade and state access to interbank liquidity. We did not verify typical spreads from an official cost document, so we make no claim on trading costs. The broker advertises leverage of up to 1:1000 on all accounts. About 100 instruments are listed, with more than 30 forex pairs on the site. Expert advisors are supported, and MT4 supports copying other traders.\n\nPayments are broad. The broker lists Skrill, Neteller, Visa and Mastercard, USDT, USDC, Bitcoin, Binance Pay and many regional wallets and bank methods. Most deposits and e-wallet withdrawals are said to be almost instant, bank transfers can take up to 24 hours, and crypto depends on the blockchain. Deposits are mostly free, with small fees on Skrill and Neteller. Withdrawals cost 1% on Skrill, 2% on Neteller, nothing for crypto and between 1.5% and 4% on local methods.\n\nClient protection is limited by what we could confirm. The broker says client funds are segregated, but no regulator verifies this, and we found no investor compensation scheme and no stated negative balance protection.\n\nPromotions include Oil Loss Cover, which credits back up to $100 on a first eligible losing Brent or WTI trade for new verified clients depositing at least $500, and a Margin Call Bonus of non-withdrawable credit capped at $5,000 per account for verified Pro-account clients. These are broker offers with conditions.\n\nOn 4 November 2026 Trustpilot showed 4.4 out of 5 from 70 reviews, a small base. Of six one- and two-star reviews between February 2024 and April 2026, four mentioned withdrawal delays or refusals and three platform or login problems.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:1000",
   "features": [
@@ -272,7 +272,7 @@
       "rating": 4.4,
       "reviews": 70,
       "url": "https://www.trustpilot.com/review/www.nordfx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 4 of 6 one- and two-star Trustpilot reviews (Feb 2024 – Apr 2026)",
@@ -285,7 +285,7 @@
         "maxScore": 5,
         "reviewCount": 70,
         "url": "https://www.trustpilot.com/review/www.nordfx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -335,7 +335,7 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Mauritius, FSA Seychelles",
@@ -504,6 +504,203 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/21380072YOYRXZ8TKE88"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "MT5 Pro",
+          "minDeposit": "$50",
+          "spreadFrom": "10 pips (as shown on page)",
+          "commission": "0",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MetaTrader 5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Free margin interest 3.8% annually"
+        },
+        {
+          "name": "MT5 Zero",
+          "minDeposit": "$200",
+          "spreadFrom": "0.0 pips",
+          "commission": "0.0035% per trade each side",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MetaTrader 5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Interbank (ECN) liquidity access; free margin interest 3.8% annually"
+        },
+        {
+          "name": "MT4 Pro",
+          "minDeposit": "$10",
+          "spreadFrom": "10 pips (as shown on page)",
+          "commission": "0",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MetaTrader 4"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "MT4 Zero",
+          "minDeposit": "$100",
+          "spreadFrom": "0.0 pips",
+          "commission": "0.0035% per trade each side",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MetaTrader 4"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Interbank (ECN) liquidity access"
+        }
+      ],
+      "source": "https://nordfx.com/accounts",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Most deposits and e-wallet withdrawals almost instant; bank transfers and some local methods up to 24h; crypto depends on blockchain",
+        "source": "https://nordfx.com/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits mostly free (Skrill 1.50 USD below 20 USD; Neteller 1.50 USD below 40 USD and 4% above). Withdrawals: Skrill 1% (from 0.50), Neteller 2% (from 1), crypto none, local methods 1.5% to 4%.",
+        "source": "https://nordfx.com/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Skrill",
+          "Neteller",
+          "Visa/Mastercard",
+          "USDT (TRC20/BEP20/ERC20)",
+          "USDC",
+          "Bitcoin",
+          "Binance Pay",
+          "bKash",
+          "Nagad",
+          "UnionPay",
+          "Alipay",
+          "WeChat Pay",
+          "UPI",
+          "PayTM",
+          "GPay",
+          "PhonePe",
+          "M-PESA",
+          "TCPay",
+          "JazzCash",
+          "EasyPaisa",
+          "GCash",
+          "PayMaya",
+          "InstaPay",
+          "PESONet",
+          "UPay",
+          "iPay",
+          "MoMo",
+          "ZaloPay",
+          "VietQR",
+          "Online banking and bank transfers (regional)"
+        ],
+        "source": "https://nordfx.com/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "MT4 lists Instant Execution and Market Execution; Zero accounts state interbank (ECN) liquidity access; no further model named",
+        "source": "https://nordfx.com/platforms",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": "MT4 supports copying other traders' transactions; site also mentions a 'Social trading service'",
+        "source": "https://nordfx.com/platforms",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://nordfx.com/platforms",
+        "checkedAt": "2026-11-04",
+        "quote": "page mentions Expert Advisors / robot advisors for automated trading (paraphrase)"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Maximus Global Limited / NordFX",
+            "retail": "1:1000 (all accounts)"
+          }
+        ],
+        "source": "https://nordfx.com/accounts",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "CPA up to $700; IB up to 60% of spread; second level up to 10%; calculator example $10-$12 per lot",
+        "source": "https://nordfxpartners.com?lang=en",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Tracking cookie up to 90 days; commissions accrue in real time, withdrawable any time; EU residents directed to a separate site",
+        "source": "https://nordfxpartners.com?lang=en",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB (spread share)",
+          "CPA affiliate",
+          "Multi-tier IB"
+        ],
+        "source": "https://nordfxpartners.com?lang=en",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://nordfxpartners.com?lang=en"
+    },
+    "promotions": [
+      {
+        "title": "Oil Loss Cover (up to $100 back)",
+        "type": "other",
+        "terms": "Up to $100 credited back on first eligible losing Brent or WTI trade after claiming and activating the coupon; withdrawable with no extra requirement.",
+        "eligible": "New clients, all account types, one deposit of at least $500, verified",
+        "excluded": "None listed",
+        "source": "https://nordfx.com/promo/oil-loss-cover",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Margin Call Bonus (Accumulative Bonus Program)",
+        "type": "bonus",
+        "terms": "Non-withdrawable credit of $5 to $15 per whole lot of completed volume, capped at $5,000 per account, applied after a margin call on request; trades must last 5+ minutes and move 10+ points.",
+        "eligible": "Fully verified clients with Pro accounts opened after program start, registered as participants",
+        "excluded": "Accounts that already got a bonus, accounts that stop out before accrual, requests in non-business hours",
+        "source": "https://nordfx.com/promo/mcb.html",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": 2008,
+        "source": "https://nordfx.com/company",
+        "checkedAt": "2026-11-04",
+        "quote": "Founded in 2008"
+      },
+      "headquarters": {
+        "value": "Not named; NordFX LTD registered office Rodney Bay, Gros-Islet, Saint Lucia; Nord Premium LTD in Ebene, Mauritius",
+        "source": "https://nordfx.com/company",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "NordFX LTD described as part of Nord Group",
+        "source": "https://nordfx.com/company",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

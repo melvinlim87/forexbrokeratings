@@ -24,7 +24,6 @@
     "60+ FX pairs, CFDs on stocks, indices, commodities"
   ],
   "pros": [
-    "Regulated by CySEC",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -162,8 +161,8 @@
     "trustpilot": {
       "rating": 2.9,
       "reviews": 4,
-      "url": "https://www.trustpilot.com/review/fxgrow.com",
-      "checkedAt": "2026-10-16"
+      "url": "https://www.trustpilot.com/review/fxgrow.eu",
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -171,8 +170,8 @@
         "score": 2.9,
         "maxScore": 5,
         "reviewCount": 4,
-        "url": "https://www.trustpilot.com/review/fxgrow.com",
-        "checkedAt": "2026-10-16"
+        "url": "https://www.trustpilot.com/review/fxgrow.eu",
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -200,6 +199,66 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "Bursa-Plus",
+          "FxGrow Trader"
+        ],
+        "source": "https://www.fxgrow.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "Commodities",
+          "Cryptocurrencies",
+          "Energies",
+          "Forex",
+          "Indices",
+          "Metals",
+          "Stocks"
+        ],
+        "source": "https://www.fxgrow.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "$10 per lot commission"
+        },
+        {
+          "name": "Ultra Low",
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "no trading commission"
+        }
+      ],
+      "source": "https://www.fxgrow.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Credit Cards",
+          "Whish",
+          "E-Wallets",
+          "Bank Wire"
+        ],
+        "source": "https://www.fxgrow.com/tools-services/deposit-withdraws",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

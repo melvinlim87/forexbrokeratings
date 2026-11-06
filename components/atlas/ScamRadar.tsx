@@ -91,6 +91,8 @@ export default function ScamRadar({ summary }: { summary: RadarSummary }) {
     const draw = (now: number) => {
       const c = size / 2;
       ctx.clearRect(0, 0, size, size);
+      // Nothing to draw until the box has a real width (hidden or not laid out yet).
+      if (R <= 0) return;
       // Disc.
       const bg = ctx.createRadialGradient(c, c, 0, c, c, R);
       bg.addColorStop(0, 'rgba(100,200,255,0.07)');
@@ -115,7 +117,10 @@ export default function ScamRadar({ summary }: { summary: RadarSummary }) {
         ctx.beginPath(); ctx.moveTo(c, c); ctx.lineTo(c + R * Math.sin(a), c - R * Math.cos(a)); ctx.stroke();
         const m = (((s.start + s.end) / 2) * Math.PI) / 180;
         ctx.fillStyle = 'rgba(234,244,255,0.85)';
-        ctx.fillText(s.source, c + (R + 14) * Math.sin(m), c - (R + 14) * Math.cos(m) + 4);
+        // Keep every label inside the canvas (long names like "Other regulators" clipped on phones).
+        const half = ctx.measureText(s.source).width / 2 + 2;
+        const lx = Math.min(size - half, Math.max(half, c + (R + 14) * Math.sin(m)));
+        ctx.fillText(s.source, lx, c - (R + 14) * Math.cos(m) + 4);
       }
       ctx.textAlign = 'start';
       // Sweep: a fading wedge behind a bright leading edge.
@@ -214,7 +219,8 @@ export default function ScamRadar({ summary }: { summary: RadarSummary }) {
         <canvas
           ref={canvas}
           aria-hidden="true"
-          className="block max-w-full cursor-crosshair touch-manipulation"
+          // Square and full width from the first paint (the script later sets the same size), so the page doesn't jump.
+          className="block aspect-square w-full max-w-full cursor-crosshair touch-manipulation"
           onPointerMove={(e) => { if (e.pointerType === 'mouse') setHover(nearest(e.clientX, e.clientY)); }}
           onPointerLeave={() => setHover(null)}
           onClick={(e) => { const n = nearest(e.clientX, e.clientY); setPicked(n ? n.b : null); }}

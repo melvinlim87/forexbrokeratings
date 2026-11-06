@@ -23,7 +23,6 @@
     "40+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -162,7 +161,7 @@
       "rating": 1.9,
       "reviews": 28,
       "url": "https://www.trustpilot.com/review/www.dollarsmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -171,7 +170,7 @@
         "maxScore": 5,
         "reviewCount": 28,
         "url": "https://www.trustpilot.com/review/www.dollarsmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -227,6 +226,69 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "15 USD"
+          },
+          {
+            "name": "Plus",
+            "minDeposit": "50 USD"
+          }
+        ],
+        "source": "https://www.dollarsmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.dollarsmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 64,
+          "commodities": 5,
+          "indices": 12,
+          "crypto": 5,
+          "note": "Standard account; Plus lists 107 pairs, 14 metals, 14 indices, 104 crypto, 158 shares, 7 ETFs, 3 energy"
+        },
+        "source": "https://www.dollarsmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "15 USD"
+        },
+        {
+          "name": "Plus",
+          "minDeposit": "50 USD"
+        }
+      ],
+      "source": "https://www.dollarsmarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Instant bank transfer",
+          "Cryptocurrency (B2BinPay)",
+          "Mastercard",
+          "Visa"
+        ],
+        "source": "https://www.dollarsmarkets.com/deposit-and-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

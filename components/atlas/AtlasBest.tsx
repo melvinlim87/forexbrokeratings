@@ -69,7 +69,7 @@ export default function AtlasBest({ tabs }: { tabs: BestTab[] }) {
                 </td>
                 <td className={`tnum px-2 py-3 ${strong('md')}`}>{b.md ? money(b.md) : 'None'}</td>
                 <td className={`tnum px-2 py-3 ${strong('cost')}`}>
-                  {b.cost !== null ? <>{money(b.cost, 2)} <span className="text-[12px] font-normal text-atl-steel">({b.sp} pips{b.cost > (b.sp ?? 0) * 10 + 0.001 ? ' + comm.' : ''})</span></> : '—'}
+                  {b.cost !== null ? <>{money(b.cost, 2)} <span className="text-[12px] font-normal text-atl-steel">({b.sp} pips{b.cost > (b.sp ?? 0) * 10 + 0.001 ? ' + comm.' : ''})</span></> : 'Not listed'}
                 </td>
                 <td className="px-4 py-3 text-right"><Link href={(brokerPath(b.slug) ?? '/brokers/')} className="atl-link">Review</Link></td>
               </tr>

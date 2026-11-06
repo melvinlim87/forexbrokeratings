@@ -8,10 +8,13 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import RelatedLinks from '@/components/seo/RelatedLinks';
+import { comparePath } from '@/lib/routes';
+import { buildMetadata, fitDescription, ORG_ID } from '@/lib/seo';
 import PropFirmReview from '@/app/preview-hero/_components/PropFirmReview';
 import generatedPropFirmsJson from '@/app/preview-hero/_data/generated/prop-firms.json';
 
-import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site.mjs';
+import { SITE_NAME, absoluteUrl } from '@/lib/site.mjs';
 import { reviewPages } from '@/lib/review-pages.mjs';
 
 const YEAR       = new Date().getFullYear();
@@ -56,6 +59,10 @@ function loadRichFirm(slug: string): Record<string, unknown> | null {
 /* ------------------------------------------------------------------ */
 
 function buildDescription(firm: HeroFirm, rich: Record<string, unknown> | null): string {
+  return fitDescription(buildDescriptionRaw(firm, rich));
+}
+
+function buildDescriptionRaw(firm: HeroFirm, rich: Record<string, unknown> | null): string {
   const desc = typeof rich?.description === 'string' ? rich.description
              : typeof rich?.summary === 'string'     ? rich.summary
              : '';
@@ -104,14 +111,6 @@ function buildJsonLd(firm: HeroFirm, rich: Record<string, unknown> | null): obje
   const tpCount   = trustData?.trustpilot_review_count ?? (rich?.userReviewsData as any)?.trustpilot?.reviews;
 
   const graph: object[] = [
-    /* Organisation */
-    {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: SITE_NAME,
-      url: absoluteUrl('/'),
-    },
-
     /* Prop firm as a FinancialService */
     {
       '@type': 'FinancialService',
@@ -121,15 +120,7 @@ function buildJsonLd(firm: HeroFirm, rich: Record<string, unknown> | null): obje
       url: firm.affiliateUrl ?? undefined,
       foundingDate: firm.founded ?? undefined,
       areaServed: 'Worldwide',
-      ...(tpRating && tpCount && {
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: String(tpRating),
-          reviewCount: String(tpCount),
-          bestRating: '5',
-          worstRating: '1',
-        },
-      }),
+      // No aggregateRating: the only ratings held are Trustpilot's, a third party's. Ours is on the Review below.
     },
 
     /* Our editorial Review */
@@ -142,14 +133,10 @@ function buildJsonLd(firm: HeroFirm, rich: Record<string, unknown> | null): obje
       dateModified:  firm.lastVerified,
       author: {
         '@type': 'Organization',
-        '@id': `${SITE_URL}/#organization`,
+        '@id': ORG_ID,
         name: SITE_NAME,
       },
-      publisher: {
-        '@type': 'Organization',
-        '@id': `${SITE_URL}/#organization`,
-        name: SITE_NAME,
-      },
+      publisher: { '@id': ORG_ID },
       itemReviewed: { '@id': url },
       reviewRating: {
         '@type': 'Rating',
@@ -208,35 +195,27 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const priced = (firm as { pricingVerified?: boolean }).pricingVerified === true;
   const title = `${firm.name} Review ${YEAR}: ${priced ? 'Rules, Payouts and Prices' : 'Rules and Payouts'}`;
   const desc  = buildDescription(firm, rich);
-  const url   = `/prop-firms/${firm.slug}/`;
-
-  return {
+  const meta = buildMetadata({
+    path: `/prop-firms/${firm.slug}/`,
     title,
     description: desc,
+    type: 'article',
+    published: firm.lastVerified || undefined,
+    modified: firm.lastVerified || undefined,
     keywords: buildKeywords(firm),
-    authors: [{ name: SITE_NAME, url: absoluteUrl('/') }],
-    openGraph: {
-      title,
-      description: desc,
-      url,
-      siteName: SITE_NAME,
-      type: 'article',
-      publishedTime: firm.lastVerified,
-      modifiedTime:  firm.lastVerified,
-    },
-    twitter: {
-      card: 'summary',
-      title,
-      description: desc,
-    },
-    alternates: { canonical: url },
-    robots: { index: true, follow: true },
-  };
+  });
+  return { ...meta, authors: [{ name: SITE_NAME, url: absoluteUrl('/') }] };
 }
 
 export default function PropFirmReviewPage({ params }: { params: { slug: string } }) {
   const summary = ALL_FIRMS.find((f) => f.slug === params.slug);
   if (!summary) notFound();
+  // Three other firms with a review page, closest in rating (ties by name): plain links, no claims.
+  const pages = new Set(reviewPages().firmPages);
+  const similar = ALL_FIRMS
+    .filter((f) => f.slug !== summary.slug && pages.has(f.slug) && typeof f.rating === 'number')
+    .sort((a, b) => Math.abs((a.rating as number) - (summary.rating as number)) - Math.abs((b.rating as number) - (summary.rating as number)) || a.name.localeCompare(b.name))
+    .slice(0, 3);
 
   const rich   = loadRichFirm(params.slug);
   const jsonLd = buildJsonLd(summary, rich);
@@ -248,6 +227,14 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <PropFirmReview summary={summary} rich={rich} />
+      <RelatedLinks title={`More on ${summary.name}`} groups={[
+        { heading: 'Compare', links: similar.map((f) => ({ name: `${summary.name} vs ${f.name}`, href: comparePath(summary.slug, f.slug) })) },
+        { heading: 'Similar prop firms', links: similar.map((f) => ({ name: `${f.name} review`, href: `/prop-firms/${f.slug}/` })) },
+        { heading: 'Explore', links: [
+          { name: 'All prop firms', href: '/prop-firms/' }, { name: 'Prop-firm discount codes', href: '/promotions/' },
+          { name: 'Broker Watch', href: '/watch/' }, { name: 'How we rate', href: '/methodology/' },
+        ] },
+      ]} />
     </>
   );
 }

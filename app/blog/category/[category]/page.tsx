@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { articlesMeta, getArticlesByCategory, getCategories } from '@/lib/articles-meta';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -42,11 +43,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = CATEGORY_MAP[category];
   if (!cat) return { title: 'Category Not Found' };
   const n = getArticlesByCategory(cat.filter).length;
-  return {
+  return buildMetadata({
+    path: `/blog/category/${category}/`,
     title: `${cat.display}: ${n} Forex Broker Articles for 2026`,
     description: `${SUMMARY[category]} ${n} articles. Broker data last verified ${checkedDate}.`,
-    alternates: { canonical: `/blog/category/${category}/` },
-  };
+  });
 }
 
 export default async function BlogCategoryPage({ params }: Props) {

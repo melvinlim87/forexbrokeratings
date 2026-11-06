@@ -23,7 +23,6 @@
     "Binary options, knock-outs, call spreads on FX, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by CFTC",
     "Low entry barrier",
     "Supports Nadex Platform"
   ],
@@ -159,7 +158,7 @@
       "rating": 1.4,
       "reviews": 216,
       "url": "https://www.trustpilot.com/review/nadex.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -168,7 +167,7 @@
         "maxScore": 5,
         "reviewCount": 216,
         "url": "https://www.trustpilot.com/review/nadex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -226,6 +225,20 @@
       "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "withdrawalMethods": {
+        "value": [
+          "ACH (US residents)",
+          "Wire transfer",
+          "Debit card",
+          "International bank transfer (non-US)"
+        ],
+        "source": "https://www.nadex.com/funding",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

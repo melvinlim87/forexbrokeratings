@@ -24,8 +24,8 @@
     "CIRO"
   ],
   "bestFor": "New Listing",
-  "description": "OANDA is one of the most trusted and longest-established names in online forex trading. With 30 years of history, six confirmed Tier-1 regulatory licenses, and the rare distinction of CFTC/NFA registration in the United States, OANDA offers regulatory credibility that few brokers can match. For US-based traders, OANDA is one of the best options available — the ability to trade forex with a fully regulated, NFA-registered broker with $0 minimum deposit makes it the default choice for many American traders. The Elite Trader program adds genuine value for high-volume North American clients. The OANDA Trade platform features TradingView-powered charting with a clean interface. Algo Labs API provides algorithmic trading capabilities. Free deposits and withdrawals on all supported methods keep costs transparent.",
-  "fullReview": "OANDA is one of the most trusted and longest-established names in online forex trading. With 30 years of history, six confirmed Tier-1 regulatory licenses, and the rare distinction of CFTC/NFA registration in the United States, OANDA offers a level of regulatory credibility that few brokers can match. For US-based traders, OANDA is one of the best options available. The ability to trade forex with a fully regulated, NFA-registered broker — with $0 minimum deposit — makes it the default choice for many American traders. However, outside the US, OANDA's value proposition is less compelling. The Standard account spreads are notably wider than what brokers like Pepperstone or IC Markets offer. The Core Pricing account, which requires a $10,000 deposit, addresses this.",
+  "description": "OANDA runs separate regulated entities in the US, UK, EU, Japan, Australia, Canada and the BVI, each confirmed on registers in October 2026. Prop firm FTMO completed its purchase of the group on 1 December 2025.",
+  "fullReview": "OANDA says it was founded in 1996, and in 2001 launched what it describes as the first online retail forex platform. It is a group of separate companies, and the one that serves you depends on where you live. As of November 2026 the group is owned by the Czech prop firm FTMO, which closed its purchase of OANDA Global Corporation from CVC on 1 December 2025. FTMO has said OANDA continues as a standalone business, and Finance Magnates reported the price as USD 422 million, a figure FTMO has not disclosed itself.\n\nWe checked registers on 16 October 2026. OANDA Corporation is an NFA member approved as a futures commission merchant and retail foreign exchange dealer in the United States. OANDA Europe Limited is authorised on the FCA register under reference 542574, directly authorised, and serves UK clients. OANDA TMS Brokers SA appears on the ESMA register as an active Polish investment firm supervised by KNF, authorised on 26 April 2004; its Spanish branch is listed as inactive after withdrawal on 30 January 2026. OANDA Japan Inc. is on the Japanese FSA list as a Type I financial instruments business operator. OANDA Australia Pty Ltd is a current ASIC licensee under AFSL 412981. OANDA (Canada) Corporation ULC is listed by CIRO as an investment dealer. OANDA Global Markets Limited is listed as a currently regulated entity by the BVI Financial Services Commission for investment business dealing as principal, and the broker's international English site promotes its offers on that entity's pages. OANDA Asia Pacific Pte Ltd says it holds a MAS Capital Markets Services licence, which is claimed and not confirmed because the MAS site blocked our automated check.\n\nOANDA has also faced regulatory actions. In May 2025 the NFA ordered OANDA Corporation to pay USD 600,000 plus customer restitution over net capital shortfalls, an offset with an affiliate, under-collected security deposits and supervision failings, settled without admitting or denying. In August 2020 the CFTC imposed a USD 500,000 civil penalty for capital, reporting and supervision violations. On 22 October 2026 Finance Magnates reported that OANDA Japan held withdrawals after a hack at a server host used by FX traders. We did not find the outcome in the sources we reviewed.\n\nThe broker lists OANDA Trade apps, MT4, MT5 on selected entities and TradingView, with about 4,172 instruments listed. The listed minimum deposit is 0, though the international Premium Trader and Premium Plus Trader tiers require large deposits or trading volume. The headline leverage figure is up to 1:50, and leverage varies by entity and client type. The terms of the international entity state that OANDA acts as principal or as agent. MQL5 expert advisors are supported on MT5. We did not verify spreads or commissions from an official cost document, so we make no claim on trading costs.\n\nFor UK clients of OANDA Europe Limited the FSCS limit is £85,000 per person, per firm. We found no compensation scheme or negative balance protection stated for the other entities.\n\nDeposits can be made by Visa, Mastercard, bank transfer, Wise, Skrill, Neteller and local methods in some countries. Card deposits are typically visible within one business day, and withdrawals are returned to the source of funds.\n\nOANDA's international site advertises a double welcome bonus of up to USD 888 plus USD 888 until 31 December 2026, a gold-trading bonus of up to USD 888 for new clients, and a free 12-month TradingView subscription for trading USD 10 million until 31 March 2027. The contracting entity, eligible countries and withdrawability are in terms we did not retrieve. These are broker offers, so read the terms.\n\nOn 4 November 2026 Trustpilot showed 3.5 out of 5 from 1,243 reviews. Of 30 one- and two-star reviews between February and November 2026, 13 mentioned unhelpful or unresponsive support and 10 withdrawal delays or refusals. These are reviewers' claims, not findings by us.",
   "spreads": "From 0.8 pips",
   "leverage": "Up to 1:50",
   "features": [
@@ -71,16 +71,15 @@
     },
     {
       "name": "OANDA Asia Pacific Pte Ltd",
-      "status": "unverified",
-      "licenseType": "Capital Markets Services License",
+      "status": "regulated",
+      "licenseType": "Capital Markets Services licence · register lists the firm, not the number",
       "licenseNumber": "MAS Co. reg. 200704926K, holds CMS licence",
       "regulator": "MAS",
       "country": "Singapore",
       "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://www.forexbrokers.com/reviews/oanda",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/1792-OANDA-Asia-Pacific-Pte-Ltd",
+      "checkedAt": "2026-11-06"
     },
     {
       "name": "OANDA GLOBAL MARKETS LIMITED",
@@ -199,12 +198,13 @@
     {
       "regulator": "MAS",
       "entity": "OANDA Asia Pacific Pte Ltd",
-      "licenseNumber": "Co. reg. 200704926K, holds CMS licence",
-      "status": "unverified",
-      "source": "https://www.forexbrokers.com/reviews/oanda",
-      "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-16",
-      "note": "eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "licenseNumber": "MAS Co. reg. 200704926K, holds CMS licence",
+      "status": "regulated",
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/1792-OANDA-Asia-Pacific-Pte-Ltd",
+      "checkOutcome": "confirmed",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Capital Markets Services Licensee (entry updated 25 Aug 2026)",
+      "note": "MAS Financial Institutions Directory (read 2026-11-06; entry last updated 25 Aug 2026): OANDA Asia Pacific Pte. Ltd., incorporated in Singapore, Capital Markets Services Licensee: dealing in OTC derivatives contracts; exempt financial adviser. The directory lists the firm and its licence type, not the licence number, so the claimed number \"MAS Co. reg. 200704926K, holds CMS licence\" is not matched digit by digit."
     },
     {
       "regulator": "FSC BVI",
@@ -369,7 +369,7 @@
   "faqData": [
     {
       "question": "Is OANDA a legitimate broker?",
-      "answer": "OANDA holds the following licences, checked on 2026-10-16: OANDA CORPORATION — NFA ID 0325821; OANDA Europe Limited — FCA 542574; OANDA GLOBAL MARKETS LIMITED — FSC BVI SIBA/L/20/1130 (company 2026433); OANDA Japan Inc. — JFSA Kanto Local Finance Bureau (FIBO) No. 2137; OANDA TMS BROKERS SA — KNF KPWiG-4021-54-1/2004; OANDA AUSTRALIA PTY LTD — ASIC AFSL 412981; OANDA (Canada) Corporation ULC — CIRO (no number on record). Also claimed but not yet confirmed on the regulator's register: MAS Co. reg. 200704926K, holds CMS licence. Status: Acquired by Czech prop firm FTMO from CVC Asia Fund IV; Closed 1 Dec 2025 (OANDA Global Corporation). FTMO says OANDA stays a standalone business; BrokerChooser reports ~USD 422m price (FTMO did not disclose). Brand and all regulated entities continue to operate. Always confirm on the regulator’s own register before depositing."
+      "answer": "OANDA holds the following licences, checked on 2026-10-16 and 2026-11-06: OANDA CORPORATION — NFA ID 0325821; OANDA Europe Limited — FCA 542574; OANDA Asia Pacific Pte Ltd — MAS Co. reg. 200704926K, holds CMS licence; OANDA GLOBAL MARKETS LIMITED — FSC BVI SIBA/L/20/1130 (company 2026433); OANDA Japan Inc. — JFSA Kanto Local Finance Bureau (FIBO) No. 2137; OANDA TMS BROKERS SA — KNF KPWiG-4021-54-1/2004; OANDA AUSTRALIA PTY LTD — ASIC AFSL 412981; OANDA (Canada) Corporation ULC — CIRO (no number on record). Status: Acquired by Czech prop firm FTMO from CVC Asia Fund IV; Closed 1 Dec 2025 (OANDA Global Corporation). FTMO says OANDA stays a standalone business; BrokerChooser reports ~USD 422m price (FTMO did not disclose). Brand and all regulated entities continue to operate. Always confirm on the regulator’s own register before depositing."
     },
     {
       "question": "What is the minimum deposit for OANDA?",
@@ -389,7 +389,7 @@
     },
     {
       "question": "Are my funds safe with OANDA?",
-      "answer": "OANDA holds the following licences, checked on 2026-10-16: OANDA CORPORATION — NFA ID 0325821; OANDA Europe Limited — FCA 542574; OANDA GLOBAL MARKETS LIMITED — FSC BVI SIBA/L/20/1130 (company 2026433); OANDA Japan Inc. — JFSA Kanto Local Finance Bureau (FIBO) No. 2137; OANDA TMS BROKERS SA — KNF KPWiG-4021-54-1/2004; OANDA AUSTRALIA PTY LTD — ASIC AFSL 412981; OANDA (Canada) Corporation ULC — CIRO (no number on record). Also claimed but not yet confirmed on the regulator's register: MAS Co. reg. 200704926K, holds CMS licence. Status: Acquired by Czech prop firm FTMO from CVC Asia Fund IV; Closed 1 Dec 2025 (OANDA Global Corporation). FTMO says OANDA stays a standalone business; BrokerChooser reports ~USD 422m price (FTMO did not disclose). Brand and all regulated entities continue to operate. Always confirm on the regulator’s own register before depositing."
+      "answer": "OANDA holds the following licences, checked on 2026-10-16 and 2026-11-06: OANDA CORPORATION — NFA ID 0325821; OANDA Europe Limited — FCA 542574; OANDA Asia Pacific Pte Ltd — MAS Co. reg. 200704926K, holds CMS licence; OANDA GLOBAL MARKETS LIMITED — FSC BVI SIBA/L/20/1130 (company 2026433); OANDA Japan Inc. — JFSA Kanto Local Finance Bureau (FIBO) No. 2137; OANDA TMS BROKERS SA — KNF KPWiG-4021-54-1/2004; OANDA AUSTRALIA PTY LTD — ASIC AFSL 412981; OANDA (Canada) Corporation ULC — CIRO (no number on record). Status: Acquired by Czech prop firm FTMO from CVC Asia Fund IV; Closed 1 Dec 2025 (OANDA Global Corporation). FTMO says OANDA stays a standalone business; BrokerChooser reports ~USD 422m price (FTMO did not disclose). Brand and all regulated entities continue to operate. Always confirm on the regulator’s own register before depositing."
     }
   ],
   "scores": {
@@ -404,6 +404,7 @@
   "licenseNumbers": [
     "NFA ID 0325821",
     "FCA 542574",
+    "MAS Co. reg. 200704926K, holds CMS licence",
     "FSC BVI SIBA/L/20/1130 (company 2026433)",
     "JFSA Kanto Local Finance Bureau (FIBO) No. 2137",
     "KNF KPWiG-4021-54-1/2004",
@@ -429,33 +430,49 @@
   "statusNote": "Acquired by Czech prop firm FTMO from CVC Asia Fund IV; Closed 1 Dec 2025 (OANDA Global Corporation). FTMO says OANDA stays a standalone business; BrokerChooser reports ~USD 422m price (FTMO did not disclose). Brand and all regulated entities continue to operate.",
   "verification": {
     "checkedAt": "2026-10-15",
-    "confirmedLicences": 7,
-    "unverifiedLicences": 1,
+    "confirmedLicences": 8,
+    "unverifiedLicences": 0,
     "corrections": 11,
     "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.5,
-      "reviews": 1239,
+      "reviews": 1243,
       "url": "https://www.trustpilot.com/review/www.oanda.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 14 of 31 one- and two-star Trustpilot reviews (Jan 2026 – Sep 2026)",
-      "Withdrawal delays or refusals: 10 of 31 one- and two-star Trustpilot reviews (Jan 2026 – Sep 2026)"
+      "Unhelpful or unresponsive support: 13 of 30 one- and two-star Trustpilot reviews (Feb 2026 – Nov 2026)",
+      "Withdrawal delays or refusals: 10 of 30 one- and two-star Trustpilot reviews (Feb 2026 – Nov 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.5,
         "maxScore": 5,
-        "reviewCount": 1239,
+        "reviewCount": 1243,
         "url": "https://www.trustpilot.com/review/www.oanda.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "They will not let me withdraw my money. I have tried for nearly a year but they continually block it. They asked for matching statements and names but eve when I provided them they just made up more reasons to refuse. …",
+        "source": "Trustpilot",
+        "date": "2 Nov 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae895ebba586b1d3b6d9546"
+      },
+      {
+        "text": "Exceptional service! Would definitely recommend 😊",
+        "source": "Trustpilot",
+        "date": "24 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6add28b1a107e315dfe342c9"
+      },
       {
         "text": "Regulated and trusted broker. If you k know how to trade, Oanda is where you should be!",
         "source": "Trustpilot",
@@ -471,38 +488,22 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6ab8c58f175077cc72ffa576"
-      },
-      {
-        "text": "Total disaster, money blocked on my account I can't withdraw and the customer support is disgusting!",
-        "source": "Trustpilot",
-        "date": "25 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ab64b883d18a9221d02ceb9"
-      },
-      {
-        "text": "fast service, very happy with response time.",
-        "source": "Trustpilot",
-        "date": "8 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aa04bc09ca6f7107eab4f1a"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 31,
-      "from": "2026-01-19",
-      "to": "2026-09-27",
+      "criticalReviews": 30,
+      "from": "2026-02-21",
+      "to": "2026-11-02",
       "themes": {
-        "support": 14,
+        "support": 13,
         "withdrawal": 10
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 3,
+      "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "lastVerified": "2026-10-15",
   "companyRecords": [
@@ -732,28 +733,61 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2025-05-29",
+        "regulator": "NFA",
+        "type": "fine",
+        "summary": "NFA's Business Conduct Committee accepted a settlement ordering OANDA Corporation to pay a fine; the complaint alleged inadequate supervision, financial-requirement violations including offsetting with an affiliate, and promotional-material breaches. (Scanned decision partly illegible.)",
+        "amount": "USD 600,000",
+        "source": "https://www.nfa.futures.org/BasicNet/regulatory-actions-detail-doc.aspx?docid=5325",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "account": {
       "depositMethods": {
         "value": [
-          "Mastercard/Visa cards",
-          "Bank and WISE transfers",
+          "Visa",
+          "Mastercard",
+          "Bank transfer",
+          "WISE",
           "Skrill",
           "Neteller",
-          "Local methods in some regions"
+          "Local methods (country dependent)"
         ],
         "source": "https://www.oanda.com/bvi-en/cfds/deposits-and-withdrawals/",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-11-04"
       },
       "withdrawalMethods": {
         "value": [
-          "Mastercard/Visa cards",
-          "Bank and WISE transfers",
+          "Visa",
+          "Mastercard",
+          "Bank transfer",
+          "WISE",
           "Skrill",
-          "Neteller"
+          "Neteller",
+          "Local methods in certain African countries"
         ],
         "source": "https://www.oanda.com/bvi-en/cfds/deposits-and-withdrawals/",
-        "checkedAt": "2026-10-22",
-        "quote": "We return all funds to source"
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "OANDA Mobile (iOS/Android)",
+          "TradingView",
+          "MetaTrader 5 (web, desktop, mobile)"
+        ],
+        "source": "https://www.oanda.com/bvi-en/cfds/platforms/",
+        "checkedAt": "2026-11-04",
+        "quote": "Create expert advisors in MQL5 to automate your trading strategies."
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/oanda-forex-trading/id370922777",
+        "rating": 4.74,
+        "ratingCount": 24077,
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -877,6 +911,186 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/5493008VDH0LPUR5EK64"
       }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard Trader (OANDA Global Markets, BVI)",
+          "minDeposit": "No minimum stated; available to all clients",
+          "notes": "Package for new clients is set by initial deposit"
+        },
+        {
+          "name": "Premium Trader (OANDA Global Markets, BVI)",
+          "minDeposit": "USD 10,000 deposit or USD 10 million monthly notional volume",
+          "notes": "Maintain with >USD 30m notional per calendar quarter; volume rebates; free VPS and 24/5 service advertised"
+        },
+        {
+          "name": "Premium Plus Trader (OANDA Global Markets, BVI)",
+          "minDeposit": "USD 50 million monthly notional volume",
+          "notes": "Premium spread or core pricing; maintain with >USD 200m per quarter; free VPS, dedicated relationship manager, volume rebates"
+        },
+        {
+          "name": "Basic / Premium / Elite (OANDA TMS, EU site)",
+          "minDeposit": "Not stated; tiered by balance: Basic up to 3k EUR, Premium 3-10k EUR, Elite 10k+ EUR",
+          "maxLeverage": "1:30",
+          "platforms": [
+            "OANDA TMS Trade",
+            "TradingView",
+            "MT5"
+          ],
+          "notes": "Premium: spreads up to 30% lower for balances over 3k EUR"
+        }
+      ],
+      "source": "https://www.oanda.com/bvi-en/cfds/premium-trader/",
+      "checkedAt": "2026-11-04",
+      "quote": "Premium Plus requires more than USD 200 million notional volume per calendar quarter (paraphrase of page)"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Card deposits typically visible within one business day; bank/WISE vary; withdrawals returned to source of funds",
+        "source": "https://www.oanda.com/bvi-en/cfds/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04",
+        "quote": "We return all funds to source."
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Bank transfer",
+          "WISE",
+          "Skrill",
+          "Neteller",
+          "Local online/mobile bank transfers and e-wallets in certain SE Asian, Latin American and African countries"
+        ],
+        "source": "https://www.oanda.com/bvi-en/cfds/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04",
+        "quote": "We accept payments from credit and debit cards provided by MasterCard and Visa."
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Terms state OANDA acts as principal or as agent; trades are execution-only (OANDA Global Markets Ltd terms of business, Aug 2024)",
+        "source": "https://legal.oanda.com?code=ogm_terms_of_business&language=en",
+        "checkedAt": "2026-11-04",
+        "quote": "We will act as either principal or your agent when entering into Transactions."
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.oanda.com/bvi-en/cfds/platforms/",
+        "checkedAt": "2026-11-04",
+        "quote": "Create expert advisors in MQL5 to automate your trading strategies."
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "OANDA TMS Brokers (EU site)",
+            "retail": "1:30"
+          }
+        ],
+        "source": "https://www.oanda.com/eu-en/trading/",
+        "checkedAt": "2026-11-04",
+        "quote": "leverage levels are regulated and can be checked in the instrument specifications"
+      }
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Apply on the website as Affiliate or IB; a partner manager reviews the application; traffic accepted globally with some exceptions listed on the page",
+        "source": "https://www.oanda.com/eu-en/partners-global/about-oanda-partners/the-oanda-partners-programme/the-oanda-partners-programme",
+        "checkedAt": "2026-11-04",
+        "quote": "The Partner programme accepts traffic globally with some exceptions."
+      },
+      "types": {
+        "value": [
+          "IB",
+          "CPA"
+        ],
+        "source": "https://www.oanda.com/eu-en/partners-global/about-oanda-partners/the-oanda-partners-programme/the-oanda-partners-programme",
+        "checkedAt": "2026-11-04",
+        "quote": "IBs ... will earn a rebate on their referred clients' activity."
+      },
+      "url": "https://www.oanda.com/eu-en/partners-global/about-oanda-partners/the-oanda-partners-programme/the-oanda-partners-programme"
+    },
+    "promotions": [
+      {
+        "title": "Go for Gold welcome bonus",
+        "type": "bonus",
+        "terms": "New clients get gold spreads from USD 0.15 and a bonus up to USD 888 after meeting a minimum deposit and trade volume (OGM BVI).",
+        "eligible": "New clients",
+        "source": "https://www.oanda.com/bvi-en/offers/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Two Bonuses (double welcome bonus)",
+        "type": "bonus",
+        "terms": "A joining bonus plus a performance bonus, up to USD 888 each; terms apply.",
+        "eligible": "New clients",
+        "validUntil": "2026-12-31",
+        "source": "https://www.oanda.com/bvi-en/offers/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "TradingView subscription for volume",
+        "type": "rebate",
+        "terms": "Free 12-month TradingView subscription for trading USD 10 million; footnote mentions a USD 300 bonus credited within 30 days.",
+        "validUntil": "2027-03-31",
+        "source": "https://www.oanda.com/bvi-en/offers/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "TradingView Plus and reduced spreads (OANDA TMS, EU)",
+        "type": "other",
+        "terms": "Spreads up to 30% lower for balances over 3k EUR; TradingView Plus up to 12 months for deposits of 10k EUR+; introductory interest 4-5% for three months, 25k EUR cap.",
+        "eligible": "OANDA TMS clients",
+        "source": "https://www.oanda.com/eu-en/trading/",
+        "checkedAt": "2026-11-04"
+      }
     ]
-  }
+  },
+  "news": [
+    {
+      "date": "2026-10-22",
+      "type": "security-incident",
+      "headline": "OANDA Japan holds withdrawals after a hack at a server host used by FX traders",
+      "summary": "OANDA Japan held withdrawals after a hack at a server host used by FX traders.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/brokers/oanda-japan-holds-withdrawals-after-hack-at-server-host-used-by-fx-traders/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-09-08",
+      "type": "acquisition",
+      "headline": "FTMO paid USD 422 million for OANDA",
+      "summary": "Finance Magnates reported the price FTMO paid for OANDA was USD 422 million.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/ftmo-paid-422-million-for-oanda/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2025-12-02",
+      "type": "acquisition",
+      "headline": "FTMO closes purchase of OANDA from CVC",
+      "summary": "Prop firm FTMO closed its acquisition of OANDA Global Corporation from CVC on 1 December 2025 after the last regulatory approval; OANDA is to run as a standalone business and the price was not disclosed.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/prop-firm-ftmo-closes-oanda-acquisition-deal-after-ten-months/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2025-05-30",
+      "type": "regulatory-action",
+      "headline": "NFA fines OANDA Corporation USD 600,000 and orders customer restitution",
+      "summary": "The US NFA's Business Conduct Committee ordered OANDA Corporation to pay USD 600,000 and restitution over net capital shortfalls, offsetting with an affiliate, under-collected security deposits and supervision failings, settled without admitting or denying.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/nfa-imposes-600k-fine-on-oanda-corporation/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2025-05-29",
+      "type": "regulatory-action",
+      "headline": "OANDA fined USD 600,000 by US regulator over compliance failures",
+      "summary": "The US NFA fined OANDA Corporation USD 600,000 over compliance failures.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/oanda-fined-600000-by-us-regulator-over-compliance-failures/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

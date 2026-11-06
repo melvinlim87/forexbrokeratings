@@ -226,7 +226,7 @@ export default function AtlasCalculators() {
   );
   const props = useMemo(() => (idx?.props ?? []).filter((p) => p.st === 'ok' && p.v && p.px).sort((a, b) => b.r - a.r), [idx]);
   return (
-    <section id="calc" aria-labelledby="calc-title" className="scroll-mt-6">
+    <section id="calc" aria-labelledby="calc-title" className="scroll-mt-16">
       <div className="mb-5">
         <h2 id="calc-title" className="font-display text-[34px] font-semibold leading-tight text-atl-ice">Run the numbers</h2>
         <p className="mt-1 max-w-2xl text-[15px] text-atl-steel">Cashback on the lots you already trade, and what a prop challenge really costs after codes.</p>
@@ -234,7 +234,7 @@ export default function AtlasCalculators() {
       {error && <p className="text-[14px] text-atl-amber">The registry didn&apos;t load. Refresh to try again.</p>}
       {!idx && !error && <div className="atl-panel h-[420px] animate-pulse" aria-label="Loading calculators" />}
       {idx && (
-        <div className="grid gap-4 lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
           <CashbackCalc brokers={brokers} />
           <PropCalc props={props} />
         </div>

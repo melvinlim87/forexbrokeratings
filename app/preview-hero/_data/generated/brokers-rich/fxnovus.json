@@ -3,7 +3,7 @@
   "name": "FXNovus",
   "slug": "fxnovus",
   "logo": "/logos/fxnovus.png",
-  "rating": 4.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 100,
   "platforms": [
@@ -21,7 +21,6 @@
     "FX pairs, CFDs on indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -150,12 +149,23 @@
   "operationalStatus": "suspended",
   "statusNote": "The FSCA has provisionally withdrawn FXNovus's FSP licence and the firm says it will cease operations on 19 October 2026, telling clients to close positions and withdraw funds before then.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2025-05-07",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists fxnovus.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwfxnovuscom",
+      "kind": "unauthorised",
+      "domain": "fxnovus.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 318,
+      "reviews": 306,
       "url": "https://www.trustpilot.com/review/fxnovus.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=45270"
@@ -163,6 +173,14 @@
     },
     "sources": [],
     "quotes": [
+      {
+        "text": "My father initially invested around $98,000 with those scammers. …",
+        "source": "Trustpilot",
+        "date": "26 Sep 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ab811d99f7a58e2d74c8b25"
+      },
       {
         "text": "This organization is actually a well-camouflaged theft operation, posing as a group of skilled traders. I was lured in by promises of significant profits and the skill of their supposedly \"professional\" traders. …",
         "source": "Trustpilot",
@@ -172,49 +190,149 @@
         "url": "https://www.trustpilot.com/reviews/6aa3ce7129fb037efe2928d2"
       },
       {
-        "text": "My experience with FXNovus has only reinforced my concerns. …",
-        "source": "Trustpilot",
-        "date": "23 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a61a566269f4f4dc443d2f0"
-      },
-      {
-        "text": "FXNovus seems like a decent starting point for beginers because it is relatively simple and easy to understand.",
-        "source": "Trustpilot",
-        "date": "7 Jun 2026",
-        "sentiment": "mixed",
-        "stars": 3,
-        "url": "https://www.trustpilot.com/reviews/6a2537b1883e7dfe3ffa446b"
-      },
-      {
         "text": "I was initially hesitant to engage with the platform, so I started with a small investment. From the beginning, my account manager was incredibly supportive, walking me through every aspect of the trading process. …",
         "source": "Trustpilot",
         "date": "12 Jun 2025",
         "sentiment": "positive",
         "stars": 4,
         "url": "https://www.trustpilot.com/reviews/6849a376c961715f2469f209"
+      },
+      {
+        "text": "I’ve been trading with FXNovus for several months, and overall, I’m satisfied. The platform is stable, and the spreads are decent. …",
+        "source": "Trustpilot",
+        "date": "6 Apr 2025",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/67f20eed6182525d2b26f7c0"
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 15 of 26 one- and two-star Trustpilot reviews (May 2025 – Sep 2026)",
-      "Withdrawal delays or refusals: 6 of 26 one- and two-star Trustpilot reviews (May 2025 – Sep 2026)",
-      "Unhelpful or unresponsive support: 6 of 26 one- and two-star Trustpilot reviews (May 2025 – Sep 2026)"
+      "Reviewers alleging a scam or fraud: 19 of 29 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
+      "Withdrawal delays or refusals: 8 of 29 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)",
+      "Unhelpful or unresponsive support: 8 of 29 one- and two-star Trustpilot reviews (Mar 2025 – Sep 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 26,
-      "from": "2025-05-23",
-      "to": "2026-09-11",
+      "criticalReviews": 29,
+      "from": "2025-03-11",
+      "to": "2026-09-26",
       "themes": {
-        "scam": 15,
-        "withdrawal": 6,
-        "support": 6
+        "scam": 19,
+        "withdrawal": 8,
+        "support": 8
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 6,
+      "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "250 USD"
+          },
+          {
+            "name": "Silver",
+            "minDeposit": "250 USD"
+          },
+          {
+            "name": "Gold",
+            "minDeposit": "250 USD"
+          },
+          {
+            "name": "Platinum",
+            "minDeposit": "250 USD"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.fxnovus.com/en/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "WebTrader (proprietary)",
+          "Mobile app",
+          "Desktop version (PC/Mac)"
+        ],
+        "source": "https://www.fxnovus.com/en/webtrader/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": [
+          "Forex",
+          "Commodities",
+          "Indices",
+          "Shares",
+          "Cryptocurrencies",
+          "Metals"
+        ],
+        "source": "https://www.fxnovus.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "250 USD",
+          "spreadFrom": "2.5",
+          "commission": "Zero",
+          "maxLeverage": "1:400"
+        },
+        {
+          "name": "Silver",
+          "minDeposit": "250 USD",
+          "spreadFrom": "2.5",
+          "commission": "Zero",
+          "maxLeverage": "1:400"
+        },
+        {
+          "name": "Gold",
+          "minDeposit": "250 USD",
+          "spreadFrom": "1.8",
+          "commission": "Zero",
+          "maxLeverage": "1:400"
+        },
+        {
+          "name": "Platinum",
+          "minDeposit": "250 USD",
+          "spreadFrom": "1.4",
+          "commission": "Zero",
+          "maxLeverage": "1:400"
+        },
+        {
+          "name": "VIP",
+          "spreadFrom": "0.9",
+          "commission": "Zero",
+          "maxLeverage": "1:400"
+        }
+      ],
+      "source": "https://www.fxnovus.com/en/trading-accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Apply via online form; affiliate specialist assigns a plan; no figures published",
+        "source": "https://www.fxnovus.com/en/become-partner/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "Conversion (CPA)",
+          "Rebate (volume-based)",
+          "Valued Partners (tailored)"
+        ],
+        "source": "https://www.fxnovus.com/en/become-partner/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.fxnovus.com/en/become-partner/"
+    }
   }
 }

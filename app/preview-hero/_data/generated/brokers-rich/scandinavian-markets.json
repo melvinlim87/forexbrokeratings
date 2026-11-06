@@ -24,7 +24,6 @@
     "Forex, CFDs, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -164,7 +163,7 @@
       "rating": 4.8,
       "reviews": 72,
       "url": "https://www.trustpilot.com/review/scandinavianmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -173,7 +172,7 @@
         "maxScore": 5,
         "reviewCount": 72,
         "url": "https://www.trustpilot.com/review/scandinavianmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -221,6 +220,45 @@
       "offTopicSkipped": 7,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "cTrader",
+          "FIX API 4.4"
+        ],
+        "source": "https://www.scandinavianmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "commodities",
+          "indices"
+        ],
+        "source": "https://www.scandinavianmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Single account type (professional and retail)",
+          "minDeposit": "$250"
+        }
+      ],
+      "source": "https://www.scandinavianmarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$250",
+        "source": "https://www.scandinavianmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

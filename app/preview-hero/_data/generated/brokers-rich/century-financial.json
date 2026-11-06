@@ -1,0 +1,72 @@
+{
+  "slug": "century-financial",
+  "name": "Century Financial",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.centuryfinancial.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "Century Trader App",
+    "MetaTrader 5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "Century Financial Ltd",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "Century Trader App, MetaTrader 5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Century Trader App (web and mobile)",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.centuryfinancial.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "shares",
+            "commodities",
+            "ETFs",
+            "crypto CFDs"
+          ]
+        },
+        "source": "https://www.centuryfinancial.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market execution; execution-only broker",
+        "source": "https://www.centuryfinancial.com",
+        "checkedAt": "2026-11-04",
+        "quote": "All trades are processed through market execution."
+      }
+    }
+  }
+}

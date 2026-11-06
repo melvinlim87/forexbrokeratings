@@ -161,7 +161,7 @@
       "rating": 4,
       "reviews": 567,
       "url": "https://www.trustpilot.com/review/gannmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -170,7 +170,7 @@
         "maxScore": 5,
         "reviewCount": 567,
         "url": "https://www.trustpilot.com/review/gannmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -222,6 +222,63 @@
       "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://www.gannmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bitcoin",
+          "UnionPay",
+          "Neteller",
+          "Mastercard",
+          "Perfect Money",
+          "Skrill",
+          "Visa",
+          "WebMoney"
+        ],
+        "source": "https://www.gannmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$100",
+          "maxLeverage": "1:400"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$100",
+          "maxLeverage": "1:400"
+        }
+      ],
+      "source": "https://www.gannmarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bitcoin",
+          "UnionPay",
+          "Neteller",
+          "Mastercard",
+          "Perfect Money",
+          "Skrill",
+          "Visa",
+          "WebMoney"
+        ],
+        "source": "https://www.gannmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

@@ -22,7 +22,11 @@ import { useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import CompanyDetails, { type CompanyRecord } from './CompanyDetails';
 import EnrichmentSections, { type Enrichment } from './Enrichment';
-import { motion, AnimatePresence } from 'framer-motion';
+import ResearchSections, { type NewsItem, type ResearchEnrichment } from '@/components/atlas/review/ResearchSections';
+import ScoreCard from '@/components/atlas/review/ScoreCard';
+import LicenceList, { type LicenceRow } from '@/components/atlas/review/LicenceList';
+import ReviewSectionNav from '@/components/atlas/review/ReviewSectionNav';
+import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import CountUp from 'react-countup';
 import {
   ArrowRight,
@@ -100,7 +104,8 @@ type Rich = Record<string, unknown> & {
   features?: string[];
   entityRegulations?: EntityRegulation[];
   companyRecords?: CompanyRecord[];
-  enrichment?: Enrichment;
+  enrichment?: Enrichment & ResearchEnrichment;
+  news?: NewsItem[];
   faqData?: FaqEntry[];
   userReviewsData?: any;
   companyProfileData?: { founded?: string; headquarters?: string; parentCompany?: string; employees?: string };
@@ -464,10 +469,6 @@ function RegCard({ reg, idx }: { reg: EntityRegulation; idx: number }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.35, delay: idx * 0.07 }}
       className="relative overflow-hidden rounded-2xl p-4"
       style={{
         background: 'rgba(255,255,255,0.03)',
@@ -484,6 +485,8 @@ function RegCard({ reg, idx }: { reg: EntityRegulation; idx: number }) {
               alt={countryCode.toUpperCase()}
               width={32}
               height={24}
+              loading="lazy"
+              decoding="async"
               className="rounded-[2px] shrink-0"
               style={{ objectFit: 'cover' }}
             />
@@ -560,6 +563,16 @@ function RegCard({ reg, idx }: { reg: EntityRegulation; idx: number }) {
           <span>{reg.depositProtection}</span>
         </div>
       )}
+
+      {/* Why a licence is only claimed: not linked to this website, or not checkable on the register (pipeline checkNote) */}
+      {(reg as { checkNote?: string }).checkNote && (
+        <p className="mt-2 text-[13px] leading-relaxed text-atl-amber">
+          {(reg as { checkNote?: string }).checkNote}
+          {(reg as { linkage?: { source?: string } }).linkage?.source && (
+            <> <a href={(reg as { linkage?: { source?: string } }).linkage!.source} target="_blank" rel="noopener noreferrer nofollow" className="underline underline-offset-2">Evidence</a></>
+          )}
+        </p>
+      )}
     </motion.div>
   );
 }
@@ -592,11 +605,16 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
     || riskVerdict?.severity === 'avoid' || riskVerdict?.severity === 'high-risk';
   const rawPros      = rich?.pros ?? [];
   const rawCons      = rich?.cons ?? [];
-  const pros         = filterMeaningful(rawPros);
-  const cons         = filterMeaningful(rawCons);
+  // Shown without em dashes (house style); the wording itself comes from the data.
+  const pros         = filterMeaningful(rawPros).map((t) => t.replace(/\s+[—–]\s+/g, ': '));
+  const cons         = filterMeaningful(rawCons).map((t) => t.replace(/\s+[—–]\s+/g, ': '));
   const faqs         = rich?.faqData ?? [];
   const userReviews  = rich?.userReviewsData ?? null;
   const fullReview   = typeof rich?.fullReview === 'string' && rich.fullReview.length > 200 ? rich.fullReview : '';
+  const reviewPlain  = fullReview.replace(/^#+\s.*$/gm, ' ').replace(/[*_`>#]/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
+  const reviewSummary = reviewPlain.split(' ').length > 250
+    ? (reviewPlain.match(/[^.!?]+[.!?]+(\s|$)/g) ?? []).slice(0, 2).join('').trim().replace(/\s+[—–]\s+/g, ': ')
+    : '';
   const description  = typeof rich?.description === 'string' ? rich.description : '';
   const rating       = summary.rating;
   const stars        = rating === null ? null : ratingStars(rating);
@@ -609,7 +627,13 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
     const rawId = summary.jurisdictionIds[idx] ?? '';
     // jurisdictionIds are like "au-asic", "cy-cysec" — extract the 2-letter country code
     const countryCode = rawId.slice(0, 2).toLowerCase();
-    return { name: j, countryCode: countryCode.length === 2 ? countryCode : '' };
+    // A pill is confirmed only when a licence row for that regulator was matched on its register (regState "ok").
+    const key = j.toLowerCase();
+    const confirmed = (rich?.entityRegulations ?? []).some((r) => {
+      const reg = String(r.regulator || '').toLowerCase();
+      return !!reg && (key === reg || key.startsWith(reg + ' ') || reg.startsWith(key + ' ')) && regState(r.status).tone === 'ok';
+    });
+    return { name: j, countryCode: countryCode.length === 2 ? countryCode : '', confirmed };
   });
 
   /* ---- Review-page blocks: each is built only from fields this broker actually has ---- */
@@ -620,7 +644,8 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         label: riskVerdict.severity === 'avoid' ? 'Avoid' : riskVerdict.severity === 'high-risk' ? 'High risk' : 'Caution' }
     : null;
   const bestFor        = notRecommended ? null : cleanBestFor(rich?.bestFor);
-  const notIdealFor    = cons[0] ?? null;
+  // House style: no em dashes in interface text; "A — b" from the data reads as "A: b".
+  const notIdealFor    = cons[0] ? cons[0].replace(/\s+[—–]\s+/g, ': ') : null;
   const hasVerdict     = !!(bestFor || notIdealFor || statusInfo || safetyChip);
 
   const lastVerifiedIso = summary.lastVerified || rich?.lastVerified || extras?.checkedAt || null;
@@ -701,33 +726,37 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
     });
   }
 
+  // Every section the page can render, in page order. ReviewSectionNav keeps only the ones present on the page,
+  // so a broker without (say) payment data simply has no "Payments" link.
   const SECTIONS = [
-    { id: 'overview',          label: 'Overview'           },
-    ...(hasVerdict ? [{ id: 'verdict', label: 'Verdict' }] : []),
-    ...(keyFacts.length > 0 ? [{ id: 'key-facts', label: 'Key facts' }] : []),
-    ...(showFees ? [{ id: 'fees', label: 'Fees and costs' }] : []),
-    ...(showCashback ? [{ id: 'cashback', label: 'Cashback' }] : []),
-    ...(scores ? [{ id: 'scores', label: 'Scores' }] : []),
-    ...(entityRegs.length > 0 ? [{ id: 'regulation', label: 'Regulation' }] : []),
-    ...(rich?.enrichment?.clientProtection?.length ? [{ id: 'client-protection', label: 'Client protection' }] : []),
-    ...(rich?.enrichment?.regulatoryHistory?.length ? [{ id: 'regulatory-history', label: 'Regulatory history' }] : []),
-    ...(rich?.companyRecords?.length ? [{ id: 'company-details', label: 'Company details' }] : []),
-    ...(showWho ? [{ id: 'who-for', label: 'Who it suits' }] : []),
-    ...(fullReview ? [{ id: 'review', label: 'Audit report' }] : []),
-    { id: 'community-reviews', label: 'Trader reviews' },
-    ...(faqs.length  ? [{ id: 'faq',     label: 'FAQ'     }] : []),
-    ...(alternatives.length > 0 ? [{ id: 'alternatives', label: 'Alternatives' }] : []),
+    { id: 'overview',             label: 'Overview' },
+    { id: 'verdict',              label: 'Verdict' },
+    { id: 'key-facts',            label: 'Key facts' },
+    { id: 'fees',                 label: 'Costs' },
+    { id: 'cashback',             label: 'Cashback' },
+    { id: 'scores',               label: 'Scores' },
+    { id: 'regulation',           label: 'Licences' },
+    { id: 'regulator-warnings',   label: 'Warnings' },
+    { id: 'account-types',        label: 'Accounts' },
+    { id: 'payments',             label: 'Payments' },
+    { id: 'trading-environment',  label: 'Trading' },
+    { id: 'ib-programme',         label: 'IB programme' },
+    { id: 'broker-promotions',    label: 'Promotions' },
+    { id: 'company-background',   label: 'Background' },
+    { id: 'client-protection',    label: 'Client protection' },
+    { id: 'regulatory-history',   label: 'Regulatory history' },
+    { id: 'company-details',      label: 'Company' },
+    { id: 'who-for',              label: 'Who it suits' },
+    { id: 'review',               label: 'Audit report' },
+    { id: 'latest-news',          label: 'News' },
+    { id: 'community-reviews',    label: 'Trader reviews' },
+    { id: 'faq',                  label: 'FAQ' },
+    { id: 'alternatives',         label: 'Alternatives' },
   ];
 
-  function scrollTo(id: string) {
-    const el = document.getElementById(id);
-    if (!el) return;
-    // Leave room for the sticky jump nav so the section heading is not hidden under it.
-    window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 72, behavior: 'smooth' });
-  }
 
   return (
-    <div className="preview-hero-root relative isolate min-h-screen overflow-hidden">
+    <div className="preview-hero-root relative isolate min-h-screen overflow-x-clip">
       <div className="ph-mesh-bg" />
 
       <div className="relative z-10 mx-auto max-w-[1100px] px-5 pb-24 pt-6 md:px-8 lg:pt-10">
@@ -787,7 +816,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
           if (!st || st === 'operating') return null;
           const severe = ['ceased', 'not-found', 'flagged_scam', 'defunct'].includes(st);
           const title =
-            st === 'flagged_scam' ? 'Regulator warning — we do not recommend this firm'
+            st === 'flagged_scam' ? 'Regulator warning: we do not recommend this firm'
             : st === 'ceased' || st === 'defunct' ? 'This firm has ceased operations'
             : st === 'not-found' ? 'This firm’s website is offline'
             : st === 'acquired' ? 'Ownership change in progress'
@@ -807,31 +836,8 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
           );
         })()}
 
-        {/* ── Section jump nav ───────────────────────────────────── */}
-        <motion.div
-          initial={{ opacity: 0, y: -6 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4, delay: 0.05 }}
-          className="no-scrollbar sticky top-0 z-30 mb-7 -mx-5 flex gap-2 overflow-x-auto px-5 py-3 md:-mx-8 md:px-8"
-          style={{
-            background: 'rgba(4, 8, 16,0.80)',
-            backdropFilter: 'blur(20px)',
-            WebkitBackdropFilter: 'blur(20px)',
-            borderBottom: '1px solid var(--ph-border-subtle)',
-          }}
-        >
-          {SECTIONS.map((s) => (
-            <button
-              key={s.id}
-              type="button"
-              onClick={() => scrollTo(s.id)}
-              className="ph-focus-ring whitespace-nowrap rounded-full px-3.5 py-1.5 text-[13px] font-semibold transition-colors ph-glass hover:text-white"
-              style={{ color: 'var(--ph-text-2)' }}
-            >
-              {s.label}
-            </button>
-          ))}
-        </motion.div>
+        {/* ── Section jump nav: sticky, marks the section you are reading ── */}
+        <ReviewSectionNav sections={SECTIONS} />
 
         {/* ── Unified Hero & Specifications Cockpit Card ───────────── */}
         <motion.header
@@ -861,7 +867,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
 
                   <div className="flex-1">
                     <div className="mb-1.5 flex flex-wrap items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-text-3)' }}>
-                      <span className="ph-live-dot" aria-hidden />
                       Broker review
                       {summary.popularityRank <= 20 && (
                         <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[13px]"
@@ -887,7 +892,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                       {summary.headquarters && <span>{summary.headquarters}</span>}
                       <span className="flex items-center gap-1.5 font-medium" style={{ color: 'var(--ph-emerald)' }}>
                         <Shield className="h-3.5 w-3.5" />
-                        Audited {summary.lastVerified}
+                        Checked {lastVerified ?? summary.lastVerified}
                       </span>
                     </div>
                   </div>
@@ -899,8 +904,8 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                     {jurisdictionPills.map((pill) => (
                       <span
                         key={pill.name}
-                        className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[13px] font-semibold ph-glass"
-                        style={{ color: 'var(--ph-text-1)', border: '1px solid var(--ph-border-subtle)' }}
+                        className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-[13px] font-semibold ${pill.confirmed ? 'border-atl-mint/40 bg-atl-mint/[0.06] text-atl-ice' : 'border-atl-amber/40 bg-atl-amber/[0.06] text-atl-ice'}`}
+                        title={pill.confirmed ? 'Licence confirmed on the regulator’s register' : 'Claimed by the broker, not confirmed on the register'}
                       >
                         {pill.countryCode ? (
                           // eslint-disable-next-line @next/next/no-img-element
@@ -916,6 +921,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                           <Shield className="h-4 w-4" style={{ color: 'var(--ph-emerald)' }} />
                         )}
                         {pill.name}
+                        <span className={`text-[12px] font-medium ${pill.confirmed ? 'text-atl-mint' : 'text-atl-amber'}`}>{pill.confirmed ? 'Confirmed' : 'Claimed'}</span>
                       </span>
                     ))}
                     {summary.jurisdictions.length > 8 && (
@@ -968,7 +974,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                       className="rounded-2xl px-5 py-3 text-center text-[13px] font-semibold"
                       style={{ border: '1px solid rgba(248,113,113,0.4)', color: '#F87171', background: 'rgba(248,113,113,0.08)' }}
                     >
-                      Not recommended — see status above
+                      Not recommended. See the status above.
                     </div>
                   ) : (<>
                   <a
@@ -994,19 +1000,23 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
               </div>
             </div>
 
-            {/* ── Key Broker Specifications (Merged Directly in One Section, Zero Dividing Line) ── */}
-            <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
-              <InlineMetric icon={DollarSign} label="Min Deposit" value={summary.minDeposit === 0 ? 'No min' : `$${summary.minDeposit.toLocaleString()}`} color="var(--ph-emerald)" />
-              <InlineMetric icon={Globe2}     label="Regulators"  value={`${summary.jurisdictions.length}`} color="var(--ph-cyan)" />
-              <InlineMetric icon={Layers}     label="Accounts"    value={`${summary.accountTypes.length} type${summary.accountTypes.length === 1 ? '' : 's'}`} color="var(--ph-violet)" />
-              <InlineMetric icon={Wallet}     label="Platforms"   value={summary.platforms.length > 0 ? `${summary.platforms.length}` : '—'} color="var(--ph-amber)" />
-              {rich?.quickStats?.instruments && (
-                <InlineMetric icon={BarChart2} label="Instruments" value={rich.quickStats.instruments} color="var(--ph-text-2)" />
-              )}
-              {rich?.quickStats?.leverage && (
-                <InlineMetric icon={TrendingUp} label="Leverage" value={rich.quickStats.leverage} color="var(--ph-text-2)" />
-              )}
-            </div>
+            {/* ── At a glance: rating, licences, safety, deposit, cost and cashback ── */}
+            <ScoreCard
+              rating={rating}
+              licences={entityRegs.map((r) => regState(r.status).tone)}
+              warningCount={((rich?.regulatoryWarnings as { fromWarningList?: boolean; source?: string; summary?: string }[] | undefined) ?? [])
+                .filter((w) => w.fromWarningList && w.source && w.summary).length}
+              safety={safetyChip}
+              status={statusInfo}
+              minDeposit={typeof rich?.minDeposit === 'number' ? rich.minDeposit : typeof summary.minDeposit === 'number' ? summary.minDeposit : null}
+              costPerLot={cost?.allIn ?? null}
+              spreadPips={cost?.spread ?? null}
+              cashbackPerLot={showCashback && highestRate > 0 ? highestRate : null}
+              checkedOn={lastVerified}
+              hasFeeTable={feeRows.length > 0}
+              cautionCount={((rich?.cautions as { text?: string; source?: string }[] | undefined) ?? []).filter((c) => c.text && c.source).length}
+              platforms={summary.platforms}
+            />
           </div>
         </motion.header>
 
@@ -1045,10 +1055,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {hasVerdict && (
           <motion.section
             id="verdict"
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45 }}
             className="mb-6 scroll-mt-24 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
             style={{
               border: `1px solid ${safetyChip?.tone === 'bad' || statusInfo?.tone === 'bad' ? 'rgba(255,93,93,0.40)'
@@ -1127,10 +1133,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {/* ── Payment methods ─────────────────────────────────────── */}
         {paymentMethods.length > 0 && (
           <motion.section
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.07 }}
             className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <PaymentBadges methods={paymentMethods} />
@@ -1202,10 +1204,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {/* ── Cashback strip + bar chart ─────────────────────────── */}
         <motion.section
           id="cashback"
-          initial={{ opacity: 0, y: 14 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.45, delay: 0.08 }}
           className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-7"
           style={{ background: 'radial-gradient(ellipse at 0% 50%,rgba(100, 200, 255,0.15) 0%,transparent 55%),rgba(5,3,20,0.90)' }}
         >
@@ -1268,10 +1266,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
 
         {/* ── Rebate rates table with bar visualisers ─────────────── */}
         <motion.section
-          initial={{ opacity: 0, y: 14 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.45, delay: 0.1 }}
           className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
         >
           <div className="mb-4 flex items-center justify-between">
@@ -1352,10 +1346,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {scores && (
           <motion.section
             id="scores"
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.11 }}
             className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 60% 40% at 100% 0%,rgba(100, 160, 255,0.08) 0%,transparent 60%)' }} />
@@ -1387,54 +1377,27 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {entityRegs.length > 0 && (
           <motion.section
             id="regulation"
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.12 }}
             className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
-            <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 50% 40% at 100% 0%,rgba(142, 164, 255,0.08) 0%,transparent 55%)' }} />
-            <div className="relative">
-              <div className="mb-5 flex items-start justify-between gap-3">
-                <div>
-                  <div className="mb-1 flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--ph-violet)' }}>
-                    <Shield className="h-3.5 w-3.5" />
-                    Verified regulatory licences
-                  </div>
-                  <h2 className="text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>
-                    Regulation details
-                  </h2>
-                  <p className="mt-0.5 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-                    Every active licence we verified, with jurisdiction-specific terms
-                  </p>
-                </div>
-                <div className="rounded-2xl px-3 py-2 text-center ph-glass shrink-0" style={{ minWidth: 72 }}>
-                  <div className="ph-money text-2xl font-bold" style={{ color: 'var(--ph-violet)' }}>
-                    {entityRegs.length}
-                  </div>
-                  <div className="text-[13px] uppercase tracking-[0.1em]" style={{ color: 'var(--ph-text-3)' }}>licences</div>
-                </div>
-              </div>
-
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {entityRegs.map((reg, i) => (
-                  <RegCard key={i} reg={reg} idx={i} />
-                ))}
-              </div>
+            <div className="mb-4">
+              <h2 className="text-lg font-bold text-atl-ice md:text-xl">{summary.name} licences</h2>
+              <p className="mt-0.5 max-w-[70ch] text-[13.5px] leading-relaxed text-atl-steel">
+                A licence shows as confirmed only when we matched it on the regulator&apos;s own register. Anything else the broker
+                names shows as claimed, with the reason we could not confirm it.
+              </p>
             </div>
+            <LicenceList rows={entityRegs as LicenceRow[]} brokerName={summary.name} />
           </motion.section>
         )}
 
+        <ResearchSections part="warnings" brokerName={summary.name} warnings={rich?.regulatoryWarnings as never} notices={rich?.regulatorNotices as never} cautions={rich?.cautions as never} />
+        <ResearchSections part="profile" enrichment={rich?.enrichment} brokerName={summary.name} />
         <EnrichmentSections data={rich?.enrichment} brokerName={summary.name} />
         {rich?.companyRecords && rich.companyRecords.length > 0 && <CompanyDetails records={rich.companyRecords} brokerName={summary.name} />}
 
         {/* ── Pros / Cons ────────────────────────────────────────── */}
         {(pros.length > 0 || cons.length > 0) && (
           <motion.section
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.14 }}
             className="mb-6 grid gap-4 md:grid-cols-2"
           >
             {pros.length > 0 && (
@@ -1449,10 +1412,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                     {pros.map((p, i) => (
                       <motion.li
                         key={i}
-                        initial={{ opacity: 0, x: -8 }}
-                        whileInView={{ opacity: 1, x: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.3, delay: i * 0.06 }}
                         className="flex items-start gap-2.5 text-[14px] leading-[1.55]"
                         style={{ color: 'var(--ph-text-2)' }}
                       >
@@ -1476,10 +1435,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                     {cons.map((c, i) => (
                       <motion.li
                         key={i}
-                        initial={{ opacity: 0, x: -8 }}
-                        whileInView={{ opacity: 1, x: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.3, delay: i * 0.06 }}
                         className="flex items-start gap-2.5 text-[14px] leading-[1.55]"
                         style={{ color: 'var(--ph-text-2)' }}
                       >
@@ -1500,10 +1455,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
           return (
             <motion.section
               id="who-for"
-              initial={{ opacity: 0, y: 14 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.45, delay: 0.15 }}
               className={`mb-6 grid gap-4 ${fit && cons.length > 0 ? 'md:grid-cols-2' : ''}`}
             >
               {fit && (
@@ -1550,10 +1501,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {/* Description fallback */}
         {!fullReview && description && (
           <motion.section
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45 }}
             className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <h2 className="mb-3 text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>Overview</h2>
@@ -1565,10 +1512,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {fullReview && (
           <motion.section
             id="review"
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.16 }}
             className="relative mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-8"
           >
             <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 50% 30% at 100% 0%,rgba(100, 160, 255,0.09) 0%,transparent 55%)' }} />
@@ -1587,14 +1530,23 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                 </div>
                 <div className="flex flex-wrap gap-2">
                   <span className="rounded-full px-3 py-1.5 text-[13px] font-semibold ph-glass" style={{ color: 'var(--ph-text-3)' }}>
-                    Licence table verified {summary.lastVerified}
+                    Licence table checked {lastVerified ?? summary.lastVerified}
                   </span>
                 </div>
               </div>
-              <p className="mb-5 rounded-xl px-4 py-3 text-[13px] leading-relaxed" style={{ background: 'rgba(255,214,10,0.06)', border: '1px solid rgba(255,214,10,0.25)', color: 'var(--ph-text-2)' }}>
-                This review is written from the licence table, fees and conditions shown on this page, which were checked against regulator registers and the firm&apos;s own disclosures on {summary.lastVerified}.
+              {/* Long reviews (up to ~700 words) open with a two-sentence summary, then read at about 68 characters a line. */}
+              {reviewSummary && (
+                <div className="mb-6 max-w-[68ch] rounded-xl border border-atl-line bg-white/[0.03] px-4 py-3.5">
+                  <p className="text-[13px] font-semibold text-atl-steel">In short</p>
+                  <p className="mt-1 text-[16px] leading-relaxed text-atl-ice">{reviewSummary}</p>
+                </div>
+              )}
+              <div className="max-w-[68ch] text-[16px] leading-[1.75]">
+                <MarkdownProse content={fullReview} hasEntityRegulations={false} />
+              </div>
+              <p className="mt-6 max-w-[68ch] border-t border-atl-line pt-4 text-[13px] leading-relaxed text-atl-steel">
+                This review is written from the licence table, fees and conditions shown on this page, which were checked against regulator registers and the firm&apos;s own disclosures on {lastVerified ?? summary.lastVerified}.
               </p>
-              <MarkdownProse content={fullReview} hasEntityRegulations={false} />
             </div>
           </motion.section>
         )}
@@ -1602,12 +1554,9 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {/* ── User reviews ───────────────────────────────────────── */}
         <motion.div
           id="reviews"
-          initial={{ opacity: 0, y: 14 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.45, delay: 0.18 }}
           className="mb-6"
         >
+          <ResearchSections part="news" news={rich?.news} reviews={userReviews} brokerName={summary.name} />
           <ReviewsPanel reviews={userReviews} entityName={summary.name} isPropFirm={false} />
         </motion.div>
 
@@ -1615,10 +1564,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {faqs.length > 0 && (
           <motion.section
             id="faq"
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.2 }}
             className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 40% 30% at 50% 0%,rgba(100, 200, 255,0.07) 0%,transparent 60%)' }} />
@@ -1692,7 +1637,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
               {alternatives.map((a) => (
                 <div key={a.slug} className="flex flex-col rounded-2xl border border-atl-line bg-white/[0.02] p-4">
                   <div className="flex items-center gap-3">
-                    <BrokerLogo logo={a.logo} name={a.name} logoColor={a.logoColor} size={44} />
+                    <BrokerLogo logo={a.logo} name={a.name} logoColor={a.logoColor} size={44} lazy />
                     <div className="min-w-0 flex-1">
                       <Link href={(brokerPath(a.slug) ?? '/brokers/')} className="ph-focus-ring block truncate font-semibold text-atl-ice hover:underline">
                         {a.name}
@@ -1730,10 +1675,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
         {/* ── CTA ──────────────────────────────────────────────────── */}
         {showCashback && (
           <motion.section
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.22 }}
             className="relative mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <div className="pointer-events-none absolute inset-0" style={{ background: `radial-gradient(ellipse 70% 50% at 50% 100%,${summary.logoColor}18 0%,transparent 60%)` }} />
@@ -1771,10 +1712,6 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
 
         {/* ── Verification footer ────────────────────────────────── */}
         <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.24 }}
           className="mb-6 flex flex-col items-center gap-1.5 rounded-2xl p-5 text-center text-[13px] ph-glass"
           style={{ color: 'var(--ph-text-3)' }}
         >
@@ -1808,7 +1745,9 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
 export default function BrokerReview({ summary, rich, extras }: { summary: Summary; rich: Rich | null; extras?: ReviewExtras }) {
   return (
     <AuthProvider>
+      <MotionConfig reducedMotion="user">
       <BrokerReviewInner summary={summary} rich={rich} extras={extras} />
+      </MotionConfig>
     </AuthProvider>
   );
 }
@@ -1822,10 +1761,6 @@ function Panel({ id, title, subtitle, children }: { id: string; title: string; s
   return (
     <motion.section
       id={id}
-      initial={{ opacity: 0, y: 14 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.45, delay: 0.1 }}
       className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
     >
       <h2 className="text-lg font-bold text-atl-ice md:text-xl">{title}</h2>

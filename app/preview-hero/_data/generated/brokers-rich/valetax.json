@@ -157,74 +157,74 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 1598,
+      "reviews": 1574,
       "url": "https://www.trustpilot.com/review/valetax.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 1598,
+        "reviewCount": 1574,
         "url": "https://www.trustpilot.com/review/valetax.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "i have been trading in this company for last six month they never disappoint me, Good customer support ... Easy to withdrawal and deposit .. best and good Forex Broker .. i would recommend this broker for better trading experience, i",
+        "text": "My experience with Valetax has been extremely disappointing. I am still waiting for my 48.87 USDT to be credited to my account after Bitpanda rejected my deposit and refunded the funds to Valetax's payout wallet. …",
         "source": "Trustpilot",
-        "date": "7 Oct 2026",
+        "date": "27 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae00e1fd20bea0936d5a091"
+      },
+      {
+        "text": "They declined my withdrawal of 319$. And they only statement all the time don’t show to proof and every time they make new story to decline withdrawal",
+        "source": "Trustpilot",
+        "date": "23 Oct 2026",
+        "sentiment": "negative",
+        "stars": 2,
+        "url": "https://www.trustpilot.com/reviews/6adb3c23949be9cd4d390ef0"
+      },
+      {
+        "text": "Valetax is an absolute fraud, scammer, and criminal broker! Do NOT open an account with them if you value your hard-earned money. …",
+        "source": "Trustpilot",
+        "date": "23 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ad8bf7ee02dbd88a1d24a2a"
+      },
+      {
+        "text": "Great broker Easy to acces Faster withdraw Easy to trade Excelent app",
+        "source": "Trustpilot",
+        "date": "27 Sep 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac617691f888c24f67ffc18"
-      },
-      {
-        "text": "Valetax Canceled my profit without any make sense reason. I already profit 3300$ during NFP News, but suddenly valetax cancel my profit, I thought VALETAX IS SCAM.. …",
-        "source": "Trustpilot",
-        "date": "17 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aab41566ff7fc9853619ac0"
-      },
-      {
-        "text": "I made a deposit of 500 THB, and the money was successfully transferred from my bank account. However, the Valetax system showed that my deposit was rejected. …",
-        "source": "Trustpilot",
-        "date": "5 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a9b6beb2ddbb026966a99a0"
-      },
-      {
-        "text": "Registered with the broker to copy trade, but no activities happened for two weeks. When I opted to withdraw the funds, was told I can't unless I trade with whatever I deposited. …",
-        "source": "Trustpilot",
-        "date": "27 Aug 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a909e9a87af76e1a1627875"
+        "url": "https://www.trustpilot.com/reviews/6ab945ec6772c3023c3dfca1"
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 10 of 30 one- and two-star Trustpilot reviews (Mar 2026 – Sep 2026)",
-      "Reviewers alleging a scam or fraud: 9 of 30 one- and two-star Trustpilot reviews (Mar 2026 – Sep 2026)",
-      "Unhelpful or unresponsive support: 8 of 30 one- and two-star Trustpilot reviews (Mar 2026 – Sep 2026)"
+      "Withdrawal delays or refusals: 11 of 30 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 9 of 30 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)",
+      "Unhelpful or unresponsive support: 8 of 30 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 30,
       "from": "2026-03-27",
-      "to": "2026-09-17",
+      "to": "2026-10-27",
       "themes": {
-        "withdrawal": 10,
+        "withdrawal": 11,
         "scam": 9,
         "support": 8
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 11,
+      "offTopicSkipped": 12,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -244,5 +244,114 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Valetax%20International%20Limited"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5",
+          "MT4 Web",
+          "MT5 Web",
+          "MT4 Mobile",
+          "MT5 Mobile",
+          "Valetax Mobile App"
+        ],
+        "source": "https://valetax.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://valetax.com/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Online Banking (Malaysia)",
+          "Online Banking (Indonesia)",
+          "Crypto USDT"
+        ],
+        "source": "https://valetax.com/payment-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Cent",
+          "minDeposit": "$8",
+          "spreadFrom": "1.2 pip",
+          "commission": "None",
+          "maxLeverage": "1:1000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$8",
+          "spreadFrom": "1.2 pip",
+          "commission": "None",
+          "maxLeverage": "1:2000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$50",
+          "spreadFrom": "0 pip",
+          "commission": "$4",
+          "maxLeverage": "1:2000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Booster",
+          "minDeposit": "$8",
+          "spreadFrom": "2.0 pip",
+          "commission": "None",
+          "maxLeverage": "1:2000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Bonus",
+          "minDeposit": "$8",
+          "spreadFrom": "2.0 pip",
+          "commission": "None",
+          "maxLeverage": "1:500",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "PRO",
+          "minDeposit": "$500",
+          "spreadFrom": "0.6 pip",
+          "commission": "None",
+          "maxLeverage": "1:2000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://valetax.com/account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Online banking (MY, ID)",
+          "USDT crypto"
+        ],
+        "source": "https://valetax.com/payment-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

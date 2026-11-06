@@ -15,8 +15,8 @@
     "FSC Belize"
   ],
   "bestFor": "New Listing",
-  "description": "FXChoice is a Belize-based forex and CFD broker operating since 2010 with IFSC regulation (Tier-3). Offers the Pips+ Loyalty Programme for spread reduction, Myfxbook AutoTrade copy trading, and accounts from just $10. Three account types — Classic, Pro, and Optimum — cater to different trading styles. Leverage up to 1:1000 available.",
-  "fullReview": "FXChoice is one of the more reputable offshore brokers, with 14+ years of operation and a clean IFSC regulatory record. The Pips+ Loyalty Programme progressively reduces spreads based on trading volume — a genuine differentiator. Myfxbook AutoTrade integration enables copy trading. However, IFSC is Tier-3 regulation with fewer protections than FCA or ASIC. No investor compensation fund. Crypto trading discontinued. Best for experienced traders who want high leverage and loyalty rewards with a reasonably reliable offshore broker.",
+  "description": "FXChoice is a Belize-based broker offering MT4 and MT5 with leverage up to 1:1000. Its FSC Belize licence was confirmed on the public register on 16 October 2026. Trustpilot shows 2.5 from 139 reviews, and no compensation scheme was found.",
+  "fullReview": "FXChoice is a forex and CFD broker founded in 2010 and based in Belize City. The entity named is FX Choice Limited, and its site is en.myfxchoice.com. As of November 2026 it offers MT4 and MT5, with a forex table listing 36 currency pairs and further indices, commodities and shares whose counts are not stated. Leverage is listed up to 1:1000.\n\nFX Choice Limited is licensed by the Financial Services Commission of Belize. On 16 October 2026 we found it on the public register as number 9290694, status active, with a licence type covering trading in securities as agent and as principal. The register shows that number, not the older IFSC-style number the broker has previously quoted; the regulator was renamed from IFSC to FSC Belize under the Securities Industry Act 2021. Belize is an offshore jurisdiction, and the regulator does not run a compensation scheme that we could find. The broker's terms exclude clients from the US, Canada, Belgium, Turkey, Russia, Iran and the EU or EEA, so this is not a broker for those residents.\n\nThree account types are listed. Optimum is MT4 only, lists a USD 10 minimum deposit, zero commission and leverage up to 1:1000; other sources give a higher minimum for the broker overall, so check the figure when you open an account. Classic is MT4 only and commission-free, with spreads described as tight and no figure given. Pro is offered on MT4 and MT5, advertises spreads from 0 pips and charges commission. The forex page publishes a spread table with minimum and maximum variable spreads, and the maximums depend on the market. We did not verify typical spreads or the commission rate. Base currencies are USD, EUR, GBP, AUD, CAD and gold.\n\nFees to know about: the client documents set a USD 50 monthly fee on accounts that have been inactive for six months or more, or whose KYC documents have expired. Card payments are converted to EUR, USD or GBP on receipt with no conversion fee figure stated, and withdrawals must be made in the deposit currency. The company reserves the right to charge deposit and withdrawal fees shown on its site or in the back office. Refund and withdrawal requests can take up to 24 hours on business days after confirmation, unless more documents are needed. We did not find a full list of payment methods. In December 2023 company news said the Belize regulator barred it from handling crypto deposits and withdrawals from the following year.\n\nSupport channels listed are a help centre, tickets, an email form, a phone line and live chat.\n\nThe broker advertises a Pips+ loyalty programme that reduces trading costs and a referral scheme paying USD 25 per USD 100 deposited by the referred client. These are broker offers, and their full terms were not checked.\n\nOn user feedback, Trustpilot shows 2.5 out of 5 from 139 reviews (checked 4 November 2026). Of 8 one- and two-star reviews between January 2022 and September 2026, 3 mention spreads, fees or hidden charges and 3 allege a scam or fraud. We have not verified those allegations. Some reviewers also describe long periods in which deposits or trading were disrupted. A comparison site states that live trading was suspended on 12 December 2023, which is unclear and unconfirmed, and the broker is operating as of this review.\n\nWe could not verify negative balance protection, client fund segregation, the instrument count beyond forex, or the commission rates. Anyone considering this broker should withdraw a small test amount early and confirm which fees apply to their account type.",
   "spreads": "From 0.5 pips",
   "leverage": "Up to 1:1000",
   "features": [
@@ -213,7 +213,7 @@
       "rating": 2.5,
       "reviews": 139,
       "url": "https://www.trustpilot.com/review/myfxchoice.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Spreads, fees or hidden charges: 3 of 8 one- and two-star Trustpilot reviews (Jan 2022 – Sep 2026)",
@@ -226,7 +226,7 @@
         "maxScore": 5,
         "reviewCount": 139,
         "url": "https://www.trustpilot.com/review/myfxchoice.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -276,7 +276,7 @@
       "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Belize",
@@ -313,15 +313,32 @@
     }
   ],
   "enrichment": {
+    "costs": {
+      "inactivityFee": {
+        "value": "USD 50 monthly on accounts inactive 6+ months or with expired KYC documents",
+        "source": "https://en.myfxchoice.com/policies-procedures/",
+        "checkedAt": "2026-11-04"
+      },
+      "currencyConversionFee": {
+        "value": "Card funds converted to EUR, USD or GBP on receipt (no fee figure stated)",
+        "source": "https://en.myfxchoice.com/terms-conditions/",
+        "checkedAt": "2026-11-04"
+      },
+      "eurusdCfd": {
+        "value": "Minimum variable spread shown 0.00 on both Classic and Pro; maximums market-dependent",
+        "source": "https://en.myfxchoice.com/trading/forex/",
+        "checkedAt": "2026-11-04",
+        "document": "spread table"
+      }
+    },
     "account": {
       "platforms": {
         "value": [
-          "MetaTrader 4",
-          "MetaTrader 5",
-          "Web Terminal"
+          "MT4",
+          "MT5"
         ],
-        "source": "https://en.myfxchoice.com",
-        "checkedAt": "2026-10-22"
+        "source": "https://en.myfxchoice.com/accounts/",
+        "checkedAt": "2026-11-04"
       },
       "accountTypes": {
         "value": [
@@ -350,6 +367,26 @@
         },
         "source": "https://en.myfxchoice.com",
         "checkedAt": "2026-10-22"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 36
+        },
+        "source": "https://en.myfxchoice.com/trading/forex/",
+        "checkedAt": "2026-11-04",
+        "quote": "The table lists 36 forex pairs (indices, commodities and shares also offered, counts not stated)"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP",
+          "AUD",
+          "CAD",
+          "Gold"
+        ],
+        "source": "https://en.myfxchoice.com/accounts/",
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -365,6 +402,89 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300F25DVY9N61GM87"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Optimum",
+          "minDeposit": "USD 10",
+          "commission": "Zero commission",
+          "maxLeverage": "Up to 1:1000",
+          "platforms": [
+            "MT4"
+          ]
+        },
+        {
+          "name": "Classic",
+          "commission": "Commission-free",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "Spread described only as tight, no figure given"
+        },
+        {
+          "name": "Pro",
+          "spreadFrom": "From 0 pips",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Commission applies on Pro per the forex table"
+        }
+      ],
+      "source": "https://en.myfxchoice.com/accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Refund/withdrawal requests can take up to 24 hours on business days after confirmation, unless more documents are needed",
+        "source": "https://en.myfxchoice.com/policies-procedures/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Company reserves the right to charge deposit and withdrawal fees listed on the website/Backoffice; card payments are converted to EUR, USD or GBP on receipt; withdrawals must be in the deposit currency",
+        "source": "https://en.myfxchoice.com/policies-procedures/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "FX Choice Limited",
+            "retail": "Up to 1:1000"
+          }
+        ],
+        "source": "https://en.myfxchoice.com/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Pips+ Loyalty Programme",
+        "type": "rebate",
+        "terms": "Five-tier programme: Classic/Optimum accounts get a spread-style rebate of USD 5-20 per USD 1M traded; Pro accounts get lower commission (USD 35 down to 15 per USD 1M). Tier set by prior 30 days' equity or volume, with a 14-day safety net.",
+        "eligible": "Traders on Classic, Pro and Optimum live accounts, including Money Manager accounts",
+        "excluded": "Not provided to residents of restricted jurisdictions incl. Canada, US, Russia, Turkey, Ukraine and EU/EEA countries (list not exhaustive)",
+        "validUntil": "ongoing",
+        "source": "https://en.myfxchoice.com/accounts/pips-plus/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "headquarters": {
+        "value": "Belize City, Belize",
+        "source": "https://en.myfxchoice.com/company/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2023-12-05",
+          "event": "Company news said its regulator, the Belize FSC, barred it from accepting or paying out crypto deposits and withdrawals from the following year.",
+          "source": "https://en.myfxchoice.com/company/company-news/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

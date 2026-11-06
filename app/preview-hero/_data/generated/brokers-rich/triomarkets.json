@@ -17,7 +17,7 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "TrioMarkets is a CFD broker founded by traders with investment banking backgrounds from Geneva and London. Offering 300+ instruments on MT4 and MT5, TrioMarkets emphasizes personalized service, deep liquidity, and fast execution. Its EU entity holds CySEC license 268/15; the FSC Mauritius license it lists (C118023678) is not yet confirmed. Three account tiers (Standard, ECN, VIP) cater to different trader profiles, with ECN spreads from 0.0 pips available on the ECN and VIP accounts.",
+  "description": "TrioMarkets offers MetaTrader 5 and its own TrioTrader platform. Its Cyprus-supervised entity EDR Financial Ltd is listed on the ESMA register, but the Mauritius company named on the site could not be checked.",
   "fullReview": "TrioMarkets positions itself as a 'traders for traders' broker, with shareholders from investment banking backgrounds. Its EU entity holds CySEC license 268/15; the FSC Mauritius license it lists (C118023678) is not yet confirmed. The focus on personalized service — with deep liquidity from competing LPs and fast execution — differentiates it from more automated competitors. The MT4/MT5 platform offering is standard, and the 300+ instruments cover the major markets. However, the limited platform options (no cTrader or TradingView), and relatively small client base are limitations. Restricted from US, Israel, Indonesia, Romania, and North Korea. Best for traders who value personalized broker relationships over extensive regulatory coverage.",
   "spreads": "From 1.2 pips",
   "leverage": "Up to 1:500",
@@ -124,47 +124,6 @@
     "spreadEURUSD": "From 1.2 pips",
     "executionModel": "ECN / STP / Direct Market Access"
   },
-  "riskAnalysisData": {
-    "tier": "C",
-    "score": 45,
-    "politicalRisk": "Low",
-    "bankruptcyRisk": "Medium",
-    "fundSegregation": true,
-    "segregatedDetails": "Client funds held in segregated accounts per FSC Mauritius requirements",
-    "tierExplanation": "TrioMarkets is classified as Tier C (Caution) — while FSC Mauritius regulation and the founders' investment banking backgrounds provide some credibility, the single offshore regulation, small team, limited platform options, and restricted availability in major jurisdictions prevent a higher rating.",
-    "riskFactors": [
-      {
-        "name": "Regulatory Strength",
-        "score": 35,
-        "maxScore": 100,
-        "detail": "FSC Mauritius only — Tier 2/3 regulator; no FCA, CySEC, ASIC, or other Tier 1 license"
-      },
-      {
-        "name": "Financial Stability",
-        "score": 50,
-        "maxScore": 100,
-        "detail": "10+ year track record; investment banking founders provide credibility; but small team (20-50) limits resilience"
-      },
-      {
-        "name": "User Review Sentiment",
-        "score": 50,
-        "maxScore": 100,
-        "detail": "Limited reviews available; generally positive where reviewed but small sample size"
-      },
-      {
-        "name": "Operational Track Record",
-        "score": 55,
-        "maxScore": 100,
-        "detail": "Founded 2014; consistent operations; no major regulatory actions; small but stable"
-      },
-      {
-        "name": "Fund Safety",
-        "score": 40,
-        "maxScore": 100,
-        "detail": "Segregated accounts per FSC requirements; no investor compensation scheme; no Tier 1 bank verification"
-      }
-    ]
-  },
   "faqData": [
     {
       "question": "Is TrioMarkets a legitimate broker?",
@@ -238,7 +197,7 @@
       "rating": 4.2,
       "reviews": 67,
       "url": "https://www.trustpilot.com/review/triomarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [],
     "sources": [
@@ -248,7 +207,7 @@
         "maxScore": 5,
         "reviewCount": 67,
         "url": "https://www.trustpilot.com/review/triomarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -295,7 +254,7 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Mauritius, CySEC",
@@ -347,6 +306,17 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2026-01-09",
+        "regulator": "CySEC",
+        "type": "fine",
+        "summary": "CySEC announced a EUR 50,000 settlement with EDR Financial Ltd, operator of TrioMarkets, after reviewing its 2020-2024 operations (date is the trade-press report date).",
+        "amount": "EUR 50,000",
+        "source": "https://www.cysec.gov.cy/en-GB/public-info/decisions/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "costs": {
       "depositFee": {
         "value": "Free deposit for all payment methods",
@@ -380,6 +350,40 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800SPTJ6JRLKCPY23"
       }
+    ],
+    "promotions": [
+      {
+        "title": "Enyimba FC Partnership - 100% Deposit Bonus",
+        "type": "bonus",
+        "terms": "100% credit bonus on deposit; details in a linked T&C PDF (dated 2025/03) not read.",
+        "source": "https://www.triomarkets.com/promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Refer a Friend",
+        "type": "referral",
+        "terms": "Reward of up to 1,000 (EUR/USD/GBP) for bringing friends and family to trade; T&C PDF (2025/02) not read.",
+        "source": "https://www.triomarkets.com/promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Cashback",
+        "type": "cashback",
+        "terms": "Up to 15% back per lot traded; T&C PDF (2026/06) not read.",
+        "source": "https://www.triomarkets.com/promotions/",
+        "checkedAt": "2026-11-04"
+      }
     ]
-  }
+  },
+  "news": [
+    {
+      "date": "2026-01-09",
+      "type": "regulatory-action",
+      "headline": "CySEC fines TrioMarkets operator EDR Financial EUR 50,000",
+      "summary": "CySEC fined EDR Financial Ltd, operator of TrioMarkets, EUR 50,000 following a review of its 2020-2024 operations.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/triomarkets-operator-edr-financial-fined-e50k-by-cysec/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

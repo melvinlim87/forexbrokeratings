@@ -3,7 +3,7 @@
   "name": "IFC Markets",
   "slug": "ifc-markets",
   "logo": "/logos/ifc-markets.png",
-  "rating": 5.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 1,
   "platforms": [
@@ -162,13 +162,13 @@
     }
   ],
   "scores": {
-    "overall": 5.5,
-    "tradingInstruments": 5,
-    "platforms": 5.6,
-    "fees": 5.7,
-    "security": 6,
-    "deposit": 5.6,
-    "customerService": 5.2
+    "overall": 3,
+    "tradingInstruments": 2.7,
+    "platforms": 3,
+    "fees": 3.1,
+    "security": 3.3,
+    "deposit": 3,
+    "customerService": 2.8
   },
   "entityRegulations": [
     {
@@ -236,6 +236,15 @@
       "issuer": "British Columbia Securities Commission (via IOSCO I-SCAN)",
       "summary": "Warning about 'IFC Markets' as unregistered, naming domains ifcmir.com and login.ifcmiran.asia - different from ifcmarkets.com, so possibly a clone or lookalike. Not confirmed to concern the real firm.",
       "source": "https://www.iosco.org/i-scan/?id=54699"
+    },
+    {
+      "date": "2024-12-13",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists ifcmarkets.com under “HTTPS://WWW.IFCMARKETS.COM” on its investor warning list.",
+      "source": "https://www.cnmv.es/portal/resultadobusqueda.aspx?nif=33064&tipo=1",
+      "kind": "unauthorised",
+      "domain": "ifcmarkets.com",
+      "fromWarningList": true
     }
   ],
   "stateStatus": "active",
@@ -250,22 +259,25 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.2,
-      "reviews": 567,
+      "rating": 0,
+      "reviews": 571,
       "url": "https://www.trustpilot.com/review/ifcmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=35663"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 3.2,
-        "maxScore": 5,
-        "reviewCount": 567,
-        "url": "https://www.trustpilot.com/review/ifcmarkets.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
+      {
+        "text": "I have tried and tried to get my funds returned …..no one appears interested and excuse is I’m losing out in making more returns. …",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae09b3b93633f85ef97bc08"
+      },
       {
         "text": "I have experienced problems with USDT deposits to my IFC Markets trading account. …",
         "source": "Trustpilot",
@@ -273,14 +285,6 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6ad1a5f91b9b0a42d5beb478"
-      },
-      {
-        "text": "If I could give a ZERO I would. They charged me for both depositing and withdrawing my funds. I do not recommend this broker to anyone.",
-        "source": "Trustpilot",
-        "date": "27 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a67343ca6420b0ce39085ef"
       },
       {
         "text": "First thing, I like your platform and I'm used to it already. As a new trader, I was guided through emails. Today, I wanted to start but I couldn't adjust the lot size. …",
@@ -300,7 +304,7 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 9 of 23 one- and two-star Trustpilot reviews (Sep 2024 – Oct 2026)",
+      "Withdrawal delays or refusals: 10 of 23 one- and two-star Trustpilot reviews (Sep 2024 – Oct 2026)",
       "Spreads, fees or hidden charges: 8 of 23 one- and two-star Trustpilot reviews (Sep 2024 – Oct 2026)",
       "Reviewers alleging a scam or fraud: 5 of 23 one- and two-star Trustpilot reviews (Sep 2024 – Oct 2026)"
     ],
@@ -308,9 +312,9 @@
       "platform": "Trustpilot",
       "criticalReviews": 23,
       "from": "2024-09-30",
-      "to": "2026-10-16",
+      "to": "2026-10-27",
       "themes": {
-        "withdrawal": 9,
+        "withdrawal": 10,
         "costs": 8,
         "scam": 5
       },
@@ -318,7 +322,7 @@
       "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC BVI, Labuan FSA, FSCA",
@@ -421,6 +425,16 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2024-12-09",
+        "regulator": "CNMV",
+        "type": "public-warning",
+        "summary": "The CNMV warned the public that IFC Markets (ifcmarkets.com / IFCMARKETS.CORP) is an unregistered firm in Spain, under Law 6/2023.",
+        "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=lKaljNAXPy+LP+my9jPbBpqsmhmHlGKVzGKYDPXP7jQPj57IXgF7VdIcuAns0KKL",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "costs": {
       "depositFee": {
         "value": "0% commission for deposit",
@@ -495,6 +509,59 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300FCBB0VR4GVTP81"
       }
-    ]
+    ],
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits: bank transfer 2-3 working days; cards, Open Banking, African local bank, M-Pesa, WebMoney, Volet instant; crypto several minutes; domestic transfer within 1 hour",
+        "source": "https://www.ifcmarkets.com/en/deposits",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "No deposit fee except WebMoney 20%; bank transfer incurs the client's bank fee; payment systems may charge withdrawal commissions and can change them without notice",
+        "source": "https://www.ifcmarkets.com/en/deposits",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "International bank transfer",
+          "Bank cards",
+          "Crypto currencies",
+          "Open Banking",
+          "African local banks",
+          "Mobile Money / M-Pesa",
+          "WebMoney",
+          "Volet (ADVCash)",
+          "Domestic transfer"
+        ],
+        "source": "https://www.ifcmarkets.com/en/deposits",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": "2006",
+        "source": "https://www.ifcmarkets.com/en/about-us",
+        "checkedAt": "2026-11-04",
+        "quote": "Since its establishment in 2006 IFC Markets"
+      },
+      "headquarters": {
+        "value": "Not stated; addresses listed: post Limassol (Cyprus), registered Tortola (BVI), physical Yerevan (Armenia)",
+        "source": "https://www.ifcmarkets.com/en/ifc-markets",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "Not stated; operating entity IFCMARKETS. CORP. (BVI no. 669838); NetTradeX platform developed by Nettradex Limited (Cyprus, HE 404377)",
+        "source": "https://www.ifcmarkets.com/en/ifc-markets",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2006",
+          "event": "IFC Markets established.",
+          "source": "https://www.ifcmarkets.com/en/about-us",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

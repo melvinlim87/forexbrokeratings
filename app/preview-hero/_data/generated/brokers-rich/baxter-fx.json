@@ -24,7 +24,6 @@
     "50+ FX pairs, CFDs on commodities"
   ],
   "pros": [
-    "Regulated by ASIC",
     "Low entry barrier",
     "Supports Currenex"
   ],
@@ -144,5 +143,47 @@
   "quickStats": {},
   "operationalStatus": "operating",
   "statusNote": "Operating institutional FX clearing and prime-brokerage site for professional clients, not a retail forex broker. No AFSL or regulator named on site.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Treasury Style reporting",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Futures Style reporting",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.baxter-fx.com/faqs",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Currenex",
+          "Hotspot",
+          "FxAll"
+        ],
+        "source": "https://www.baxter-fx.com/faqs",
+        "checkedAt": "2026-11-04",
+        "quote": "BAXTER-FX Clearing currently offers Currenex, Hotspot and FxAll."
+      },
+      "instrumentCounts": {
+        "value": [
+          "Spot FX on multibank platforms"
+        ],
+        "source": "https://www.baxter-fx.com/faqs",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Deposit currencies: USD, EUR, GBP, AUD (methods not stated)"
+        ],
+        "source": "https://www.baxter-fx.com/faqs",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -183,5 +183,23 @@
       ],
       "source": "https://search.gleif.org/#/record/213800RN44VPALXWQR14"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "Currencies",
+            "Stocks & ETFs",
+            "Indices",
+            "Commodities",
+            "Cryptocurrencies"
+          ],
+          "total": "over 300 CFDs"
+        },
+        "source": "https://www.naxexinvest.com/cfd-asset-classes/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -3,7 +3,7 @@
   "name": "WesternFX",
   "slug": "westernfx",
   "logo": "/logos/westernfx.png",
-  "rating": 4.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 100,
   "platforms": [
@@ -24,7 +24,6 @@
     "Forex, CFDs, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -144,5 +143,86 @@
   "quickStats": {},
   "operationalStatus": "operating",
   "statusNote": "Site is live and says it is operated by Western Group Inc, a St Lucia-registered IBC; It refers only to FSA registration, with no jurisdiction or licence number.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2020-05-12",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists westernfx.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.westernfx.com/",
+      "kind": "unauthorised",
+      "domain": "westernfx.com",
+      "fromWarningList": true
+    }
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5 (Windows, Web, Android, Mac, iOS)"
+        ],
+        "source": "https://westernfx.com/platform/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 45,
+          "metals": 3,
+          "energies": 3,
+          "indices": 10,
+          "shares": 20,
+          "commodities": 3
+        },
+        "source": "https://westernfx.com/trading-products/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "25$"
+        },
+        {
+          "name": "Prime",
+          "minDeposit": "10,000$"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "20,000$"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "250$"
+        },
+        {
+          "name": "Zero Spread",
+          "minDeposit": "500$"
+        }
+      ],
+      "source": "https://westernfx.com/account-comparison/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Credit and Debit Cards",
+          "PayPal",
+          "Neteller VIP",
+          "Skrill",
+          "UnionPay",
+          "Wire Transfer",
+          "Bpay",
+          "Broker to Broker",
+          "POLI",
+          "Thai Internet Banking",
+          "Rapidpay",
+          "Klarna",
+          "Vietnamese Internet Banking"
+        ],
+        "source": "https://westernfx.com/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

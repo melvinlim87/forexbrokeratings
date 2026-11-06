@@ -146,9 +146,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 59,
+      "reviews": 58,
       "url": "https://www.trustpilot.com/review/tradiso.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: the company displayed Trustpilot content in a misleading way."
@@ -196,10 +196,60 @@
       "from": "2025-07-16",
       "to": "2026-07-21",
       "themes": {},
-      "reviewsRead": 57,
+      "reviewsRead": 56,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://tradiso.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Cryptocurrency",
+          "Fiat bank transfer"
+        ],
+        "source": "https://tradiso.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard ECN",
+          "minDeposit": "$100 by crypto; $1,000 by bank transfer",
+          "spreadFrom": "0.1 pips",
+          "commission": "$8-$10 per standard lot (round trip)",
+          "maxLeverage": "1:100",
+          "platforms": [
+            "MetaTrader 5"
+          ]
+        }
+      ],
+      "source": "https://tradiso.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$100 crypto (USDT, USDC, BTC); $1,000 bank transfer",
+        "source": "https://tradiso.com",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Cryptocurrency (USDT, USDC, BTC)",
+          "Bank transfer"
+        ],
+        "source": "https://tradiso.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

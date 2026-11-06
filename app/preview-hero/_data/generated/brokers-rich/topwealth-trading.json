@@ -1,0 +1,128 @@
+{
+  "slug": "topwealth-trading",
+  "name": "TopWealth Trading",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.topwealthtrading.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MT4",
+    "MT5",
+    "proprietary mobile app"
+  ],
+  "licenses": [
+    {
+      "regulator": "VFSC",
+      "entity": "TOPWEALTH TRADING LIMITED",
+      "licenseNumber": "8031",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "VFSC",
+    "platforms": "MT4, MT5, proprietary mobile app"
+  },
+  "pros": [],
+  "regulations": [
+    "VFSC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 2.8,
+      "reviews": 3,
+      "url": "https://www.trustpilot.com/review/topwealthtrading.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 3,
+        "url": "https://www.trustpilot.com/review/topwealthtrading.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "this broker has no online support ! no way to contact ! withdrawal is only possible through IB (referrer) ! i deposited and can not withdraw my money ! …",
+        "source": "Trustpilot",
+        "date": "9 Jun 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/68469109e2ea6e027b8627de"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 2,
+      "reviewsRead": 3,
+      "offTopicSkipped": 1,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$50"
+          },
+          {
+            "name": "Professional",
+            "minDeposit": "$50"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "$50"
+          }
+        ],
+        "source": "https://www.topwealthtrading.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.topwealthtrading.com",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Australia",
+          "United States",
+          "United Kingdom",
+          "Singapore"
+        ],
+        "source": "https://www.topwealthtrading.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "copyTrading": {
+        "value": "Copy Trading, PAMM & MAM services",
+        "source": "https://www.topwealthtrading.com",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.topwealthtrading.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Expert Advisors (EA) on MetaTrader 4"
+      }
+    }
+  }
+}

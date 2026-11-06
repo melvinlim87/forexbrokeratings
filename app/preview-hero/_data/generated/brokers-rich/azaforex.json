@@ -145,7 +145,7 @@
       "rating": 2.9,
       "reviews": 15,
       "url": "https://www.trustpilot.com/review/azaforex.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -157,7 +157,7 @@
         "maxScore": 5,
         "reviewCount": 15,
         "url": "https://www.trustpilot.com/review/azaforex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -205,6 +205,70 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Mobius Trader 7 (MT7)"
+        ],
+        "source": "http://azaforex.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "130+"
+        },
+        "source": "http://azaforex.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bitcoin",
+          "Ethereum",
+          "Bitcoin Cash",
+          "DASH",
+          "Tether",
+          "USD Coin",
+          "Neteller",
+          "Monero"
+        ],
+        "source": "http://azaforex.com/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Start",
+          "minDeposit": "$1"
+        },
+        {
+          "name": "PRO"
+        },
+        {
+          "name": "VIP"
+        }
+      ],
+      "source": "http://azaforex.com/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Neteller",
+          "Bitcoin",
+          "Ethereum",
+          "Bitcoin Cash",
+          "DASH",
+          "Tether",
+          "USD Coin",
+          "Monero"
+        ],
+        "source": "http://azaforex.com/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

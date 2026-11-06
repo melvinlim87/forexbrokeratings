@@ -20,7 +20,7 @@
     "FSC Belize"
   ],
   "bestFor": "New Listing",
-  "description": "Scope Markets is an offshore-regulated broker operated by RS Global Ltd, licensed by the FSC of Belize. The broker offers basic forex and CFD trading via MT4 and MT5 with leverage up to 1:500. However, limited regulation, multiple client complaints about withdrawals and spread manipulation, and a restricted geographic availability make it a higher-risk choice.",
+  "description": "Scope Markets is a multi-entity broker owned by Rostro Group. As of 16 October 2026 registers confirm entities with CySEC, FSA Seychelles, CMA Kenya and FSC Belize. Classic accounts start at $100; spreads were not verified.",
   "fullReview": "Scope Markets operates under a single FSC Belize license (Tier 3 offshore). The broker offers basic trading conditions via MT4/MT5 but lacks the regulatory depth, platform variety, and instrument range of established competitors. Multiple complaints about withdrawals and spread manipulation have been reported. Not available to US, EU, or UK clients. The $100 minimum deposit and limited instrument selection (~300) make it less competitive than alternatives in the same price range.",
   "spreads": "From 0.3 pips",
   "leverage": "Up to 1:500",
@@ -314,7 +314,7 @@
       "rating": 2.8,
       "reviews": 60,
       "url": "https://www.trustpilot.com/review/scopemarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Reviewers alleging a scam or fraud: 18 of 25 one- and two-star Trustpilot reviews (Apr 2024 – Sep 2026)",
@@ -329,7 +329,7 @@
         "maxScore": 5,
         "reviewCount": 60,
         "url": "https://www.trustpilot.com/review/scopemarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -381,7 +381,7 @@
       "offTopicSkipped": 8,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "CySEC, FSA Seychelles, FSCA, CMA Kenya, FSC Belize",
@@ -522,6 +522,110 @@
     }
   ],
   "enrichment": {
+    "costs": {
+      "depositFee": {
+        "value": "None charged by Scope Markets",
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "None charged by Scope Markets",
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "From $100"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "From $10"
+          },
+          {
+            "name": "Scope Invest",
+            "minDeposit": "$10"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "From $500"
+          }
+        ],
+        "source": "https://www.scopemarkets.com/global/en/account",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "Iress",
+          "CQG",
+          "Bloomberg (institutional)"
+        ],
+        "source": "https://www.scopemarkets.com/global/en/about-us/about-scope-markets",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR (Scope Invest)",
+          "GBP (Scope Invest)",
+          "AED (Scope Invest)"
+        ],
+        "source": "https://www.scopemarkets.com/global/en/account",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "International bank transfer",
+          "Visa",
+          "Mastercard",
+          "Neteller",
+          "Skrill",
+          "Local bank transfer (VND, MYR, IDR, THB)",
+          "VietQR",
+          "MoMo",
+          "ZaloPay",
+          "UnionPay (CUP)",
+          "DC/EP",
+          "Alipay",
+          "THB QR",
+          "MYR QR",
+          "MYR FPX",
+          "VND QR"
+        ],
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "International bank transfer",
+          "Visa",
+          "Mastercard",
+          "Neteller",
+          "Skrill",
+          "Local bank transfer",
+          "UnionPay (CUP)",
+          "THB QR Code",
+          "MYR QR Code",
+          "MYR FPX",
+          "VND QR Code"
+        ],
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "over 40,000 across platforms (brand claim)",
+          "forex": "over 70 pairs"
+        },
+        "source": "https://www.scopemarkets.com/global/en/about-us/about-scope-markets",
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "SM CAPITAL MARKETS LTD",
@@ -571,6 +675,211 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800XNZIUUPVI38X36"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "From $100",
+          "commission": "No trading commission",
+          "maxLeverage": "Up to 1:3000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "swap-free available; stop out 20%"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "From $10",
+          "commission": "No trading commission",
+          "maxLeverage": "Up to 1:3000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "start with 1 cent; stop out 20%"
+        },
+        {
+          "name": "Scope Invest",
+          "minDeposit": "$10",
+          "spreadFrom": "From 0.1 pips (average)",
+          "commission": "0%",
+          "maxLeverage": "1:1",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP",
+            "AED"
+          ],
+          "notes": "fractional stocks as CFDs; long only; zero swaps; min lot 0.01 fractional; stop out 20%"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "From $500",
+          "spreadFrom": "described as ultra-tight, no figure",
+          "maxLeverage": "Up to 1:3000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "raw pricing; swap-free available; dedicated account manager; stop out 20%"
+        }
+      ],
+      "source": "https://www.scopemarkets.com/global/en/account",
+      "checkedAt": "2026-11-04",
+      "quote": "global site (RS Global Ltd, Belize); other entities may differ"
+    },
+    "payments": {
+      "minWithdrawal": {
+        "value": "50 (USD or equivalent) for most methods; recommended minimum deposit 50",
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Card deposits instant, card withdrawals 3-5 business days; Neteller/Skrill instant; bank transfer 3-5 business days; local methods 0-8 hours",
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "No broker fees on any listed method; sending bank may charge for international wires",
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Neteller",
+          "Skrill",
+          "bank transfer",
+          "UnionPay",
+          "Alipay",
+          "DC/EP",
+          "VietQR",
+          "MoMo",
+          "ZaloPay",
+          "local QR/FPX methods"
+        ],
+        "source": "https://www.scopemarkets.com/global/en/trading-information/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "marginCallStopOut": {
+        "value": "Stop out 20% on all account types",
+        "source": "https://www.scopemarkets.com/global/en/account",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01 (Cent min trade 0.01 lots; fractional stocks 0.01)",
+        "source": "https://www.scopemarkets.com/en/partnerships",
+        "checkedAt": "2026-11-04",
+        "quote": "minimum trade size of 0.01 lots"
+      },
+      "copyTrading": {
+        "value": "Copy Trading listed in platform menu; details not read",
+        "source": "https://www.scopemarkets.com/global/en/sitemap",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.scopemarkets.com/global/en/platforms/mt5",
+        "checkedAt": "2026-11-04",
+        "quote": "MT5 platform page: users can install own or third-party algorithmic trading applications"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.scopemarkets.com/global/en/account",
+        "checkedAt": "2026-11-04",
+        "quote": "Swap-free available on Classic and Pro"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global site (RS Global Ltd); no per-entity split given",
+            "retail": "1:3000 forex majors/crosses, gold, major indices, spot energ",
+            "professional": "not stated"
+          }
+        ],
+        "source": "https://www.scopemarkets.com/global/en/trading-information/leverage-specifications",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Bespoke volume-based rebates agreed per partner; no public rates; settled daily; lifetime rebates",
+        "source": "https://www.scopemarkets.com/global/en/partnerships/introducing-brokers",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Register, refer via tracking link; dedicated account manager; partner types include educators, signal providers, EA providers, fund managers",
+        "source": "https://www.scopemarkets.com/global/en/partnerships/introducing-brokers",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB (volume-based rebate)",
+          "PAMM",
+          "MAM"
+        ],
+        "source": "https://www.scopemarkets.com/global/en/partnerships/introducing-brokers",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.scopemarkets.com/global/en/partnerships/introducing-brokers"
+    },
+    "promotions": [
+      {
+        "title": "100% Deposit Bonus",
+        "type": "bonus",
+        "terms": "Match of 100% on deposits of $100 or more, up to $100,000 bonus funds (per homepage summary; terms page not read, /lps disallowed by robots.txt)",
+        "eligible": "not stated",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.scopemarkets.com/global/en",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Fractional Stocks Promo",
+        "type": "bonus",
+        "terms": "10% bonus on fractional stock deposits, up to $200 (homepage summary)",
+        "eligible": "not stated",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.scopemarkets.com/global/en",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2014 (brand)",
+        "source": "https://www.scopemarkets.com/global/en/about-us/about-scope-markets",
+        "checkedAt": "2026-11-04",
+        "quote": "was founded in 2014"
+      },
+      "headquarters": {
+        "value": "Belize City, Belize (contact address 6160 Park Avenue, Buttonwood Bay)",
+        "source": "https://www.scopemarkets.com/global/en/about-us/about-scope-markets",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "Rostro Group",
+        "source": "https://www.scopemarkets.com/global/en/about-us/about-scope-markets",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

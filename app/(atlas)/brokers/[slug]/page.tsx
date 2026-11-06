@@ -14,9 +14,15 @@ import riskReport from '@/lib/risk-report.json';
 import curatedJson from '@/lib/brokers-data.json';
 import siteStats from '@/lib/site-stats.json';
 import { PAYWALL_LD } from '@/lib/paywall';
-import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site.mjs';
+import { SITE_NAME, absoluteUrl } from '@/lib/site.mjs';
 import { reviewPages } from '@/lib/review-pages.mjs';
 import { ratingOrNull } from '@/lib/rating';
+import { buildMetadata, fitDescription, ORG_ID, newsListLd } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/json-ld';
+import { isThinBroker } from '@/lib/seo-index.mjs';
+import RelatedLinks, { type RelatedGroup } from '@/components/seo/RelatedLinks';
+import { landingData, slugify, comparePairs } from '@/lib/landing.mjs';
+import { comparePath } from '@/lib/routes';
 
 const YEAR       = new Date().getFullYear();
 
@@ -225,17 +231,30 @@ function pickAlternatives(self: HeroBroker): AltCard[] {
 /* SEO helpers                                                          */
 /* ------------------------------------------------------------------ */
 
-function buildDescription(broker: HeroBroker, rich: Record<string, unknown> | null): string {
-  // Use the rich description if present and meaningful
-  const desc = typeof rich?.description === 'string' ? rich.description : '';
-  if (desc.length > 80) {
-    return desc.slice(0, 155).trimEnd() + (desc.length > 155 ? '…' : '');
+/** Regulators with a register-checked licence (status regulated or authorised), top three, as the register names them. */
+function confirmedRegulators(rich: Record<string, unknown> | null): string[] {
+  if (!rich) return [];
+  const out: string[] = [];
+  for (const r of deriveRegs(rich as Obj)) {
+    if (!CONFIRMED.has(String(r.status || '').toLowerCase())) continue;
+    const name = String(r.regulator || '').trim();
+    if (name && !out.includes(name)) out.push(name);
   }
-  // Derive from data
-  const regCount = broker.jurisdictions.length;
-  const minDep = broker.minDeposit === 0 ? 'no minimum deposit' : `$${broker.minDeposit} minimum deposit`;
-  const platforms = broker.platforms.slice(0, 3).join(', ') || 'MT4/MT5';
-  return `${broker.name} review ${YEAR}: regulated by ${regCount} jurisdiction${regCount !== 1 ? 's' : ''}, ${minDep}, ${platforms}. Full cashback rates, regulation details & expert analysis.`.slice(0, 160);
+  return out.slice(0, 3);
+}
+
+// Built only from stored, checked fields: rating, register-confirmed regulators and a minimum deposit above zero
+// (a stored 0 is not told apart from "unknown", so it is never stated). At most 155 characters.
+function buildDescription(broker: HeroBroker, rich: Record<string, unknown> | null): string {
+  const parts: string[] = [];
+  const rating = ratingOrNull(broker.rating) ?? ratingOrNull(rich?.rating);
+  if (rating !== null) parts.push(`rated ${rating.toFixed(1)}/10`);
+  const regs = confirmedRegulators(rich);
+  if (regs.length > 0) parts.push(`${regs.join(', ')} licence${regs.length > 1 ? 's' : ''} register-checked`);
+  if (broker.minDeposit > 0) parts.push(`from $${broker.minDeposit} deposit`);
+  const lead = `${broker.name} review ${YEAR}`;
+  const tail = parts.length > 0 ? `${lead}: ${parts.join(', ')}.` : `${lead}: licences, costs and platforms checked against sources.`;
+  return fitDescription(`${tail} Spreads, fees, platforms and cashback.`);
 }
 
 function buildKeywords(broker: HeroBroker): string {
@@ -267,14 +286,6 @@ function buildJsonLd(broker: HeroBroker, rich: Record<string, unknown> | null): 
   const rating  = ratingOrNull(broker.rating);
 
   const graph: object[] = [
-    /* Organisation */
-    {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: SITE_NAME,
-      url: absoluteUrl('/'),
-    },
-
     /* The broker as a FinancialService */
     {
       '@type': 'FinancialService',
@@ -287,16 +298,8 @@ function buildJsonLd(broker: HeroBroker, rich: Record<string, unknown> | null): 
       ...(regs.length > 0 && {
         knowsAbout: regs.map((r) => r.regulator).filter(Boolean),
       }),
-      // A page that says "Not rated" declares no rating of any kind, so this goes with the review rating below.
-      ...(rating !== null && reviews?.trustpilot?.rating && {
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: String(reviews.trustpilot.rating),
-          reviewCount: String(reviews.trustpilot.reviews ?? 0),
-          bestRating: '5',
-          worstRating: '1',
-        },
-      }),
+      // No aggregateRating: the only ratings in the data are Trustpilot's, a third party's, which Google does not
+      // accept as this page's own. Our rating is declared on the Review below.
     },
 
     /* Our editorial Review */
@@ -311,14 +314,10 @@ function buildJsonLd(broker: HeroBroker, rich: Record<string, unknown> | null): 
       dateModified: broker.lastVerified,
       author: {
         '@type': 'Organization',
-        '@id': `${SITE_URL}/#organization`,
+        '@id': ORG_ID,
         name: SITE_NAME,
       },
-      publisher: {
-        '@type': 'Organization',
-        '@id': `${SITE_URL}/#organization`,
-        name: SITE_NAME,
-      },
+      publisher: { '@id': ORG_ID },
       itemReviewed: { '@id': url },
       ...(rating !== null && {
         reviewRating: {
@@ -396,35 +395,48 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     };
   }
 
-  // Under ~60 characters for most names, so search results don't cut it off.
-  const title = `${broker!.name} Review ${YEAR}: Licences, Fees and Cashback`;
-  const desc  = buildDescription(broker!, rich);
   // Duplicates whose main review has a page are not exported (they 301), so every page here is its own canonical.
   // A duplicate whose main has no page (ebc-group) is the firm's only review.
-  const url   = `/brokers/${broker!.slug}/`;
-
-  return {
-    title,
-    description: desc,
+  const prepared = prepareRich(rich, params.slug);
+  const meta = buildMetadata({
+    path: `/brokers/${broker!.slug}/`,
+    title: `${broker!.name} Review ${YEAR}: Licences, Fees and Cashback`,
+    description: buildDescription(broker!, prepared),
+    type: 'article',
+    published: broker!.lastVerified || undefined,
+    modified: broker!.lastVerified || undefined,
     keywords: buildKeywords(broker!),
-    authors: [{ name: SITE_NAME, url: absoluteUrl('/') }],
-    openGraph: {
-      title,
-      description: desc,
-      url,
-      siteName: SITE_NAME,
-      type: 'article',
-      publishedTime: broker!.lastVerified,
-      modifiedTime:  broker!.lastVerified,
-    },
-    twitter: {
-      card: 'summary',
-      title,
-      description: desc,
-    },
-    alternates: { canonical: url },
-    robots: { index: true, follow: true },
-  };
+    noindex: isThinBroker(broker!.slug), // no rating and no register-confirmed licence: nothing of its own yet
+  });
+  return { ...meta, authors: [{ name: SITE_NAME, url: absoluteUrl('/') }] };
+}
+
+/** Plain internal links under the review: compare, regulator and platform landing pages, the lists. */
+function relatedGroups(self: HeroBroker, rich: Record<string, unknown> | null, alts: AltCard[]): RelatedGroup[] {
+  const land = landingData() as { regulators: Array<{ slug: string; short: string }>; platforms: Array<{ slug: string; name: string }> };
+  const regPages = new Map(land.regulators.map((r) => [r.slug, r.short]));
+  const platPages = new Map(land.platforms.map((p) => [p.slug, p.name]));
+  const regs = confirmedRegulators(rich).length > 0 ? deriveRegs((rich ?? {}) as Obj).filter((r) => CONFIRMED.has(String(r.status || '').toLowerCase())) : [];
+  const regLinks = Array.from(new Set(regs.map((r) => slugify(String(r.regulator || '')))))
+    .filter((s) => regPages.has(s))
+    .map((s) => ({ name: `Brokers regulated by ${regPages.get(s)}`, href: `/brokers/regulator/${s}/` }));
+  const platLinks = Array.from(new Set(self.platforms.map((p) => ({ MT4: 'mt4', MT5: 'mt5', cTrader: 'ctrader', TradingView: 'tradingview' } as Record<string, string>)[p]).filter(Boolean)))
+    .filter((s) => platPages.has(s))
+    .map((s) => ({ name: `${platPages.get(s)} brokers`, href: `/brokers/platform/${s}/` }));
+  return [
+    { heading: 'Compare', links: [
+      ...(comparePairs().pairs as Array<{ slug: string; thin: boolean; a: { slug: string; name: string }; b: { slug: string; name: string } }>)
+        .filter((p) => !p.thin && (p.a.slug === self.slug || p.b.slug === self.slug)).slice(0, 8)
+        .map((p) => ({ name: `${p.a.name} vs ${p.b.name}`, href: `/compare/${p.slug}/` })),
+      ...alts.map((a) => ({ name: `${self.name} vs ${a.name}`, href: comparePath(self.slug, a.slug) })),
+    ] },
+    { heading: 'Similar brokers', links: alts.map((a) => ({ name: `${a.name} review`, href: `/brokers/${a.slug}/` })) },
+    { heading: 'Regulators and platforms', links: [...regLinks, ...platLinks] },
+    { heading: 'Explore', links: [
+      { name: 'All brokers', href: '/brokers/' }, { name: 'Brokers by regulator', href: '/brokers/regulator/' },
+      { name: 'Brokers to avoid', href: '/safety/' }, { name: 'Broker Watch', href: '/watch/' }, { name: 'How we rate', href: '/methodology/' },
+    ] },
+  ];
 }
 
 export default function BrokerReviewPage({ params }: { params: { slug: string } }) {
@@ -459,6 +471,11 @@ export default function BrokerReviewPage({ params }: { params: { slug: string } 
 
   const prepared = prepareRich(rich, params.slug);
   const jsonLd = buildJsonLd(summary!, prepared);
+  // Dated, sourced news stored for this broker (shown in the review's news section): NewsArticle ItemList.
+  const newsRaw = (Array.isArray((rich as Obj | null)?.news) ? (rich as Obj).news : []) as Array<Obj>;
+  const newsLd = newsListLd(`${summary!.name} news`, `/brokers/${summary!.slug}/`,
+    newsRaw.map((n) => ({ headline: String(n.headline ?? ''), date: String(n.date ?? ''), url: String(n.url ?? ''), publisher: String(n.publisher ?? ''), description: typeof n.summary === 'string' ? n.summary : undefined })),
+    absoluteUrl(`/brokers/${summary!.slug}/`));
   const extras = {
     checkedAt: CHECKED_AT,
     cost: prepared ? costOf(prepared) : null,
@@ -472,6 +489,8 @@ export default function BrokerReviewPage({ params }: { params: { slug: string } 
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <BrokerReview summary={summary!} rich={withRisk(prepared, params.slug)} extras={extras} />
+      {newsLd && <JsonLd data={newsLd} />}
+      <RelatedLinks title={`More on ${summary!.name}`} groups={relatedGroups(summary!, prepared, extras.alternatives)} />
     </>
   );
 }

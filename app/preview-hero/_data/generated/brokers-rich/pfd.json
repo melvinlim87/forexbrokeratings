@@ -24,7 +24,6 @@
     "Forex, CFDs, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by FSPR",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -157,5 +156,107 @@
     "regulators": "FMA"
   },
   "statusNote": "Pacific Financial Derivatives Limited runs a live forex site at pfd-nz.com from Auckland, with a 2026 copyright and FMA registration FSP 28944; The pfd.co.nz domain no longer hosts it.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "PFD Trader (MT4)",
+            "minDeposit": "No minimum"
+          },
+          {
+            "name": "PFDPro (MT4)",
+            "minDeposit": "No minimum"
+          },
+          {
+            "name": "PFDProPlus (MT4)",
+            "minDeposit": "US$1,000"
+          }
+        ],
+        "source": "https://www.pfd-nz.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT4"
+        ],
+        "source": "https://www.pfd-nz.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "FX",
+            "Metals",
+            "Indexes",
+            "Commodities"
+          ]
+        },
+        "source": "https://www.pfd-nz.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Credit card (Stripe)",
+          "PayPal",
+          "POLi",
+          "Bank wire transfer"
+        ],
+        "source": "https://www.pfd-nz.com/deposit",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "PFD Trader (MT4)",
+          "minDeposit": "No minimum",
+          "commission": "Zero",
+          "maxLeverage": "1:300 (up to US$5K equity), 1:100 above",
+          "platforms": [
+            "MT4"
+          ]
+        },
+        {
+          "name": "PFDPro (MT4)",
+          "minDeposit": "No minimum",
+          "commission": "$1 per side per standard lot",
+          "maxLeverage": "1:300 (up to US$5K equity), 1:100 above",
+          "platforms": [
+            "MT4"
+          ]
+        },
+        {
+          "name": "PFDProPlus (MT4)",
+          "minDeposit": "US$1,000",
+          "commission": "$1 per side per standard lot",
+          "maxLeverage": "1:100",
+          "platforms": [
+            "MT4"
+          ]
+        }
+      ],
+      "source": "https://www.pfd-nz.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "Stripe 2.65%+NZ$0.30 domestic, 3.70%+NZ$0.30 international; PayPal 3.4% domestic, 4.4% international plus fixed fee; POLi 1% capped at $3 plus GST",
+        "source": "https://www.pfd-nz.com/deposit",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Stripe",
+          "PayPal",
+          "POLi",
+          "ANZ Bank wire",
+          "Bank of New Zealand wire"
+        ],
+        "source": "https://www.pfd-nz.com/deposit",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

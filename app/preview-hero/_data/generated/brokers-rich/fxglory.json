@@ -144,22 +144,30 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.9,
-      "reviews": 63,
+      "rating": 4,
+      "reviews": 62,
       "url": "https://www.trustpilot.com/review/fxglory.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.9,
+        "score": 4,
         "maxScore": 5,
-        "reviewCount": 63,
+        "reviewCount": 62,
         "url": "https://www.trustpilot.com/review/fxglory.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "fxglory is a really good and valuable partner for me for a few years now i faced some issues but contacting the support resolved my issues to be honest their support team is very helpful and paltforms for trading are also good",
+        "source": "Trustpilot",
+        "date": "22 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ada16bbccc4bed8742c8fed"
+      },
       {
         "text": "The platform was okay for basic trading and my deposit arrived in minutes. My only issue was that withdrawal information was not clear about enough before I requested it. …",
         "source": "Trustpilot",
@@ -175,14 +183,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6a3fb3275883d3b217a1f6a1"
-      },
-      {
-        "text": "withdrawals can be paid faster. In other fields and specially maximum leverage, fxglory is a great choice.",
-        "source": "Trustpilot",
-        "date": "22 Mar 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/69bffbed993e2254b0f93001"
       },
       {
         "text": "Scam broker. Dont truat this broker. They are telling need to hold 7 minutes a trade otherwise they will not accept that trade and at least we will not get our deposit amount also. Scam only doing",
@@ -210,6 +210,75 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "MegaTrader"
+        ],
+        "source": "https://fxglory.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "cryptocurrency",
+          "Skrill",
+          "PayPal",
+          "Neteller"
+        ],
+        "source": "https://fxglory.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "1 USD (100 USD for MT5)"
+        },
+        {
+          "name": "Premium",
+          "minDeposit": "1,000 USD"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "5,000 USD"
+        },
+        {
+          "name": "Classic",
+          "minDeposit": "1 USD"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "1,500 USD"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "3,500 USD"
+        }
+      ],
+      "source": "https://fxglory.com/account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Mastercard",
+          "Visa",
+          "cryptocurrency",
+          "Skrill",
+          "PayPal",
+          "Neteller"
+        ],
+        "source": "https://fxglory.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

@@ -18,8 +18,8 @@
     "FSCA"
   ],
   "bestFor": "New Listing",
-  "description": "BDSwiss has been operating since 2012 and is licensed by FSA Seychelles (SD047); its CySEC licence (#199/13) was withdrawn in March 2025 and its FSCA licence could not be confirmed. The broker offers comprehensive educational resources including webinars and courses, making it suitable for beginners. Standard spreads start from 1.5 pips EUR/USD with a Raw account from 0.0 pips ($6/lot commission). Copy trading functionality is available, and the mobile app provides full trading capabilities.",
-  "fullReview": "BDSwiss is an established brand (since 2012); its CySEC licence was withdrawn in March 2025, and its confirmed licence today is from FSA Seychelles. The educational offering is a genuine strength — comprehensive webinars, courses, and market analysis help traders develop their skills. The copy trading feature and fixed spread option add flexibility. However, the instrument range is limited at 250+ compared to competitors offering thousands. Standard spreads (1.5 pips) are on the higher side, and there's no cTrader. Past regulatory warnings in some jurisdictions are a concern. Best for traders who prioritize education and a known brand over cutting-edge technology.",
+  "description": "BDSwiss offers MT4, MT5 and its own web platform. As of November 2026 the only confirmed licence is with the Seychelles FSA; its Cyprus licence is inactive and other licences are claimed and not confirmed. Trustpilot shows 2.1 from 2,831 reviews.",
+  "fullReview": "BDSwiss is a multi-asset broker founded in 2012 with Cyprus listed as its headquarters. This review reflects checks made in October and November 2026, and several things about the firm's current regulatory footprint remain unclear, so read the licence section carefully before depositing. On regulation, the one licence we could confirm is with the Financial Services Authority of Seychelles. BDSwiss (Seychelles) Ltd appears on the FSA's securities dealer list, checked on 16 October 2026, under the trade name BDSWISS. The register lists the firm but does not show licence numbers. Both are claimed and not confirmed: the Mauritius register blocked automated access and the South African register could not be reached when we tried on 16 October 2026. The older European picture has changed. The ESMA register shows the Cyprus licence of Viverno Markets Ltd, formerly BDSwiss Holding Ltd, as inactive, with authorisation withdrawn on 17 March 2025. ESMA does not say whether this was a sanction. We could not establish whether any BDSwiss entity currently serves clients under a Cyprus licence. A separate FinTelegram article, which is a news site and not a regulator, alleges that BDSwiss onboards European clients to offshore entities. We have not been able to verify that allegation. The BDSwiss website now redirects to a login portal with no public pages, so we could not read the firm's own account, legal or cost documents. Because of that, much of the trading detail is unverified. The broker lists MT4, MT5 and its own web trading platform, and a figure of around 250 tradable instruments. Sources give conflicting minimum deposits, so we do not state a figure and you should check the amount in the account opening flow. Spreads are listed from 1.3 pips on the broker's side, but we have not verified this against a key information document or other official cost table, so treat it as a marketing figure. The execution model is described as ECN, STP and direct market access, again without an official document behind it. Leverage of up to 1:500 is listed for the Seychelles entity. High leverage on an offshore entity increases the risk of fast losses, and it does not come with the investor protections a retail client in the UK or EU would normally expect. We found no compensation scheme and no confirmed negative balance protection. Account types, payment methods, withdrawal times and promotions could not be verified. We found no current promotions. User feedback is poor. As of 4 November 2026 Trustpilot shows a score of 2.1 out of 5 from 2,831 reviews. In a read of 51 one- and two-star reviews posted between May 2025 and July 2026, 36 mentioned delayed or refused withdrawals and 13 mentioned unhelpful or unresponsive support. Some reviews are positive and mention quick deposits and a usable platform. Trustpilot reviews are unverified individual accounts and show one side, but a pattern of withdrawal complaints is worth weighing seriously. Who might consider it: only an experienced trader who accepts offshore regulation, has read the terms of the specific entity they would contract with, and starts with an amount they can afford to lose. Anyone who needs a regulator in their home market, a compensation scheme or clear published costs should look elsewhere. Whatever you decide, confirm which legal entity opens your account, check that entity on the relevant register yourself, and test a small withdrawal early.",
   "spreads": "From 1.3 pips",
   "leverage": "Up to 1:500 (FSA); 1:30 (CySEC)",
   "features": [
@@ -249,19 +249,19 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2,
-      "reviews": 2835,
+      "rating": 2.1,
+      "reviews": 2831,
       "url": "https://www.trustpilot.com/review/www.bdswiss.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2,
+        "score": 2.1,
         "maxScore": 5,
-        "reviewCount": 2835,
+        "reviewCount": 2831,
         "url": "https://www.trustpilot.com/review/www.bdswiss.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -306,7 +306,7 @@
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 51,
-      "from": "2025-05-13",
+      "from": "2025-05-09",
       "to": "2026-07-16",
       "themes": {
         "withdrawal": 36,
@@ -317,7 +317,7 @@
       "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSA Seychelles, FSC Mauritius, FSCA",
@@ -445,6 +445,24 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2025-04-25",
+        "regulator": "Ontario Securities Commission (Canada)",
+        "type": "public-warning",
+        "summary": "Ontario Securities Commission (Canada) lists BDS (the broker name or website) on its list of unauthorised firms or investment cautions.",
+        "source": "https://www.osc.ca/en/investors/warnings/bds",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2021-08-05",
+        "regulator": "FCA (UK)",
+        "type": "sanction",
+        "summary": "The FCA announced it had acted to stop the group offering CFDs to UK investors, saying its overseas entities had no UK authorisation and that most UK clients traded through them.",
+        "source": "https://www.fca.org.uk/news/press-releases/fca-stops-bdswiss-offering-cfds-uk-customers",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "group": [
       {
         "entity": "VIVERNO MARKETS LTD (ex BDSwiss Holding Ltd)",
@@ -482,6 +500,27 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/54930084MPFPL8QNFB73"
       }
-    ]
-  }
+    ],
+    "background": {
+      "history": [
+        {
+          "date": "2025-05-09",
+          "event": "CySEC withdrew the licence of BDSwiss's B2B unit Viverno Markets because it had not provided services for over six months.",
+          "source": "https://www.financemagnates.com/forex/cysec-withdraws-bdswiss-b2b-unit-viverno-markets-cif-license/",
+          "checkedAt": "2026-11-06"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2025-05-09",
+      "type": "regulatory-action",
+      "headline": "CySEC withdraws BDSwiss B2B unit Viverno Markets' licence",
+      "summary": "CySEC withdrew the CIF licence of Viverno Markets, the BDSwiss B2B unit, because the firm had not provided services for over six months.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/cysec-withdraws-bdswiss-b2b-unit-viverno-markets-cif-license/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

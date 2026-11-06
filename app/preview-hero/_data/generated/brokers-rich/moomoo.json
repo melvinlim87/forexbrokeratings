@@ -18,8 +18,8 @@
     "SEC/FINRA"
   ],
   "bestFor": "New Listing",
-  "description": "Moomoo (est. 2018) is a technology-driven brokerage backed by publicly listed Futu Holdings (NASDAQ: FUTU). Primarily focused on stock and ETF trading across US, Hong Kong, Singapore, and Australia markets, Moomoo offers commission-free US stock trading and powerful desktop/mobile platforms with Level 2 market data. SEC and FINRA regulation with SIPC protection (up to $500,000) provides strong client security. Limited forex trading is available via its Hong Kong entity. The $0 minimum deposit and excellent mobile app design make it highly accessible for stock-focused traders.",
-  "fullReview": "Moomoo has rapidly grown since 2018 as a next-gen brokerage platform backed by Futu Holdings, a NASDAQ-listed company. The platform excels in stock and ETF trading with commission-free US stocks, Level 2 market data, and a powerful desktop platform. SEC/FINRA regulation and SIPC protection provide institutional-grade client security. Access to Hong Kong, Singapore, and Australia markets adds global diversification. However, Moomoo is primarily a stock broker with very limited forex capabilities. No MetaTrader support and no cTrader make it unsuitable for dedicated forex traders. The complex fee structure for international markets can also be confusing. Best suited for stock-focused investors who want access to multiple Asian markets alongside US equities.",
+  "description": "Moomoo is a stock, ETF and options brokerage app from Futu Holdings, not a forex or CFD broker on the pages checked. Its Australian and US entities are confirmed on regulator registers; other licences are claimed and could not be checked.",
+  "fullReview": "Moomoo is a brokerage brand founded in 2018, with the parent company Futu Holdings, which is Nasdaq-listed and Hong Kong-based. The brand launched in Australia and Japan in 2022, Canada in 2023, Malaysia in 2024 and New Zealand in 2025, according to its website. On the pages checked on 4 November 2026 Moomoo is a securities broker offering shares, ETFs, options and, in some regions, futures. No forex or CFD product was found, so it is not a forex broker. The forex spread is listed as N/A.\n\nOn regulation, the following were confirmed from regulator registers on 16 October 2026. MOOMOO SECURITIES AUSTRALIA LTD holds an Australian financial services licence from ASIC (AFSL 224663), listed as a current licensee in Sydney and licensed since 1 April 2003, with conditions that include derivatives and FX contracts. MOOMOO FINANCIAL INC. in the US is a broker-dealer registered with the SEC and a FINRA member (CRD 283078; SEC 8-69739), with BrokerCheck showing it as approved and active since 19 January 2018. The firm was formerly called FUTU INC. GLEIF shows Futu Holdings Limited as its direct and ultimate parent.\n\nOther entities are claimed but were not confirmed. The MAS licence for Moomoo Financial Singapore Pte. Ltd. is claimed (CMS101000, plus a major payment institution licence) and could not be checked because the register blocked automated access on 16 October 2026. A Hong Kong licence from the SFC for Futu Securities International (Hong Kong) Ltd is claimed and could not be checked, because the register disallows automated access. The broker's licensed-entities page also lists entities in Canada and Malaysia, which were not checked against registers.\n\nOn costs, the Australian pricing page shows shares at A$3 or 0.03% per trade, whichever is greater, and US shares at US$0.99 per trade through the Australian entity. US residents using Moomoo Financial Inc. pay $0 commission on US stocks and ETFs. The inactivity fee is $0 and a deposit fee was not stated. The Malaysian page says no minimum amount is required, and the listed minimum deposit is zero. The listed leverage is up to 1:4 (US margin).\n\nFor platforms, Moomoo lists a desktop app for Windows, Mac and a Linux beta, Android and iOS apps, and an API. Listings show a figure of 15,000 instruments, which was not confirmed on the site. Payment methods and client money arrangements were not obtained, and the licensed-entities page gave no client money statement. The broker lists SIPC among the credentials of its US entity.\n\nOn promotions, the Singapore site advertises an Options Pro Bootcamp offer with 0 commission plus US$70 cash for new users. The Australian site lists new user offers, a transfer bonus and referral rewards without terms. In Malaysia, new users pay RM0 commission for 180 days on stocks, ETFs, REITs and warrants in the MY, US, HK, SG and CN markets. Referral page text could not be read, so IB terms are unknown.\n\nOn news, Finance Magnates reported on 22 May 2026 that China's securities regulator, the CSRC, and its Shenzhen bureau proposed fines of RMB 1.85 billion (about USD 271 million) on Futu Holdings and RMB 1.25 million on its founder, alleging unapproved securities, fund and futures business in mainland China. This is a proposal reported by a trade publication. No regulator warning-list entries are recorded for Moomoo, and no review-site figures were collected.\n\nMoomoo suits investors who want a low-cost stocks and options app across several markets. It does not suit anyone looking to trade forex pairs or CFDs. Check which Moomoo entity serves your country, as pricing and licences differ by region.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:4 (US margin)",
   "features": [
@@ -68,12 +68,13 @@
     {
       "regulator": "MAS",
       "entity": "Moomoo Financial Singapore Pte. Ltd.",
-      "licenseNumber": "CMS101000 (CMS licence); PS20200617 (Major Payment Institution)",
-      "status": "unverified",
-      "source": "https://www.moomoo.com/sg",
-      "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-16",
-      "note": "eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "licenseNumber": "MAS CMS101000 (CMS licence); PS20200617 (Major Payment Institution)",
+      "status": "regulated",
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/235399-MOOMOO-FINANCIAL-SINGAPORE-PTE-LTD",
+      "checkOutcome": "confirmed",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Capital Markets Services Licensee (entry updated 14 Oct 2026)",
+      "note": "MAS Financial Institutions Directory (read 2026-11-06; entry last updated 14 Oct 2026): MOOMOO FINANCIAL SINGAPORE PTE. LTD., incorporated in Singapore, Capital Markets Services Licensee: dealing in securities, collective investment schemes, exchange-traded and OTC derivatives, spot FX for leveraged FX trading, product financing; custodial services; exempt financial adviser; major payment institution. The directory lists the firm and its licence type, not the licence number, so the claimed number \"MAS CMS101000 (CMS licence); PS20200617 (Major Payment Institution)\" is not matched digit by digit."
     },
     {
       "regulator": "SFC",
@@ -162,7 +163,7 @@
   "faqData": [
     {
       "question": "Is Moomoo a regulated and licensed broker?",
-      "answer": "Moomoo has these licences confirmed on a regulator's register (checked 2026-10-16): ASIC (MOOMOO SECURITIES AUSTRALIA LTD,  AFSL 224663) — https://data.gov.au/data/dataset/asic-afs-licensee; SEC/FINRA (MOOMOO FINANCIAL INC.,  CRD 283078; SEC 8-69739) — https://brokercheck.finra.org/firm/summary/283078. Not confirmed (claimed, not checked on a register): MAS (Moomoo Financial Singapore Pte. Ltd.,  CMS101000 (CMS licence); PS20200617 (Major Payment Institution)); SFC (Futu Securities International (Hong Kong) Ltd). Always confirm on the regulator's own register before depositing."
+      "answer": "Moomoo has these licences confirmed on a regulator's register (checked 2026-10-16, 2026-11-06): ASIC (MOOMOO SECURITIES AUSTRALIA LTD,  AFSL 224663) — https://data.gov.au/data/dataset/asic-afs-licensee; MAS (Moomoo Financial Singapore Pte. Ltd.,  CMS101000 (CMS licence); PS20200617 (Major Payment Institution)) — https://eservices.mas.gov.sg/fid/institution/detail/235399-MOOMOO-FINANCIAL-SINGAPORE-PTE-LTD; SEC/FINRA (MOOMOO FINANCIAL INC.,  CRD 283078; SEC 8-69739) — https://brokercheck.finra.org/firm/summary/283078. Not confirmed (claimed, not checked on a register): SFC (Futu Securities International (Hong Kong) Ltd). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Moomoo provide?",
@@ -201,16 +202,15 @@
     },
     {
       "name": "Moomoo Financial Singapore Pte. Ltd.",
-      "status": "unverified",
-      "licenseType": "Capital Markets Services Licence",
+      "status": "regulated",
+      "licenseType": "Capital Markets Services licence · register lists the firm, not the number",
       "licenseNumber": "MAS CMS101000 (CMS licence); PS20200617 (Major Payment Institution)",
       "regulator": "MAS",
       "country": "Singapore",
       "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://www.moomoo.com/sg",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/235399-MOOMOO-FINANCIAL-SINGAPORE-PTE-LTD",
+      "checkedAt": "2026-11-06"
     },
     {
       "name": "Futu Securities International (Hong Kong) Ltd",
@@ -239,6 +239,7 @@
   ],
   "licenseNumbers": [
     "ASIC AFSL 224663",
+    "MAS CMS101000 (CMS licence); PS20200617 (Major Payment Institution)",
     "SEC/FINRA CRD 283078; SEC 8-69739"
   ],
   "regulatoryWarnings": [],
@@ -247,36 +248,36 @@
   "statusNote": "Operating, but primarily a stock/options/ETF (and futures) brokerage app of Futu Holdings, not a forex/CFD broker; Neither the US nor SG site fetched advertises forex trading. Consider reclassifying out of the forex-broker set.",
   "verification": {
     "checkedAt": "2026-10-15",
-    "confirmedLicences": 2,
-    "unverifiedLicences": 2,
+    "confirmedLicences": 3,
+    "unverifiedLicences": 1,
     "corrections": 7,
     "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.1,
-      "reviews": 741,
+      "rating": 4,
+      "reviews": 736,
       "url": "https://www.trustpilot.com/review/moomoo.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.1,
+        "score": 4,
         "maxScore": 5,
-        "reviewCount": 741,
+        "reviewCount": 736,
         "url": "https://www.trustpilot.com/review/moomoo.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "If you’re doing a lot of trades then don’t use it. As They don’t provide Realised P&L statements and it’s gonna be extremely hard for you at the time when you’re lodging your tax returns. …",
+        "text": "Unable to get anyone on the phone. Very poor training videos on how to use the site. Unable to close account. The AI bot is horrible. I will be contacting the Attorney General in my state.",
         "source": "Trustpilot",
-        "date": "16 Oct 2026",
+        "date": "29 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad14db5c9455e6dad495adf"
+        "url": "https://www.trustpilot.com/reviews/6ae288b70d9fc07db209bb62"
       },
       {
         "text": "It has all integrated features under 1 powerful app. I love it also because it has a built-in very useful mooMoo AI which can answer all my queries almost instantly",
@@ -305,12 +306,16 @@
     ],
     "commonComplaints": [],
     "complaintsBasis": {
-      "criticalReviews": 2,
+      "platform": "Trustpilot",
+      "criticalReviews": 5,
+      "from": "2026-10-09",
+      "to": "2026-10-29",
+      "themes": {},
       "reviewsRead": 120,
-      "offTopicSkipped": 43,
+      "offTopicSkipped": 42,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "ASIC, MAS, SFC, SEC/FINRA",
@@ -433,6 +438,54 @@
     }
   ],
   "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Not a CFD/forex broker on the pages read: AU shares A$3 or 0.03% per trade (greater); US shares US$0.99 per trade via Moomoo Securities Australia; US residents via Moomoo Financial Inc.: $0 commission",
+        "source": "https://www.moomoo.com/au/pricing",
+        "checkedAt": "2026-11-04"
+      },
+      "inactivityFee": {
+        "value": "$0",
+        "source": "https://www.moomoo.com/au/pricing",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "Not stated",
+        "source": "https://www.moomoo.com/au/pricing",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "platforms": {
+        "value": [
+          "Moomoo Desktop (Windows, Mac, Linux beta)",
+          "Android app",
+          "iOS app",
+          "Moomoo API"
+        ],
+        "source": "https://www.moomoo.com/au/download",
+        "checkedAt": "2026-11-04"
+      },
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Shares & ETFs",
+            "minDeposit": "not stated (Malaysia page: no minimum)"
+          }
+        ],
+        "source": "https://www.moomoo.com/my/pricing",
+        "checkedAt": "2026-11-04",
+        "quote": "No minimum amount is required."
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/moomoo-investing-trading/id1440255819",
+        "rating": 4.7,
+        "ratingCount": 37686,
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "Moomoo Financial Singapore Pte. Ltd.",
@@ -476,6 +529,84 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800X4W4ZRESFPTQ37"
       }
-    ]
-  }
+    ],
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Securities brokerage (shares, ETFs, options, futures by region); no CFD execution model stated on pages read",
+        "source": "https://www.moomoo.com/my/pricing",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Malaysia: commission-free trading for 180 days for new users",
+        "type": "other",
+        "terms": "New Malaysian users pay RM0 commission on MY, US, HK, SG and CN stocks, ETFs, REITs and warrants for 180 days.",
+        "eligible": "New users (Malaysia)",
+        "source": "https://www.moomoo.com/my/pricing",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2018",
+        "source": "https://www.moomoo.com/my/about",
+        "checkedAt": "2026-11-04",
+        "quote": "founded in Silicon Valley"
+      },
+      "headquarters": {
+        "value": "Not stated globally; Malaysia office in Kuala Lumpur",
+        "source": "https://www.moomoo.com/my/about",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "FUTU Holdings (Nasdaq-listed, Hong Kong-based)",
+        "source": "https://www.moomoo.com/my/about",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2018",
+          "event": "Moomoo was founded in the USA.",
+          "source": "https://www.moomoo.com/my/about",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2022",
+          "event": "The brand launched in Australia and Japan.",
+          "source": "https://www.moomoo.com/my/about",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2023",
+          "event": "The brand launched in Canada.",
+          "source": "https://www.moomoo.com/my/about",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2024",
+          "event": "The brand launched in Malaysia.",
+          "source": "https://www.moomoo.com/my/about",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2025",
+          "event": "The brand launched in New Zealand.",
+          "source": "https://www.moomoo.com/my/about",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-05-22",
+      "type": "regulatory-action",
+      "headline": "China's securities regulator proposes RMB 1.85 billion fine on Futu, owner of Moomoo",
+      "summary": "The CSRC and its Shenzhen bureau proposed fines of RMB 1.85 billion (about USD 271 million) on Futu Holdings, plus RMB 1.25 million on its founder, alleging unapproved securities, fund and futures business in mainland China.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/china-targets-online-broker-futu-with-271-million-penalty-over-licensing-breaches/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

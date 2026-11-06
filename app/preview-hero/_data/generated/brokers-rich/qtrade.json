@@ -159,21 +159,29 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.4,
-      "reviews": 73,
+      "reviews": 74,
       "url": "https://www.trustpilot.com/review/www.qtrade.ca",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 1.4,
         "maxScore": 5,
-        "reviewCount": 73,
+        "reviewCount": 74,
         "url": "https://www.trustpilot.com/review/www.qtrade.ca",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Worst company to deal with. I would strongly recommend never using them. I can't warn you enough to stay away.",
+        "source": "Trustpilot",
+        "date": "30 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae4bb6b755dddbbc0061fa0"
+      },
       {
         "text": "Horrible experience so far. Mailed in a corporate account application. It has been more than a month and have had absolutely zero feedback. …",
         "source": "Trustpilot",
@@ -191,14 +199,6 @@
         "url": "https://www.trustpilot.com/reviews/6a8640bdba500fdf3a6e6126"
       },
       {
-        "text": "Please read before using this company. Qtrade is riddled with fee's there's a quarterly administrative fee $38, that If you don't pay they sell your stocks to cover it, without consulting with you first. …",
-        "source": "Trustpilot",
-        "date": "28 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a6842e829f1792023d01bcf"
-      },
-      {
         "text": "I have been reading the reviews here and surprised as to how many low scores. I have been trading with QTrade for 2yrs and have never had a problem. Quick friendly service when ever I have called. …",
         "source": "Trustpilot",
         "date": "19 Mar 2025",
@@ -208,15 +208,15 @@
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 17 of 50 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)",
-      "Platform, app or login problems: 12 of 50 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)",
-      "Spreads, fees or hidden charges: 12 of 50 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)"
+      "Unhelpful or unresponsive support: 17 of 51 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)",
+      "Platform, app or login problems: 12 of 51 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)",
+      "Spreads, fees or hidden charges: 12 of 51 one- and two-star Trustpilot reviews (Apr 2024 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 50,
+      "criticalReviews": 51,
       "from": "2024-04-26",
-      "to": "2026-10-09",
+      "to": "2026-10-30",
       "themes": {
         "support": 17,
         "platform": 12,
@@ -226,7 +226,7 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -253,5 +253,19 @@
       ],
       "source": "https://search.gleif.org/#/record/894500Q2WZKV046XYT72"
     }
-  ]
+  ],
+  "enrichment": {
+    "promotions": [
+      {
+        "title": "Fall Offer 2026 cashback (promo code OFFER2026)",
+        "type": "cashback",
+        "terms": "Cashback on net new deposits: 5% for $1,000-$10,000, flat $550 to $5,000 for higher tiers up to $500,000+. Extra $100 sign-up bonus if $25,000+ funded in 30 days. Deposits must stay until 2028-02-05. Up to $150 transfer-in fee credit for transfers of $15,000+. Amounts in CAD.",
+        "eligible": "New Qtrade Direct Investing clients who are Canadian residents of age of majority, opening an account with the promo code between 2026-09-01 and 2027-01-05",
+        "excluded": "DAP accounts, corporate accounts (limited exceptions); cannot be combined with other offers; not for non-Canadian residents",
+        "validUntil": "2027-01-05",
+        "source": "https://www.qtrade.ca/en/investor/campaign/summerfall2026/tc.html",
+        "checkedAt": "2026-11-04"
+      }
+    ]
+  }
 }

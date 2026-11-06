@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { activeBrokers, type Broker } from '@/lib/brokers';
 import Link from 'next/link';
@@ -129,13 +130,11 @@ export async function generateMetadata({
 
   const ranked = rankedFor(params.type).length;
   const total = gridFor(params.type).length;
-  return {
+  return buildMetadata({
+    path: `/category/${params.type}/`,
     title: `${category.title} 2026: Ranked with Licences and Costs`,
     description: `${category.description} ${ranked} of ${total} matching brokers pass our licence and safety checks.`,
-    alternates: {
-      canonical: `/category/${params.type}/`,
-    },
-  };
+  });
 }
 
 export default function CategoryPage({ params }: { params: { type: string } }) {
@@ -224,13 +223,17 @@ export default function CategoryPage({ params }: { params: { type: string } }) {
                     <CardContent className="p-4">
                       <div className="flex items-start gap-3">
                         <div className="h-10 w-20 relative bg-muted rounded flex-shrink-0 overflow-hidden">
-                          <Image
-                            src={broker.logo}
-                            alt={broker.name}
-                            fill
-                            className="object-contain p-1"
-                            unoptimized
-                          />
+                          {broker.logo ? (
+                            <Image
+                              src={broker.logo}
+                              alt={broker.name}
+                              fill
+                              className="object-contain p-1"
+                              unoptimized
+                            />
+                          ) : (
+                            <span className="flex h-full w-full items-center justify-center text-xs font-bold">{broker.name.slice(0, 2).toUpperCase()}</span>
+                          )}
                         </div>
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between mb-1">

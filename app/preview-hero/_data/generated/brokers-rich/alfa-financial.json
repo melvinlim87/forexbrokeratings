@@ -162,7 +162,7 @@
       "rating": 3.4,
       "reviews": 1,
       "url": "https://www.trustpilot.com/review/alfafinancials.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -171,7 +171,7 @@
         "maxScore": 5,
         "reviewCount": 1,
         "url": "https://www.trustpilot.com/review/alfafinancials.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [],
@@ -182,7 +182,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -202,5 +202,17 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=ALFA%20FINANCIAL%20LLC"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "instrumentCounts": {
+        "value": {
+          "forex": 50
+        },
+        "source": "https://www.alfafinancials.com",
+        "checkedAt": "2026-11-04",
+        "quote": "access to 50+ currency pairs"
+      }
+    }
+  }
 }

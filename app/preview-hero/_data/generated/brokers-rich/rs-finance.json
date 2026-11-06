@@ -18,24 +18,20 @@
     "ASIC",
     "FSA Seychelles"
   ],
-  "bestFor": "Best for ASIC Tier-1 Regulated ECN Trading with Trading Central Intelligence",
-  "description": "RS Finance is a New Zealand/Australia-headquartered broker founded in 2013. ASIC regulation (AFSL #441277) provides Tier-1 client protection. Trading Central integration offers professional analysis. Two account types — ECN (raw spreads) and Standard (spread-only) — cater to different trading styles. Over 10 years of operation in the Asia-Pacific region.",
-  "fullReview": "RS Finance is a small but genuinely ASIC-regulated broker. AFSL #441277 is verifiable on ASIC Connect. Trading Central adds analysis value. However, limited public transparency and minimal review site presence are concerns. SVG offshore entity adds complexity. Best for Asia-Pacific traders who prioritize ASIC regulation.",
+  "bestFor": "",
+  "description": "RS Finance is a broker whose website, rs-fin.com, names RS Finance Limited, a St Vincent and the Grenadines company registered in 2024. The ASIC licence named in the site’s page code (AFSL 441277) belongs to R S Finance Pty Ltd of Adelaide, which nothing else ties to the website, and New Zealand’s FMA lists rs-fin.com as an imposter. Trading Central integration offers professional analysis. Two account types — ECN (raw spreads) and Standard (spread-only) — cater to different trading styles.",
+  "fullReview": "RS Finance’s website names an ASIC licence, AFSL 441277, only in its page code, on a page that does not load. That licence belongs to R S Finance Pty Ltd of Adelaide, and nothing else we could read ties that company to rs-fin.com. New Zealand’s FMA lists rs-fin.com as “RS Finance (Imposter)”. Trading Central adds analysis value. However, limited public transparency and minimal review site presence are concerns. SVG offshore entity adds complexity. We do not recommend it until the licence link is explained.",
   "spreads": "From 0.1 pips (Raw ECN)",
   "leverage": "Up to 1:500",
   "features": [
-    "Tier-1 ASIC Regulated (AFSL #441277)",
     "MetaTrader 4 & MetaTrader 5 Dual Support",
     "Institutional ECN Liquidity with 0.1 Pip Spreads",
-    "Integrated Trading Central Market Analytics",
-    "Tier-1 Australian Bank Client Fund Segregation"
+    "Integrated Trading Central Market Analytics"
   ],
   "pros": [
-    "Top-tier ASIC regulation (AFSL #441277) with proven 10+ year track record",
     "Institutional ECN execution with raw spreads from 0.1 pips",
     "Complimentary Trading Central automated technical analysis",
-    "Dual MT4/MT5 desktop, mobile, and web access",
-    "Segregated client trust accounts with National Australia Bank"
+    "Dual MT4/MT5 desktop, mobile, and web access"
   ],
   "cons": [
     "Does not support cTrader or TradingView natively",
@@ -58,7 +54,7 @@
   "entityRegulations": [
     {
       "name": "R S FINANCE PTY LTD",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "AFS licence",
       "licenseNumber": "ASIC AFSL 441277",
       "regulator": "ASIC",
@@ -66,11 +62,18 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-10-16",
+      "linkage": {
+        "verdict": "not-linked",
+        "reason": "The licence exists for R S Finance Pty Ltd in Adelaide; rs-fin.com names it only in its page code, on a page that does not load, and its visible pages name only RS Finance Limited of St Vincent and the Grenadines. Nothing else we could read shows they are the same business.",
+        "source": "https://abr.business.gov.au/ABN/View?abn=35163111162",
+        "checkedAt": "2026-11-04"
+      },
+      "checkNote": "Not linked to this broker’s website (2026-11-04): The licence exists for R S Finance Pty Ltd in Adelaide; rs-fin.com names it only in its page code, on a page that does not load, and its visible pages name only RS Finance Limited of St Vincent and the Grenadines. Nothing else we could read shows they are the same business."
     },
     {
       "name": "RS Finance Ltd",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "Securities Dealer · register lists the firm, not the number",
       "licenseNumber": "FSA Seychelles SD219",
       "regulator": "FSA Seychelles",
@@ -78,7 +81,14 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-10-16",
+      "linkage": {
+        "verdict": "not-linked",
+        "reason": "The register's entry for RS Finance Ltd names the website www.richsmartsy.com, not rs-fin.com, and the licence number SD219 is not shown on the register page.",
+        "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+        "checkedAt": "2026-11-04"
+      },
+      "checkNote": "Not linked to this broker’s website (2026-11-04): The register's entry for RS Finance Ltd names the website www.richsmartsy.com, not rs-fin.com, and the licence number SD219 is not shown on the register page."
     }
   ],
   "companyProfileData": {
@@ -120,51 +130,10 @@
     "publiclyTraded": false,
     "brokerType": "ECN/STP"
   },
-  "riskAnalysisData": {
-    "tier": "B",
-    "score": 55,
-    "politicalRisk": "Low",
-    "bankruptcyRisk": "Medium",
-    "fundSegregation": true,
-    "segregatedDetails": "ASIC-mandated fund segregation at Tier-1 Australian banks.",
-    "tierExplanation": "RS Finance earns Tier B based on verifiable ASIC regulation.",
-    "riskFactors": [
-      {
-        "name": "Regulatory Strength",
-        "score": 70,
-        "maxScore": 100,
-        "detail": "ASIC AFSL #441277 is verifiable Tier-1"
-      },
-      {
-        "name": "Financial Stability",
-        "score": 50,
-        "maxScore": 100,
-        "detail": "10+ year track record"
-      },
-      {
-        "name": "User Review Sentiment",
-        "score": 40,
-        "maxScore": 100,
-        "detail": "Very limited reviews"
-      },
-      {
-        "name": "Operational Track Record",
-        "score": 55,
-        "maxScore": 100,
-        "detail": "Founded 2013"
-      },
-      {
-        "name": "Fund Safety",
-        "score": 65,
-        "maxScore": 100,
-        "detail": "ASIC-mandated fund segregation"
-      }
-    ]
-  },
   "faqData": [
     {
       "question": "Is RS Finance legitimate?",
-      "answer": "RS Finance holds the following licences, checked on 2026-10-16: R S FINANCE PTY LTD — ASIC AFSL 441277; RS Finance Ltd — FSA Seychelles SD219. Always confirm on the regulator’s own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. RS Finance claims ASIC (R S FINANCE PTY LTD,  AFSL 441277); FSA Seychelles (RS Finance Ltd,  SD219) (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What platforms does RS Finance offer?",
@@ -253,7 +222,17 @@
   "promoted": true,
   "lastAudited": "2026-09-23T04:42:18.520Z",
   "auditStatus": "verified_2026_10",
-  "regulatoryWarnings": [],
+  "regulatoryWarnings": [
+    {
+      "date": "2025-11-14",
+      "issuer": "FMA (NZ)",
+      "summary": "FMA (NZ) lists rs-fin.com under “RS Finance (Imposter)” on its investor warning list.",
+      "source": "https://www.fma.govt.nz/library/warnings-and-alerts/entities-falsely-claiming-nz-registration/",
+      "kind": "unauthorised",
+      "domain": "rs-fin.com",
+      "fromWarningList": true
+    }
+  ],
   "operationalStatus": "operating",
   "statusNote": "Website live (rs-fin.com). Official site names only RS Finance Limited, registered in St Vincent & Grenadines (reg. 27122 BC 2024) and names NO ASIC or FSA Seychelles licence. Trustpilot profile claimed Aug 2026 with zero reviews.",
   "verification": {
@@ -326,6 +305,110 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2025-11-14",
+        "regulator": "FMA (New Zealand)",
+        "type": "public-warning",
+        "summary": "FMA New Zealand's \"entities falsely claiming NZ registration\" list includes an entry \"RS Finance (Imposter)\" whose domains include rs-fin.com, rs-fin.net, richsmartfx.com, richsmartfx.net and rsfinanceglobal.com.",
+        "source": "https://www.fma.govt.nz/library/warnings-and-alerts/entities-falsely-claiming-nz-registration/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2021-02-03",
+        "regulator": "Hong Kong SFC",
+        "type": "public-warning",
+        "summary": "SFC alert listing \"RS Finance (AUST) Limited / RS Finance Limited / RS Finance (Aust) PTY Limited\" at www.rsfinanceltd.com (a different domain from rs-fin.com) as unlicensed, and stating that site is not associated with RS Finance Pty Ltd (AFSL 441277).",
+        "source": "https://www.sfc.hk/en/alert-list/2697",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "ECN account: spread from 0 pip plus $7 per lot commission; Standard account: spread from 1.5 pips, zero commission. Stated as \"onwards\" minimums, not typical spreads.",
+        "source": "https://rs-fin.com/en/trading/leverage-margin/",
+        "checkedAt": "2026-11-04"
+      },
+      "commission": {
+        "value": "ECN $7/lot; Standard zero commission (asterisked on the site)",
+        "source": "https://rs-fin.com/en/trading/leverage-margin/",
+        "checkedAt": "2026-11-04",
+        "quote": "Commissions $7/Lot"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "ECN"
+          },
+          {
+            "name": "Standard"
+          }
+        ],
+        "source": "https://rs-fin.com/en/trading/leverage-margin/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "MT5 WebTrader",
+          "Trading Central analysis tools"
+        ],
+        "source": "https://rs-fin.com/en/",
+        "checkedAt": "2026-11-04",
+        "quote": "Metatrader 5 Metatrader 4"
+      },
+      "instrumentCounts": {
+        "value": {
+          "shares": "100+ stock CFDs",
+          "indices": "over 10 indices"
+        },
+        "source": "https://rs-fin.com/en/trading/overview/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "Forex",
+          "Metals",
+          "Energy/commodities",
+          "Indices",
+          "Stock CFDs"
+        ],
+        "source": "https://rs-fin.com/en/trading/overview/",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Canada",
+          "Haiti",
+          "Iran",
+          "Suriname",
+          "North Korea",
+          "Puerto Rico",
+          "occupied area of Cyprus",
+          "Syria",
+          "Cuba"
+        ],
+        "source": "https://rs-fin.com/en/trading/overview/",
+        "checkedAt": "2026-11-04",
+        "quote": "does not provide services to individuals in the restricted regions"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "contact form",
+            "email (address hidden behind Cloudflare email protection on the page)"
+          ],
+          "hours": "24 hours a day (multilingual support, per partner page)",
+          "office": "Suite 310, Griffiths Corporate Centre, Beachmont, Kingstown, St Vincent and the Grenadines"
+        },
+        "source": "https://rs-fin.com/en/partnership/",
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "RS Finance Ltd",
@@ -339,6 +422,149 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/9845000F5B7A3AEFC023"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "spreadFrom": "0 pip onwards",
+          "commission": "$7/lot",
+          "maxLeverage": "Forex 1:500, Indices 1:100, Commodities 1:100",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Min order 0.01 lot, step 0.01; swap applies; margin call 100%, stop out 50%. Minimum deposit and base currencies not published in readable text."
+        },
+        {
+          "name": "Standard",
+          "spreadFrom": "1.5 pips onwards",
+          "commission": "Zero commission (asterisked)",
+          "maxLeverage": "Forex 1:500, Indices 1:100, Commodities 1:100",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Min order 0.01 lot, step 0.01; swap \"Yes/No\" (double-asterisk, footnote not shown); margin call 100%, stop out 50%."
+        }
+      ],
+      "source": "https://rs-fin.com/en/trading/leverage-margin/",
+      "checkedAt": "2026-11-04"
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN account (interbank network) and STP account (Tier-1 liquidity providers), per the site; no execution policy readable",
+        "source": "https://rs-fin.com/en/trading/leverage-margin/",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": 0.01,
+        "source": "https://rs-fin.com/en/trading/leverage-margin/",
+        "checkedAt": "2026-11-04",
+        "quote": "Min Order Volume 0.01"
+      },
+      "marginCallStopOut": {
+        "value": "Margin call 100%, stop out 50%",
+        "source": "https://rs-fin.com/en/trading/leverage-margin/",
+        "checkedAt": "2026-11-04",
+        "quote": "Margin Call 100% Stop Out 50%"
+      },
+      "copyTrading": {
+        "value": "\"Social Trading\" is listed as a feature on the home page; no detail given",
+        "source": "https://rs-fin.com/en/",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://rs-fin.com/en/resource-hub/faqs/",
+        "checkedAt": "2026-11-04",
+        "quote": "our company offers this service"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "RS Finance Limited (St Vincent and the Grenadines)",
+            "retail": "Forex 1:500, Indices 1:100, Commodities 1:100"
+          }
+        ],
+        "source": "https://rs-fin.com/en/trading/leverage-margin/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Spread Sharing pays part of the spread on referred clients; Lot Discount pays per lot traded; Level Two lets partners refer other IBs. Rates not published.",
+        "source": "https://rs-fin.com/en/partnership/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB (spread sharing)",
+          "IB (lot rebate / lot discount)",
+          "multi-tier (Level Two)"
+        ],
+        "source": "https://rs-fin.com/en/partnership/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://rs-fin.com/en/partnership/"
+    },
+    "background": {
+      "founded": {
+        "value": "\"over a decade\" (no year stated on rs-fin.com); the Australian company R S Finance Pty Ltd has an ABN active from 2013-05-31 but is not shown to be this website's operator",
+        "source": "https://rs-fin.com/en/",
+        "checkedAt": "2026-11-04",
+        "quote": "For over a decade"
+      },
+      "headquarters": {
+        "value": "Suite 310, Griffiths Corporate Centre, Beachmont, Kingstown, St Vincent and the Grenadines (registered office)",
+        "source": "https://rs-fin.com/en/about-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "RS Finance Limited (SVG company no. 27122 BC 2024)",
+        "source": "https://rs-fin.com/en/trading/overview/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2013-05-31",
+          "event": "ABR shows ABN 35 163 111 162 for R S Finance Pty Ltd (a separate Australian company, not shown to operate rs-fin.com) active from this date.",
+          "source": "https://abr.business.gov.au/ABN/View?abn=35163111162",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2024-06-18",
+          "event": "GLEIF gives this creation date for RS Finance Limited (St Vincent and the Grenadines, company 27122), the entity named in the rs-fin.com footer.",
+          "source": "https://api.gleif.org/api/v1/lei-records/9845000F5B7A3AEFC023",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2025-11-14",
+          "event": "FMA New Zealand's warning listing (as relayed by IOSCO I-SCAN) includes \"RS Finance (Imposter)\" with the domain rs-fin.com.",
+          "source": "https://www.fma.govt.nz/library/warnings-and-alerts/entities-falsely-claiming-nz-registration/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2025-11-14",
+      "type": "warning",
+      "headline": "New Zealand FMA lists \"RS Finance (Imposter)\" including rs-fin.com among entities falsely claiming NZ registration",
+      "summary": "The FMA warning list, as relayed by IOSCO I-SCAN, names RS Finance (Imposter) with rs-fin.com, rs-fin.net, richsmartfx.com, richsmartfx.net and rsfinanceglobal.com.",
+      "publisher": "FMA New Zealand (entry as relayed by IOSCO I-SCAN; FMA page itself returned 403)",
+      "url": "https://www.fma.govt.nz/library/warnings-and-alerts/entities-falsely-claiming-nz-registration/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2021-02-03",
+      "type": "warning",
+      "headline": "Hong Kong SFC flags a lookalike \"RS Finance (Aust)\" site and says it is not linked to the Australian licensee",
+      "summary": "The SFC alert covers www.rsfinanceltd.com (not rs-fin.com) and states it is not associated with RS Finance Pty Ltd, AFSL 441277.",
+      "publisher": "Hong Kong SFC",
+      "url": "https://www.sfc.hk/en/alert-list/2697",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

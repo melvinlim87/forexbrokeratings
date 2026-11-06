@@ -145,7 +145,7 @@
       "rating": 2,
       "reviews": 10,
       "url": "https://www.trustpilot.com/review/profiforex.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -154,7 +154,7 @@
         "maxScore": 5,
         "reviewCount": 10,
         "url": "https://www.trustpilot.com/review/profiforex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -208,6 +208,47 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MobiusTrader 7"
+        ],
+        "source": "https://www.profiforex.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank card",
+          "Bitcoin",
+          "Dash",
+          "Skrill",
+          "WebMoney",
+          "Ether",
+          "Litecoin",
+          "Payeer"
+        ],
+        "source": "https://www.profiforex.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank card",
+          "Bitcoin",
+          "Dash",
+          "Skrill",
+          "WebMoney",
+          "Ether",
+          "Litecoin",
+          "Payeer"
+        ],
+        "source": "https://www.profiforex.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

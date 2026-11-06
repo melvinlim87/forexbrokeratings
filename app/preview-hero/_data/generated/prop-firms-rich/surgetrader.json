@@ -90,10 +90,11 @@
   "pricingCurrency": "USD",
   "pricingVerified": true,
   "trustpilot": {
-    "rating": 3.8,
-    "count": 1245,
+    "rating": null,
+    "count": 1241,
     "url": "https://www.trustpilot.com/review/www.surgetrader.com",
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04",
+    "ratingHidden": true
   },
   "promotions": [],
   "programs": [
@@ -186,21 +187,16 @@
   ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.8,
-      "reviews": 1245,
+      "rating": 0,
+      "reviews": 1241,
       "url": "https://www.trustpilot.com/review/www.surgetrader.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=25072"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 3.8,
-        "maxScore": 5,
-        "reviewCount": 1245,
-        "url": "https://www.trustpilot.com/review/www.surgetrader.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "scammers they have terminated my account and took my money",
@@ -254,6 +250,6 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

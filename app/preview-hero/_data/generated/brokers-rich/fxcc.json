@@ -17,8 +17,8 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "FXCC is an ECN/STP forex broker founded in 2010 that serves EEA clients through FX Central Clearing Ltd (CySEC #121/10) and other clients through Central Clearing Ltd, registered in Mwali (Comoros) under MISA license BFX2024085, which we have not yet confirmed. Offers genuine ECN execution with raw spreads from 0.0 pips and $4.50/lot RT commission. The $0 minimum deposit on the ECN XL account is highly distinctive. However, non-EEA clients get just the minimal protection of the unconfirmed Comoros registration.",
-  "fullReview": "FXCC was established in 2010 as a pure ECN/STP broker. Its EEA clients are served by FX Central Clearing Ltd under CySEC license #121/10, which gives genuine EU regulatory protection; other clients are served by Central Clearing Ltd in Mwali (Comoros), whose MISA license BFX2024085 we have not yet confirmed and which provides minimal client protection. The trading conditions remain competitive: genuine ECN/STP execution, raw spreads from 0.0 pips, and $4.50/lot RT commission. The $0 minimum deposit on ECN XL is rare. But for non-EEA clients, who lack Tier 1 regulation, FXCC is significantly riskier.",
+  "description": "FXCC serves non-EEA clients through a Comoros entity whose licence we could not check, and EEA clients through a CySEC-regulated Cyprus entity.",
+  "fullReview": "FXCC trades through two separate entities, and which one you deal with decides what protection you get. EEA clients are served by FX Central Clearing Ltd in Cyprus, which the ESMA register lists as an active CySEC investment firm authorised on 3 September 2010. The register shows the firm but not a licence number; the broker's claimed number 121/10 fits that date. Clients outside the EEA, Japan and the USA are served by Central Clearing Ltd, registered in Fomboni, Mwali, Comoros. That entity claims a licence from the Mwali International Services Authority (MISA), number BFX2024085, which is not confirmed.\n\nWe could not verify that licence: on 16 October 2026 the register site was behind a Cloudflare challenge, and we could not establish which host is authoritative. We therefore treat it as claimed, not confirmed. There is also a warning to read: in March 2026 Finance Magnates, an industry publication and not a regulator, reported that licences issued by Comoros island authorities lack legal validity and that the Comoros central bank reportedly calls them fictitious. The article summary does not name FXCC. Non-EEA clients are dealing with an offshore entity whose licence is not confirmed, and the EEA entity's investor protections do not extend to them.\n\nThe broker offers MetaTrader 4 and MetaTrader 5, plus web versions and copy trading. The ECN XL account has no minimum deposit, a 0.01 minimum lot, a 50% stop-out, and allows hedging, scalping and expert advisors. A swap-free Islamic version is offered. The broker's site states spreads from 0.0 pips floating with no commission, and leverage up to 1:1000 for the Comoros entity. We could not check these against a key information document or other official cost document, so spreads and real trading costs are not verified. The CySEC entity is limited to lower EEA leverage under retail rules. Base currencies are USD, EUR, GBP and CAD. A second account, ECN Promo, is marked as coming soon.\n\nFunding methods listed are cards, bank wire, Neteller, Skrill, crypto through Paymero and AwePay for some Asian currencies. Deposits are free, but withdrawals carry fees according to the funding page: USD 45 for bank wire, 2.0% for Neteller, 2.7% for Skrill, 2.0% for crypto and 3.4% for AwePay, with cards free. Minimum withdrawals are 50 USD for most methods and 500 USD for bank wire. Card withdrawals take 5 to 10 working days, per the broker. Support is live chat, 24 hours on weekdays.\n\nFXCC advertises a 100% first deposit bonus up to 2,000 USD, applied to the ECN XL account. This is a broker offer, it excludes EEA, Japan and USA residents, no end date is stated, and we did not read the full terms. Bonuses of this kind usually restrict withdrawals, so read them first. A free VPS is also promoted.\n\nOn Trustpilot, FXCC showed 4.4 out of 5 from 226 reviews on 4 November 2026. Among 14 one- and two-star reviews from July 2024 to October 2026, 6 described withdrawal delays or refusals and 3 alleged fraud. These are allegations by individual reviewers and we have not verified them. We could not verify a compensation scheme, negative balance protection for the Comoros entity, or the identities behind it, as the ownership records found list natural persons without names.\n\nAs of November 2026, FXCC may suit experienced traders who accept offshore risk and want high leverage, but anyone outside the EEA should weigh the unconfirmed licence carefully.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:1000",
   "features": [
@@ -131,47 +131,6 @@
     "spreadEURUSD": "From 1.0 pips",
     "executionModel": "ECN / STP / Direct Market Access"
   },
-  "riskAnalysisData": {
-    "tier": "C",
-    "score": 35,
-    "politicalRisk": "Low",
-    "bankruptcyRisk": "Medium",
-    "fundSegregation": false,
-    "segregatedDetails": "Claimed by broker; previously verified under CySEC; MISA does not enforce",
-    "tierExplanation": "FXCC is Tier C (Caution) — the transition from CySEC to MISA Comoros regulation is a significant downgrade. Competitive trading conditions cannot compensate for the loss of EU regulatory protection.",
-    "riskFactors": [
-      {
-        "name": "Regulatory Strength",
-        "score": 20,
-        "maxScore": 100,
-        "detail": "MISA Comoros only — lost CySEC license; no Tier 1 regulation"
-      },
-      {
-        "name": "Financial Stability",
-        "score": 45,
-        "maxScore": 100,
-        "detail": "16+ years operating; transition to offshore raises concerns"
-      },
-      {
-        "name": "User Review Sentiment",
-        "score": 40,
-        "maxScore": 100,
-        "detail": "Mixed; trading conditions praised but regulatory downgrade criticized"
-      },
-      {
-        "name": "Operational Track Record",
-        "score": 50,
-        "maxScore": 100,
-        "detail": "Founded 2010; lost CySEC — reason unclear"
-      },
-      {
-        "name": "Fund Safety",
-        "score": 25,
-        "maxScore": 100,
-        "detail": "No Tier 1 regulation; MISA provides minimal protection"
-      }
-    ]
-  },
   "faqData": [
     {
       "question": "Is FXCC regulated?",
@@ -245,26 +204,50 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.5,
-      "reviews": 220,
+      "rating": 4.4,
+      "reviews": 226,
       "url": "https://www.trustpilot.com/review/fxcc.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
-      "Withdrawal delays or refusals: 6 of 13 one- and two-star Trustpilot reviews (Jul 2024 – Oct 2026)",
-      "Reviewers alleging a scam or fraud: 3 of 13 one- and two-star Trustpilot reviews (Jul 2024 – Oct 2026)"
+      "Withdrawal delays or refusals: 6 of 14 one- and two-star Trustpilot reviews (Jul 2024 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 3 of 14 one- and two-star Trustpilot reviews (Jul 2024 – Oct 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.5,
+        "score": 4.4,
         "maxScore": 5,
-        "reviewCount": 220,
+        "reviewCount": 226,
         "url": "https://www.trustpilot.com/review/fxcc.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Professional quick service. Thank you FXCC customer service.",
+        "source": "Trustpilot",
+        "date": "4 Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6aea8ee35b66d79808b11321"
+      },
+      {
+        "text": "I am a loyal customer of FXCC, very good support and withdrawal",
+        "source": "Trustpilot",
+        "date": "26 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6adf393c25b499ce7b088772"
+      },
+      {
+        "text": "Great Broker pls upgrade your bonus credit not for 1st time only! Give some reward Gift example Tshirt or Etc!",
+        "source": "Trustpilot",
+        "date": "23 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6adad0441ef6bbddfd171ae1"
+      },
       {
         "text": "i did a withdrawal and 2% was deducted from my money",
         "source": "Trustpilot",
@@ -272,46 +255,22 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6accc6a4de0c394a691dcd60"
-      },
-      {
-        "text": "Fast response for withdrawal, even less than 24 hours.",
-        "source": "Trustpilot",
-        "date": "2 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac0196eba935bfeab2893ed"
-      },
-      {
-        "text": "FXCC offers a professional and well-structured trading experience. The platform is easy to navigate, trading conditions are competitive, and the overall execution experience is smooth and efficient. …",
-        "source": "Trustpilot",
-        "date": "2 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6abfa18d891607388bad06e5"
-      },
-      {
-        "text": "great broker! i hope consider about credit bonus 100% not for the first time! my be for next deposit can give 20% evertime deposit!",
-        "source": "Trustpilot",
-        "date": "1 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6abe18a8c96f4c223d0cfe3e"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 13,
+      "criticalReviews": 14,
       "from": "2024-07-18",
-      "to": "2026-10-12",
+      "to": "2026-10-16",
       "themes": {
         "withdrawal": 6,
         "scam": 3
       },
       "reviewsRead": 100,
-      "offTopicSkipped": 13,
+      "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "MISA, CySEC",
@@ -390,21 +349,21 @@
   "enrichment": {
     "costs": {
       "depositFee": {
-        "value": "$0 deposit fees (FXCC XL account)",
-        "source": "https://www.fxcc.com",
-        "checkedAt": "2026-10-22"
+        "value": "No fee on most methods; zero-deposit-fee promotion where FXCC covers processor fees",
+        "source": "https://www.fxcc.com/funding-an-account",
+        "checkedAt": "2026-11-04"
       }
     },
     "account": {
       "platforms": {
         "value": [
-          "MetaTrader 4",
-          "MetaTrader 5",
+          "MT4",
+          "MT5",
           "MT4 WebTrader",
           "MT5 WebTrader"
         ],
         "source": "https://www.fxcc.com",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-11-04"
       },
       "support": {
         "value": {
@@ -415,6 +374,28 @@
         },
         "source": "https://www.fxcc.com",
         "checkedAt": "2026-10-22"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP",
+          "CAD"
+        ],
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Credit card",
+          "Bank wire",
+          "Neteller",
+          "Skrill",
+          "Paymero (crypto: BTC, ETH, USDT)",
+          "AwePay (MYR, IDR, VND)"
+        ],
+        "source": "https://www.fxcc.com/funding-an-account",
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -442,6 +423,163 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300GB3ZVXV4XF1263"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN XL",
+          "minDeposit": "No minimum",
+          "spreadFrom": "0.0 pips (floating)",
+          "commission": "$0",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP",
+            "CAD"
+          ],
+          "notes": "Min lot 0.01; ECN execution; stop out 50%; hedging, scalping, EAs allowed; swap-free Islamic version without extra charges"
+        },
+        {
+          "name": "ECN Promo",
+          "minDeposit": "No minimum",
+          "spreadFrom": "0.0 pips (variable)",
+          "maxLeverage": "1:1000",
+          "notes": "Marked Coming soon"
+        }
+      ],
+      "source": "https://www.fxcc.com/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minWithdrawal": {
+        "value": "$50 for cards, Neteller, Skrill, AwePay; $500 bank wire; 20 USDT / 0.0005 BTC / 0.005 ETH crypto",
+        "source": "https://www.fxcc.com/funding-an-account",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Withdrawals: card 5-10 working days; bank wire 5-7 working days; Neteller/Skrill/AwePay real time; crypto within 15 minutes. Deposits mostly within 1 hour (bank wire 5-7 days)",
+        "source": "https://www.fxcc.com/funding-an-account",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits free (crypto: mining fees); withdrawal fees: bank wire USD 45, Neteller 2.0%, Skrill 2.7%, crypto 2.0%, AwePay 3.4%, cards none",
+        "source": "https://www.fxcc.com/funding-an-account",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa/Mastercard cards",
+          "Bank wire",
+          "Neteller",
+          "Skrill",
+          "Paymero (crypto)",
+          "AwePay"
+        ],
+        "source": "https://www.fxcc.com/funding-an-account",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN",
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01",
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Stop out 50% (ECN XL); margin call level not listed",
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "vps": {
+        "value": "Free VPS service promoted (terms page /vps not read)",
+        "source": "https://www.fxcc.com",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "scalping": {
+        "value": true,
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Central Clearing Ltd (Mwali)",
+            "retail": "1:1000"
+          }
+        ],
+        "source": "https://www.fxcc.com/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Web Affiliate",
+          "Multi-Account Manager"
+        ],
+        "source": "http://www.fxccaffiliates.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "http://www.fxccaffiliates.com/"
+    },
+    "promotions": [
+      {
+        "title": "100% First Deposit Bonus up to $2,000",
+        "type": "bonus",
+        "terms": "Match on a first deposit up to $2,000, applied to the XL ECN account; detailed conditions are in the T&Cs, not read.",
+        "eligible": "Live account holders who deposit",
+        "excluded": "EEA, Japan, USA residents and some other countries",
+        "validUntil": "Not stated",
+        "source": "https://www.fxcc.com/promotions",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2010",
+        "source": "https://www.fxcc.com/about",
+        "checkedAt": "2026-11-04",
+        "quote": "FXCC was founded in 2010 by a group of foreign exchange market professionals."
+      },
+      "headquarters": {
+        "value": "Registered address: Bonovo Road, Fomboni, Mohéli, Comoros Union (HQ not stated)",
+        "source": "https://www.fxcc.com/about",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2010-01-01",
+          "event": "The site says FXCC was founded in 2010 by a group of foreign exchange professionals (month not stated).",
+          "source": "https://www.fxcc.com/about",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

@@ -23,7 +23,6 @@
     "Forex, Crypto, Indices, Commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -160,21 +159,45 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.6,
-      "reviews": 94,
+      "reviews": 104,
       "url": "https://www.trustpilot.com/review/duramarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.6,
         "maxScore": 5,
-        "reviewCount": 94,
+        "reviewCount": 104,
         "url": "https://www.trustpilot.com/review/duramarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Best customer service of any trading platform I have used. These guys are great! Chad was helpful as always!",
+        "source": "Trustpilot",
+        "date": "2 Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae8fbae80d0cb842831c2d2"
+      },
+      {
+        "text": "Everything went excellent with your knowledgeable Support: Chris Adams; thanks again...",
+        "source": "Trustpilot",
+        "date": "2 Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae7dd716bbdbe54bc8fd778"
+      },
+      {
+        "text": "Duramarket is one the best brokers out there. Chad is amazing, he took time to understand my concern and helped resolve my issue. Thanks again.",
+        "source": "Trustpilot",
+        "date": "30 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae4a61d28c30d7791487984"
+      },
       {
         "text": "Put my money in a trading account and went into my account and stole my money from it...these are scammers",
         "source": "Trustpilot",
@@ -182,30 +205,6 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6ace700003fcc121673e010e"
-      },
-      {
-        "text": "I love it, easy transactions, fast working. And support is so helpful.",
-        "source": "Trustpilot",
-        "date": "6 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac4b7a774bb9ebc2c38663c"
-      },
-      {
-        "text": "Duramarkets has been really great. Their customer support is over the top. Super helpful and quick to respond. Looking forward to now start trading!",
-        "source": "Trustpilot",
-        "date": "5 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac304e18ed47e626020684f"
-      },
-      {
-        "text": "Chris Adams was incredible. He answered my question and met my need with no hesitation. Everything in my account is looking perfect now. Thank you Mr. Adams and thank you DuraMarkets for your excellent service and professionalism.",
-        "source": "Trustpilot",
-        "date": "5 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac2f287f47bf517ade10978"
       }
     ],
     "commonComplaints": [
@@ -219,10 +218,101 @@
       "themes": {
         "scam": 3
       },
-      "reviewsRead": 83,
-      "offTopicSkipped": 15,
+      "reviewsRead": 90,
+      "offTopicSkipped": 16,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "VIP",
+            "minDeposit": "500 USD"
+          },
+          {
+            "name": "Standard",
+            "minDeposit": "10 USD"
+          },
+          {
+            "name": "Zero",
+            "minDeposit": "10 USD"
+          },
+          {
+            "name": "Swap Free",
+            "minDeposit": "100 USD"
+          }
+        ],
+        "source": "https://www.duramarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.duramarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "energy",
+            "metals",
+            "indices",
+            "crypto"
+          ],
+          "total": "90+"
+        },
+        "source": "https://www.duramarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "VIP",
+          "minDeposit": "500 USD",
+          "spreadFrom": "0.0 pips",
+          "commission": "2 USD per 100k round turn"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "10 USD",
+          "spreadFrom": "0.0 pips",
+          "commission": "5 USD per 100k round turn"
+        },
+        {
+          "name": "Zero",
+          "minDeposit": "10 USD",
+          "spreadFrom": "0.4 pips",
+          "commission": "0"
+        },
+        {
+          "name": "Swap Free",
+          "minDeposit": "100 USD",
+          "spreadFrom": "0.6 pips",
+          "commission": "2 USD per 100k round turn"
+        }
+      ],
+      "source": "https://www.duramarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bitcoin",
+          "USDC",
+          "Tether",
+          "Litecoin",
+          "Ethereum"
+        ],
+        "source": "https://www.duramarkets.com/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

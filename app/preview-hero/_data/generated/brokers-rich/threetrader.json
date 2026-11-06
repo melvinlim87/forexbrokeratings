@@ -1,0 +1,146 @@
+{
+  "slug": "threetrader",
+  "name": "ThreeTrader",
+  "type": "broker",
+  "logo": "",
+  "website": "https://threetrader.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MT4",
+    "MT5"
+  ],
+  "licenses": [
+    {
+      "regulator": "VFSC",
+      "entity": "ThreeTrader Global Limited",
+      "licenseNumber": "40430",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "VFSC",
+    "platforms": "MT4, MT5"
+  },
+  "pros": [],
+  "regulations": [
+    "VFSC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Raw Zero",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Pure Spread",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://threetrader.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5 (desktop, mobile, web)"
+        ],
+        "source": "https://threetrader.com",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Iran",
+          "North Korea",
+          "Myanmar"
+        ],
+        "source": "https://threetrader.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "CFDs",
+            "metals",
+            "indices",
+            "commodities",
+            "crypto"
+          ]
+        },
+        "source": "https://threetrader.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Raw Zero",
+          "minDeposit": "$100 initial deposit",
+          "spreadFrom": "0",
+          "commission": "400 Yen/lot",
+          "maxLeverage": "1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        },
+        {
+          "name": "Pure Spread",
+          "minDeposit": "$100 initial deposit",
+          "spreadFrom": "0.5",
+          "commission": "zero",
+          "maxLeverage": "1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://threetrader.com/faq",
+      "checkedAt": "2026-11-04",
+      "quote": "The initial deposit for both PURE Spread and RAW Zero accounts is $100."
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Credit card",
+          "Bank transfer"
+        ],
+        "source": "https://threetrader.com/faq",
+        "checkedAt": "2026-11-04",
+        "quote": "credit card and bank transfer mentioned as deposit examples; full list not given"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN",
+        "source": "https://threetrader.com",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01 lot",
+        "source": "https://threetrader.com",
+        "checkedAt": "2026-11-04",
+        "quote": "1 Micro Lot (0.01 Lots)"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://threetrader.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

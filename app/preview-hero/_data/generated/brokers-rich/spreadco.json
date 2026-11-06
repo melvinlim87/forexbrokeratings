@@ -159,7 +159,7 @@
       "rating": 4.3,
       "reviews": 64,
       "url": "https://www.trustpilot.com/review/www.spreadco.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -168,7 +168,7 @@
         "maxScore": 5,
         "reviewCount": 64,
         "url": "https://www.trustpilot.com/review/www.spreadco.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -224,7 +224,7 @@
       "offTopicSkipped": 8,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -255,5 +255,85 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/05614477"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Spread Co Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Spread Betting",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "CFD",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.spreadco.com/account-specifications/",
+        "checkedAt": "2026-11-04",
+        "quote": "Our standard Spread Betting account gives you access to over 1000 markets (indices, FX, commodities & equities)."
+      },
+      "platforms": {
+        "value": [
+          "Spread Co web platform",
+          "Mobile app",
+          "TradingView charts"
+        ],
+        "source": "https://www.spreadco.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Card",
+          "Bank transfer",
+          "Phone",
+          "Online"
+        ],
+        "source": "https://www.spreadco.com/getting-started/",
+        "checkedAt": "2026-11-04",
+        "quote": "Fund your account – by phone, bank transfer or online"
+      },
+      "instrumentCounts": {
+        "value": [
+          "Forex",
+          "Indices",
+          "Commodities",
+          "Equities",
+          "ETFs",
+          "Gold",
+          "Indian Equities"
+        ],
+        "source": "https://www.spreadco.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Spread Betting",
+          "spreadFrom": "0.6",
+          "notes": "minimum stake 0.01/1p; retail margin from 3.33% major FX, 5% indices"
+        },
+        {
+          "name": "CFD",
+          "commission": "none",
+          "notes": "no commissions"
+        }
+      ],
+      "source": "https://www.spreadco.com/account-specifications/",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

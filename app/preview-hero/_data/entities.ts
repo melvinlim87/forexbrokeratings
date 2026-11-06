@@ -30,7 +30,7 @@ export type BrokerEntity = {
   jurisdictions: string[];
   jurisdictionIds: string[];
   platforms: string[];
-  minDeposit: number;
+  minDeposit: number | null; // null: the data holds no figure (new directory brokers); never shown as "No minimum"
   trustScore: number;       // 0-10
   rebateRates: RebateRate[];
   accountTypes: string[];
@@ -78,7 +78,7 @@ type RawBroker = {
   logo: string | null;
   logoColor: string;
   rating: number;
-  minDeposit: number;
+  minDeposit: number | null; // null: the data holds no figure (new directory brokers); never shown as "No minimum"
   jurisdictions: string[];
   jurisdictionIds: string[];
   platforms: string[];
@@ -153,7 +153,7 @@ function hydrateBroker(r: RawBroker): BrokerEntity {
     jurisdictions: r.jurisdictions ?? [],
     jurisdictionIds: r.jurisdictionIds ?? [],
     platforms: r.platforms ?? [],
-    minDeposit: r.minDeposit ?? 0,
+    minDeposit: r.minDeposit ?? null,
     trustScore: r.rating,
     rebateRates: (r.rebateRates ?? []).map((rr) => ({
       accountType: rr.accountType,

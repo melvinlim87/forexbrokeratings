@@ -6,8 +6,8 @@
   "rating": 8.3,
   "reviews": "verified investigation",
   "type": "broker",
-  "description": "LMAX Exchange is a UK-based, FCA-regulated (#509778) institutional forex exchange that operates a true Central Limit Order Book (CLOB) — not a typical broker-dealer model. Founded in 2010 by David Mercer (ex-JP Morgan), LMAX matches orders on a transparent exchange with no dealer intervention, no spread markup, and no last-look execution. FSCS protection up to £85,000. The exchange model eliminates conflicts of interest inherent in market-making brokers. Best for professional and institutional traders who prioritize execution quality and transparency over platform features.",
-  "fullReview": "LMAX Exchange occupies a unique position in the retail/institutional forex landscape. Unlike traditional brokers that act as counterparties to client trades, LMAX operates a genuine exchange model with a Central Limit Order Book. This means orders are matched between participants with no dealer intervention — eliminating the conflict of interest inherent in market-making. The FCA regulation (#509778) provides top-tier client protection with FSCS coverage up to £85,000. David Mercer's background at JP Morgan and Morgan Stanley lends institutional credibility. The $10,000 minimum deposit and API-focused platform clearly target professional and institutional traders rather than casual retail users. Execution quality is exceptional — transparent pricing, no last-look, and deep liquidity from institutional providers. However, the limited instrument range (~100 forex pairs and CFDs), lack of MT4/MT5, and high minimum deposit make it unsuitable for most retail traders.",
+  "description": "LMAX is a London-based broker and exchange group founded in 2010, with two FCA-authorised UK entities and a CySEC-regulated EU entity confirmed in October 2026. The UK and EU minimum deposit is 10,000 US dollars equivalent.",
+  "fullReview": "LMAX is a London-based group, founded in 2010, that runs a multilateral trading facility and a retail and professional brokerage. The group's holding company is LMAX Group, and the ultimate parent of the operating entities is LMAX Exchange Group Limited. Which entity you deal with matters, so it is worth reading the names carefully.\n\nWe confirmed three entities on official registers on 16 October 2026. LMAX Limited, trading as LMAX Exchange, is FCA-authorised under reference 509778 and holds the permission to operate a multilateral trading facility, and it serves institutional clients. LMAX Broker Limited, trading as LMAX Global, is FCA-authorised under reference 783200 and is the brokerage entity for UK clients. LMAX Broker Europe Ltd is an active investment firm on the ESMA register, regulated by CySEC and authorised on 8 August 2016. The broker also says that LMAX Broker Mauritius Limited holds a Mauritian licence and that LMAX New Zealand Limited holds a New Zealand FMA licence, both claimed and not confirmed, because we could not complete those register checks.\n\nProtection is a strength for UK clients. Both UK entities are covered by the Financial Services Compensation Scheme up to 85,000 pounds per person per firm, according to the FSCS site checked on 22 October 2026. The UK terms of business for LMAX Broker Limited say negative balance protection is provided to the extent required by applicable laws and regulations. The broker states that client funds are held in a segregated client trust account for UK and EU clients.\n\nThis is not a small-account broker. The minimum deposit is 10,000 US dollars equivalent for UK and EU clients, with none listed for New Zealand clients. The account is individual or corporate, and commission is tiered by trading activity with details available on request. Retail leverage is up to 1:30 and professional leverage up to 1:200. Spreads are variable and we could not verify a typical EUR/USD cost, so ask for the commission schedule before you fund an account. UK terms reserve a reasonable monthly charge for dormant accounts with no trade for over six months, but the amount is not stated.\n\nThe execution model is a central limit order book with additional peer-to-peer liquidity pools. The broker states that it uses firm limit orders with no last look and an average matching time of 3 milliseconds, which we could not test. Matching infrastructure is listed in London, New York, Tokyo and Singapore. The platforms are the LMAX web platform, a mobile app, FIX 4.4 and APIs for Java and .NET, and MetaTrader 4 is listed for some non-UK entities. The broker offers over 100 instruments covering forex, metals, equity indices, commodities and crypto CFDs. Account base currencies for the UK include GBP, EUR, USD, AUD, CHF, JPY, PLN, SEK, SGD, HKD and HUF. Deposits are by bank transfer, with debit or credit cards listed for UK clients. Support is by phone and a contact page.\n\nFinance Magnates reported in July 2026, citing CoinDesk, that LMAX had hired advisers to weigh a sale or a Nasdaq listing. No transaction is confirmed. We found no regulator warnings against the firm.\n\nTrustpilot shows 2.1 out of 5 from 18 reviews as of 4 November 2026, a very small sample. Of 10 one-star and two-star reviews posted between February 2021 and August 2026, four allege fraud and three mention withdrawal delays or refusals. These are reviewer claims, not findings by us.\n\nWhat we could not verify: spreads and commissions, the margin close-out percentage, which is not stated in the UK terms, and the two claimed licences.",
   "_provenance": {
     "sources": [
       {
@@ -288,7 +288,7 @@
       "rating": 2.1,
       "reviews": 18,
       "url": "https://www.trustpilot.com/review/lmax.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Reviewers alleging a scam or fraud: 4 of 10 one- and two-star Trustpilot reviews (Feb 2021 – Aug 2026)",
@@ -301,7 +301,7 @@
         "maxScore": 5,
         "reviewCount": 18,
         "url": "https://www.trustpilot.com/review/lmax.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -351,7 +351,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FCA, CySEC, FSC Mauritius, FMA",
@@ -503,8 +503,20 @@
   "enrichment": {
     "clientProtection": [
       {
-        "entity": "LMAX Limited",
-        "regulator": "FCA",
+        "entity": "LMAX Broker Limited",
+        "regulator": null,
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://www.lmax.com/documents/LMAXGlobal-uk-Terms-of-Business.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "To the extent required by applicable laws and regulations, we will provide negative balance protection"
+        },
+        "segregation": {
+          "value": true,
+          "source": "https://www.lmax.com/global/account-faqs/",
+          "checkedAt": "2026-11-04",
+          "quote": "client funds held in a segregated client trust account (UK and EU)"
+        },
         "scheme": {
           "name": "FSCS (Financial Services Compensation Scheme)",
           "limit": "£85,000 per person, per firm",
@@ -513,7 +525,7 @@
         }
       },
       {
-        "entity": "LMAX Broker Limited",
+        "entity": "LMAX Limited",
         "regulator": "FCA",
         "scheme": {
           "name": "FSCS (Financial Services Compensation Scheme)",
@@ -523,6 +535,13 @@
         }
       }
     ],
+    "costs": {
+      "inactivityFee": {
+        "value": "UK terms reserve a reasonable monthly dormant account charge where no trade for over six months but funds remain; amount not stated in the terms",
+        "source": "https://www.lmax.com/documents/LMAXGlobal-uk-Terms-of-Business.pdf",
+        "checkedAt": "2026-11-04"
+      }
+    },
     "account": {
       "support": {
         "value": {
@@ -533,6 +552,52 @@
         },
         "source": "https://www.lmax.com/",
         "checkedAt": "2026-10-22"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": 100
+        },
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04",
+        "quote": "Over 100 instruments incl. FX, metals, equity indices, commodities, crypto CFDs"
+      },
+      "platforms": {
+        "value": [
+          "Web GUI",
+          "Mobile app",
+          "MT4 (NZ, MU)",
+          "FIX 4.4",
+          "API (Java, .NET)"
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "GBP",
+          "EUR",
+          "USD",
+          "AUD",
+          "CHF",
+          "JPY",
+          "PLN",
+          "SEK",
+          "SGD",
+          "HKD",
+          "HUF"
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank transfer",
+          "Debit/credit card (UK, NZ)",
+          "Skrill (NZ)",
+          "Neteller (NZ)"
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -608,6 +673,124 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800LWRQHA9A1EZG93"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Individual / Corporate (LMAX Global)",
+          "minDeposit": "US$10,000 equivalent (UK and EU); none in NZ",
+          "commission": "Tiered by trading activity; details on request",
+          "platforms": [
+            "Web GUI",
+            "Mobile app",
+            "MT4 (NZ and MU)",
+            "FIX 4.4",
+            "API"
+          ],
+          "baseCurrencies": [
+            "GBP",
+            "EUR",
+            "USD",
+            "AUD",
+            "CHF",
+            "JPY",
+            "PLN",
+            "SEK",
+            "SGD",
+            "HKD",
+            "HUF"
+          ],
+          "notes": "Base currency list is the UK one; EU offers GBP, EUR, USD; NZ offers AUD, EUR, GBP, USD. Variable spreads"
+        }
+      ],
+      "source": "https://www.lmax.com/global/account-faqs/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Debit/credit card",
+          "Skrill (NZ)",
+          "Neteller (NZ)"
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Central limit order book with additional peer-to-peer liquidity pools; firm limit orders, no last look; claimed 3ms average matching",
+        "source": "https://www.lmax.com/global/",
+        "checkedAt": "2026-11-04"
+      },
+      "liquidityProviders": {
+        "value": "Liquidity pools in London, New York, Tokyo and Singapore; providers not named",
+        "source": "https://www.lmax.com/global/",
+        "checkedAt": "2026-11-04"
+      },
+      "serverLocations": {
+        "value": "Matching engine/liquidity pools in London, New York, Tokyo, Singapore",
+        "source": "https://www.lmax.com/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "UK terms refer to a Margin Close Out Level (percentage not stated in the terms; can be amended on notice)",
+        "source": "https://www.lmax.com/documents/LMAXGlobal-uk-Terms-of-Business.pdf",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Not published; rebates based on gross commission of introduced clients, per agreement",
+        "source": "https://www.lmax.com/global/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "No set-up fees; payment details must be completed to be paid; paid in USD, GBP or EUR under the Partner Services agreement",
+        "source": "https://www.lmax.com/global/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "revenue share (illustrative 20% example, not a standard rate)"
+        ],
+        "source": "https://www.lmax.com/global/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.lmax.com/global/partners/"
+    },
+    "background": {
+      "headquarters": {
+        "value": "Yellow Building, 1A Nicholas Road, London W11 4AN, UK",
+        "source": "https://www.lmax.com/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "LMAX Group (holding company of LMAX Exchange, LMAX Global, LMAX Digital)",
+        "source": "https://www.lmax.com/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2026-07-27",
+          "event": "Finance Magnates, citing CoinDesk, reported LMAX hired Morgan Stanley and KBW to weigh a sale or Nasdaq listing; no transaction is confirmed.",
+          "source": "https://www.financemagnates.com/institutional-forex/lmax-weighs-5-billion-ipo-at-nearly-50-times-its-last-reported-ebitda/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-07-27",
+      "type": "acquisition",
+      "headline": "LMAX reportedly weighs a USD 5 billion IPO or sale",
+      "summary": "Finance Magnates, citing CoinDesk, reported LMAX hired Morgan Stanley and KBW to weigh a sale or Nasdaq listing; no transaction is confirmed.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/institutional-forex/lmax-weighs-5-billion-ipo-at-nearly-50-times-its-last-reported-ebitda/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

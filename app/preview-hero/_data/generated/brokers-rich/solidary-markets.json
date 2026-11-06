@@ -143,23 +143,29 @@
   "quickStats": {},
   "statusNote": "Solidary Markets FX's website could not be reached in October 2026 and no closure notice was found, so its current status is unclear; Its last Trustpilot reviews date from mid-2022.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2016-12-05",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists solidarymarkets.com under “SOLIDARY MARKETS FX (SMFX) HTTP://SOLIDARYMARKETS.COM/” on its investor warning list.",
+      "source": "https://www.iosco.org/i-scan/?id=5451",
+      "kind": "unauthorised",
+      "domain": "solidarymarkets.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4,
+      "rating": 0,
       "reviews": 312,
       "url": "https://www.trustpilot.com/review/www.solidarymarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=5451"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 4,
-        "maxScore": 5,
-        "reviewCount": 312,
-        "url": "https://www.trustpilot.com/review/www.solidarymarkets.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "I received the verification and explanation to my doubt, consultant very helpful and patient. Thank you.",
@@ -177,6 +183,6 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

@@ -171,9 +171,9 @@ export default function AtlasChat() {
   return (
     <>
       {!open && (
-        <button type="button" onClick={() => setOpen(true)} className="fixed bottom-4 right-4 z-[150] flex h-12 items-center gap-2 rounded-full border border-atl-arc/50 bg-[#050B14]/95 pl-2 pr-4 font-atlas text-[14.5px] font-semibold text-atl-ice shadow-[0_18px_50px_-20px_rgba(100,200,255,0.6)] backdrop-blur transition-colors hover:border-atl-arc md:bottom-6 md:right-6" aria-label="Open Atlas AI">
+        <button type="button" onClick={() => setOpen(true)} className="fixed bottom-4 right-4 z-[150] flex h-12 items-center justify-center gap-2 rounded-full border border-atl-arc/50 bg-[#050B14]/95 w-12 sm:w-auto sm:justify-start sm:pl-2 sm:pr-4 font-atlas text-[14.5px] font-semibold text-atl-ice shadow-[0_18px_50px_-20px_rgba(100,200,255,0.6)] backdrop-blur transition-colors hover:border-atl-arc md:bottom-6 md:right-6" aria-label="Open Atlas AI">
           <svg viewBox="0 0 32 32" className="h-8 w-8" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#64C8FF" strokeOpacity=".45" /><circle cx="16" cy="16" r="8.5" fill="none" stroke="#64C8FF" strokeDasharray="3 2.4" /><circle cx="16" cy="16" r="3.2" fill="#EAF4FF" /></svg>
-          Ask Atlas AI
+          <span className="hidden sm:inline">Ask Atlas AI</span>
         </button>
       )}
 

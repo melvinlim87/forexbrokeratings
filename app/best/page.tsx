@@ -1,3 +1,4 @@
+import { fitMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
@@ -17,11 +18,11 @@ import {
 // Everything below is computed at build time from lib/brokers-data.json, lib/risk-report.json and lib/site-stats.json.
 const counts = exclusionCounts();
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMetadata({
   title: 'Best Forex Brokers 2026: Top 5 for ECN, Low Cost and Beginners',
   description: `Top 5 ECN, lowest cost and beginner brokers, picked from ${counts.eligible} with a confirmed top-tier licence and no safety flag. Checked ${checkedDate}.`,
   alternates: { canonical: '/best/' },
-};
+}, '/best/');
 
 const colorMap: Record<string, { text: string; badge: string; iconBg: string }> = {
   blue: { text: 'text-blue-600 dark:text-blue-400', badge: 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400', iconBg: 'bg-blue-100 dark:bg-blue-900/30' },

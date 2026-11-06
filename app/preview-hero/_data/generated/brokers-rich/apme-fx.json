@@ -1,0 +1,72 @@
+{
+  "slug": "apme-fx",
+  "name": "APME FX",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.apmefx.com",
+  "headquarters": "Limassol, Cyprus",
+  "founded": null,
+  "platforms": [
+    "MetaTrader"
+  ],
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "APME FX TRADING EUROPE LTD",
+      "licenseNumber": "LEI 3157006PNGXZXXBSNZ45",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "CySEC",
+    "platforms": "MetaTrader"
+  },
+  "pros": [],
+  "regulations": [
+    "CySEC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://www.apmefx.com/en/meta-trader",
+        "checkedAt": "2026-11-04",
+        "quote": "Apme FX uses the award-winning MetaTrader 5 platform for trading."
+      },
+      "restrictedCountries": {
+        "value": [
+          "Belgium (CFDs)",
+          "Outside the EU"
+        ],
+        "source": "https://www.apmefx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.apmefx.com/en/meta-trader",
+        "checkedAt": "2026-11-04",
+        "quote": "Multi-currency Expert Advisor"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Lophitis Business Center, Office 404, 28 October Ave 249, Limassol 3035, Cyprus",
+        "source": "https://www.apmefx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

@@ -154,5 +154,24 @@
   },
   "operationalStatus": "operating",
   "statusNote": "MATSUI FX is not a separate firm: FX trading is offered as 'Matsui Securities FX' by Matsui Securities Co., Ltd., which is registered with the Kanto Local Finance Bureau and was still advertising the service in 2026.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Matsui Securities FX app",
+          "FX Trader Plus (PC)"
+        ],
+        "source": "http://www.matsui.co.jp/fx/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 32
+        },
+        "source": "http://www.matsui.co.jp/fx/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

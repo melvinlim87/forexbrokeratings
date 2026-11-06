@@ -1,3 +1,4 @@
+import { fitMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ArrowRight, CheckCircle2, AlertTriangle } from 'lucide-react';
@@ -28,12 +29,12 @@ const costs = eligibleBrokers
 const cheapest = costs[0];
 const dearest = costs[costs.length - 1];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = fitMetadata({
   title: 'How to Choose a Forex Broker in 2026: A Practical Checklist',
   description:
     'Six checks before you deposit: licence and onboarding entity, all-in costs, a test withdrawal, bonuses, clone sites and safety verdicts.',
   alternates: { canonical: '/guides/how-to-choose/' },
-};
+}, '/guides/how-to-choose/');
 
 const link = 'text-blue-600 dark:text-blue-400 hover:underline';
 

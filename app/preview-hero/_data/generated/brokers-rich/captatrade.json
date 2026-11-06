@@ -1,0 +1,151 @@
+{
+  "slug": "captatrade",
+  "name": "CaptaTrade",
+  "type": "broker",
+  "logo": "",
+  "website": "https://captatrade.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "Web platform",
+    "iOS/Android app"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "CAPTA TRADE LIMITED",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "Web platform, iOS/Android app"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Standard: spreads from 1.6, no commission; Professional: from 0.0, no commission",
+        "source": "https://captatrade.com/en/accounts/",
+        "checkedAt": "2026-11-04",
+        "document": "accounts page"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "Professional",
+            "minDeposit": "$1,000"
+          }
+        ],
+        "source": "https://captatrade.com/en/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "totalInstruments": "1,500+",
+          "classes": [
+            "currency pairs",
+            "commodities",
+            "indices",
+            "crypto",
+            "stocks",
+            "metals",
+            "oil"
+          ]
+        },
+        "source": "https://captatrade.com",
+        "checkedAt": "2026-11-04",
+        "quote": "More than 1,500 instruments"
+      },
+      "platforms": {
+        "value": [
+          "CaptaTrade mobile app (iOS, Android)"
+        ],
+        "source": "https://captatrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Live chat",
+            "Support tickets",
+            "Email"
+          ],
+          "hours": "24/7"
+        },
+        "source": "https://captatrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$100",
+          "spreadFrom": "1.6",
+          "commission": "none",
+          "notes": "min lot 0.01"
+        },
+        {
+          "name": "Professional",
+          "minDeposit": "$1,000",
+          "spreadFrom": "0.0",
+          "notes": "min lot 0.01"
+        }
+      ],
+      "source": "https://captatrade.com/accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$100",
+        "source": "https://captatrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Maestro",
+          "Mada",
+          "Binance",
+          "Tether"
+        ],
+        "source": "https://captatrade.com",
+        "checkedAt": "2026-11-04",
+        "quote": "logos on homepage"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01",
+        "source": "https://captatrade.com/en/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://captatrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

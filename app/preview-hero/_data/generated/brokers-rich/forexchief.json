@@ -3,7 +3,7 @@
   "name": "ForexChief",
   "slug": "forexchief",
   "logo": "/logos/forexchief.png",
-  "rating": 5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 10,
   "platforms": [
@@ -19,8 +19,8 @@
     "SCA (UAE)"
   ],
   "bestFor": "New Listing",
-  "description": "ForexChief (now xChief) is an offshore broker registered in Comoros (Mwali) under MISA regulation. Founded in 2014, it offers high leverage up to 1:1000, low minimum deposits from $10, and aggressive bonus programs including a $100 no-deposit bonus. MT4 and MT5 platforms with STP/NDD execution. However, MISA is a Tier 3 offshore regulator with minimal client protections — no investor compensation, limited oversight, and restricted legal recourse.",
-  "fullReview": "ForexChief (rebranded to xChief) operates from the Comoros Islands under Mwali International Services Authority (MISA) regulation — a Tier 3 offshore regulator. While the broker has maintained operations since 2014 and offers attractive features like 1:1000 leverage, $10 minimum deposits, and generous bonuses, the regulatory framework provides minimal client protection. No investor compensation scheme exists, fund segregation claims cannot be independently verified, and dispute resolution options are limited. The STP/NDD execution model and MT4/MT5 support are standard. Best suited for traders in developing markets who understand and accept the risks of offshore trading.",
+  "description": "ForexChief now trades as xChief and offers MT4, MT5 and a mobile app from a USD 10 minimum. Two licences are confirmed on registers as of November 2026, but the main offshore entity is not, and Trustpilot shows a fake-review alert.",
+  "fullReview": "While the broker has maintained operations since 2014 and offers attractive features like 1:1000 leverage, $10 minimum deposits, and generous bonuses, the regulatory framework provides minimal client protection. No investor compensation scheme exists, fund segregation claims cannot be independently verified, and dispute resolution options are limited. The STP/NDD execution model and MT4/MT5 support are standard. Best suited for traders in developing markets who understand and accept the risks of offshore trading.",
   "spreads": "From 0.3 pips",
   "leverage": "Up to 1:1000",
   "features": [
@@ -163,47 +163,6 @@
     "spreadEURUSD": "From 0.3 pips",
     "executionModel": "ECN / STP / Direct Market Access"
   },
-  "riskAnalysisData": {
-    "tier": "C",
-    "score": 30,
-    "politicalRisk": "Low",
-    "bankruptcyRisk": "Medium-High",
-    "fundSegregation": false,
-    "segregatedDetails": "Claimed by broker; MISA does not verify or enforce segregation",
-    "tierExplanation": "ForexChief is Tier C (Caution) — MISA Comoros is among the weakest regulators globally. No investor compensation, limited oversight, offshore-only structure.",
-    "riskFactors": [
-      {
-        "name": "Regulatory Strength",
-        "score": 15,
-        "maxScore": 100,
-        "detail": "MISA Comoros only — Tier 3, minimal oversight"
-      },
-      {
-        "name": "Financial Stability",
-        "score": 35,
-        "maxScore": 100,
-        "detail": "12+ years operating but offshore, no public financials"
-      },
-      {
-        "name": "User Review Sentiment",
-        "score": 35,
-        "maxScore": 100,
-        "detail": "Mixed; bonus-driven clientele; some withdrawal complaints"
-      },
-      {
-        "name": "Operational Track Record",
-        "score": 45,
-        "maxScore": 100,
-        "detail": "Founded 2014, continuous operations but no regulatory actions"
-      },
-      {
-        "name": "Fund Safety",
-        "score": 15,
-        "maxScore": 100,
-        "detail": "No investor compensation, no verified fund segregation"
-      }
-    ]
-  },
   "faqData": [
     {
       "question": "Is ForexChief regulated?",
@@ -219,13 +178,13 @@
     }
   ],
   "scores": {
-    "overall": 5,
-    "tradingInstruments": 4.5,
-    "platforms": 5.1,
-    "fees": 5.1,
-    "security": 5.5,
-    "deposit": 5.1,
-    "customerService": 4.6
+    "overall": 3,
+    "tradingInstruments": 2.7,
+    "platforms": 3.1,
+    "fees": 3.1,
+    "security": 3.3,
+    "deposit": 3.1,
+    "customerService": 2.7
   },
   "entityRegulations": [
     {
@@ -289,6 +248,15 @@
       "issuer": "Trustpilot",
       "summary": "Trustpilot withheld the rating citing guideline breach and removed fake reviews (xchief.com and forexchief.com profiles).",
       "source": "https://www.trustpilot.com/review/xchief.com"
+    },
+    {
+      "date": "2019-04-29",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists forexchief.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=forexchief.com",
+      "kind": "unauthorised",
+      "domain": "forexchief.com",
+      "fromWarningList": true
     }
   ],
   "stateStatus": "under_review",
@@ -304,9 +272,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 138,
+      "reviews": 147,
       "url": "https://www.trustpilot.com/review/www.xchief.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -321,28 +289,28 @@
     "sources": [],
     "quotes": [
       {
+        "text": "I have an experience of 5 month on trading",
+        "source": "Trustpilot",
+        "date": "24 Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/6adc9bcb962e3359de14103a"
+      },
+      {
+        "text": "its very pleasure for me i get free blanace for real trading. Thank you",
+        "source": "Trustpilot",
+        "date": "21 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad84cd18337c87a8017d2f5"
+      },
+      {
         "text": "Great platform and smooth execution! I specifically opened an account with them because they offered a no-deposit bonus, and I am glad to say it was credited to my account automatically without any hassle. …",
         "source": "Trustpilot",
         "date": "8 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ac765e5bfc730f0478e86cb"
-      },
-      {
-        "text": "this broker really appreciates support team and welcome bonus give us. thanks",
-        "source": "Trustpilot",
-        "date": "24 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab53b03ebdc2b212e30e839"
-      },
-      {
-        "text": "You are guys are the best... more so for supporting traders who are starting to embark in this journey",
-        "source": "Trustpilot",
-        "date": "22 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab241955d0995edacbfe656"
       },
       {
         "text": "Fully Scam Gold contest is running.. They are not giving prize to all participate and they did not write in Terms because everyone join and earn spread but giving prize to some peoples. and do not know peoples is genuine or not.",
@@ -365,10 +333,10 @@
         "costs": 4
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 11,
+      "offTopicSkipped": 13,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "MISA, FSCA, AFSA, SCA (UAE)",
@@ -473,17 +441,85 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2019-04-29",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV lists forexchief.com on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=forexchief.com",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "costs": {
+      "inactivityFee": {
+        "value": "After 3 months inactive: one-time USD 20 maintenance fee, then USD 20 per month while inactive (per account; capped at remaining balance)",
+        "source": "https://www.xchief.com/files/documents/Client_Agreement_xChief_Ltd.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "0% on crypto, SWIFT, SEPA and FPS deposits",
+        "source": "https://www.xchief.com/services/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    },
     "account": {
       "platforms": {
         "value": [
-          "MetaTrader 5",
-          "MetaTrader 5 WebTerminal",
-          "MetaTrader 4",
-          "MetaTrader 4 WebTerminal",
+          "MT4",
+          "MT5",
           "xChief Mobile App"
         ],
         "source": "https://www.xchief.com",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "source": "https://www.xchief.com/trading-conditions/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "accountTypes": {
+        "value": [
+          {
+            "name": "CENT"
+          },
+          {
+            "name": "Classic+",
+            "minDeposit": "$10"
+          },
+          {
+            "name": "DirectFX",
+            "minDeposit": "$50"
+          },
+          {
+            "name": "xPRIME",
+            "minDeposit": "$500"
+          }
+        ],
+        "source": "https://www.xchief.com/trading-conditions/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Crypto (BTC, ETH, LTC, XRP, USDT, USDC)",
+          "Bank transfer SWIFT (USD)",
+          "Bank transfer SEPA (EUR)",
+          "Bank transfer FPS (GBP)"
+        ],
+        "source": "https://www.xchief.com/services/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/app/broker-forex-chief-trading/id6448618897",
+        "rating": 4.7,
+        "ratingCount": null,
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -498,6 +534,191 @@
         },
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/9845007A8AFB81895C19"
+      }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "CENT",
+          "spreadFrom": "0.9 pips",
+          "commission": "None",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Min lot 0.01; market execution; stop out 30%"
+        },
+        {
+          "name": "Classic+",
+          "minDeposit": "$10",
+          "spreadFrom": "0.6 pips",
+          "commission": "None",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "Min lot 0.01; market execution; stop out 30%"
+        },
+        {
+          "name": "DirectFX",
+          "minDeposit": "$50",
+          "spreadFrom": "0.3 pips",
+          "commission": "2.5 per side per lot (Forex and metals)",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ],
+          "notes": "Min lot 0.01; market execution; stop out 30%"
+        },
+        {
+          "name": "xPRIME",
+          "minDeposit": "$500",
+          "spreadFrom": "0 pips",
+          "commission": "3 per side per lot (Forex and metals)",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ],
+          "notes": "Min lot 0.01; market execution; stop out 50%"
+        }
+      ],
+      "source": "https://www.xchief.com/trading-conditions/account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits: crypto up to 8 hours; SWIFT up to 3 days; SEPA and FPS 1 business day",
+        "source": "https://www.xchief.com/services/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "0% fee on all four listed deposit methods",
+        "source": "https://www.xchief.com/services/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Crypto (BTC, ETH, LTC, XRP, USDT, USDC)",
+          "SWIFT bank transfer",
+          "SEPA bank transfer",
+          "FPS bank transfer"
+        ],
+        "source": "https://www.xchief.com/services/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market execution",
+        "source": "https://www.xchief.com/trading-conditions/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01",
+        "source": "https://www.xchief.com/trading-conditions/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Stop out 30% (CENT, Classic+, DirectFX); 50% (xPRIME); margin call level not stated",
+        "source": "https://www.xchief.com/trading-conditions/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": "Copy trading and PAMM services offered",
+        "source": "https://www.xchief.com",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://www.xchief.com/trading-conditions/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.xchief.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Islamic (swap-free) account listed; page /trading-conditions/swap-free/"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "xChief Ltd (Mwali)",
+            "retail": "Up to 1:1000"
+          }
+        ],
+        "source": "https://www.xchief.com/trading-conditions/account-types/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Per-lot (Forex/Metals) Beginner to Platinum: CENT 0.5/0.5 to 2/2; Classic+ 3/4 to 12/15; DirectFX 2/3 to 8/10; xPRIME 1/1.5 to 4/4.5. Ambassador Pro: bonus 2-8%, multi-layer rebate 7.5-15%, CPL $0.5-3, CPA $250-1000",
+        "source": "https://www.xchief.com/partnership",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Level qualification, payout thresholds and frequency not stated on the page",
+        "source": "https://www.xchief.com/partnership",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB/affiliate (turnover-based)",
+          "CPA",
+          "CPL",
+          "multi-tier rebate"
+        ],
+        "source": "https://www.xchief.com/partnership",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.xchief.com/partnership"
+    },
+    "promotions": [
+      {
+        "title": "$100 No-Deposit Bonus",
+        "type": "bonus",
+        "terms": "One-time $100 credit for KYC-verified new clients claimed in the app; needs 30 lots of qualifying turnover within 30 days; max withdrawable $100; hedging to hit turnover is banned.",
+        "eligible": "New KYC-verified clients",
+        "excluded": "Afghanistan, Algeria, India, Indonesia, Iran, Iraq, Malaysia, Nigeria, Pakistan, Philippines, South Africa, Sri Lanka, Syria, Thailand, Uzbekistan, Vietnam, Yemen",
+        "validUntil": "30 days from credit",
+        "source": "https://www.xchief.com/services/promo/no-deposit-bonus/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Welcome Bonus 100% up to $500",
+        "type": "bonus",
+        "terms": "100% match on a first deposit of at least $50, up to $500; turnover of bonus USD x 50,000 needed to withdraw bonus profits; cancelled if equity drops to bonus amount.",
+        "eligible": "MT5 Classic+, DirectFX and xPRIME accounts, first deposit",
+        "excluded": "none specified",
+        "validUntil": "No expiry stated",
+        "source": "https://www.xchief.com/services/promo/welcome-bonus/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Other listed offers (PAMM $1,000 promo, Gold Whale $5,000 contest, 30% deposit insurance, traders league)",
+        "type": "other",
+        "terms": "Named on the homepage and promo menu; terms pages not read.",
+        "source": "https://www.xchief.com",
+        "checkedAt": "2026-11-04"
       }
     ]
   }

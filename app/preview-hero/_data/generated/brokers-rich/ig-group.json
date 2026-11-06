@@ -6,7 +6,7 @@
   "rating": 5.5,
   "reviews": "verified investigation",
   "type": "broker",
-  "description": "IG Group is a globally dominant FTSE 100 (LSE: IGG) listed broker established in 1974. 8 regulatory licenses worldwide including FCA, ASIC, MAS, CFTC/NFA, BaFin, FINMA, JFSA, DFSA. 19,000+ markets. GSLO unique feature. 38ms execution. No.1 CFD Provider by revenue.",
+  "description": "GSLO unique feature. 38ms execution. No.1 CFD Provider by revenue.",
   "entityRegulations": [
     {
       "name": "Financial Conduct Authority (FCA)",
@@ -206,72 +206,72 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.7,
-      "reviews": 10149,
+      "reviews": 10277,
       "url": "https://www.trustpilot.com/review/ig.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 12 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Platform, app or login problems: 9 of 21 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 3 of 10 one- and two-star Trustpilot reviews (Oct 2026)",
+      "Platform, app or login problems: 3 of 10 one- and two-star Trustpilot reviews (Oct 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.7,
         "maxScore": 5,
-        "reviewCount": 10149,
+        "reviewCount": 10277,
         "url": "https://www.trustpilot.com/review/ig.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Great service and good communication. My enquire has been answered very quickly. IG platform is amazing so simple and easy to work on it. I like most than other platforms. Well done IG.",
+        "text": "I received help from Lwellyn for an account issue. He was very helpful and patient. …",
         "source": "Trustpilot",
-        "date": "15 Oct 2026",
+        "date": "4 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad0bf7b19c5e73cf5bb2389"
+        "url": "https://www.trustpilot.com/reviews/6aeaeb858b2a85f90822103f"
       },
       {
-        "text": "⭐⭐⭐⭐⭐ Excellent Service – Highly Recommended! I was extremely impressed with the level of service and assistance I received. The whole experience was professional, efficient and straightforward. …",
+        "text": "thanks to a really supportive human assistant - Ali, for quickly and efficiently sorting out my problem. I now have an ISA shares account on my new IG stock trading platform.",
         "source": "Trustpilot",
-        "date": "15 Oct 2026",
+        "date": "3 Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/6aea4fbbb442aa1547413d61"
+      },
+      {
+        "text": "Thank you very much Lwellyn for your support.",
+        "source": "Trustpilot",
+        "date": "3 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad0b18e11ae8a90bf11c709"
+        "url": "https://www.trustpilot.com/reviews/6ae9a76ccb8b955df44e0fa9"
       },
       {
-        "text": "The worst customer service ever They couldn’t help me to figure out issue with charting software Help desk person took 10 mins and said he is not a professional IT person to help me out. I have been IG customer for 4 years Time to walk away",
+        "text": "Shocking service 3 phone calls, lasting over 4 hours,regarding false price closed on 1 trade and 38 point slippage on a another order at normal market conditions, still no resolution. …",
         "source": "Trustpilot",
-        "date": "14 Oct 2026",
+        "date": "30 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6acf79e384943cdd77ed7f9f"
-      },
-      {
-        "text": "I had an issue placing a trade. Despite a well-drafted prompt to the AI chatbot, it gave me a nonsensical answer. I then called customer service. It was 32 minutes before my call was answered. …",
-        "source": "Trustpilot",
-        "date": "9 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ac8d0d21e1df0715da643c1"
+        "url": "https://www.trustpilot.com/reviews/6ae5119e6b960d00c08ab10d"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 21,
-      "from": "2026-09-29",
-      "to": "2026-10-14",
+      "criticalReviews": 10,
+      "from": "2026-10-23",
+      "to": "2026-10-30",
       "themes": {
-        "support": 12,
-        "platform": 9
+        "support": 3,
+        "platform": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 9,
+      "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -358,5 +358,96 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/11628764"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Stocks & Shares ISA"
+          },
+          {
+            "name": "General Investment Account (GIA)"
+          },
+          {
+            "name": "Junior ISA"
+          },
+          {
+            "name": "SIPP"
+          },
+          {
+            "name": "Trading account (spread betting and CFDs)"
+          },
+          {
+            "name": "Crypto account"
+          },
+          {
+            "name": "Demo account"
+          }
+        ],
+        "source": "https://www.ig.com/uk/trading-platforms",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "IG Online Platform (web)",
+          "Mobile App",
+          "tastytrade Platform",
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "ProRealTime",
+          "L2 Dealer",
+          "TradingView",
+          "DMA trading"
+        ],
+        "source": "https://www.ig.com/uk/trading-platforms",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "16,000+ global markets (trading platforms page); over 20,000 stocks and ETFs (investing page)",
+        "source": "https://www.ig.com/uk/trading-platforms",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "Investing accounts from as little as GBP 1; CFD/spread bet minimum not stated",
+        "source": "https://www.ig.com/uk",
+        "checkedAt": "2026-11-04",
+        "quote": "You can start investing with IG from as little as £1"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Cashback bonus cash GBP 25-300",
+        "type": "cashback",
+        "terms": "Bonus cash of GBP 25 to 300 when investing GBP 300 or more, 1-13 November 2026, code CASHBACK300NOV",
+        "eligible": "UK investing customers",
+        "excluded": "not stated",
+        "validUntil": "2026-11-13",
+        "source": "https://www.ig.com/uk",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Bonus shares up to GBP 1,000",
+        "type": "bonus",
+        "terms": "GBP 50 to 1,000 in bonus shares when investing GBP 500 or more, code SHARES1KNOV",
+        "eligible": "UK investing customers",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.ig.com/uk",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Boosted cash interest 7.00% AER",
+        "type": "other",
+        "terms": "Boosted rate on uninvested cash up to GBP 10,000 when investing GBP 500 or more, code EARN7NOV; standard rate 3.75% variable AER",
+        "eligible": "UK investing customers",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.ig.com/uk",
+        "checkedAt": "2026-11-04"
+      }
+    ]
+  }
 }

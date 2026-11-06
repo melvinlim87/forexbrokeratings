@@ -208,6 +208,17 @@
       "source": "https://www.wikifx.com/en/dealer/1231145424.html"
     }
   ],
+  "regulatorNotices": [
+    {
+      "date": "2021-04-26",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists equiti.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.EQUITI.COM/ES/",
+      "kind": "unauthorised",
+      "domain": "equiti.com",
+      "fromWarningList": true
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "duplicate",
   "statusNote": "Operating as Equiti Group (rebranded from Divisa Capital in 2018 after 2017 acquisition). Global retail site equiti.com is served by Equiti Brokerage (Seychelles) Limited (FSA SD064), not 'Equiti Global Markets Ltd'. UK entity Equiti Capital UK Ltd (FCA 528328) appears to be institutional/professional only.",
@@ -315,6 +326,16 @@
   "enrichment": {
     "clientProtection": [
       {
+        "entity": "Equiti Brokerage (Seychelles) Ltd",
+        "regulator": "FSA Seychelles",
+        "negativeBalanceProtection": {
+          "value": false,
+          "source": "https://eqcrm04zdocuments.blob.core.windows.net/legal-documents/6d620058-bfe8-558a-c362-643cf882327e/Equiti%20Brokerage%20%28Seychelles%29%20Limited%20-%20Terms%20and%20Conditions%20EN%20%282024%20final%29.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "you must pay such excess to us whether demanded or not"
+        }
+      },
+      {
         "entity": "Equiti Capital UK Limited",
         "regulator": "FCA",
         "scheme": {
@@ -325,6 +346,78 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2021-04-26",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists equiti.com (the broker's website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.EQUITI.COM/ES/",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Premier 0.0 pips plus US$3.5 per lot per side commission; Standard average 1.4 pips; spreads variable",
+        "source": "https://www.equiti.com/sc-en/products/forex/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "Skrill, Neteller, SenhorMoney: 1% up to $30 equivalent; international bank transfer $30 equivalent; other listed methods $0",
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "$0 on listed methods (provider may charge own fees)",
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "No minimum deposit"
+          },
+          {
+            "name": "Standard",
+            "minDeposit": "$30"
+          },
+          {
+            "name": "Premier",
+            "minDeposit": "$100"
+          }
+        ],
+        "source": "https://www.equiti.com/sc-en/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "TradingView",
+          "MQ WebTrader"
+        ],
+        "source": "https://www.equiti.com/sc-en/",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://www.equiti.com/sc-en/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 54
+        },
+        "source": "https://www.equiti.com/sc-en/products/forex/",
+        "checkedAt": "2026-11-04",
+        "quote": "12 majors, 16 minors, 26 exotics"
+      }
+    },
     "group": [
       {
         "entity": "Equiti Capital UK Limited",
@@ -350,6 +443,219 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800BVGS3GKDT76I08"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "No minimum deposit",
+          "spreadFrom": "Average 1.6 pips",
+          "commission": "$0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Aimed at new traders"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$30",
+          "spreadFrom": "Average 1.4 pips",
+          "commission": "$0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Aimed at new to intermediate traders"
+        },
+        {
+          "name": "Premier",
+          "minDeposit": "$100",
+          "spreadFrom": "0.0 pips",
+          "commission": "US$3.5 per lot per side",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Aimed at advanced and high-volume traders"
+        },
+        {
+          "name": "Micro",
+          "minDeposit": "Not stated",
+          "spreadFrom": "Not stated",
+          "commission": "$0",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT5",
+            "MQ WebTrader"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Smaller micro lot sizes; page says low spreads and zero commission depend on product and account type"
+        }
+      ],
+      "source": "https://www.equiti.com/sc-en/accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Cards, wallets, mobile money and most local methods instant; crypto instant to 1 day; bank transfer 1-5 days",
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits $0 on all listed methods; withdrawals $0 except Skrill/Neteller/SenhorMoney 1% (up to $30 equivalent) and international bank transfer $30 equivalent",
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Apple Pay",
+          "Google Pay",
+          "Visa",
+          "Mastercard",
+          "Crypto",
+          "Skrill",
+          "Neteller",
+          "SenhorMoney",
+          "Kenya Mobile Money",
+          "Uganda Mobile Money",
+          "Tanzania Mobile Money",
+          "Nigeria local bank transfer",
+          "Bank transfer",
+          "Local payment solutions"
+        ],
+        "source": "https://www.equiti.com/sc-en/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP, execution-only; orders sent directly to liquidity providers",
+        "source": "https://www.equiti.com/sc-en/frequently-asked-questions/",
+        "checkedAt": "2026-11-04",
+        "quote": "all positions are sent directly to our liquidity providers"
+      },
+      "liquidityProviders": {
+        "value": "More than 35 providers, including over 20 Tier 1 banks and prime brokers",
+        "source": "https://www.equiti.com/sc-en/frequently-asked-questions/",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": "0.01 lot",
+        "source": "https://www.equiti.com/sc-en/frequently-asked-questions/",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": "Equiti Copy available to Standard and Premier clients on swap-enabled accounts; providers may charge performance fees up to 40% and management fees up to $50 per period",
+        "source": "https://www.equiti.com/sc-en/frequently-asked-questions/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Equiti Brokerage (Seychelles) Ltd",
+            "retail": "1:2000 (Micro 1:500; EURUSD margin 0.20%, i.e. 1:500)",
+            "professional": "Not stated"
+          }
+        ],
+        "source": "https://www.equiti.com/sc-en/accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Not published; tiered and set individually per partner, paid half on position open and half on close",
+        "source": "https://www.equiti.com/sc-en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Clients signing up via the IB link are linked automatically; rebates show instantly on the rebate account and can be withdrawn by several methods",
+        "source": "https://www.equiti.com/sc-en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "Introducing Broker (IB)",
+          "Multi Asset Manager (MAM)"
+        ],
+        "source": "https://www.equiti.com/sc-en/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.equiti.com/sc-en/partners/"
+    },
+    "promotions": [
+      {
+        "title": "Welcome Bonus: 100% on first deposit",
+        "type": "bonus",
+        "terms": "Credit equal to 100% of the first deposit, capped at USD 50,000. Not withdrawable; adds margin only, cannot cover losses; removed on any withdrawal or if abusive trading is found. Leverage set to 1:500 while it is applied. One-time, first deposit only.",
+        "eligible": "Clients under the Seychelles entity with an initial deposit of at least USD 100 on a non-swap-free account",
+        "excluded": "Swap-free (Islamic) accounts",
+        "source": "https://eqcrm04zdocuments.blob.core.windows.net/legal-documents/3645f48c-2264-d072-c640-6aba0b8f2608/ESey%20Welcome%20Bonus%20Ts%26Cs_28.09.26.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Refer a Friend tiered rewards",
+        "type": "referral",
+        "terms": "Referrer and friend each receive a payout of $15 to $125 by tier (deposit $50 to $10,000 and 5 to 35 FX/metals lots within 90 days of first deposit); extra badge rewards of $10 to $100 for 5 to 50 referrals.",
+        "eligible": "Equiti clients with a referral link; friend must open and fund a live account and trade",
+        "source": "https://www.equiti.com/sc-en/refer-a-friend/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "parentCompany": {
+        "value": "Equiti Group",
+        "source": "https://www.equiti.com/sc-en/about-us/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2008",
+          "event": "Divisa Capital Group, the predecessor of Equiti, was incorporated.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2017",
+          "event": "Equiti Group acquired the Divisa Capital group and EGM Futures DMCC.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2018",
+          "event": "The group rebranded globally from Divisa to Equiti.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2020",
+          "event": "Equiti Brokerage (Seychelles) Limited was established and licensed by the Seychelles FSA.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2022",
+          "event": "Equiti Global Markets was licensed by CySEC and Equiti Securities Currencies Brokers LLC by the UAE SCA.",
+          "source": "https://www.equiti.com/sc-en/about-us/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

@@ -162,7 +162,7 @@
       "rating": 1.9,
       "reviews": 24,
       "url": "https://www.trustpilot.com/review/cimbanque.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -171,7 +171,7 @@
         "maxScore": 5,
         "reviewCount": 24,
         "url": "https://www.trustpilot.com/review/cimbanque.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -223,7 +223,7 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -250,5 +250,22 @@
       ],
       "source": "https://search.gleif.org/#/record/549300UNX5JHOZM5B075"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "CIM Order (online trading)",
+          "E-Banking"
+        ],
+        "source": "https://www.cimbanque.com/private-banking/online-trading/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "Stocks on SMI, DAX, FTSE MIB, FTSE, CAC, IBEX, NYSE, NASDAQ; Swiss-authorised funds; about 5,000 investment-grade bonds; forex via private banking",
+        "source": "https://www.cimbanque.com/private-banking/online-trading/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

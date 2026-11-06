@@ -21,8 +21,8 @@
     "SEC/FINRA"
   ],
   "bestFor": "New Listing",
-  "description": "eToro is not your typical forex broker — it's a social trading platform that has redefined how retail investors approach the markets. The CopyTrader feature alone justifies eToro's existence: allocate capital to proven traders and automatically mirror their positions, which is genuinely valuable for newcomers who don't yet have the skills to trade independently. Over 7,400 tradeable instruments including real stocks, ETFs, and cryptocurrencies provide exceptional diversification. The social feed adds a layer of community and transparency that traditional brokers can't match. Commission-free stock trading, Smart Portfolios for thematic investing, and the ProCharts advanced charting feature round out a comprehensive offering. Strong regulatory framework with FCA, ASIC, and CySEC licenses and a NASDAQ listing provides additional transparency and accountability.",
-  "fullReview": "eToro is not your typical forex broker — it's a social trading platform that has redefined how retail investors approach the markets. If you're a beginner looking to learn from experienced traders, or an investor who wants to diversify across stocks, crypto, and ETFs in one platform, eToro is one of the best choices available. The CopyTrader feature alone justifies eToro's existence in a crowded market. Being able to allocate capital to proven traders and automatically mirror their positions is genuinely valuable, especially for newcomers who don't yet have the skills or confidence to trade independently. The platform's social feed adds a layer of community and transparency that traditional brokers simply can't match. However, experienced traders and scalpers will find eToro's pricing frustrating. Spreads of 1.0 pips on EUR/USD are significantly above industry averages.",
+  "description": "eToro is a multi-asset and copy-trading platform listed on Nasdaq since 2025, with FCA, CySEC and ASIC entities confirmed. Forex spreads and some terms were not verified from official documents.",
+  "fullReview": "eToro is a multi-asset platform better known for social and copy trading than for forex alone. Its own about page says it was founded in 2007, introduced CopyTrader in 2010 and became listed on Nasdaq in 2025. The headquarters are in Israel, with Bnei Brak given in an SEC filing. A caution first: eToro serves different clients through different legal entities, and the protections and products you get depend on which one you are assigned.\n\nUK clients are served by eToro (UK) Limited, confirmed as authorised on the FCA register on 16 October 2026 (FRN 583263). EU clients are served by eToro (Europe) Limited in Cyprus, which appears on the ESMA register as an active investment firm authorised in 2010; the number 109/10 fits that date but CySEC's own register could not be read. Australian clients are covered by eToro AUS Capital Limited (ASIC licence 491139, confirmed as current). eToro (ME) Ltd is active on the ADGM register, and eToro USA Securities Inc. is an approved FINRA member. eToro (Seychelles) Limited is listed as a securities dealer by the Seychelles FSA, a lower-tier regulator, and the register does not show its permissions. The broker says eToro Singapore Pte Ltd holds an MAS licence, which is claimed and not confirmed on the register. We found no regulatory warnings against eToro.\n\nAccounts are described as a USD investment account, local-currency accounts in GBP, EUR, AUD and DKK for eligible clients by residence, and a professional account. The eToro homepage says a USD 50 deposit gets you started, so confirm the figure for your entity. Forex spreads and the no-commission claim on stocks are the broker's own figures and no key information document backs them, so spreads are not verified. Retail leverage is listed at 1:30; the number of instruments is reported inconsistently, at 3,000 plus in one place and 7,400 in another, so check the live asset list. The platform is eToro's own web and mobile product, and we have no verified information on MT4, MT5 or automated trading.\n\nOn fees, the eToro fee page says inactivity is free, withdrawals from local-currency accounts are free, and withdrawals from the USD account cost a fixed USD 5, with a USD 30 minimum from a USD account. Currency conversion fees vary by location, payment method and Club level, and the page states no single rate. Deposit methods were not reached in our research.\n\nFor protection, eToro (UK) Limited falls under the FSCS up to GBP 85,000 per person per firm (checked 22 October 2026). We have not verified protection for other entities, nor negative balance protection.\n\nTrustpilot shows 4.0 out of 5 from 32,319 reviews as of 4 November 2026, and Trustpilot notes that eToro offers high-risk investment products. Of 29 one- and two-star reviews between 30 September and 3 November 2026, 18 cited support, 10 platform or login problems, 9 fees or charges and 7 included reviewers alleging fraud. These are reviewer claims. In the news, eToro agreed in August 2026 to buy TradeZero for up to USD 231 million and bought the Zengo wallet in April 2026.\n\neToro also runs a refer-a-friend scheme under terms updated 10 September 2026, paying the referrer USD 50 to 250 depending on balance, with eligibility set by entity. It is a broker offer and not a trading condition.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:30",
   "features": [
@@ -105,16 +105,15 @@
     },
     {
       "name": "eToro Singapore Pte Ltd",
-      "status": "unverified",
-      "licenseType": "",
+      "status": "regulated",
+      "licenseType": "Capital Markets Services licence · register lists the firm, not the number",
       "licenseNumber": "MAS CMS101824",
       "regulator": "MAS",
       "country": "Singapore",
       "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://www.etoro.com/customer-service/regulation-license/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/246773-ETORO-SINGAPORE-PTE-LTD",
+      "checkedAt": "2026-11-06"
     },
     {
       "name": "ETORO USA SECURITIES INC.",
@@ -211,12 +210,13 @@
     {
       "regulator": "MAS",
       "entity": "eToro Singapore Pte Ltd",
-      "licenseNumber": "CMS101824",
-      "status": "unverified",
-      "source": "https://www.etoro.com/customer-service/regulation-license/",
-      "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-16",
-      "note": "eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "licenseNumber": "MAS CMS101824",
+      "status": "regulated",
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/246773-ETORO-SINGAPORE-PTE-LTD",
+      "checkOutcome": "confirmed",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Capital Markets Services Licensee (entry updated 01 Oct 2026)",
+      "note": "MAS Financial Institutions Directory (read 2026-11-06; entry last updated 01 Oct 2026): ETORO SINGAPORE PTE. LTD., incorporated in Singapore, Capital Markets Services Licensee: dealing in securities, collective investment schemes, OTC derivatives and spot FX for leveraged FX trading; providing custodial services. The directory lists the firm and its licence type, not the licence number, so the claimed number \"MAS CMS101824\" is not matched digit by digit."
     },
     {
       "regulator": "SEC/FINRA",
@@ -330,7 +330,7 @@
   "faqData": [
     {
       "question": "Is eToro a legitimate broker?",
-      "answer": "eToro holds the following licences, checked on 2026-10-16: ETORO (EUROPE) LIMITED — CySEC 109/10; ETORO (UK) LIMITED — FCA 583263; ETORO AUS CAPITAL LIMITED — ASIC AFSL 491139; eToro (Seychelles) Limited — FSA Seychelles SD076; eToro (ME) Ltd — FSRA (ADGM) 220073; ETORO USA SECURITIES INC. — SEC/FINRA CRD 298361; SEC 8-70212. Also claimed but not yet confirmed on the regulator's register: MAS CMS101824. Always confirm on the regulator’s own register before depositing."
+      "answer": "eToro holds the following licences, checked on 2026-10-16 and 2026-11-06: ETORO (EUROPE) LIMITED — CySEC 109/10; ETORO (UK) LIMITED — FCA 583263; ETORO AUS CAPITAL LIMITED — ASIC AFSL 491139; eToro (Seychelles) Limited — FSA Seychelles SD076; eToro (ME) Ltd — FSRA (ADGM) 220073; eToro Singapore Pte Ltd — MAS CMS101824; ETORO USA SECURITIES INC. — SEC/FINRA CRD 298361; SEC 8-70212. Always confirm on the regulator’s own register before depositing."
     },
     {
       "question": "What is the minimum deposit for eToro?",
@@ -368,6 +368,7 @@
     "ASIC AFSL 491139",
     "FSA Seychelles SD076",
     "FSRA (ADGM) 220073",
+    "MAS CMS101824",
     "SEC/FINRA CRD 298361; SEC 8-70212"
   ],
   "regulatoryWarnings": [],
@@ -376,85 +377,87 @@
   "statusNote": "Operating. EToro Group Ltd went public on Nasdaq in 2025 (about-page timeline).",
   "verification": {
     "checkedAt": "2026-10-15",
-    "confirmedLicences": 6,
-    "unverifiedLicences": 1,
+    "confirmedLicences": 7,
+    "unverifiedLicences": 0,
     "corrections": 7,
     "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4,
-      "reviews": 32213,
+      "reviews": 32319,
       "url": "https://www.trustpilot.com/review/www.etoro.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 19 of 35 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Platform, app or login problems: 15 of 35 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Withdrawal delays or refusals: 9 of 35 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 18 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Platform, app or login problems: 10 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Spreads, fees or hidden charges: 9 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 7 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4,
         "maxScore": 5,
-        "reviewCount": 32213,
+        "reviewCount": 32319,
         "url": "https://www.trustpilot.com/review/www.etoro.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Frozen my account for a review 8 days ago. I have messaged support almost every day since, they have not replied once, there has been zero communication and they are completely ignoring me. …",
+        "text": "Absolutely horrific customer service. Trying to close an account should be simple, but instead, you're forced into an endless loop just trying to contact support. …",
         "source": "Trustpilot",
-        "date": "15 Oct 2026",
+        "date": "3 Nov 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad0e07d8acb57987734e80c"
+        "url": "https://www.trustpilot.com/reviews/6aea32133b97ed8e889155ba"
       },
       {
-        "text": "immediate and prompt replies, personal phone connection, friendly talk and practical help",
+        "text": "Cannot find if etoro has FSCS!? Seems to be usa based! I wonder if all deals are in US dollars. Then conversion charges happen. What are the buying/selling charge? Does etoro deal in funds. …",
         "source": "Trustpilot",
-        "date": "13 Oct 2026",
+        "date": "1 Nov 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae78cd35bc0392e22cd23e3"
+      },
+      {
+        "text": "You can tell when a company takes care of it's clients :-)",
+        "source": "Trustpilot",
+        "date": "26 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ace0e80b7354fb9cde97fc2"
+        "url": "https://www.trustpilot.com/reviews/6adfbf18f9fd76ffa6e809a0"
       },
       {
-        "text": "Took my deposit money instantly from my bank account with zero concerns about who I am. Now I want the same amount back into exactly the same bank account, I am being subjected to full identity checks. …",
+        "text": "The etoro copy-trading solution is simply great. Very intuitive user interface both on smartphones and tablets. On top of that very low costs on trading - specially copy-trading.",
         "source": "Trustpilot",
-        "date": "11 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6acb64f31450048e3ba74f45"
-      },
-      {
-        "text": "I am extremely disappointed with eToro’s customer support. I have been trying for over 24 hours to get assistance with a serious malfunction affecting my account, yet I have still not received a single response. …",
-        "source": "Trustpilot",
-        "date": "10 Oct 2026",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6aca0733798a7b75a2d9f400"
+        "date": "26 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6adf5b6803052180c1862d24"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 35,
-      "from": "2026-09-10",
-      "to": "2026-10-15",
+      "criticalReviews": 29,
+      "from": "2026-09-30",
+      "to": "2026-11-03",
       "themes": {
-        "support": 19,
-        "platform": 15,
-        "withdrawal": 9
+        "support": 18,
+        "platform": 10,
+        "costs": 9,
+        "scam": 7
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 6,
+      "offTopicSkipped": 10,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "lastVerified": "2026-10-15",
   "companyRecords": [
@@ -654,6 +657,34 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2024-09-12",
+        "regulator": "SEC (US)",
+        "type": "fine",
+        "summary": "The SEC announced a settlement under which eToro USA LLC paid a penalty for operating as an unregistered broker and clearing agency in crypto assets offered as securities and stopped trading most crypto assets for US customers.",
+        "amount": "USD 1.5 million",
+        "source": "https://www.sec.gov/newsroom/press-releases/2024-125",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2024-01-24",
+        "regulator": "New Hampshire Bureau of Securities Regulation (via FINRA BrokerCheck)",
+        "type": "fine",
+        "summary": "The state regulator assessed a fine for late filing of the firm's audited financial statements, which the firm says it paid on 24 January 2024.",
+        "amount": "USD 3,250",
+        "source": "https://files.brokercheck.finra.org/firm/firm_298361.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2023-08-02",
+        "regulator": "ASIC (Australia)",
+        "type": "court-outcome",
+        "summary": "ASIC started Federal Court proceedings alleging eToro breached design-and-distribution and licence obligations over its CFD target market and screening test; no judgment was found.",
+        "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-204mr-asic-sues-etoro-in-its-first-design-and-distribution-action-to-protect-consumers-from-high-risk-cfd-products",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "costs": {
       "inactivityFee": {
         "value": "Listed as free",
@@ -682,6 +713,14 @@
         "source": "https://www.etoro.com/",
         "checkedAt": "2026-10-22",
         "quote": "$50 gets you in."
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/etoro-trade-invest/id674984916",
+        "rating": 4.39,
+        "ratingCount": 9970,
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -787,6 +826,140 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800XPRPJK2X5QRG86"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "USD investment account",
+          "minDeposit": "not stated",
+          "spreadFrom": "not stated",
+          "commission": "not stated",
+          "maxLeverage": "not stated",
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Available to all clients"
+        },
+        {
+          "name": "Local currency account",
+          "minDeposit": "not stated",
+          "spreadFrom": "not stated",
+          "commission": "not stated",
+          "maxLeverage": "not stated",
+          "baseCurrencies": [
+            "GBP",
+            "EUR",
+            "AUD",
+            "DKK"
+          ],
+          "notes": "Eligible clients, by residence"
+        },
+        {
+          "name": "Professional account",
+          "minDeposit": "not stated",
+          "spreadFrom": "not stated",
+          "commission": "not stated",
+          "maxLeverage": "not stated",
+          "notes": "Only mentioned as a link"
+        }
+      ],
+      "source": "https://www.etoro.com/trading/fees/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minWithdrawal": {
+        "value": "$30 from a USD account; no minimum for local currency accounts",
+        "source": "https://www.etoro.com/trading/fees/",
+        "checkedAt": "2026-11-04",
+        "quote": "Minimum withdrawal amount: $30 from a USD account."
+      },
+      "fees": {
+        "value": "Withdrawal free from local currency accounts; fixed $5 from USD investment account; conversion fees vary by location, payment method and Club level (Diamond exempt, Platinum/Platinum+ 50% discount)",
+        "source": "https://www.etoro.com/trading/fees/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "copyTrading": {
+        "value": "CopyTrader introduced in 2010 as part of social investing",
+        "source": "https://www.etoro.com/en-us/about/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": "2007",
+        "source": "https://www.etoro.com/en-us/about/",
+        "checkedAt": "2026-11-04",
+        "quote": "To make trading accessible to anyone, anywhere."
+      },
+      "history": [
+        {
+          "date": "2009",
+          "event": "Launched WebTrader.",
+          "source": "https://www.etoro.com/en-us/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2010",
+          "event": "Introduced OpenBook social investing and CopyTrader.",
+          "source": "https://www.etoro.com/en-us/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2012",
+          "event": "Launched its mobile app.",
+          "source": "https://www.etoro.com/en-us/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2016",
+          "event": "Launched in Australia.",
+          "source": "https://www.etoro.com/en-us/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2021",
+          "event": "Launched US equities trading and eToro Money.",
+          "source": "https://www.etoro.com/en-us/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2025",
+          "event": "Became listed on Nasdaq and launched in Singapore.",
+          "source": "https://www.etoro.com/en-us/about/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-11-04",
+      "type": "acquisition",
+      "headline": "eToro agrees to buy Argentinian fintech LB Finanzas",
+      "summary": "eToro agreed to acquire LB Finanzas, an Argentinian all-in-one financial app.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/retail-forex/etoro-acquires-argentinian-fintech-lb-finanzas/",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "date": "2026-08-11",
+      "type": "acquisition",
+      "headline": "eToro to buy TradeZero for up to USD 231 million",
+      "summary": "eToro agreed to acquire TradeZero for up to USD 231 million.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/fintech/etoro-to-buy-tradezero-for-up-to-231-million-as-equities-lead-second-quarter-growth/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-04-15",
+      "type": "acquisition",
+      "headline": "eToro buys self-custody wallet Zengo",
+      "summary": "eToro acquired the self-custody wallet provider Zengo.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/fintech/etoro-buys-self-custody-wallet-zengo-as-brokers-race-to-own-crypto-stack/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

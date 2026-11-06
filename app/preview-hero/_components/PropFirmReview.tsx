@@ -44,6 +44,11 @@ import { BrokerLogo } from './BrokerLogo';
 import { PlatformBadges } from './PlatformBadges';
 import { AuthProvider, useBrokerAuth } from '@/lib/auth-context';
 
+/** House style: no em dashes in interface text. "A — b" reads as "A: b". */
+const noDash = (t: string) => t.replace(/\s+[—–]\s+/g, ': ');
+/** 2026-10-15 to 15 October 2026. */
+const longDay = (iso?: string | null) => (iso && /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : iso ?? '');
+
 /* ------------------------------------------------------------------ */
 /*  Types                                                               */
 /* ------------------------------------------------------------------ */
@@ -319,8 +324,9 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
     (typeof rich?.review_content === 'string' && rich.review_content.length > 200 && rich.review_content) ||
     '';
   const summaryText  = typeof rich?.summary === 'string' ? rich.summary : typeof rich?.description === 'string' ? rich.description : '';
-  const pros         = rich?.pros ?? [];
-  const cons         = rich?.cons ?? [];
+  // Shown without em dashes (house style); the wording itself comes from the data.
+  const pros         = (rich?.pros ?? []).map(noDash);
+  const cons         = (rich?.cons ?? []).map(noDash);
   const phases       = rich?.challenge_phases ?? [];
   const faqs         = rich?.faqData ?? [];
   // Verified pricing carries its own currency; closed firms keep the page but lose every CTA.
@@ -368,9 +374,9 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
             <ArrowLeft className="h-3.5 w-3.5" />
             Home
           </Link>
-          <span className="opacity-50">·</span>
-          <span>Prop Firms</span>
-          <span className="opacity-50">›</span>
+          <span className="opacity-50" aria-hidden="true">/</span>
+          <Link href="/prop-firms/" className="hover:text-white">Prop firms</Link>
+          <span className="opacity-50" aria-hidden="true">/</span>
           <span style={{ color: 'var(--ph-text-1)' }}>{summary.name}</span>
         </motion.div>
 
@@ -394,11 +400,9 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
 
                 <div>
                   <div className="mb-1.5 flex flex-wrap items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-text-3)' }}>
-                    <span className="ph-live-dot" aria-hidden />
                     Prop firm review
                     {summary.popularityRank <= 10 && (
                       <>
-                        <span className="opacity-40">·</span>
                         <span style={{ color: 'var(--ph-violet)' }}>
                           <Trophy className="mr-1 inline-block h-3.5 w-3.5" />#{summary.popularityRank} most popular
                         </span>
@@ -417,16 +421,14 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
                     )}
                     {summary.headquarters && (
                       <>
-                        <span className="opacity-40">·</span>
                         <span>{summary.headquarters}</span>
                       </>
                     )}
                     {priced && (
                       <>
-                        <span className="opacity-40">·</span>
                         <span className="flex items-center gap-1 font-medium" style={{ color: 'var(--ph-emerald)' }}>
                           <Shield className="h-3.5 w-3.5" />
-                          Prices checked {extra.lastVerified ?? summary.lastVerified}
+                          Prices checked {longDay(extra.lastVerified ?? summary.lastVerified)}
                         </span>
                       </>
                     )}
@@ -552,7 +554,7 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
           </div>
           <p className="-mt-2 mb-4 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
             {extra.pricingVerified
-              ? <>{extra.pricingProgram ? <>{extra.pricingProgram} · </> : null}{extra.pricingPeriod === 'month' ? 'monthly subscription prices · ' : null}Prices checked on {summary.name}&apos;s own site on {extra.lastVerified ?? summary.lastVerified}{extra.promoCode ? <> · &quot;Your price&quot; uses code <span className="ph-money rounded px-1.5 py-0.5 font-semibold" style={{ background: 'rgba(67, 217, 163,0.12)', color: '#43D9A3' }}>{extra.promoCode.code}</span> ({extra.promoCode.discount})</> : ' · no public discount code right now'}.</>
+              ? <>{extra.pricingProgram ? <>{extra.pricingProgram}. </> : null}{extra.pricingPeriod === 'month' ? 'Monthly subscription prices. ' : null}Prices checked on {summary.name}&apos;s own site on {longDay(extra.lastVerified ?? summary.lastVerified)}{extra.promoCode ? <>. &quot;Your price&quot; uses code <span className="ph-money rounded px-1.5 py-0.5 font-semibold" style={{ background: 'rgba(67, 217, 163,0.12)', color: '#43D9A3' }}>{extra.promoCode.code}</span> ({extra.promoCode.discount})</> : '. There is no public discount code right now'}.</>
               : <>Indicative pricing — not yet re-checked against {summary.name}&apos;s own site.</>}
           </p>
 
@@ -630,7 +632,7 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
                 Challenge rules
               </h2>
               <p className="mt-1 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-                Phase-by-phase evaluation conditions — pass all phases to get funded
+                Pass every phase to get funded.
               </p>
             </div>
 
@@ -725,7 +727,7 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
                       </span>
                       <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                         / 5 on Trustpilot
-                        {trust.trustpilot_review_count && ` · ${trust.trustpilot_review_count} reviews`}
+                        {trust.trustpilot_review_count && `, ${trust.trustpilot_review_count} reviews`}
                       </span>
                     </div>
                     {/* Mini star bar */}
@@ -976,7 +978,7 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
             <div className="space-y-3">
               <FactRow label="Evaluation model" value={summary.evaluationModel} />
               <FactRow label="Profit split"     value={priced ? summary.profitSplit : 'Not checked yet'} />
-              {priced && <FactRow label="Account tiers"    value={summary.accountSizes.map((s) => `${cur}${(s / 1000).toFixed(0)}K`).join(' · ')} />}
+              {priced && <FactRow label="Account tiers"    value={summary.accountSizes.map((s) => `${cur}${(s / 1000).toFixed(0)}K`).join(', ')} />}
               {summary.headquarters && <FactRow label="Headquarters"   value={summary.headquarters} />}
               {summary.founded      && <FactRow label="Founded"        value={String(summary.founded)} />}
               {rich?.ceo            && <FactRow label="CEO"            value={String(rich.ceo)} />}

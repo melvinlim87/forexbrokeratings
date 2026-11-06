@@ -143,12 +143,23 @@
   "operationalStatus": "flagged_scam",
   "statusNote": "France's AMF blacklisted greendax.com in September 2023 and Quebec's AMF issued a warning in August 2022, and BrokersView reported both Greendax domains inaccessible in March 2026.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2023-09-11",
+      "issuer": "AMF (France)",
+      "summary": "AMF (France) lists greendax.com on its investor warning list.",
+      "source": "https://www.amf-france.org/en/warnings/blacklists/forex/greendaxcom",
+      "kind": "unauthorised",
+      "domain": "greendax.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
       "reviews": 56,
       "url": "https://www.trustpilot.com/review/greendax.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=44568"
@@ -196,6 +207,6 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

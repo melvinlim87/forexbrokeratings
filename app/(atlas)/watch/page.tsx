@@ -3,6 +3,7 @@
 // Built entirely from the verified data (lib/brokers-data.json + generated
 // prop-firms.json), so it updates whenever the verification pipeline re-runs.
 
+import { buildMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { AlertTriangle, ArrowLeft, ArrowUpRight, Ban, Building2, HelpCircle, FileWarning, ShieldAlert, Sparkles } from 'lucide-react';
@@ -11,13 +12,11 @@ import siteStats from '@/lib/site-stats.json';
 import propFirmsJson from '@/app/preview-hero/_data/generated/prop-firms.json';
 import { brokerPath, firmPath } from '@/lib/routes';
 
-export const metadata: Metadata = {
-  title: 'Broker Watch — Closed Brokers, Revoked Licences & Regulator Warnings (2026)',
-  description:
-    'Which forex brokers and prop firms have closed, been sold, lost a licence or drawn a regulator warning? Updated from public registers and firms’ own disclosures.',
-  alternates: { canonical: '/watch/' },
-  robots: { index: true, follow: true },
-};
+export const metadata: Metadata = buildMetadata({
+  path: '/watch/',
+  title: 'Broker Watch: Closed Brokers and Regulator Warnings',
+  description: 'Which forex brokers and prop firms have closed, been sold, lost a licence or drawn a regulator warning, from public registers.',
+});
 
 type Warning = { date?: string; issuer?: string; summary?: string; source?: string };
 type Entity = { name?: string; regulator?: string; licenseNumber?: string; status?: string; source?: string };
@@ -104,23 +103,23 @@ export default function BrokerWatchPage() {
         </Link>
 
         <header className="mb-12 max-w-3xl">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[13px] uppercase tracking-[0.14em] ph-glass" style={{ color: 'var(--ph-text-2)' }}>
-            <span className="ph-live-dot" aria-hidden /> Broker Watch · checked {siteStats.checkedAt}
-          </div>
+          <p className="mb-2 text-[14px]" style={{ color: 'var(--ph-text-2)' }}>
+            Broker Watch, checked {new Date(`${siteStats.checkedAt}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}
+          </p>
           <h1 className="text-[clamp(2rem,5vw,3.4rem)] font-bold leading-[1.05] tracking-[-0.025em]">
             <span className="ph-gradient-text">Who closed, who changed hands,</span>{' '}
             <span className="ph-gradient-text-brand">and who regulators are warning about.</span>
           </h1>
           <p className="mt-4 text-[16px] leading-relaxed" style={{ color: 'var(--ph-text-2)' }}>
             Every firm on this page was re-checked against regulator registers and the firm&apos;s own legal disclosures.
-            Closed and flagged firms are removed from our rankings and cashback tools — their review pages stay up so you can
+            Closed and flagged firms are removed from our rankings and cashback tools. Their review pages stay up so you can
             see exactly what happened.
           </p>
           <nav className="mt-6 flex flex-wrap gap-2 text-[13px]" aria-label="Jump to section">
             {[
               ['#warnings', `Regulator warnings (${flagged.length})`],
               ['#closed', `Closed (${closed.length + closedProps.length})`],
-              ['#changing', `Sold / rebranded (${changing.length})`],
+              ['#changing', `Sold or rebranded (${changing.length})`],
               ['#licences', `Lost licences (${lostLicences.length})`],
               ['#log', 'Warning log'],
             ].map(([href, label]) => (
@@ -141,7 +140,7 @@ export default function BrokerWatchPage() {
               {closed.map((b) => <FirmCard key={b.slug} name={b.name} href={brokerPath(b.slug) ?? undefined} tone={RED} label="Closed" note={b.statusNote} />)}
               {closedProps.map((p) => (
                 <FirmCard key={p.slug} name={`${p.name} (prop firm)`} href={firmPath(p.slug) ?? undefined} tone={RED} label={p.operationalStatus === 'suspended' ? 'Offline' : 'Closed'}
-                  note={p.operationalStatus === 'suspended' ? 'Website offline and payouts unconfirmed — treat as closed until proven otherwise.' : 'This prop firm has stopped selling challenges.'} />
+                  note={p.operationalStatus === 'suspended' ? 'Website offline and payouts unconfirmed: treat as closed until proven otherwise.' : 'This prop firm has stopped selling challenges.'} />
               ))}
             </div>
           </Section>
@@ -163,7 +162,7 @@ export default function BrokerWatchPage() {
             </Section>
           )}
 
-          <Section id="licences" icon={FileWarning} tone={AMBER} title="Licences revoked, withdrawn or lapsed" blurb="The firm may still operate through other entities — check which one you would sign up with." count={lostLicences.length}>
+          <Section id="licences" icon={FileWarning} tone={AMBER} title="Licences revoked, withdrawn or lapsed" blurb="The firm may still operate through other entities, so check which one you would sign up with." count={lostLicences.length}>
             <div className="overflow-x-auto rounded-2xl ph-glass">
               <table className="w-full min-w-[560px] text-left text-[14px]">
                 <thead>
@@ -196,7 +195,7 @@ export default function BrokerWatchPage() {
                   <span className="shrink-0 text-[13px] font-semibold" style={{ color: CYAN }}>{w.issuer}</span>
                   <span className="text-[14px]" style={{ color: 'var(--ph-text-2)' }}>
                     <NameLink slug={broker.slug} name={broker.name} />
-                    {' — '}{w.summary}
+                    {': '}{w.summary}
                     {w.source && <> <a href={w.source} target="_blank" rel="noopener noreferrer nofollow" className="text-[12px] underline" style={{ color: 'var(--ph-text-3)' }}>source</a></>}
                   </span>
                 </li>

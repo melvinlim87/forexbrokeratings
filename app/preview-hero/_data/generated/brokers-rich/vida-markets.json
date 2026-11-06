@@ -152,12 +152,23 @@
   },
   "statusNote": "Live CFD broker site; Footer says its website services are non-regulated and provided by Vida Markets Limited (Anguilla), while the FSCA-licensed entity is Vida Global Markets (PTY) LTD (South Africa).",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2025-04-01",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists vidamarkets.com under “Vida Markets” on its investor warning list.",
+      "source": "https://www.cnmv.es/portal/resultadobusqueda.aspx?tipo=1&idAdv=5002",
+      "kind": "unauthorised",
+      "domain": "vidamarkets.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 17,
+      "reviews": 16,
       "url": "https://www.trustpilot.com/review/vidamarkets.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=36973"
@@ -190,12 +201,12 @@
         "url": "https://www.trustpilot.com/reviews/696e491df4efb629f70f1de0"
       },
       {
-        "text": "Wide range of market here, tried forex, indices, commodities, even crypto, execution is really fast, still planning to explore equities later",
+        "text": "i checked reviews before joining VidaMarkets and most were positive. I agree, its been reliable so far. still trading on the ecn account",
         "source": "Trustpilot",
-        "date": "14 Jan 2026",
+        "date": "9 Jan 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6967ba16c1a8c742999b0219"
+        "url": "https://www.trustpilot.com/reviews/69614ef88c5d08cfbf1e95e0"
       }
     ],
     "commonComplaints": [
@@ -209,11 +220,11 @@
       "themes": {
         "scam": 6
       },
-      "reviewsRead": 16,
+      "reviewsRead": 15,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -233,5 +244,70 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Vida%20Global%20Markets%20(PTY)%20LTD"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://vidamarkets.com/en",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "source": "https://vidamarkets.com/en/accounts/stp-account",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Bank wire transfer",
+          "Skrill",
+          "Neteller",
+          "Cryptocurrency"
+        ],
+        "source": "https://vidamarkets.com/en/trading/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "STP",
+          "minDeposit": "$30",
+          "spreadFrom": "1.2 pips",
+          "commission": "None",
+          "maxLeverage": "1:1000 (comparison table); 1:500 in steps",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        }
+      ],
+      "source": "https://vidamarkets.com/en/accounts/stp-account",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Skrill",
+          "Neteller",
+          "Bank wire",
+          "Cryptocurrency"
+        ],
+        "source": "https://vidamarkets.com/en/trading/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

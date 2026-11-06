@@ -1,0 +1,190 @@
+{
+  "slug": "vcg-markets",
+  "name": "VCG Markets",
+  "type": "broker",
+  "logo": "",
+  "website": "https://vcgmarkets.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MT5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "VCG Markets (Seychelles) Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 0,
+      "reviews": 65,
+      "url": "https://www.trustpilot.com/review/vcgmarkets.com",
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
+      ]
+    },
+    "sources": [],
+    "quotes": [
+      {
+        "text": "Fraud and the app is gletching and the exacution of the order is not like the MT5 manipulate the price and candle liquidity",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae0bb3ba5650ba2a5d647b3"
+      },
+      {
+        "text": "Very easy to set up and fund an account, and customer support was fast and helpful.",
+        "source": "Trustpilot",
+        "date": "15 Jun 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a3072fdb24f737323620c8d"
+      },
+      {
+        "text": "The staff at VCG are supportive. Special mention to Monica (Kenya) who always ensures my requests are attended to completion. A concern on withdrawals nowadays which requires interventions on different levels. …",
+        "source": "Trustpilot",
+        "date": "25 Mar 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/69c3b1043bf887b76fedce8e"
+      },
+      {
+        "text": "The platform is very friendly and Registeration process is quite easy and the support team swiftly responds to your queries and help you to sort out the issues and I can really give them 5 stars",
+        "source": "Trustpilot",
+        "date": "10 Feb 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/698b17bbe028409ac53c857a"
+      }
+    ],
+    "commonComplaints": [
+      "Platform, app or login problems: 4 of 6 one- and two-star Trustpilot reviews (Feb 2025 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 6,
+      "from": "2025-02-13",
+      "to": "2026-10-27",
+      "themes": {
+        "platform": 4
+      },
+      "reviewsRead": 44,
+      "offTopicSkipped": 13,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://vcgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "shares",
+            "commodities",
+            "indices",
+            "ETFs"
+          ],
+          "total": "500+ products"
+        },
+        "source": "https://vcgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa/Mastercard",
+          "Bank transfer",
+          "Neteller",
+          "Apple Pay"
+        ],
+        "source": "https://vcgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "email support@vcgmarkets.com",
+            "phone +23052970988"
+          ]
+        },
+        "source": "https://vcgmarkets.com/en/faq",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Belgium",
+          "Canada",
+          "Singapore"
+        ],
+        "source": "https://vcgmarkets.com/en/faq",
+        "checkedAt": "2026-11-04",
+        "quote": "not directed at residents of the United States, Belgium, Canada, Singapore"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Bank transfer",
+          "Neteller",
+          "Apple Pay"
+        ],
+        "source": "https://vcgmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Sole counterparty to client trades (Mauritius entity VCG Markets Ltd)",
+        "source": "https://cdn.vcgmarkets.com/doc/VCG_Markets_Mauritius_Order_Execution_Policy_v2.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "VCG Markets acts as the sole counterparty to all client trades"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://cdn.vcgmarkets.com/doc/VCG_Markets_Mauritius_Client_Agreement_v2.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "Swap-Free status"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Operator VCG Tech Limited registered in Limassol, Cyprus; VCG Markets Ltd in Ebene, Mauritius; VCG Markets (Seychelles) Ltd in Mahe, Seychelles",
+        "source": "https://vcgmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

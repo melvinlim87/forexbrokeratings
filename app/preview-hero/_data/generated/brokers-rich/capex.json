@@ -23,7 +23,6 @@
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports WebTrader"
   ],
@@ -161,18 +160,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.2,
-      "reviews": 326,
+      "reviews": 325,
       "url": "https://www.trustpilot.com/review/capex.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 1.2,
         "maxScore": 5,
-        "reviewCount": 326,
+        "reviewCount": 325,
         "url": "https://www.trustpilot.com/review/capex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -210,17 +209,17 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 23 of 49 one- and two-star Trustpilot reviews (May 2024 – Oct 2026)",
-      "Withdrawal delays or refusals: 13 of 49 one- and two-star Trustpilot reviews (May 2024 – Oct 2026)",
-      "Unhelpful or unresponsive support: 13 of 49 one- and two-star Trustpilot reviews (May 2024 – Oct 2026)"
+      "Reviewers alleging a scam or fraud: 22 of 49 one- and two-star Trustpilot reviews (Jun 2024 – Oct 2026)",
+      "Withdrawal delays or refusals: 13 of 49 one- and two-star Trustpilot reviews (Jun 2024 – Oct 2026)",
+      "Unhelpful or unresponsive support: 13 of 49 one- and two-star Trustpilot reviews (Jun 2024 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 49,
-      "from": "2024-05-16",
-      "to": "2026-10-04",
+      "from": "2024-06-17",
+      "to": "2026-10-21",
       "themes": {
-        "scam": 23,
+        "scam": 22,
         "withdrawal": 13,
         "support": 13
       },
@@ -228,7 +227,7 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -255,5 +254,60 @@
       ],
       "source": "https://search.gleif.org/#/record/5493000QBPSQKHP1RH22"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Web Trader",
+          "TradingView",
+          "Mobile app (iOS, Android)"
+        ],
+        "source": "https://capex.com/en",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "indices",
+            "bonds",
+            "etfs",
+            "commodities",
+            "shares",
+            "crypto"
+          ],
+          "total": "over 2100 leveraged products"
+        },
+        "source": "https://capex.com/en",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Essential",
+          "minDeposit": "$1,000"
+        },
+        {
+          "name": "Original",
+          "minDeposit": "$5,000"
+        },
+        {
+          "name": "Signature",
+          "minDeposit": "$25,000"
+        }
+      ],
+      "source": "https://capex.com/en/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$100",
+        "source": "https://capex.com/en/account-types",
+        "checkedAt": "2026-11-04",
+        "quote": "minimum amount required for opening a trading account is $100"
+      }
+    }
+  }
 }

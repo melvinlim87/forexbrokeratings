@@ -170,9 +170,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.7,
-      "reviews": 41,
+      "reviews": 42,
       "url": "https://www.trustpilot.com/review/alchemymarkets.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -182,9 +182,9 @@
         "platform": "Trustpilot",
         "score": 3.7,
         "maxScore": 5,
-        "reviewCount": 41,
+        "reviewCount": 42,
         "url": "https://www.trustpilot.com/review/alchemymarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -228,11 +228,11 @@
       "from": "2025-02-01",
       "to": "2026-09-29",
       "themes": {},
-      "reviewsRead": 29,
-      "offTopicSkipped": 6,
+      "reviewsRead": 30,
+      "offTopicSkipped": 8,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -276,5 +276,77 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Crestmark%20Trading%20Ltd"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "$1,000"
+          },
+          {
+            "name": "Premier",
+            "minDeposit": "$5,000"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "$50,000"
+          }
+        ],
+        "source": "https://alchemymarkets.com/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4/5",
+          "TradingView",
+          "FIX API"
+        ],
+        "source": "https://alchemymarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "stocks",
+            "commodities",
+            "crypto",
+            "etfs"
+          ]
+        },
+        "source": "https://alchemymarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/alchemy-trade-invest/id6470920001",
+        "rating": 1.5,
+        "ratingCount": 16,
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "MasterCard",
+          "Maestro",
+          "Visa Electron",
+          "Bank Transfer",
+          "Skrill",
+          "Neteller",
+          "Apple Pay",
+          "Google Pay",
+          "Crypto to Fiat",
+          "Luxon Pay"
+        ],
+        "source": "https://alchemymarkets.com/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

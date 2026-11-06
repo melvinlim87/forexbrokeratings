@@ -159,7 +159,7 @@
       "rating": 3.8,
       "reviews": 2,
       "url": "https://www.trustpilot.com/review/gmgmarkets.co.uk",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -168,7 +168,7 @@
         "maxScore": 5,
         "reviewCount": 2,
         "url": "https://www.trustpilot.com/review/gmgmarkets.co.uk",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -196,7 +196,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -227,5 +227,102 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/09493910"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Global Markets Group Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard"
+          },
+          {
+            "name": "RAW Spread"
+          },
+          {
+            "name": "Spreadbet"
+          },
+          {
+            "name": "Elective PRO"
+          }
+        ],
+        "source": "https://www.gmgmarkets.co.uk",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://gmgmarkets.co.uk/trading-accounts/overview/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Credit/Debit Cards",
+          "Wire Transfer"
+        ],
+        "source": "https://gmgmarkets.co.uk/funding/",
+        "checkedAt": "2026-11-04",
+        "quote": "Immediately Processed Free of Charge"
+      },
+      "instrumentCounts": {
+        "value": {
+          "assetClasses": [
+            "Forex",
+            "Commodities",
+            "Indices"
+          ]
+        },
+        "source": "https://www.gmgmarkets.co.uk",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "spreadFrom": "1.0 pips",
+          "commission": "$0.0",
+          "platforms": [
+            "MetaTrader 5"
+          ]
+        },
+        {
+          "name": "RAW Spread",
+          "spreadFrom": "0.0 pips",
+          "commission": "$3.5 per lot per side",
+          "platforms": [
+            "MetaTrader 5"
+          ]
+        },
+        {
+          "name": "Elective PRO",
+          "maxLeverage": "100:1"
+        }
+      ],
+      "source": "https://gmgmarkets.co.uk/trading-accounts/overview/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Credit/Debit Cards",
+          "Wire Transfer"
+        ],
+        "source": "https://gmgmarkets.co.uk/funding/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

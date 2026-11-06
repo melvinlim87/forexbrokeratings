@@ -24,8 +24,8 @@
     "CIRO"
   ],
   "bestFor": "New Listing",
-  "description": "Interactive Brokers is the undisputed heavyweight champion of online brokerage for professional and experienced traders. No other broker matches its combination of global market access (170+ exchanges across 36 countries), institutional-grade pricing, professional trading tools, and perfect regulatory credentials. For forex traders specifically, IBKR offers spreads as low as 0.1 pips on EUR/USD — competitive with IC Markets. The TWS platform provides capabilities far beyond what MetaTrader or cTrader offer, including advanced options analytics, basket trading, and a comprehensive API for algorithmic strategies. The Trust Score of 99/99 with 8 Tier-1 regulators and $779 billion in client equity makes it the largest online broker by client assets. Comprehensive API support for Python, Java, C++, and REST enables sophisticated algorithmic strategies. TradingView integration allows direct order execution from charting platforms.",
-  "fullReview": "Interactive Brokers is the undisputed heavyweight champion of online brokerage for professional and experienced traders. No other broker matches its combination of global market access (170+ exchanges across 36 countries), institutional-grade pricing, professional trading tools, and perfect regulatory credentials. For forex traders specifically, IBKR offers spreads as low as 0.1 pips on EUR/USD — competitive with IC Markets and significantly cheaper than most retail brokers. The TWS platform is a professional-grade tool that provides capabilities far beyond what MetaTrader or cTrader offer. The Trust Score of 99/99 is shared with only one other broker (IG), and IBKR's $779 billion in client equity makes it the largest online broker by client assets. However, Interactive Brokers is not for everyone. The TWS platform has a notoriously steep learning curve. The $2 minimum commission per forex trade makes small trades disproportionately expensive.",
+  "description": "Interactive Brokers is a US-headquartered multi-asset broker founded in 1978, serving clients through regulated entities in the UK, EU, Australia, US, Canada, Japan and India. Trustpilot shows 3.0 from 5,543 reviews.",
+  "fullReview": "Interactive Brokers (IBKR) was founded in 1978 by Thomas Peterffy and is headquartered in Greenwich, Connecticut. The ultimate parent is Interactive Brokers Group, Inc., listed on Nasdaq. As of November 2026 the group operates in many countries through separate local entities, so the protections you get depend on which one holds your account.\n\nRegulation is the main strength here. We checked the following on registers on 16 October 2026 and confirmed them. Interactive Brokers (U.K.) Limited is authorised by the FCA under reference 208159 and is the entity for UK clients. Interactive Brokers Ireland Limited is an active investment firm on the ESMA register, regulated by the Central Bank of Ireland and authorised on 22 December 2020. Interactive Brokers Australia Pty Ltd holds ASIC AFSL 453554. Interactive Brokers LLC is a CFTC futures commission merchant and approved forex dealer member of the NFA (ID 0258600), and is also a FINRA member and SEC-registered broker-dealer. Interactive Brokers Canada Inc. is listed as a CIRO investment dealer. Interactive Brokers Securities Japan Inc. is on the Japanese FSA list as a Type I financial instruments business operator. Interactive Brokers (India) Private Limited is a SEBI-registered stock broker in the equity segment. The group also says it holds a Hong Kong SFC licence (ADI249) and a Singapore MAS licence (CMS100917), both claimed and not confirmed, because we have not completed a register check for either.\n\nUK clients are covered by the Financial Services Compensation Scheme up to 85,000 pounds per person per firm, according to the FSCS site checked on 22 October 2026. Compensation arrangements for other entities differ and were not verified, and we have no confirmation of negative balance protection.\n\nIBKR offers a multi-asset range, covering forex, stocks, options, futures and more across many markets. The platforms listed are Trader Workstation, IBKR Desktop, IBKR Mobile, the Client Portal and a Web API. The minimum deposit is listed as 0. Leverage varies by entity and client type. The broker's official website returned an access error (HTTP 403) on every page we tried, so we could not verify the number of instruments, spreads or commissions from official documents. Treat any cost figure you see quoted elsewhere as unconfirmed until you check the fee schedule for your entity. IBKR is known for pricing aimed at active and professional traders, but we did not verify that claim.\n\nWe found no regulator warnings against the firm. Two settlements are on public record. Finance Magnates reported in December 2024 that Interactive Brokers settled with FINRA over alleged failures to catch free-riding cases. Compliance Week reported that on 15 July 2025 it agreed to pay about 11.8 million US dollars to OFAC over self-reported sanctions violations involving customers in jurisdictions including Iran, Cuba, Syria and Crimea.\n\nUser feedback is mixed. As of 4 November 2026 Trustpilot shows 3.0 out of 5 from 5,543 reviews. Of 52 one-star and two-star reviews posted between September and November 2026, 25 mention unhelpful or unresponsive support, 20 mention platform, app or login problems and 14 mention withdrawal delays or refusals. Positive reviews praise the overview and fast bank transfers.\n\nWhat we could not verify: spreads and commissions from an official fee document, the instrument count, payment methods and the Hong Kong and Singapore registers. The platform can be complex for beginners.",
   "spreads": "From 0.1 pips",
   "leverage": "Up to 1:40",
   "features": [
@@ -83,16 +83,15 @@
     },
     {
       "name": "Interactive Brokers Singapore Pte Ltd",
-      "status": "unverified",
-      "licenseType": "Capital Markets Services License",
+      "status": "regulated",
+      "licenseType": "Capital Markets Services licence · register lists the firm, not the number",
       "licenseNumber": "MAS CMS100917",
       "regulator": "MAS",
       "country": "Singapore",
       "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://www.interactivebrokers.com/en/home.php",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/230005-INTERACTIVE-BROKERS-SINGAPORE-PTE-LTD",
+      "checkedAt": "2026-11-06"
     },
     {
       "name": "Interactive Brokers Hong Kong Limited",
@@ -233,12 +232,13 @@
     {
       "regulator": "MAS",
       "entity": "Interactive Brokers Singapore Pte Ltd",
-      "licenseNumber": "CMS100917",
-      "status": "unverified",
-      "source": "https://www.interactivebrokers.com/en/home.php",
-      "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-16",
-      "note": "eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "licenseNumber": "MAS CMS100917",
+      "status": "regulated",
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/230005-INTERACTIVE-BROKERS-SINGAPORE-PTE-LTD",
+      "checkOutcome": "confirmed",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Capital Markets Services Licensee (entry updated 28 Oct 2026)",
+      "note": "MAS Financial Institutions Directory (read 2026-11-06; entry last updated 28 Oct 2026): INTERACTIVE BROKERS SINGAPORE PTE. LTD., incorporated in Singapore, Capital Markets Services Licensee: dealing in securities, collective investment schemes, exchange-traded and OTC derivatives, spot FX for leveraged FX trading, product financing; custodial services. The directory lists the firm and its licence type, not the licence number, so the claimed number \"MAS CMS100917\" is not matched digit by digit."
     },
     {
       "regulator": "SFC",
@@ -343,7 +343,7 @@
   "faqData": [
     {
       "question": "Is Interactive Brokers a regulated and licensed broker?",
-      "answer": "Interactive Brokers has these licences confirmed on a regulator's register (checked 2026-10-16): FCA (Interactive Brokers (U.K.) Limited,  208159) — https://register.fca.org.uk/s/firm?id=001b000000MfKjCAAV; ASIC (INTERACTIVE BROKERS AUSTRALIA PTY LTD,  AFSL 453554) — https://data.gov.au/data/dataset/asic-afs-licensee; NFA (INTERACTIVE BROKERS LLC,  ID 0258600) — https://www.nfa.futures.org/BasicNet/basic-profile.aspx?nfaid=QHPcC3ptg%2FI%3D; SFC (Interactive Brokers Hong Kong Limited,  ADI249) — https://apps.sfc.hk/publicregWeb/corp/ADI249/details; CBI (Interactive Brokers Ireland Limited,  C423427) — https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae41195; JFSA (Interactive Brokers Securities Japan Inc.,  Kanto Local Finance Bureau (FIBO) No. 187) — https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx; SEBI (INTERACTIVE BROKERS (INDIA) PRIVATE LIMITED,  INZ000217730) — https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=30; SEC/FINRA (INTERACTIVE BROKERS LLC,  CRD 36418; SEC 8-47257) — https://brokercheck.finra.org/firm/summary/36418; CIRO (Interactive Brokers Canada Inc.,  Dealer Member) — https://www.ciro.ca/office-investor/dealers-we-regulate?combine=Interactive%20Brokers. Not confirmed (claimed, not checked on a register): MAS (Interactive Brokers Singapore Pte Ltd,  CMS100917). Always confirm on the regulator's own register before depositing."
+      "answer": "Interactive Brokers has these licences confirmed on a regulator's register (checked 2026-10-16, 2026-11-06): FCA (Interactive Brokers (U.K.) Limited,  208159) — https://register.fca.org.uk/s/firm?id=001b000000MfKjCAAV; ASIC (INTERACTIVE BROKERS AUSTRALIA PTY LTD,  AFSL 453554) — https://data.gov.au/data/dataset/asic-afs-licensee; NFA (INTERACTIVE BROKERS LLC,  ID 0258600) — https://www.nfa.futures.org/BasicNet/basic-profile.aspx?nfaid=QHPcC3ptg%2FI%3D; MAS (Interactive Brokers Singapore Pte Ltd,  CMS100917) — https://eservices.mas.gov.sg/fid/institution/detail/230005-INTERACTIVE-BROKERS-SINGAPORE-PTE-LTD; SFC (Interactive Brokers Hong Kong Limited,  ADI249) — https://apps.sfc.hk/publicregWeb/corp/ADI249/details; CBI (Interactive Brokers Ireland Limited,  C423427) — https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae41195; JFSA (Interactive Brokers Securities Japan Inc.,  Kanto Local Finance Bureau (FIBO) No. 187) — https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx; SEBI (INTERACTIVE BROKERS (INDIA) PRIVATE LIMITED,  INZ000217730) — https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=30; SEC/FINRA (INTERACTIVE BROKERS LLC,  CRD 36418; SEC 8-47257) — https://brokercheck.finra.org/firm/summary/36418; CIRO (Interactive Brokers Canada Inc.,  Dealer Member) — https://www.ciro.ca/office-investor/dealers-we-regulate?combine=Interactive%20Brokers. Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Interactive Brokers provide?",
@@ -371,6 +371,7 @@
     "FCA 208159",
     "ASIC AFSL 453554",
     "NFA ID 0258600",
+    "MAS CMS100917",
     "SFC ADI249",
     "CBI C423427",
     "JFSA Kanto Local Finance Bureau (FIBO) No. 187",
@@ -384,52 +385,52 @@
   "statusNote": "Operating. Interactive Brokers Group (Nasdaq: IBKR), joined the S&P 500 in Aug 2025. Official regulatory page returned 403.",
   "verification": {
     "checkedAt": "2026-10-15",
-    "confirmedLicences": 9,
-    "unverifiedLicences": 1,
+    "confirmedLicences": 10,
+    "unverifiedLicences": 0,
     "corrections": 13,
     "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 3,
-      "reviews": 5531,
+      "reviews": 5543,
       "url": "https://www.trustpilot.com/review/interactivebrokers.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3,
         "maxScore": 5,
-        "reviewCount": 5531,
+        "reviewCount": 5543,
         "url": "https://www.trustpilot.com/review/interactivebrokers.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "The greatest platform in the world counts for very little if you cannot engage meaningfully with customers when things go wrong. I have had an issue outstanding on my pension trust account for a year now. …",
+        "text": "Sending me spam mail to update my login details. I do not have an account with them. I have clicked unsubscribe but it takes to their website only with no unsubscribe option. …",
         "source": "Trustpilot",
-        "date": "15 Oct 2026",
+        "date": "3 Nov 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad12f3bbadbbfc445641514"
+        "url": "https://www.trustpilot.com/reviews/6ae95f7c71152786b5713e16"
       },
       {
-        "text": "Worst sign up aspect. Multiple attempts to input details for set ups and requires a heap of documents. The website for it is buggy and always needs constant updating in order to even edit details. …",
+        "text": "Horrible Support! They outsource it overseas and if you are lucky enough to get someone on the phone, after several attempts, good luck understanding them. …",
         "source": "Trustpilot",
-        "date": "15 Oct 2026",
+        "date": "3 Nov 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad0eed25f31b487c2e0cd64"
+        "url": "https://www.trustpilot.com/reviews/6ae921726d0732aab4ee6cfc"
       },
       {
-        "text": "Avoid this broker, they are not reliable, after I deposited and requested for withdrawal it was declined with no clarifications and support are also terrible, they don't respond. …",
+        "text": "Terrible slippage and data delay. Hard to use interface. Change brokers now.",
         "source": "Trustpilot",
-        "date": "14 Oct 2026",
+        "date": "2 Nov 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6acf65174cee143449955b83"
+        "url": "https://www.trustpilot.com/reviews/6ae8e6b0ca667462e81e08ef"
       },
       {
         "text": "They helped me a lot, when I forgot my login credentials. They were super patient, the money comes there fast from bank and a great overview. An amazing broker, that I can rely on",
@@ -441,25 +442,25 @@
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 26 of 51 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Platform, app or login problems: 18 of 51 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Withdrawal delays or refusals: 12 of 51 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 25 of 52 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Platform, app or login problems: 20 of 52 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Withdrawal delays or refusals: 14 of 52 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 51,
-      "from": "2026-09-01",
-      "to": "2026-10-15",
+      "criticalReviews": 52,
+      "from": "2026-09-11",
+      "to": "2026-11-03",
       "themes": {
-        "support": 26,
-        "platform": 18,
-        "withdrawal": 12
+        "support": 25,
+        "platform": 20,
+        "withdrawal": 14
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 3,
+      "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "lastVerified": "2026-10-15",
   "companyRecords": [
@@ -733,6 +734,34 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2022",
+        "regulator": "NFA",
+        "type": "fine",
+        "summary": "NFA's Business Conduct Committee ordered Interactive Brokers LLC to pay a fine over cancelling retail forex orders outside permitted grounds and inadequate supervision.",
+        "amount": "USD 250,000",
+        "source": "https://www.nfa.futures.org/news/newsRel.asp?ArticleID=5474",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2020-08-10",
+        "regulator": "SEC / FINRA / CFTC",
+        "type": "fine",
+        "summary": "The SEC, FINRA and CFTC announced a joint settlement with Interactive Brokers over anti-money-laundering failures, with penalties of about USD 38 million in total.",
+        "amount": "USD 38,000,000 (all agencies)",
+        "source": "https://www.sec.gov/newsroom/press-releases/2020-178",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/ibkr-mobile-invest-worldwide/id454558592",
+        "rating": 4.5,
+        "ratingCount": 11591,
+        "checkedAt": "2026-11-04"
+      }
+    },
     "group": [
       {
         "entity": "Interactive Brokers (U.K.) Limited",
@@ -909,5 +938,16 @@
         "source": "https://search.gleif.org/#/record/5493004DT6DCDUZNDM53"
       }
     ]
-  }
+  },
+  "news": [
+    {
+      "date": "2024-12-30",
+      "type": "regulatory-action",
+      "headline": "Interactive Brokers settles with FINRA over free-riding monitoring",
+      "summary": "Interactive Brokers settled with FINRA over alleged failures to catch millions of free-riding cases.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/interactive-brokers-settles-with-finra-over-42-million-free-riding-cases/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

@@ -1,16 +1,17 @@
 // Market news: central-bank announcements and statistics releases from official sources, each linked to its publisher.
 // Built from public/news-feed.json, which `node scripts/news/run.mjs` writes. No newswire is republished here.
 
+import { buildMetadata, newsListLd } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/json-ld';
 import type { Metadata } from 'next';
 import NewsFilters from './NewsFilters';
 import { NEWS_CATEGORIES, NEWS_GENERATED_AT, NEWS_ITEMS, newsTime, publisherHost, type NewsImpact } from '@/lib/news';
 
-export const metadata: Metadata = {
-  title: 'Market News: Central Banks and Economic Data, From Official Sources',
-  description: 'Interest-rate decisions, inflation, jobs, growth and retail-sales releases from central banks and statistics agencies, each linked to the official source with its time.',
-  alternates: { canonical: '/news/' },
-  robots: { index: true, follow: true },
-};
+export const metadata: Metadata = buildMetadata({
+  path: '/news/',
+  title: 'Market News: Central Banks and Economic Data',
+  description: 'Interest-rate decisions, inflation, jobs and growth releases from central banks and statistics agencies, linked to the official source.',
+});
 
 const IMPACT: Record<NewsImpact, { label: string; chip: string }> = {
   high: { label: 'High impact', chip: 'border-atl-amber/60 bg-atl-amber/[0.10] text-atl-amber' },
@@ -25,11 +26,14 @@ const rows = NEWS_ITEMS.map((i): [string, string, string] => [i.region, i.catego
 
 export default function NewsPage() {
   const updated = newsTime(NEWS_GENERATED_AT);
+  const newsLd = newsListLd('Market news from official sources', '/news/', NEWS_ITEMS.map((i) => ({ headline: i.title, date: i.publishedAt, url: i.sourceUrl, publisher: i.source, description: i.summary })));
   return (
+    <>
+    {newsLd && <JsonLd data={newsLd} />}
     <div className="atlas-root font-atlas">
       <div className="atl-backdrop" aria-hidden="true" />
       <div className="relative z-10 mx-auto max-w-[1100px] px-4 pb-24 pt-10 md:px-8">
-        <header className="max-w-3xl">
+        <header className="[&>p]:max-w-3xl">
           <h1 className="font-display text-[clamp(2.4rem,6vw,4rem)] font-semibold leading-[1.02] text-atl-ice">Market news from official sources</h1>
           <p className="mt-4 text-[17px] leading-relaxed text-[#C3D0DE]">
             Interest-rate decisions, inflation, jobs, growth and retail sales, straight from central banks and statistics agencies.
@@ -106,5 +110,6 @@ export default function NewsPage() {
         </section>
       </div>
     </div>
+    </>
   );
 }

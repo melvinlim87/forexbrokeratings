@@ -159,7 +159,7 @@
       "rating": 4,
       "reviews": 8,
       "url": "https://www.trustpilot.com/review/camarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -168,7 +168,7 @@
         "maxScore": 5,
         "reviewCount": 8,
         "url": "https://www.trustpilot.com/review/camarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -212,7 +212,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -239,5 +239,66 @@
       ],
       "source": "https://search.gleif.org/#/record/984500D1D115CCC3DD33"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "WebTrader"
+        ],
+        "source": "https://www.camarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "commodities",
+            "indices",
+            "crypto",
+            "agriculture",
+            "treasuries"
+          ],
+          "forex": "70+ pairs",
+          "total": "1,000+ CFDs"
+        },
+        "source": "https://www.camarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$20"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$20"
+        },
+        {
+          "name": "Ace",
+          "minDeposit": "$100"
+        }
+      ],
+      "source": "https://www.camarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "UnionPay",
+          "ChipPay",
+          "9Pay",
+          "Help2Pay",
+          "Crypto Wallet",
+          "Bank Transfer",
+          "Broker to Broker"
+        ],
+        "source": "https://camarkets.com/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

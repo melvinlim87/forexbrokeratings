@@ -146,9 +146,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 110,
+      "reviews": 108,
       "url": "https://www.trustpilot.com/review/zforex.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -203,9 +203,87 @@
         "withdrawal": 4
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 2,
+      "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://zforex.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://zforex.com/account-types/standard/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "CoinsBuy (crypto)",
+          "PayOP (Visa/Mastercard)",
+          "SticPay",
+          "Jeton",
+          "FasaPay",
+          "Help2Pay",
+          "OVO",
+          "Paydo"
+        ],
+        "source": "https://zforex.com/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$10",
+          "commission": "$0",
+          "maxLeverage": "1:1000 at lowest equity tier",
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Spread stated inconsistently on page (1.2 / 1 / 0.5 pips)"
+        },
+        {
+          "name": "ECN",
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Swap Free",
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://zforex.com/account-types/standard/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "CoinsBuy",
+          "PayOP",
+          "SticPay",
+          "Jeton",
+          "FasaPay",
+          "Help2Pay",
+          "Paydo",
+          "OVO",
+          "Visa",
+          "Mastercard"
+        ],
+        "source": "https://zforex.com/deposit-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

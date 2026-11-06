@@ -150,23 +150,29 @@
   },
   "statusNote": "Neotrades says on its website that it is no longer opening new accounts and that its services are changing; Existing clients are directed to support.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2024-03-15",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists neotrades.com under “https://neotrades.com” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=neotrades.com",
+      "kind": "unauthorised",
+      "domain": "neotrades.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.6,
-      "reviews": 91,
+      "rating": 0,
+      "reviews": 92,
       "url": "https://www.trustpilot.com/review/neotrades.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=29646"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 2.6,
-        "maxScore": 5,
-        "reviewCount": 91,
-        "url": "https://www.trustpilot.com/review/neotrades.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "I worked for this company, and they did not pay my salary even though I worked for more than 15 days. They removed me without any notice or proper explanation. …",
@@ -218,6 +224,6 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

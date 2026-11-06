@@ -155,73 +155,215 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.8,
-      "reviews": 1692,
+      "reviews": 1687,
       "url": "https://www.trustpilot.com/review/weltrade.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 3.8,
         "maxScore": 5,
-        "reviewCount": 1692,
+        "reviewCount": 1687,
         "url": "https://www.trustpilot.com/review/weltrade.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Honestly Weltrade Is One Of the Best brokers Next To Deriv ever to offer Algarimathic Charts, Honestly the best with withdraw speeds, 2nd yr now using it, 5star from me",
+        "text": "I've had a great trading experience with WELTRADE. One of the things I appreciate most is how easy and convenient the withdrawal process is. The platform is user-friendly, smooth, and easy to manage. …",
         "source": "Trustpilot",
-        "date": "10 Oct 2026",
+        "date": "3 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aca974aa0a74a3057817fc6"
+        "url": "https://www.trustpilot.com/reviews/6ae99f7515a09ef7d87775b6"
       },
       {
-        "text": "Hello. My address verification has been pending for 6 days with no update. I have already submitted the required document, but it appears that nobody has reviewed it yet. …",
+        "text": "I would rate you zero if i could, this broker is refusing to pay out my profit and are accusing me of something i have never even done, i asked them to explain what i did and all they give is corporate gibberish. …",
         "source": "Trustpilot",
-        "date": "25 Sep 2026",
+        "date": "1 Nov 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ab5bc0adbefe1613013701b"
+        "url": "https://www.trustpilot.com/reviews/6ae174f009fc895110fa4d4e"
       },
       {
-        "text": "I deposited 10$ for over 1 week now no deposit only AI answers. No where to check your ticket and no reply from any live assistant. I have given them copy of bank confirmation and session id. …",
+        "text": "At first I had no issues with the broker, yes there were a lot of fees that the broker has but considering the trading conditions they offered at that time I didn't mind really. …",
         "source": "Trustpilot",
-        "date": "5 Sep 2026",
+        "date": "26 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a9c596731e2a11c3d8a49c0"
+        "url": "https://www.trustpilot.com/reviews/6ade855e2737501edbb47ccd"
       },
       {
-        "text": "My first time to join this broker and I can't make deposit, using my credit card, have been under maintenance, waiting for more than a week",
+        "text": "I submitted a withdrawal request over three months ago but they still have not paid it. They completely refuse to release my money in full. I have been left waiting this entire time with no payout. …",
         "source": "Trustpilot",
-        "date": "18 Jul 2026",
+        "date": "20 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a5bb8085516a87699d2c81f"
+        "url": "https://www.trustpilot.com/reviews/6ad76621f662e73fe58b29cf"
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 18 of 43 one- and two-star Trustpilot reviews (Mar 2026 – Sep 2026)",
-      "Reviewers alleging a scam or fraud: 10 of 43 one- and two-star Trustpilot reviews (Mar 2026 – Sep 2026)",
-      "Unhelpful or unresponsive support: 9 of 43 one- and two-star Trustpilot reviews (Mar 2026 – Sep 2026)"
+      "Withdrawal delays or refusals: 14 of 34 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 9 of 34 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 8 of 34 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)",
+      "Platform, app or login problems: 7 of 34 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 43,
+      "criticalReviews": 34,
       "from": "2026-03-06",
-      "to": "2026-09-25",
+      "to": "2026-11-01",
       "themes": {
-        "withdrawal": 18,
-        "scam": 10,
-        "support": 9
+        "withdrawal": 14,
+        "scam": 9,
+        "support": 8,
+        "platform": 7
       },
       "reviewsRead": 60,
       "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "WELTRADE Terminal",
+          "Mobile apps (iOS, Android, Huawei)",
+          "Web terminals"
+        ],
+        "source": "https://www.weltrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "USD cent",
+          "EUR cent"
+        ],
+        "source": "https://www.weltrade.com/my/trading/type_account/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Micro",
+          "minDeposit": "1 USD",
+          "spreadFrom": "2.3 (floating)",
+          "commission": "None",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD cent",
+            "EUR cent"
+          ]
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "1 USD",
+          "spreadFrom": "1.5 (floating)",
+          "commission": "None",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD cent"
+          ]
+        },
+        {
+          "name": "Universe",
+          "minDeposit": "1 USD",
+          "spreadFrom": "0 (floating)",
+          "commission": "None",
+          "maxLeverage": "1:1 to 1:2000",
+          "platforms": [
+            "WELTRADE Terminal"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "10 USD",
+          "spreadFrom": "0.5 (floating)",
+          "commission": "None",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Premium",
+          "minDeposit": "25 USD",
+          "spreadFrom": "1.5 (floating)",
+          "commission": "None",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ]
+        },
+        {
+          "name": "SyntX",
+          "minDeposit": "1 USD",
+          "commission": "None",
+          "maxLeverage": "1:10000",
+          "platforms": [
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Raw spread",
+          "minDeposit": "100 USD",
+          "spreadFrom": "0 (floating)",
+          "commission": "from $1.5 per lot per side on forex and metals",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "ZuluTrade",
+          "minDeposit": "200 USD",
+          "spreadFrom": "2.9 (floating)",
+          "commission": "1.5 points",
+          "maxLeverage": "1:33 to 1:500",
+          "platforms": [
+            "MT4"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://www.weltrade.com/my/trading/type_account/",
+      "checkedAt": "2026-11-04"
+    }
   }
 }

@@ -1,0 +1,255 @@
+{
+  "slug": "b2prime",
+  "name": "B2PRIME",
+  "type": "broker",
+  "logo": "",
+  "website": "https://b2prime.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "B2TRADER",
+    "cTrader",
+    "TradingView"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "B2B Prime Services SC Ltd",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "B2TRADER, cTrader, TradingView"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.8,
+      "reviews": 2,
+      "url": "https://www.trustpilot.com/review/b2prime.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.8,
+        "maxScore": 5,
+        "reviewCount": 2,
+        "url": "https://www.trustpilot.com/review/b2prime.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Absolutely satisfied. Great service, amazing usability and functionality, huge reccomend to anyone looking for a reliable trading platform!",
+        "source": "Trustpilot",
+        "date": "11 May 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a01d816d61df8d4319532f2"
+      },
+      {
+        "text": "Great experience with this broker so far. Deposits and withdrawals process fast. Professionally structured trading platform. …",
+        "source": "Trustpilot",
+        "date": "9 May 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/69fdab24e1c260ea57fb279d"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 0,
+      "reviewsRead": 2,
+      "offTopicSkipped": 0,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Raw from 0.0 pips plus 2.5 USD per lot per side (B2Trader/TradingView) or 2.9 USD (cTrader); Standard from 0.8 pips, no commission",
+        "source": "https://b2prime.com/account-types/overview",
+        "checkedAt": "2026-11-04",
+        "quote": "spread table"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Unified",
+            "minDeposit": "No minimum deposit"
+          },
+          {
+            "name": "Crypto Spot",
+            "minDeposit": "No minimum deposit"
+          },
+          {
+            "name": "Perpetual Futures",
+            "minDeposit": "No minimum deposit"
+          },
+          {
+            "name": "Raw",
+            "minDeposit": "No minimum deposit"
+          },
+          {
+            "name": "Standard",
+            "minDeposit": "No minimum deposit"
+          }
+        ],
+        "source": "https://b2prime.com/account-types/overview",
+        "checkedAt": "2026-11-04",
+        "quote": "There is no minimum deposit requirement to open a trading account across any platform or account type."
+      },
+      "platforms": {
+        "value": [
+          "B2TRADER",
+          "TradingView",
+          "cTrader"
+        ],
+        "source": "https://b2prime.com/account-types/overview",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States"
+        ],
+        "source": "https://b2prime.com",
+        "checkedAt": "2026-11-04",
+        "quote": "not intended for use in any jurisdiction where contrary to local law, including the United States"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "metals",
+            "indices",
+            "energies",
+            "NDFs",
+            "commodities",
+            "crypto CFDs",
+            "crypto spot",
+            "crypto perpetual futures"
+          ]
+        },
+        "source": "https://b2prime.com/contract-specification",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Crypto",
+          "Bank transfers",
+          "Bank cards",
+          "Alternative payment methods"
+        ],
+        "source": "https://b2prime.com/contract-specification",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "RAW",
+          "minDeposit": "No minimum",
+          "platforms": [
+            "B2TRADER",
+            "TradingView",
+            "cTrader"
+          ]
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "No minimum",
+          "platforms": [
+            "cTrader"
+          ]
+        },
+        {
+          "name": "Crypto Spot",
+          "minDeposit": "No minimum",
+          "platforms": [
+            "B2TRADER",
+            "TradingView"
+          ]
+        },
+        {
+          "name": "Crypto Perpetual Futures",
+          "minDeposit": "No minimum",
+          "platforms": [
+            "B2TRADER",
+            "TradingView"
+          ]
+        },
+        {
+          "name": "UNIFIED",
+          "minDeposit": "No minimum",
+          "platforms": [
+            "B2TRADER",
+            "TradingView"
+          ]
+        }
+      ],
+      "source": "https://b2prime.com/account-types/overview",
+      "checkedAt": "2026-11-04",
+      "quote": "There is no minimum deposit requirement to open a trading account across any platform or account type."
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "No minimum deposit",
+        "source": "https://b2prime.com/account-types/overview",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": 0.01,
+        "source": "https://b2prime.com/account-types/overview",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://b2prime.com",
+        "checkedAt": "2026-11-04",
+        "quote": "cTrader Copy and B2Copy integration listed in Tools navigation"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://b2prime.com/account-types/overview",
+        "checkedAt": "2026-11-04",
+        "quote": "Hedging Accounts allow traders to open multiple positions in the same instrument, including opposite directions."
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "Up to 1:500 (Raw/Standard); exotic FX, silver, crypto, NDFs "
+          }
+        ],
+        "source": "https://b2prime.com/account-types/overview",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Registered offices listed per entity incl. Limassol, Ebene, Mahe (Seychelles), Sandton, DIFC Dubai, New Providence",
+        "source": "https://b2prime.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

@@ -164,19 +164,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.9,
-      "reviews": 319,
+      "rating": 3.1,
+      "reviews": 318,
       "url": "https://www.trustpilot.com/review/junomarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.9,
+        "score": 3.1,
         "maxScore": 5,
-        "reviewCount": 319,
+        "reviewCount": 318,
         "url": "https://www.trustpilot.com/review/junomarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -214,25 +214,25 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 5 of 7 one- and two-star Trustpilot reviews (Jun 2023 – Jun 2026)",
-      "Unhelpful or unresponsive support: 4 of 7 one- and two-star Trustpilot reviews (Jun 2023 – Jun 2026)",
-      "Withdrawal delays or refusals: 3 of 7 one- and two-star Trustpilot reviews (Jun 2023 – Jun 2026)"
+      "Unhelpful or unresponsive support: 5 of 8 one- and two-star Trustpilot reviews (Apr 2023 – Jun 2026)",
+      "Reviewers alleging a scam or fraud: 5 of 8 one- and two-star Trustpilot reviews (Apr 2023 – Jun 2026)",
+      "Withdrawal delays or refusals: 3 of 8 one- and two-star Trustpilot reviews (Apr 2023 – Jun 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 7,
-      "from": "2023-06-24",
+      "criticalReviews": 8,
+      "from": "2023-04-10",
       "to": "2026-06-20",
       "themes": {
+        "support": 5,
         "scam": 5,
-        "support": 4,
         "withdrawal": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 7,
+      "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -259,5 +259,27 @@
       ],
       "source": "https://search.gleif.org/#/record/984500870E93F80FEK61"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard"
+        ],
+        "source": "https://www.junomarkets.com/en/faq",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard"
+        ],
+        "source": "https://www.junomarkets.com/en/faq",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

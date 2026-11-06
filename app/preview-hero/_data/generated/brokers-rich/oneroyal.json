@@ -183,9 +183,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 539,
+      "reviews": 536,
       "url": "https://www.trustpilot.com/review/oneroyal.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -194,20 +194,20 @@
     "sources": [],
     "quotes": [
       {
+        "text": "🚨 My Experience with OneRoyal – Extremely Disappointing I want to share my experience with OneRoyal to warn other traders. I submitted a withdrawal request for 147 USDT via the TRC20 network. …",
+        "source": "Trustpilot",
+        "date": "2 Nov 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae8760ada7cd093289a5c06"
+      },
+      {
         "text": "I am extremely disappointed with my experience with Switch Markets / OneRoyal. …",
         "source": "Trustpilot",
         "date": "18 Sep 2026",
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6aad1bfde81191b3799a4cd5"
-      },
-      {
-        "text": "Scammers. I couldn't make a withdrawal after Trading my Live account.",
-        "source": "Trustpilot",
-        "date": "1 Aug 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a6dfd617e23de6bdb4697b7"
       },
       {
         "text": "The best financial intermediary without any deception or hidden rules.",
@@ -218,36 +218,34 @@
         "url": "https://www.trustpilot.com/reviews/69c93b2c6a9bd8736eb4b73b"
       },
       {
-        "text": "Execution is generally fast and reliable. I've had a couple of very slight requotes during extreme volatility, but that's industry -standard. Slippage has been minimal on my trades, which is the important thing.",
+        "text": "Oneroyal is truly one of the brokers that does its job best, backed by years of reliability",
         "source": "Trustpilot",
-        "date": "19 Mar 2026",
+        "date": "2 Feb 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/69bbdb1691d94e00e80e8225"
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6980e974ade193dc7bcd8bf3"
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 9 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
-      "Unhelpful or unresponsive support: 8 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
-      "Slippage, price spikes or poor execution: 6 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)",
-      "Platform, app or login problems: 6 of 28 one- and two-star Trustpilot reviews (Dec 2025 – Sep 2026)"
+      "Unhelpful or unresponsive support: 8 of 27 one- and two-star Trustpilot reviews (Dec 2025 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 7 of 27 one- and two-star Trustpilot reviews (Dec 2025 – Nov 2026)",
+      "Slippage, price spikes or poor execution: 6 of 27 one- and two-star Trustpilot reviews (Dec 2025 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 28,
+      "criticalReviews": 27,
       "from": "2025-12-20",
-      "to": "2026-09-18",
+      "to": "2026-11-02",
       "themes": {
-        "scam": 9,
         "support": 8,
-        "execution": 6,
-        "platform": 6
+        "scam": 7,
+        "execution": 6
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 10,
+      "offTopicSkipped": 12,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -322,5 +320,110 @@
       ],
       "source": "https://search.gleif.org/#/record/984500CE78927BPFF706"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "MetaFX",
+          "MultiTerminal"
+        ],
+        "source": "https://www.oneroyal.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "60+ currency pairs"
+        },
+        "source": "https://www.oneroyal.com",
+        "checkedAt": "2026-11-04",
+        "quote": "2,000+ instruments"
+      },
+      "instrumentClasses": {
+        "value": [
+          "shares",
+          "indices",
+          "etfs",
+          "commodities",
+          "crypto"
+        ],
+        "source": "https://www.oneroyal.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "minDeposit": "$5",
+          "spreadFrom": "0 pips",
+          "commission": "$3.50 each side per lot",
+          "maxLeverage": "up to 1:1000",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        },
+        {
+          "name": "Classic",
+          "minDeposit": "$5",
+          "spreadFrom": "1.4 pips",
+          "commission": "$0",
+          "maxLeverage": "up to 1:1000",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        },
+        {
+          "name": "Prime",
+          "minDeposit": "$5,000",
+          "spreadFrom": "0 pips",
+          "commission": "$1.75 each side per lot",
+          "maxLeverage": "up to 1:1000",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "GBP"
+          ]
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$10",
+          "spreadFrom": "1.4 pips",
+          "commission": "$0",
+          "maxLeverage": "up to 1:1000",
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://www.oneroyal.com/en/accounts/variable-spread-accounts",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$5, may vary by payment provider and country",
+        "source": "https://www.oneroyal.com/en/accounts/funding",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Credit/debit card",
+          "PayTrust88",
+          "Fasapay",
+          "Skrill",
+          "Neteller",
+          "Crypto"
+        ],
+        "source": "https://www.oneroyal.com/en/accounts/funding",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

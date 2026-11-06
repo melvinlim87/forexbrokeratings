@@ -26,7 +26,6 @@
     "Forex, CFDs, Commodities, Indices, Stocks"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports XTrade Platform"
   ],
@@ -195,21 +194,29 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.8,
-      "reviews": 381,
+      "reviews": 382,
       "url": "https://www.trustpilot.com/review/xtrade.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 1.8,
         "maxScore": 5,
-        "reviewCount": 381,
+        "reviewCount": 382,
         "url": "https://www.trustpilot.com/review/xtrade.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Surprisingly, the customer service was amazing. I thought my funds were stuck, but they quickly explained what I had done wrong and how to proceed.",
+        "source": "Trustpilot",
+        "date": "29 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae2f029d2f9eba602bd3eaf"
+      },
       {
         "text": "I joined this company last week To be honest I was awe bit sceptical! My account manager is Arabian name as well as my name! …",
         "source": "Trustpilot",
@@ -225,14 +232,6 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6aa77b13b376b1376bb3942a"
-      },
-      {
-        "text": "Great trading platform with a clean interface and fast execution. Easy to use and reliable overall.",
-        "source": "Trustpilot",
-        "date": "31 Aug 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a9591090a9ae594e061c9eb"
       },
       {
         "text": "When your specific active trade is \"in the minus\" (floating loss), your broker is directly profiting if they use a Market Maker (or B-Book) model for that asset. …",
@@ -259,10 +258,10 @@
         "platform": 10
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 5,
+      "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -313,5 +312,56 @@
       ],
       "source": "https://search.gleif.org/#/record/213800AZNTN3L38WNP94"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "WebTrader",
+          "Android App",
+          "iOS App"
+        ],
+        "source": "https://www.xtrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "Shares",
+          "Forex",
+          "Commodities",
+          "Indices",
+          "CryptoCurrencies",
+          "Bonds",
+          "ETFs"
+        ],
+        "source": "https://www.xtrade.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Discover & Trade 700+ Instruments Across 7 Asset Classes"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "Payment page: $10 for cards, $5,000 bank transfer; FAQ on same page says 100 USD (inconsistent)",
+        "source": "https://www.xtrade.com/en/payment-options/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "VISA",
+          "Maestro",
+          "Visa debit",
+          "Delta",
+          "Diners",
+          "Discover",
+          "Bank Transfer",
+          "Visa Electron",
+          "MasterCard",
+          "American Express",
+          "Mastercard Debit"
+        ],
+        "source": "https://www.xtrade.com/en/payment-options/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -211,10 +211,10 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.1,
+      "rating": 3,
       "reviews": 161,
       "url": "https://www.trustpilot.com/review/lirunex.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -222,14 +222,22 @@
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.1,
+        "score": 3,
         "maxScore": 5,
         "reviewCount": 161,
         "url": "https://www.trustpilot.com/review/lirunex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Deposited 15k, made 10k profit, and my account was not allowed to withdraw due to making profit too fast.",
+        "source": "Trustpilot",
+        "date": "3 Nov 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae953f99f8fd8c486ca323f"
+      },
       {
         "text": "I have had a great experience with Lirunex. The platform is user-friendly, reliable, and provides a smooth trading experience. What stands out most is their responsive customer support team. …",
         "source": "Trustpilot",
@@ -247,14 +255,6 @@
         "url": "https://www.trustpilot.com/reviews/6ac69958f4ef2e5d901a73de"
       },
       {
-        "text": "HUGE slippage on this broker and high swap fees on all FX and CFD’s",
-        "source": "Trustpilot",
-        "date": "28 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6abace34bcbf1ab2c59bcbee"
-      },
-      {
         "text": "great broker, fast paying, better is not possible 👏🏼💪🏼",
         "source": "Trustpilot",
         "date": "28 Jul 2026",
@@ -264,27 +264,27 @@
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 13 of 23 one- and two-star Trustpilot reviews (May 2025 – Oct 2026)",
-      "Withdrawal delays or refusals: 10 of 23 one- and two-star Trustpilot reviews (May 2025 – Oct 2026)",
-      "Unhelpful or unresponsive support: 6 of 23 one- and two-star Trustpilot reviews (May 2025 – Oct 2026)",
-      "Accounts blocked or profits cancelled: 5 of 23 one- and two-star Trustpilot reviews (May 2025 – Oct 2026)"
+      "Reviewers alleging a scam or fraud: 12 of 22 one- and two-star Trustpilot reviews (May 2025 – Nov 2026)",
+      "Withdrawal delays or refusals: 10 of 22 one- and two-star Trustpilot reviews (May 2025 – Nov 2026)",
+      "Unhelpful or unresponsive support: 6 of 22 one- and two-star Trustpilot reviews (May 2025 – Nov 2026)",
+      "Spreads, fees or hidden charges: 5 of 22 one- and two-star Trustpilot reviews (May 2025 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 23,
+      "criticalReviews": 22,
       "from": "2025-05-14",
-      "to": "2026-10-07",
+      "to": "2026-11-03",
       "themes": {
-        "scam": 13,
+        "scam": 12,
         "withdrawal": 10,
         "support": 6,
-        "account": 5
+        "costs": 5
       },
       "reviewsRead": 60,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -328,5 +328,107 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=LIRUNEX%20FINANCIAL%20SERVICES%20L.L.C"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "LX-STANDARD",
+            "minDeposit": "0 USD"
+          },
+          {
+            "name": "LX-PRIME",
+            "minDeposit": "0 USD"
+          },
+          {
+            "name": "LX-PRO",
+            "minDeposit": "10,000 USD"
+          },
+          {
+            "name": "LX-STANDARD CENT",
+            "minDeposit": "0 USC"
+          }
+        ],
+        "source": "https://lirunex.com/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "WebTrader",
+          "Lirunex App"
+        ],
+        "source": "https://www.lirunex.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "commodities",
+            "crypto"
+          ]
+        },
+        "source": "https://www.lirunex.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "LX-STANDARD",
+          "minDeposit": "0 USD",
+          "spreadFrom": "1.5 floating",
+          "commission": "0 USD",
+          "maxLeverage": "1:1000 FX/metals"
+        },
+        {
+          "name": "LX-PRIME",
+          "minDeposit": "0 USD",
+          "spreadFrom": "1.5 floating",
+          "commission": "8 USD per lot",
+          "maxLeverage": "1:1000 FX/metals"
+        },
+        {
+          "name": "LX-PRO",
+          "minDeposit": "10,000 USD",
+          "spreadFrom": "0.0 floating",
+          "commission": "4 USD per lot",
+          "maxLeverage": "1:1000 FX/metals"
+        },
+        {
+          "name": "LX-STANDARD CENT",
+          "minDeposit": "0 USC",
+          "spreadFrom": "1.5 floating",
+          "commission": "0 USC",
+          "maxLeverage": "1:1000 FX/metals"
+        }
+      ],
+      "source": "https://lirunex.com/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Apple Pay",
+          "Google Pay",
+          "Bitpay",
+          "Mastercard",
+          "Visa",
+          "USDT (TRC20, ERC20, BEP20)",
+          "USDC (ERC20)",
+          "Skrill",
+          "SEPA",
+          "Alipay",
+          "Local bank transfer",
+          "Bank transfer on request"
+        ],
+        "source": "https://lirunex.com/deposit-withdrawal",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

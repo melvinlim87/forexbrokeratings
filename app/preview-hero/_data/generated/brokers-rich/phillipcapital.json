@@ -25,7 +25,6 @@
     "40+ FX pairs, stocks, CFDs on indices, commodities, options, futures"
   ],
   "pros": [
-    "Regulated by MAS",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -176,7 +175,7 @@
       "rating": 2.9,
       "reviews": 3,
       "url": "https://www.trustpilot.com/review/www.phillipcapital.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -185,7 +184,7 @@
         "maxScore": 5,
         "reviewCount": 3,
         "url": "https://www.trustpilot.com/review/www.phillipcapital.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -213,7 +212,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -264,5 +263,23 @@
       ],
       "source": "https://search.gleif.org/#/record/549300AZCWF9DX4IYK18"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "instrumentClasses": {
+        "value": [
+          "Financials",
+          "Energy",
+          "Currencies",
+          "Metals",
+          "Livestock & Meat",
+          "Dairy",
+          "Grains & Oilseeds",
+          "Soft Commodities"
+        ],
+        "source": "https://www.phillipcapital.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

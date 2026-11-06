@@ -24,7 +24,6 @@
     "Stocks, ETFs, Mutual Funds, Bonds, Futures, Options"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports Nordnet Platform"
   ],
@@ -147,18 +146,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 360,
+      "reviews": 398,
       "url": "https://www.trustpilot.com/review/nordnet.se",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 360,
+        "reviewCount": 398,
         "url": "https://www.trustpilot.com/review/nordnet.se",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -210,6 +209,33 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "instrumentClasses": {
+        "value": [
+          "Stocks",
+          "Funds",
+          "ETFs",
+          "Bonds",
+          "Certificates",
+          "Warrants",
+          "Options and futures",
+          "Cryptocurrencies",
+          "Leveraged products (Bull & Bear, Trackers, Mini Futures, Unlimited Turbos)"
+        ],
+        "source": "https://www.nordnet.se",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/nordnet-stocks-funds/id345038631",
+        "rating": 4.45,
+        "ratingCount": 377,
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

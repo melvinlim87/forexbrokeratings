@@ -156,10 +156,10 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.4,
-      "reviews": 6,
+      "rating": 3.1,
+      "reviews": 5,
       "url": "https://www.trustpilot.com/review/neuronmarkets.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -167,11 +167,11 @@
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.4,
+        "score": 3.1,
         "maxScore": 5,
-        "reviewCount": 6,
+        "reviewCount": 5,
         "url": "https://www.trustpilot.com/review/neuronmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -203,11 +203,11 @@
     "commonComplaints": [],
     "complaintsBasis": {
       "criticalReviews": 1,
-      "reviewsRead": 6,
+      "reviewsRead": 5,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -234,5 +234,69 @@
       ],
       "source": "https://search.gleif.org/#/record/98450011DF01C69B7883"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "Web Trader"
+        ],
+        "source": "https://neuronmarkets.com/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PayPal",
+          "Bank Transfer",
+          "Skrill",
+          "Sofort",
+          "Giropay",
+          "Trustly"
+        ],
+        "source": "https://neuronmarkets.com/payment-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Starter",
+          "minDeposit": "$20"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$100"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$500"
+        },
+        {
+          "name": "Islamic",
+          "minDeposit": "$100"
+        }
+      ],
+      "source": "https://neuronmarkets.com/account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PayPal",
+          "Bank Transfer",
+          "Skrill",
+          "Sofort",
+          "Giropay",
+          "Trustly"
+        ],
+        "source": "https://neuronmarkets.com/payment-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

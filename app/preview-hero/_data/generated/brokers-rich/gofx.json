@@ -143,12 +143,23 @@
   "operationalStatus": "operating",
   "statusNote": "Live MT4/MT5 broker site for GOFX LIMITED, registered office in Kingstown, St Vincent and the Grenadines, with a physical address in Nicosia, Cyprus.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2026-08-24",
+      "issuer": "CySEC (Cyprus)",
+      "summary": "CySEC (Cyprus) lists gofx.com on its investor warning list.",
+      "source": "https://www.cysec.gov.cy/CMSPages/GetFile.aspx?guid=3ff7e207-48bb-4f68-92c5-5d9f407f6d0e",
+      "kind": "unauthorised",
+      "domain": "gofx.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 2.3,
       "reviews": 8,
       "url": "https://www.trustpilot.com/review/gofx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -157,7 +168,7 @@
         "maxScore": 5,
         "reviewCount": 8,
         "url": "https://www.trustpilot.com/review/gofx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -209,6 +220,42 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.gofx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "GO STANDARD",
+          "minDeposit": "$1",
+          "maxLeverage": "1:100",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        },
+        {
+          "name": "GO LOW SPREAD",
+          "minDeposit": "$1",
+          "maxLeverage": "1:100",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://www.gofx.com/accounts/",
+      "checkedAt": "2026-11-04"
+    }
   }
 }

@@ -1,0 +1,230 @@
+{
+  "slug": "cdo-markets",
+  "name": "CDO Markets",
+  "type": "broker",
+  "logo": "",
+  "website": "https://cdomarkets.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MetaTrader 4",
+    "CDO Trader (web/Android/iOS)"
+  ],
+  "licenses": [
+    {
+      "regulator": "VFSC",
+      "entity": "CDO Markets Limited",
+      "licenseNumber": "17936",
+      "status": "regulated",
+      "source": "https://www.vfsc.vu/financial-dealers-licensee-list",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "VFSC",
+    "platforms": "MetaTrader 4, CDO Trader (web/Android/iOS)"
+  },
+  "pros": [],
+  "regulations": [
+    "VFSC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.5,
+      "reviews": 20,
+      "url": "https://www.trustpilot.com/review/cdomarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 20,
+        "url": "https://www.trustpilot.com/review/cdomarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "I appreciate the personal assistance. It helped me to find my way with the MT4.",
+        "source": "Trustpilot",
+        "date": "30 May 2024",
+        "sentiment": "positive",
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/66582da0846982eaca82d559"
+      },
+      {
+        "text": "One of the best brokers offering mt4 with superior support and ultra fast deposits and withdrawals. Anyone looking for such brokers should go for them",
+        "source": "Trustpilot",
+        "date": "18 Apr 2024",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/66212e1d65e5348d52b7dd27"
+      },
+      {
+        "text": "Good for trading everywhere and everytime",
+        "source": "Trustpilot",
+        "date": "4 Aug 2023",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/64cceb45f2f833d6e980b762"
+      },
+      {
+        "text": "i really enjoy trading with cdo markets because cdo market has thin spreads, fast excution in markets (not requote), and has an attractive bonus promo for me. Besides that withdrawals and deposits are very fast, no matter how much its.",
+        "source": "Trustpilot",
+        "date": "4 Aug 2023",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/64ccd1bee14c3db0f152735f"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 0,
+      "reviewsRead": 18,
+      "offTopicSkipped": 1,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "costs": {
+      "withdrawalFee": {
+        "value": "No fee charged by CDO Markets; intermediary banks may charge",
+        "source": "https://cdomarkets.com/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04",
+        "quote": "CDO Markets do not charge any fee for withdrawal of your funds."
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "STP",
+            "minDeposit": "100 USD"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "1,000 USD"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "10,000 USD"
+          }
+        ],
+        "source": "https://cdomarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "CDO Trader (Android, iOS)"
+        ],
+        "source": "https://cdomarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "SWIFT bank transfer",
+          "USDT (ERC20, TRC20)",
+          "FasaPay"
+        ],
+        "source": "https://cdomarkets.com/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Bank wire (SWIFT)",
+          "Crypto (USDT)",
+          "FasaPay",
+          "Credit card",
+          "Perfect Money"
+        ],
+        "source": "https://cdomarkets.com/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States"
+        ],
+        "source": "https://cdomarkets.com",
+        "checkedAt": "2026-11-04",
+        "quote": "CDO Markets Limited does not accept customers who are residents or citizens of the United States of America (USA)."
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "2000+ (site claim)",
+          "classes": [
+            "forex",
+            "metals",
+            "CFDs",
+            "cryptocurrencies",
+            "crypto perpetuals",
+            "options",
+            "stocks"
+          ]
+        },
+        "source": "https://cdomarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "STP",
+          "minDeposit": "100 USD",
+          "spreadFrom": "0.8 pip",
+          "commission": "$0",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "1,000 USD",
+          "spreadFrom": "0.1 pip",
+          "commission": "$2 per side",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "10,000 USD"
+        }
+      ],
+      "source": "https://cdomarkets.com/fx-account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "SWIFT bank transfer",
+          "USDT (ERC20/TRC20)",
+          "FasaPay",
+          "Credit Card (withdrawal)",
+          "Perfect Money (withdrawal)"
+        ],
+        "source": "https://cdomarkets.com/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 lot",
+        "source": "https://cdomarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://cdomarkets.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Islamic / Swap Free"
+      }
+    }
+  }
+}

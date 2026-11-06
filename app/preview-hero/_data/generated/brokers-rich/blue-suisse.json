@@ -164,7 +164,7 @@
       "rating": 3.2,
       "reviews": 16,
       "url": "https://www.trustpilot.com/review/www.bluesuisse.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -173,7 +173,7 @@
         "maxScore": 5,
         "reviewCount": 16,
         "url": "https://www.trustpilot.com/review/www.bluesuisse.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -217,7 +217,7 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -244,5 +244,35 @@
       ],
       "source": "https://search.gleif.org/#/record/213800Z8R2QYSYU1XK93"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://www.bluesuisse.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Denim Blue",
+          "minDeposit": "$500 to $5,000"
+        },
+        {
+          "name": "Sky Blue",
+          "minDeposit": "$5,000 to $50,000"
+        },
+        {
+          "name": "Sapphire Blue",
+          "minDeposit": "Over $50,000"
+        }
+      ],
+      "source": "https://www.bluesuisse.com/accounttypes.php",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

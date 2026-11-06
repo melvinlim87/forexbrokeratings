@@ -16,7 +16,7 @@
     "FSC BVI"
   ],
   "bestFor": "New Listing",
-  "description": "FIBO Group (Financial Intermarket Brokerage Online Group) is one of the oldest online trading companies, founded in 1998. The holding operates through FIBO Group Ltd (BVI FSC #SIBA/L/13/1063) for offshore clients and previously held CySEC (#118/10) authorization for EU clients. With 25+ years of operational history, FIBO Group offers MT4, MT5, and cTrader platforms with NDD accounts providing spreads from 0.1 pips on EUR/USD. The broker supports 250+ instruments including forex, metals, energies, indices, stocks, and crypto. However, recent TrustPilot reviews (2.5/5) report concerns about account closures and withdrawal issues, suggesting caution for new clients.",
+  "description": "FIBO Group operates through a British Virgin Islands entity confirmed on the regulator's register in October 2026. Its Cyprus licence was surrendered and withdrawn by CySEC in 2025. Trustpilot shows 2.3 from 17 reviews as of 4 November 2026.",
   "fullReview": "FIBO Group is one of the oldest online trading companies, founded in 1998 with 25+ years of operational history.",
   "spreads": "From 0.0 pips",
   "leverage": "Up to 1:1000",
@@ -196,19 +196,19 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.5,
-      "reviews": 16,
+      "rating": 2.3,
+      "reviews": 17,
       "url": "https://www.trustpilot.com/review/www.fibogroup.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.5,
+        "score": 2.3,
         "maxScore": 5,
-        "reviewCount": 16,
+        "reviewCount": 17,
         "url": "https://www.trustpilot.com/review/www.fibogroup.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -256,11 +256,11 @@
       "themes": {
         "scam": 3
       },
-      "reviewsRead": 13,
-      "offTopicSkipped": 1,
+      "reviewsRead": 14,
+      "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC BVI",
@@ -329,6 +329,16 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2015-08-27",
+        "regulator": "ASIC (Australia)",
+        "type": "public-warning",
+        "summary": "ASIC announced that the firm, after ASIC raised concerns, agreed to stop providing unlicensed financial services to Australians while advertising a similarly named Australian licensee.",
+        "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2015-releases/15-233mr-two-overseas-entities-agree-to-stop-providing-unlicensed-fx-services",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "costs": {
       "depositFee": {
         "value": "0% commission on any deposit",
@@ -396,6 +406,132 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/2138001WLUVJKA6PK391"
       }
-    ]
-  }
+    ],
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits mostly automatic; wire 2-5 days; withdrawals wire 3-5 business days, Neteller within 2 business days, Skrill/crypto minutes to hours",
+        "source": "https://fibogroup.com/products/clients/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits 0% except crypto network fees; withdrawals: wire ~35-50 USD, Visa 6%+2 USD, Neteller 2% (min 1), Skrill 1%, TC Pay 3%, VOLET 1.5%, crypto 0.5%",
+        "source": "https://fibogroup.com/products/clients/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Wire transfer",
+          "Visa (Inwizo)",
+          "Mastercard",
+          "NETELLER",
+          "Skrill",
+          "TC Pay",
+          "VOLET",
+          "Raidospare (crypto)"
+        ],
+        "source": "https://fibogroup.com/products/clients/deposit-and-withdrawal/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "NDD (No Dealing Desk)",
+        "source": "https://fibogroup.com/products/account-types/mt4-ndd/",
+        "checkedAt": "2026-11-04",
+        "quote": "NDD (No Dealing Desk)"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://fibogroup.com/products/account-types/swapfree/",
+        "checkedAt": "2026-11-04",
+        "quote": "Islamic Account"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Up to 65% per-trade reward on referred clients; 15% of sub-partners reward; monthly boosts up to 100%",
+        "source": "https://fibogroup.com/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Referred clients auto-assigned; all trades count incl. PAMM and cTrader Copy; tier by monthly net deposits",
+        "source": "https://fibogroup.com/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "multi-tier (two-tier)"
+        ],
+        "source": "https://fibogroup.com/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://fibogroup.com/partners/"
+    },
+    "promotions": [
+      {
+        "title": "Monthly Cashback wheel",
+        "type": "cashback",
+        "terms": "Spin a wheel monthly in the personal account; the rate (USD 1 to 5 per USD 1,000,000 traded) applies to the following month. Credited automatically when trades close; withdrawable without restriction.",
+        "eligible": "FIBO Group clients with a personal account",
+        "excluded": "Residents of UK, North Korea, US (per page); other restricted jurisdictions in legal documents",
+        "validUntil": "ongoing",
+        "source": "https://www.fibogroup.com/products/clients/cashback/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Real Cash Bonus 30%",
+        "type": "bonus",
+        "terms": "Homepage banner: 30% deposit bonus up to $25,000, selected at account opening, trades as margin, withdrawable at $5 per standard lot traded. Note: the official promos page states no promotions are available at the moment, so the homepage banner may be stale.",
+        "eligible": "New accounts opened via registration",
+        "excluded": "Residents of UK, North Korea, US (per page)",
+        "validUntil": "ongoing",
+        "source": "https://www.fibogroup.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "headquarters": {
+        "value": "Registered office: Road Town, Tortola, British Virgin Islands (no HQ stated)",
+        "source": "https://fibogroup.com/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "founded": {
+        "value": "1998 (history dates back to)",
+        "source": "https://fibogroup.com/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2011",
+          "event": "Named Best CFD broker at Forex Expo 2011 per its own site.",
+          "source": "https://fibogroup.com/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2012",
+          "event": "Received Best Forex Execution House Russia and CIS 2012 award per its own site.",
+          "source": "https://fibogroup.com/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2025-09-04",
+          "event": "CySEC withdrew the CIF authorisation of Fibo Markets Ltd (licence 118/10) following a decision at its 25 August 2025 meeting, noting the firm chose to give it up.",
+          "source": "https://fxnewsgroup.com/forex-news/regulatory/cysec-withdraws-license-of-fibo-markets/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2025-09-04",
+      "type": "regulatory-action",
+      "headline": "CySEC withdraws Fibo Markets Ltd's Cyprus licence after the firm renounced it",
+      "summary": "CySEC withdrew the CIF authorisation of Fibo Markets Ltd (licence 118/10) following a decision at its 25 August 2025 meeting, noting the firm chose to give it up.",
+      "publisher": "FX News Group",
+      "url": "https://fxnewsgroup.com/forex-news/regulatory/cysec-withdraws-license-of-fibo-markets/",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

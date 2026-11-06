@@ -178,21 +178,37 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 220,
+      "reviews": 226,
       "url": "https://www.trustpilot.com/review/simplefx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 220,
+        "reviewCount": 226,
         "url": "https://www.trustpilot.com/review/simplefx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Good day I am still learning most of the things regarding trading and cryptocurrency, but all seams good so far and I am hoping I will learn as much I can in the future so I can make some money to invest.",
+        "source": "Trustpilot",
+        "date": "28 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae12619009908d82600f8bc"
+      },
+      {
+        "text": "Very good broker. Their withdrawal is very very fast. And customer support is awesome. I recommend to join here",
+        "source": "Trustpilot",
+        "date": "26 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6adec1bc60dcb302c683cf8a"
+      },
       {
         "text": "It says they give you free fx to trade but it doesn't work like that",
         "source": "Trustpilot",
@@ -208,36 +224,20 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ac632232258e46abe284b54"
-      },
-      {
-        "text": "FX is a great trading platform I love the fact that they are now having their own token where everybody can buy it and stake their money and make profit The platform has Ai to talk too when you need assistance That part alone is great",
-        "source": "Trustpilot",
-        "date": "3 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac1114f39b1eb60791d1f86"
-      },
-      {
-        "text": "Nice platform. Easy UI which i like.And they do fine bonuses if you trade first time.",
-        "source": "Trustpilot",
-        "date": "21 Sep 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab198eaa80133990078933b"
       }
     ],
     "commonComplaints": [],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 5,
-      "from": "2026-07-02",
+      "criticalReviews": 6,
+      "from": "2026-05-09",
       "to": "2026-10-12",
       "themes": {},
-      "reviewsRead": 60,
-      "offTopicSkipped": 11,
+      "reviewsRead": 80,
+      "offTopicSkipped": 19,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -298,5 +298,78 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=8TECH%20PA%20LLC"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Mobile app",
+          "Desktop app",
+          "Web app"
+        ],
+        "source": "https://www.simplefx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "listed",
+          "crypto": "listed",
+          "shares": "listed",
+          "indices": "listed",
+          "commodities": "listed",
+          "metals": "listed",
+          "etfs": "listed"
+        },
+        "source": "https://www.simplefx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bitcoin",
+          "Bitcoin Lightning",
+          "Ethereum",
+          "USD Coin",
+          "Tether",
+          "Binance Coin",
+          "Bitcoin Cash",
+          "Cardano",
+          "Chainlink",
+          "Dogecoin",
+          "Litecoin",
+          "PAX Gold",
+          "TRON",
+          "SEPA bank transfer",
+          "Apple Pay",
+          "Neteller",
+          "Skrill",
+          "Ozow",
+          "Zota",
+          "7-Eleven"
+        ],
+        "source": "https://www.simplefx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "No minimum deposit",
+        "source": "https://www.simplefx.com",
+        "checkedAt": "2026-11-04",
+        "quote": "no minimum deposit requirements"
+      },
+      "psps": {
+        "value": [
+          "Neteller",
+          "Skrill",
+          "Apple Pay",
+          "Ozow",
+          "Zota",
+          "SEPA bank transfer",
+          "crypto"
+        ],
+        "source": "https://www.simplefx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

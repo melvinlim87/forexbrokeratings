@@ -1,0 +1,196 @@
+{
+  "slug": "iexs",
+  "name": "IEXS",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.iexs.com",
+  "headquarters": null,
+  "founded": "2010",
+  "platforms": [
+    "MT4",
+    "MT5",
+    "WebTrader"
+  ],
+  "licenses": [
+    {
+      "regulator": "ASIC",
+      "entity": "IEXS MARKETS PTY LTD",
+      "licenseNumber": "541328",
+      "status": "regulated",
+      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "ASIC",
+    "platforms": "MT4, MT5, WebTrader"
+  },
+  "pros": [],
+  "regulations": [
+    "ASIC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.2,
+      "reviews": 1,
+      "url": "https://www.trustpilot.com/review/iexs.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 1,
+        "url": "https://www.trustpilot.com/review/iexs.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 0,
+      "reviewsRead": 1,
+      "offTopicSkipped": 0,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "USD 30 (page also states no minimum deposit)"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "USD 30 (page also states no minimum deposit)"
+          },
+          {
+            "name": "DMA",
+            "minDeposit": "USD 30 (page also states no minimum deposit)"
+          }
+        ],
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "WebTrader",
+          "Mobile apps"
+        ],
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://www.iexs.com/en/accounts-standard",
+        "checkedAt": "2026-11-04",
+        "quote": "Base currency USD per Specifications table"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "shares",
+            "metals",
+            "energy",
+            "crypto"
+          ]
+        },
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$30",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$30",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD (cents)"
+          ]
+        },
+        {
+          "name": "DMA",
+          "minDeposit": "$30",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ],
+          "notes": "Other sections of the site say no minimum deposit"
+        }
+      ],
+      "source": "https://www.iexs.com",
+      "checkedAt": "2026-11-04"
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Direct market access with smart order routing, no dealing desk",
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04",
+        "quote": "No dealing desk between you and the fill. No requotes."
+      },
+      "minLot": {
+        "value": 0.01,
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04",
+        "quote": "scaled to your balance"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04",
+        "quote": "MQL5 expert advisors"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": 2010,
+        "source": "https://www.iexs.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Founded in 2010 by a team with more than two decades in electronic trading"
+      }
+    }
+  }
+}

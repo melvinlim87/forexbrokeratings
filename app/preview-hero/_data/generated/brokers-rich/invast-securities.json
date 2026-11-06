@@ -1,0 +1,83 @@
+{
+  "slug": "invast-securities",
+  "name": "Invast Securities (インヴァスト証券)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.invast.jp",
+  "headquarters": "Daiba, Minato-ku, Tokyo, Japan",
+  "founded": "1960",
+  "platforms": [
+    "Trauto FX / Trauto CFD app and P",
+    "Click 365"
+  ],
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "インヴァスト証券株式会社",
+      "licenseNumber": "関東財務局長(金商)第26号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Registered"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "JFSA",
+    "platforms": "Trauto FX / Trauto CFD app and P, Click 365"
+  },
+  "pros": [],
+  "regulations": [
+    "JFSA"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Triauto mobile app (iOS, Android)"
+        ],
+        "source": "https://www.invast.jp",
+        "checkedAt": "2026-11-04",
+        "quote": "スマホ・PCから、いつでもお取引いただけます"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "FX (Triauto FX)",
+            "CFD (Triauto CFD: stock indices, ETFs)",
+            "Kurikku 365 exchange FX"
+          ]
+        },
+        "source": "https://www.invast.jp",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Instant deposit service (internet banking: MUFG, Mizuho, SMBC, Rakuten Bank, PayPay Bank, Docomo SMTB Net Bank, Japan Post Bank)"
+        ],
+        "source": "https://www.invast.jp/beginner/manga/deposit/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "founded": {
+        "value": "1960-08-10",
+        "source": "https://www.invast.jp/company/",
+        "checkedAt": "2026-11-04",
+        "quote": "設立 昭和35（1960）年8月10日"
+      },
+      "headquarters": {
+        "value": "東京都港区台場二丁目３番１号",
+        "source": "https://www.invast.jp/company/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

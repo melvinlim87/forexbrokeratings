@@ -55,21 +55,23 @@
   "entityRegulations": [
     {
       "name": "Zeal Capital Market (UK) Limited",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "Investment Firm",
       "licenseNumber": "FCA #768451",
       "regulator": "FCA",
       "country": "GB",
-      "flag": "🇬🇧"
+      "flag": "🇬🇧",
+      "checkNote": "From the original research, not checked on the register."
     },
     {
       "name": "Zeal Capital Market (Seychelles) Limited",
-      "status": "regulated",
+      "status": "unverified",
       "licenseType": "Securities Dealer License",
       "licenseNumber": "FSA #SD027",
       "regulator": "FSA",
       "country": "SC",
-      "flag": "🇸🇨"
+      "flag": "🇸🇨",
+      "checkNote": "From the original research, not checked on the register."
     }
   ],
   "companyProfileData": {
@@ -114,7 +116,7 @@
       "rating": 2.5,
       "reviews": 65,
       "url": "https://www.trustpilot.com/review/zfx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 7 of 16 one- and two-star Trustpilot reviews (Oct 2022 – Sep 2026)",
@@ -128,7 +130,7 @@
         "maxScore": 5,
         "reviewCount": 65,
         "url": "https://www.trustpilot.com/review/zfx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -179,7 +181,7 @@
       "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "faqData": [
     {
@@ -428,5 +430,72 @@
       ],
       "source": "https://search.gleif.org/#/record/54930007MGVCHZP7BS73"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Zeal Capital Market (UK) Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5",
+          "ZFX Mobile App",
+          "ZFX WebTrader"
+        ],
+        "source": "https://www.zfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "Metals",
+          "Indices",
+          "Forex",
+          "Shares",
+          "Commodities",
+          "CFD Cryptocurrency"
+        ],
+        "source": "https://www.zfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Mini",
+          "minDeposit": "$50"
+        },
+        {
+          "name": "Standard STP",
+          "minDeposit": "$200"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$1,000"
+        }
+      ],
+      "source": "https://www.zfx.com/accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Credit Cards"
+        ],
+        "source": "https://www.zfx.com/accounts/",
+        "checkedAt": "2026-11-04",
+        "quote": "You can fund your account by making a deposit from Bank Wire and Credit Cards."
+      }
+    }
+  }
 }

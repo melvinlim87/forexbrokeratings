@@ -1,0 +1,187 @@
+{
+  "slug": "algobi",
+  "name": "ALGOBI",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.algo-bi.online/en",
+  "headquarters": "Victoria, Mahe, Seychelles (registered address)",
+  "founded": null,
+  "platforms": [
+    "WebTrader",
+    "Trading App"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "DXA Seychelles Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "WebTrader, Trading App"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Silver"
+          },
+          {
+            "name": "Gold"
+          },
+          {
+            "name": "Platinum"
+          }
+        ],
+        "source": "https://www.algo-bi.online/en/",
+        "checkedAt": "2026-11-04",
+        "quote": "Min Deal Size 0.01, leverage up to 1:200"
+      },
+      "platforms": {
+        "value": [
+          "WebTrader",
+          "Trading App"
+        ],
+        "source": "https://www.algo-bi.online/en/platforms/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Maestro",
+          "Apple Pay",
+          "Google Pay"
+        ],
+        "source": "https://www.algo-bi.online/en/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "indices",
+            "forex",
+            "metals",
+            "commodities",
+            "stocks",
+            "crypto"
+          ]
+        },
+        "source": "https://www.algo-bi.online/en/markets/",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "call",
+            "chat",
+            "email"
+          ],
+          "hours": "24/5",
+          "languages": [
+            "English",
+            "Spanish",
+            "Arabic"
+          ]
+        },
+        "source": "https://www.algo-bi.online/en/",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "USA",
+          "Canada",
+          "European Union",
+          "Iran",
+          "Iraq",
+          "Syria",
+          "North Korea",
+          "Sudan",
+          "Myanmar",
+          "Russia"
+        ],
+        "source": "https://www.algo-bi.online/en/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Silver",
+          "minDeposit": "$250 (stated for live account)"
+        },
+        {
+          "name": "Gold"
+        },
+        {
+          "name": "Platinum"
+        }
+      ],
+      "source": "https://www.algo-bi.online/en/account-tiers/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$250",
+        "source": "https://www.algo-bi.online/en/support-hub/",
+        "checkedAt": "2026-11-04",
+        "quote": "A minimum deposit of $250 is required to open a live trading account with AlgoBI."
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Maestro",
+          "Apple Pay",
+          "Google Pay"
+        ],
+        "source": "https://www.algo-bi.online/en/support-hub/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": 0.01,
+        "source": "https://www.algo-bi.online/en/account-tiers/",
+        "checkedAt": "2026-11-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.algo-bi.online/en/account-tiers/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "Up to 1:200"
+          }
+        ],
+        "source": "https://www.algo-bi.online/en/account-tiers/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Abis Centre, Providence Industrial Estate, P.O. Box 1466, Victoria, Mahe, Seychelles",
+        "source": "https://www.algo-bi.online/en/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

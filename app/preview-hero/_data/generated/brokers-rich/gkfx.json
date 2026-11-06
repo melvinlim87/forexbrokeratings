@@ -184,5 +184,52 @@
       ],
       "source": "https://search.gleif.org/#/record/213800UZ73DEF7ODRY83"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Prime",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Prime Plus",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://trive.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Trive Trader",
+          "Trive Investor",
+          "TradingView",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://trive.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "commodities",
+            "indices",
+            "stock CFDs",
+            "real stocks"
+          ],
+          "total": "300+"
+        },
+        "source": "https://trive.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -23,7 +23,6 @@
     "50+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports Fortex"
   ],
@@ -161,7 +160,7 @@
       "rating": 2.3,
       "reviews": 45,
       "url": "https://www.trustpilot.com/review/www.capitalstreetfx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -170,7 +169,7 @@
         "maxScore": 5,
         "reviewCount": 45,
         "url": "https://www.trustpilot.com/review/www.capitalstreetfx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -226,7 +225,7 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -246,5 +245,81 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Capital%20Street%20Intermarkets%20Limited"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "Alt X",
+          "FxyFi",
+          "Act"
+        ],
+        "source": "https://www.capitalstreetfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "crypto",
+            "indices",
+            "commodities",
+            "stocks",
+            "etfs"
+          ],
+          "total": "2000+ instruments"
+        },
+        "source": "https://www.capitalstreetfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Basic",
+          "minDeposit": "$100"
+        },
+        {
+          "name": "Classic",
+          "minDeposit": "$200"
+        },
+        {
+          "name": "Professional",
+          "minDeposit": "$1,000"
+        },
+        {
+          "name": "Zero",
+          "minDeposit": "$5,000"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "$10,000"
+        }
+      ],
+      "source": "https://www.capitalstreetfx.com/trading/account-comparison/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa / Mastercard",
+          "EUR Bank Transfer",
+          "GBP Bank Transfer",
+          "Skrill",
+          "Neteller",
+          "Rapid Transfer",
+          "Stic Pay",
+          "Volet",
+          "PayPal USD",
+          "Cryptocurrency",
+          "UPI",
+          "JazzCash",
+          "Easypaisa"
+        ],
+        "source": "https://www.capitalstreetfx.com/company/payment-methods/",
+        "checkedAt": "2026-11-04",
+        "quote": "14+ Methods"
+      }
+    }
+  }
 }

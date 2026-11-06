@@ -24,7 +24,6 @@
     "50+ FX pairs, CFDs on indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -184,7 +183,7 @@
       "rating": 3.4,
       "reviews": 94,
       "url": "https://www.trustpilot.com/review/www.cwgmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -193,7 +192,7 @@
         "maxScore": 5,
         "reviewCount": 94,
         "url": "https://www.trustpilot.com/review/www.cwgmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -245,7 +244,7 @@
       "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -265,5 +264,49 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=CWG%20MARKETS%20LTD"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "precious metals",
+            "energy",
+            "indices",
+            "commodity futures",
+            "crypto"
+          ],
+          "total": "500+"
+        },
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$50"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$200"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$10"
+        }
+      ],
+      "source": "https://www.cwgmarkets.com",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

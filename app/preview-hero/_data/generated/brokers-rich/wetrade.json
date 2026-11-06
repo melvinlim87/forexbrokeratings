@@ -1,0 +1,218 @@
+{
+  "slug": "wetrade",
+  "name": "WeTrade",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.wetradesc.com",
+  "headquarters": "Ile Du Port, Seychelles (registered office)",
+  "founded": null,
+  "platforms": [
+    "MetaTrader 4",
+    "MetaTrader 5",
+    "MultiTerminal"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "WeTrade Capital (Seychelles) Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MetaTrader 4, MetaTrader 5, MultiTerminal"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Spread from 1.0 (Standard), from 1.8 (STP), from 0 (ECN)",
+        "source": "https://wetrade.com/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "0 processing fees advertised; provider fees may apply",
+        "source": "https://wetrade.com/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04",
+        "quote": "Some payment methods may be subject to processing fees charged by the relevant payment service provider or merchant."
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "STP",
+            "minDeposit": "USD 10"
+          },
+          {
+            "name": "Standard",
+            "minDeposit": "USD 10"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "USD 1000"
+          },
+          {
+            "name": "Islamic",
+            "minDeposit": "USD 100 (or equivalent)"
+          }
+        ],
+        "source": "https://wetrade.com/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5",
+          "WeTrade Social (copy trading)",
+          "Mobile app",
+          "MAM"
+        ],
+        "source": "https://www.wetrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD"
+        ],
+        "source": "https://wetrade.com/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "phone +248 4327668",
+            "email support@wetradesc.com"
+          ]
+        },
+        "source": "https://www.wetradesc.com",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Haiti",
+          "Iran",
+          "Suriname",
+          "North Korea",
+          "Puerto Rico",
+          "Cyprus",
+          "Syria",
+          "Cuba",
+          "Russia",
+          "Belarus",
+          "Sudan",
+          "Australia",
+          "EU member countries",
+          "United Kingdom",
+          "Malaysia"
+        ],
+        "source": "https://www.wetrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "note": "120+ instruments across forex, metals, energies, indices, stocks, crypto"
+        },
+        "source": "https://www.wetrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "USDT",
+          "Local deposit (selected countries)",
+          "UnionPay transfer"
+        ],
+        "source": "https://wetrade.com/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "USDT",
+          "Local withdrawal (selected countries)",
+          "UnionPay transfer"
+        ],
+        "source": "https://wetrade.com/deposits-and-withdrawals",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "STP"
+        },
+        {
+          "name": "Standard"
+        },
+        {
+          "name": "ECN"
+        },
+        {
+          "name": "Islamic"
+        }
+      ],
+      "source": "http://www.wetradesc.com/trading-conditions/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "USD 10 (homepage); trading-conditions page shows USD 100 initial deposit summary",
+        "source": "https://www.wetradesc.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Minimum Deposit 10 USD"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market execution",
+        "source": "https://wetrade.com/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "minLot": {
+        "value": 0.01,
+        "source": "https://wetrade.com/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://www.wetrade.com",
+        "checkedAt": "2026-11-04",
+        "quote": "WeTrade Social"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://wetrade.com/trading-accounts",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:2000"
+          }
+        ],
+        "source": "https://wetrade.com/trading-accounts",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Agias Fylaxeos & Zinonos Rossidi 2, 2nd floor, 3083 Limassol, Cyprus (WeTrade International CY Limited registered address)",
+        "source": "https://www.wetrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

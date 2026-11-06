@@ -144,9 +144,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.8,
-      "reviews": 70,
+      "reviews": 64,
       "url": "https://www.trustpilot.com/review/blazemarkets.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -156,9 +156,9 @@
         "platform": "Trustpilot",
         "score": 4.8,
         "maxScore": 5,
-        "reviewCount": 70,
+        "reviewCount": 64,
         "url": "https://www.trustpilot.com/review/blazemarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -198,10 +198,60 @@
     "commonComplaints": [],
     "complaintsBasis": {
       "criticalReviews": 1,
-      "reviewsRead": 67,
+      "reviewsRead": 61,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT4"
+        ],
+        "source": "https://blazemarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "60+ pairs"
+        },
+        "source": "https://blazemarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Wire transfer",
+          "Cryptocurrency"
+        ],
+        "source": "https://blazemarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$100"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$250"
+        }
+      ],
+      "source": "https://blazemarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "wire transfer",
+          "cryptocurrency"
+        ],
+        "source": "https://blazemarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

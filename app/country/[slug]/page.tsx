@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import { buildMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Shield, Award, TrendingUp, CheckCircle, AlertTriangle, ChevronRight, ExternalLink, Star, Globe } from 'lucide-react';
@@ -25,19 +26,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const country = getCountryBySlug(params.slug);
   if (!country) return {};
 
-  return {
+  return buildMetadata({
+    path: `/country/${country.slug}/`,
     title: country.metaTitle,
     description: country.metaDescription,
     keywords: `best forex brokers ${country.name}, ${country.regulator} regulated brokers, forex trading ${country.name} 2026`,
-    alternates: {
-      canonical: `/country/${country.slug}/`,
-    },
-    openGraph: {
-      title: country.metaTitle,
-      description: country.metaDescription,
-      url: `/country/${country.slug}/`,
-    },
-  };
+  });
 }
 
 export default function CountryPage({ params }: PageProps) {

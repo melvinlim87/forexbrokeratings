@@ -1,0 +1,381 @@
+{
+  "slug": "versus-trade",
+  "name": "Versus Trade",
+  "type": "broker",
+  "logo": "",
+  "website": "https://versus.trade",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MetaTrader 5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "Versus Trade Ltd (Saint Lucia, reg. 2024-00586)",
+      "licenseNumber": "GB25204646",
+      "status": "unverified",
+      "source": "https://versus.trade/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-04",
+      "note": "the licence is stated by the broker; not confirmed on the regulator register"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSC Mauritius",
+    "platforms": "MetaTrader 5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSC Mauritius"
+  ],
+  "auditStatus": "unverified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.5,
+      "reviews": 187,
+      "url": "https://www.trustpilot.com/review/versus.trade",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 187,
+        "url": "https://www.trustpilot.com/review/versus.trade",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Response time from the helpdesk and payment",
+        "source": "Trustpilot",
+        "date": "3 Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae9387c72cb9185a68bf393"
+      },
+      {
+        "text": "Rejecting all documents without disclosing the reason why is simply unprofessional !! Terrible service",
+        "source": "Trustpilot",
+        "date": "29 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae34cc2f96a448156a2d04a"
+      },
+      {
+        "text": "very good and fast feedback from customer service name irina...",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae07c38a0b50973c22555ac"
+      },
+      {
+        "text": "nice,fast withdrawal,helpful support,solve my problem instantly",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae05f122b824a98a0b9f77f"
+      }
+    ],
+    "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 6 of 11 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)",
+      "Withdrawal delays or refusals: 3 of 11 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)"
+    ],
+    "complaintsBasis": {
+      "platform": "Trustpilot",
+      "criticalReviews": 11,
+      "from": "2026-03-18",
+      "to": "2026-10-29",
+      "themes": {
+        "scam": 6,
+        "withdrawal": 3
+      },
+      "reviewsRead": 120,
+      "offTopicSkipped": 26,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Standard: spreads from 0.4 pips, $0 commission; Cent: from 1.4 pips, $0 commission",
+        "source": "https://versus.trade/standard-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "inactivityFee": {
+        "value": "May charge a fee after 90 days of inactivity per website rules",
+        "source": "https://versus.trade/wp-content/uploads/2025/05/Client-Agreement-Versus-Trade.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "inactive"
+      },
+      "depositFee": {
+        "value": "0% commission on all methods",
+        "source": "https://versus.trade/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "0% commission on all methods",
+        "source": "https://versus.trade/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$10"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "$10"
+          }
+        ],
+        "source": "https://versus.trade/standard-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5 (Windows, macOS, Android, iOS, WebTerminal)"
+        ],
+        "source": "https://versus.trade",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "MYR",
+          "USC (Cent)"
+        ],
+        "source": "https://versus.trade/standard-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Thai QR/PromptPay and Thai banks",
+          "LaoQR and Lao banks",
+          "GCash",
+          "Maya",
+          "Malaysian FPX/e-wallets/banks",
+          "VietQR and Vietnamese banks/wallets",
+          "QRIS",
+          "Crypto (BTC, ETH, USDT, USDC, XRP, TRX, LTC, BNB)",
+          "ByBit"
+        ],
+        "source": "https://versus.trade/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Same local payment methods and crypto as deposits (page lists one set)"
+        ],
+        "source": "https://versus.trade/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": "Forex, Commodities, Stocks, Indices, Crypto CFDs, Versus pairs CFD (counts not stated)"
+        },
+        "source": "https://versus.trade",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "USA",
+          "Canada",
+          "Iran",
+          "Myanmar",
+          "North Korea",
+          "EU/EEA countries",
+          "United Kingdom",
+          "Russia",
+          "Belarus"
+        ],
+        "source": "https://versus.trade/legal-documents/",
+        "checkedAt": "2026-11-04",
+        "quote": "do not offer services to residents of certain jurisdictions"
+      }
+    },
+    "apps": {
+      "googlePlay": {
+        "url": "https://play.google.com/store/apps/details?id=com.versus.trade",
+        "rating": 3.81,
+        "ratingCount": 168,
+        "checkedAt": "2026-11-04"
+      },
+      "appStore": {
+        "url": "https://apps.apple.com/ua/app/versus-trade/id6751715029",
+        "rating": 5,
+        "ratingCount": 3,
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$10",
+          "spreadFrom": "0.4 pips",
+          "commission": "$0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MetaTrader 5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "MYR"
+          ]
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$10",
+          "spreadFrom": "1.4 pips",
+          "commission": "$0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MetaTrader 5"
+          ],
+          "baseCurrencies": [
+            "USC"
+          ]
+        }
+      ],
+      "source": "https://versus.trade/standard-accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "0% commission shown for every listed method",
+        "source": "https://versus.trade/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Most methods instant to 30 min; some up to 1-2 days; bank card withdrawals credited by bank in 1-7 business days",
+        "source": "https://versus.trade/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "LaoQR",
+          "PromptPay",
+          "Thai QR",
+          "VietQR",
+          "QRIS",
+          "FPX",
+          "GCash",
+          "Maya",
+          "ShopeePay",
+          "GrabPay",
+          "Boost",
+          "ViettelPay",
+          "ZaloPay",
+          "MoMo",
+          "Touch 'n Go",
+          "ByBit",
+          "BTC",
+          "ETH",
+          "USDT",
+          "USDC",
+          "LTC",
+          "BNB",
+          "TRX",
+          "XRP",
+          "local bank transfers (Laos, Thailand, Vietnam, Malaysia)"
+        ],
+        "source": "https://versus.trade/deposits-and-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Principal / counterparty to each trade; market execution",
+        "source": "https://versus.trade/wp-content/uploads/2025/12/Best-Execution-Policy-Versus-Trade.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "deals with its Clients as a principal"
+      },
+      "minLot": {
+        "value": 0.01,
+        "source": "https://versus.trade/standard-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://versus.trade/",
+        "checkedAt": "2026-11-04",
+        "quote": "Copy trading page linked in navigation"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://versus.trade/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:2000"
+          }
+        ],
+        "source": "https://versus.trade/standard-accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Headline 'up to 75% from spread'; full rates in Partner Area only",
+        "source": "https://versus.partners",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Levels depend on active clients and network volume; commission paid daily for closed orders; excludes USA, Canada, UK, Europe, Russia and other restricted residents",
+        "source": "https://versus.partners",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "Master IB",
+          "Regional Representative",
+          "Payment Agent"
+        ],
+        "source": "https://versus.partners",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://versus.partners"
+    },
+    "promotions": [
+      {
+        "title": "100% Deposit Bonus",
+        "type": "bonus",
+        "terms": "Opt in, then deposit; bonus matches deposit up to $500 total. Bonus not withdrawable and removed proportionally on withdrawal; opting out cancels it.",
+        "eligible": "All trading account types; opt-in before deposit",
+        "excluded": "Residents of USA, Canada, UK, EU/EEA, Russia, Belarus, Iran, Myanmar, North Korea and others",
+        "validUntil": "Bonus expires 60 days after receipt; no ",
+        "source": "https://versus.trade/deposit-bonus-100/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Trading Horror Story contest ($1,000)",
+        "type": "contest",
+        "terms": "Facebook-based contest with 12 winners; entry via promotions page; no detailed terms seen.",
+        "source": "https://versus.trade",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "headquarters": {
+        "value": "Unit 1, La Place Creole, Rodney Bay Village, Gros Islet, Saint Lucia",
+        "source": "https://versus.trade/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

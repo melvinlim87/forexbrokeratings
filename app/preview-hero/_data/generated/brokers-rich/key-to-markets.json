@@ -6,7 +6,7 @@
   "rating": 5,
   "reviews": "verified investigation",
   "type": "broker",
-  "description": "Key to Markets is a broker with an FSC Mauritius license that we have not yet confirmed, offering cTrader alongside MT4 and MT5, making it one of the few budget-friendly brokers with cTrader support. Founded in 2012, KTM provides access to 200+ instruments with raw spreads from 0.1 pips on EUR/USD and a $6/lot round-turn commission. The $100 minimum deposit and 1:500 leverage make it accessible to traders with smaller accounts. However, its FSC Mauritius license, not yet confirmed, would offer limited investor protection compared to top-tier regulators like the FCA or ASIC. Multiple account types cater to different trader profiles.",
+  "description": "Key To Markets is a Mauritius-based broker not intended for UK or EU residents. Its Mauritian licence is claimed and not confirmed, and its former UK FCA authorisation was cancelled in October 2024. Trustpilot shows 4.6 from 319 reviews.",
   "fullReview": "Key to Markets fills a niche for traders who want cTrader access without the higher minimum deposits of larger brokers. The $100 minimum and 1:500 leverage are attractive for smaller accounts. However, its only license, from FSC Mauritius, is not yet confirmed, which is a significant limitation — traders should be aware that their funds lack the protections offered by FCA, ASIC, or CySEC-regulated brokers. Brand recognition and market presence are also limited.",
   "_provenance": {
     "sources": [
@@ -188,18 +188,18 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.6,
-      "reviews": 320,
+      "reviews": 319,
       "url": "https://www.trustpilot.com/review/keytomarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.6,
         "maxScore": 5,
-        "reviewCount": 320,
+        "reviewCount": 319,
         "url": "https://www.trustpilot.com/review/keytomarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -253,7 +253,7 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Mauritius",
@@ -328,10 +328,52 @@
         "value": [
           "MetaTrader 4",
           "MetaTrader 5",
-          "MT5 WebTerminal"
+          "MetaTrader 5 Web Terminal"
         ],
         "source": "https://www.keytomarkets.com",
-        "checkedAt": "2026-10-22"
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "SWIFT transfer (USD)",
+          "SEPA transfer (EUR)",
+          "Mastercard",
+          "Visa",
+          "PIX",
+          "Skrill",
+          "STICPAY",
+          "UnionPay",
+          "Crypto",
+          "Korapay",
+          "Payretailers"
+        ],
+        "source": "https://keytomarkets.com/trading-conditions/deposit-methods/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "SWIFT transfer (USD)",
+          "SEPA transfer (EUR)",
+          "PIX",
+          "Skrill",
+          "STICPAY",
+          "UnionPay",
+          "Crypto",
+          "Korapay",
+          "Payretailers"
+        ],
+        "source": "https://keytomarkets.com/trading-conditions/withdrawal-methods/",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "USA",
+          "Iran",
+          "North Korea",
+          "UK and EU residents (not intended)"
+        ],
+        "source": "https://www.keytomarkets.com",
+        "checkedAt": "2026-11-04"
       }
     },
     "group": [
@@ -347,6 +389,184 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/254900OLSDNUH52WP943"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Cent",
+          "minDeposit": "$10 (max deposit $500)",
+          "spreadFrom": "1.0 pips",
+          "commission": "$0",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT5"
+          ],
+          "notes": "Africa and Latin America only; not swap-free"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$50",
+          "spreadFrom": "1.0 pips",
+          "commission": "$0",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Swap-free available (terms apply)"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$50",
+          "spreadFrom": "raw market spread",
+          "commission": "$7 per lot (round turn)",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "notes": "Not swap-free"
+        }
+      ],
+      "source": "https://www.keytomarkets.com/trading-accounts/",
+      "checkedAt": "2026-11-04",
+      "quote": "Minimum deposit $10 / $50 / $50"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Deposits: cards, e-wallets, PIX instant; crypto up to 30 min; SEPA 1 business day; SWIFT 2-4 working days. Withdrawals: PIX/UnionPay/Korapay/Payretailers instant; Skrill/STICPAY and SEPA 1 business day; crypto up to 30 min; SWIFT 2-4 working days",
+        "source": "https://keytomarkets.com/trading-conditions/withdrawal-methods/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Skrill",
+          "STICPAY",
+          "UnionPay",
+          "PIX",
+          "Korapay",
+          "Payretailers",
+          "Crypto",
+          "SWIFT",
+          "SEPA"
+        ],
+        "source": "https://keytomarkets.com/trading-conditions/deposit-methods/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "True ECN, no dealing desk",
+        "source": "https://www.keytomarkets.com/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": "Copy Trading and PAMM offered",
+        "source": "https://www.keytomarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "vps": {
+        "value": "VPS service offered (VPS Policy published)",
+        "source": "https://www.keytomarkets.com/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "scalping": {
+        "value": true,
+        "source": "https://www.keytomarkets.com/trading-accounts/",
+        "checkedAt": "2026-11-04",
+        "quote": "scalping, news trading, and VPS use"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.keytomarkets.com/trading-accounts/",
+        "checkedAt": "2026-11-04",
+        "quote": "Swap-free: Standard account only (terms apply)"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Key to Markets International Limited (FSC Mauritius)",
+            "retail": "1:500"
+          }
+        ],
+        "source": "https://www.keytomarkets.com/trading-accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Up to $15 per standard lot; up to 50% performance fees via Copy & PAMM",
+        "source": "https://partners.keytomarkets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "Multi-tier affiliate",
+          "Sub-affiliate commissions",
+          "Copy/PAMM performance-fee share"
+        ],
+        "source": "https://partners.keytomarkets.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://partners.keytomarkets.com/"
+    },
+    "promotions": [
+      {
+        "title": "Key to Savings Account",
+        "type": "other",
+        "terms": "Savings product advertised at 3% annual interest paid monthly, no withdrawal fees or limits, instant access",
+        "eligible": "not stated",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.keytomarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": 2010,
+        "source": "https://www.keytomarkets.com/about/",
+        "checkedAt": "2026-11-04"
+      },
+      "headquarters": {
+        "value": "Registered address: 6th floor, Tower 1, Nexteracom Building, Ebene 72201, Mauritius; office in Mexico City",
+        "source": "https://www.keytomarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2014",
+          "event": "Launched ECN infrastructure.",
+          "source": "https://www.keytomarkets.com/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2015",
+          "event": "Introduced copy trading.",
+          "source": "https://www.keytomarkets.com/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2016",
+          "event": "Launched a PAMM investment solution.",
+          "source": "https://www.keytomarkets.com/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2020",
+          "event": "Obtained FSC Mauritius regulatory approval.",
+          "source": "https://www.keytomarkets.com/about/",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2022",
+          "event": "Opened an office in Mexico City to expand in LATAM.",
+          "source": "https://www.keytomarkets.com/about/",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

@@ -146,7 +146,7 @@
       "rating": 4.3,
       "reviews": 38,
       "url": "https://www.trustpilot.com/review/defcofx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -155,7 +155,7 @@
         "maxScore": 5,
         "reviewCount": 38,
         "url": "https://www.trustpilot.com/review/defcofx.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -207,6 +207,16 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "payments": {
+      "minDeposit": {
+        "value": "From $250",
+        "source": "https://www.defcofx.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Account from $250"
+      }
+    }
   }
 }

@@ -22,7 +22,6 @@
     "40+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -161,7 +160,7 @@
       "rating": 2.5,
       "reviews": 5,
       "url": "https://www.trustpilot.com/review/thecribmarket.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -170,7 +169,7 @@
         "maxScore": 5,
         "reviewCount": 5,
         "url": "https://www.trustpilot.com/review/thecribmarket.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -206,6 +205,69 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "Web Trading"
+        ],
+        "source": "https://www.thecribmarket.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "forex",
+            "metals",
+            "stock CFDs",
+            "indices",
+            "energies",
+            "commodities"
+          ]
+        },
+        "source": "https://www.thecribmarket.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "minDeposit": "$500"
+        },
+        {
+          "name": "Standard"
+        },
+        {
+          "name": "Elite"
+        },
+        {
+          "name": "Primary"
+        },
+        {
+          "name": "Pro"
+        },
+        {
+          "name": "Cent"
+        }
+      ],
+      "source": "https://www.thecribmarket.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Crypto",
+          "Wire"
+        ],
+        "source": "https://www.thecribmarket.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

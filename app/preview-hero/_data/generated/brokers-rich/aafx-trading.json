@@ -12,8 +12,8 @@
   "tradingInstruments": 200,
   "regulations": [],
   "bestFor": "Best for High-Leverage Offshore Trading with Zero Commission",
-  "description": "AAFX Trading is an offshore forex broker established around 2014, registered in St. Vincent and the Grenadines. The broker offers ECN-style tight spreads from 0.5 pips on EUR/USD with zero commission across all account types, and extremely high leverage up to 1:2000. AAFX targets traders in Asia, the Middle East, and Africa with generous bonuses including a 30% welcome bonus. MT4 platform with full EA support.",
-  "fullReview": "AAFX Trading stands out for offering ECN spreads from 0.5 pips with zero commission — a rare combination. Leverage up to 1:2000 is among the highest available. However, the offshore SVG registration provides minimal regulatory protection. No Tier-1 regulation, no investor compensation scheme. Company ownership is opaque. The 30% welcome bonus is attractive but comes with conditions. Best suited for experienced traders who understand and accept the risks of offshore trading.",
+  "description": "AAFX Trading is listed as a St. Vincent and the Grenadines company with no financial regulator licence. A Spanish regulator warning from 2019 names its domain, and its site could not be checked, so its operating status is unconfirmed.",
+  "fullReview": "AAFX Trading is an offshore forex broker, listed as operated by AAFX Trading Company Ltd, a company registered in St. Vincent and the Grenadines, with a headquarters in Kingstown. It is listed as founded in 2014, with representative offices in Australia and Hong Kong. The broker's website, aafxtrading.com, returned an HTTP 403 error to automated checks as of November 2026, so none of its claims could be read directly. Everything below should be treated as unverified listing information, not as confirmed account terms.\n\nNo financial regulator licence is listed for AAFX Trading. The entity is recorded as an international business company registration, with no licence number. A company registration is not a financial licence and does not bring supervision of client money. The broker is described as holding client funds in segregation, but that is unverified, and there is no regulator to audit it.\n\nThere is a regulator warning on record. The Spanish securities regulator published a warning notice on 4 November 2019 that lists the domain aafxtrading.com among unauthorised firms.\n\nOn operating status, the available note says a site exists and that its Trustpilot page showed one review in the last 12 months. The current operating status could not be confirmed. No Trustpilot rating or total review count was collected, so there is no user-feedback figure to report.\n\nListings show the following trading terms, none of them verified against an official document. Leverage is listed at up to 1:2000, the minimum deposit is 100, and the platform is MT4. Listings also show about 200 instruments covering forex, commodities, indices, stocks and cryptocurrencies, and base currencies of USD and EUR. A spread of from 0.5 pips (ECN) and zero commission appear in listings, but spreads and commissions could not be verified. The execution model is described inconsistently as ECN or market maker, so the way orders are handled is unclear. US residents are listed as a restricted region, and the broker targets clients in Asia, the Middle East and Africa. Very high leverage such as 1:2000 raises the risk of fast losses.\n\nA 30% welcome bonus appears in the features listed for the broker, but no promotion terms were found, so the conditions for withdrawing bonus funds are unknown. No payment methods, withdrawal terms, client protection scheme or IB programme details were verified.\n\nGiven the lack of a financial licence, the regulator warning and the unconfirmed operating status, anyone considering AAFX Trading should first confirm on the broker's own site who the contracting company is, whether the service still operates and how withdrawals work. Prefer brokers whose licences you can confirm on a regulator register.",
   "spreads": "From 0.5 pips (ECN)",
   "leverage": "Up to 1:2000",
   "features": [
@@ -154,10 +154,14 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.4,
+      "rating": 0,
       "reviews": 76,
       "url": "https://www.trustpilot.com/review/aafxtrading.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=9198"
+      ]
     },
     "commonComplaints": [
       "Reviewers alleging a scam or fraud: 10 of 19 one- and two-star Trustpilot reviews (Mar 2020 – Dec 2024)",
@@ -165,16 +169,7 @@
       "Slippage, price spikes or poor execution: 6 of 19 one- and two-star Trustpilot reviews (Mar 2020 – Dec 2024)",
       "Spreads, fees or hidden charges: 5 of 19 one- and two-star Trustpilot reviews (Mar 2020 – Dec 2024)"
     ],
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 2.4,
-        "maxScore": 5,
-        "reviewCount": 76,
-        "url": "https://www.trustpilot.com/review/aafxtrading.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "I've been with them for more than five years. I love that you can have as many demo accounts before switching to live. I know because I've blown dozens. …",
@@ -224,7 +219,7 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "faqData": [
     {
@@ -309,7 +304,17 @@
     "spreadEURUSD": "From 0.5 pips (ECN)",
     "executionModel": "ECN / STP / Direct Market Access"
   },
-  "regulatoryWarnings": [],
+  "regulatoryWarnings": [
+    {
+      "date": "2019-11-04",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists aafxtrading.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.aafxtrading.com",
+      "kind": "unauthorised",
+      "domain": "aafxtrading.com",
+      "fromWarningList": true
+    }
+  ],
   "operationalStatus": "unknown",
   "statusNote": "A site at aafxtrading.com exists (403 to bots) and has a Trustpilot page with only 1 review in the last 12 months. Current operating status could not be confirmed.",
   "verification": {

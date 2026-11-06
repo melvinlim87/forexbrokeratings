@@ -23,7 +23,6 @@
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -154,23 +153,29 @@
   "operationalStatus": "ceased",
   "statusNote": "A 2026 review reports a notice on the InvestMarkets website that its Belize licence was voluntarily surrendered and services ended on 30 September 2024; The site blocks automated access, so the notice was not read directly.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2022-03-07",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists investmarkets.com on its investor warning list.",
+      "source": "https://www.iosco.org/i-scan/?id=20641",
+      "kind": "unauthorised",
+      "domain": "investmarkets.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 1.3,
-      "reviews": 86,
+      "rating": 0,
+      "reviews": 87,
       "url": "https://www.trustpilot.com/review/investmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=20641"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 1.3,
-        "maxScore": 5,
-        "reviewCount": 86,
-        "url": "https://www.trustpilot.com/review/investmarkets.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "AVOID. Was scammed badly! I found out the owner of Investmarkets is a Mr. Constantinos Zertalis. He lives in Cyprus. He appears to be a legitimate businessman but actually runs the company as a sideline. …",
@@ -224,6 +229,6 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

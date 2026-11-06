@@ -19,8 +19,8 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "Axiory is an award-winning multi-asset broker established in 2012, offering ECN trading through MT4, MT5, and cTrader. The Nano account provides raw spreads from 0.2 pips on EUR/USD with a competitive $6 round-turn commission. Axiory recently expanded to include soft commodities (coffee, sugar, soybeans) and ETFs, making it one of the more diverse offshore brokers. With a $10 minimum deposit on Nano accounts and up to 1:500 leverage, it caters to active traders seeking low-cost execution through its offshore entities. A Cyprus company handles card processing, and the group also owns L.F. International Investment Limited, a CySEC-licensed investment firm (271/15).",
-  "fullReview": "Axiory is an award-winning multi-asset broker established in 2012, offering ECN trading with competitive spreads.",
+  "description": "Axiory is an offshore broker run by Axiory Global Ltd in Belize, whose FSC Belize registration was confirmed as active in October 2026. It does not serve EU, UK, US or Canadian retail clients. Accounts start at 10 USD and offer MT4, MT5 and cTrader.",
+  "fullReview": "Axiory is a multi-asset broker whose trading entity for most clients is Axiory Global Ltd, with a registered address in Belize City, Belize. The firm's about page says the brand was conceived in 2011, and its history section records licensing in 2013. Axiory Global Limited owns the Axiory trademark, and Tradit Limited is also authorised to use the name. It is an offshore broker that does not serve EU or EEA, UK, US or Canadian clients, and the promotion terms also exclude Japan.\n\nOn regulation, the registrations confirmed from regulator registers are FSC Belize and CySEC. The Belize Financial Services Commission register lists Axiory Global Ltd under number 4496214 with an active status, matching the number the broker gives, and the licence types include trading in securities as agent and as principal. A Cyprus entity, L.F. Investment Limited, is listed as an active CySEC-supervised investment firm on the ESMA register and was authorised on 4 June 2015. The register shows the firm and not the number, and the broker calls it L.F. International Investment Limited, so the licence number 271/15 could not be matched. The Mauritius licence (Global Business Licence GB21026376, held by Tradit Limited) is claimed and not confirmed, because the register was blocked by bot protection and we did not bypass it. A Belize registration is a lower-tier regime than the EU or UK, so check which entity your account is opened with. No regulator warnings or news items for Axiory were found.\n\nOn client protection, the Axiory Global Ltd terms and conditions say the firm offers negative balance protection and that client assets are segregated from its own. These are statements in the broker's own document and we have not tested them.\n\nThe comparison page lists five account types as of 4 November 2026. Nano, Standard, Max and Zero each show a 10 USD minimum deposit. Alpha is an MT5-only account with commission from 1.5 USD per lot and no hedging or Islamic option. Leverage is listed as up to 1:500, with caps that differ by account. Hedging is allowed and an Islamic swap-free option is available on the other four. Base currencies are EUR and USD, and the minimum lot is 0.01 for forex. Platforms are MetaTrader 4, MetaTrader 5, cTrader and the Axiory App. Axiory lists about 350 instruments.\n\nCosts are partly verified. The comparison page lists average spreads and commissions by account, with commission of 6 USD per lot on Nano forex and none on Standard and Max forex. On Zero, commission is set for selected pairs in a linked document and is 6 USD per lot on other instruments. EUR/USD spreads are listed from 0.2 pips. These are page figures, not tested spreads. Deposits by card, bank transfer and Walletory carry no fee, while withdrawals under 200 USD or EUR cost 10 USD or EUR, and 20 USD through ThunderX Pay. Card deposits are instant, bank transfers take 3 to 10 business days, ThunderX Pay deposits take up to 15 minutes, and bank and Visa withdrawals take 3 to 10 business days. Listed payment methods are Visa, JCB, UnionPay, bank transfer, ThunderX Pay and Walletory. An inactivity fee was not found.\n\nPromotions on 4 November 2026 include higher gold leverage on Max accounts at qualifying equity of 2,000 USD or less, which must be enabled in the client portal and excludes restricted countries, and a Summer Bonus Campaign whose terms we did not read. The partnership page describes a multi-tier IB programme on the Max account, paying 6 to 10 USD per lot on MT4 and cTrader according to monthly volume tiers, with commissions paid daily.\n\nWe have no dated review-site figures for Axiory, so we make no claim about client satisfaction. Axiory may suit traders outside the restricted regions who want low minimum deposits and cTrader access and who accept an offshore regulatory regime.",
   "spreads": "From 0.3 pips",
   "leverage": "Up to 1:500",
   "features": [
@@ -238,7 +238,7 @@
       "rating": 2.5,
       "reviews": 69,
       "url": "https://www.trustpilot.com/review/axiory.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -247,7 +247,7 @@
         "maxScore": 5,
         "reviewCount": 69,
         "url": "https://www.trustpilot.com/review/axiory.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -299,7 +299,7 @@
       "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC Belize, FSC Mauritius, CySEC",
@@ -375,6 +375,36 @@
     }
   ],
   "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "AXIORY GLOBAL LTD.",
+        "regulator": "FSC Belize",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://www.axiory.com/Axiory/media/assets/doc/Axiory_Global_Ltd_Terms-Conditions.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "offers clients a negative balance protection"
+        },
+        "segregation": {
+          "value": true,
+          "source": "https://www.axiory.com/Axiory/media/assets/doc/Axiory_Global_Ltd_Terms-Conditions.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "segregated from the assets of AXIORY"
+        }
+      }
+    ],
+    "costs": {
+      "withdrawalFee": {
+        "value": "10 USD/EUR on withdrawals under 200 USD/EUR (20 USD via ThunderX Pay)",
+        "source": "https://www.axiory.com/trading-conditions/funding-methods",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "0 on card, bank transfer and Walletory; others set by provider",
+        "source": "https://www.axiory.com/trading-conditions/funding-methods",
+        "checkedAt": "2026-11-04"
+      }
+    },
     "account": {
       "accountTypes": {
         "value": [
@@ -441,6 +471,235 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800T8I5VC4HS1GR60"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Nano",
+          "minDeposit": "10 USD",
+          "spreadFrom": "Average EURUSD 0.00003 (page figure)",
+          "commission": "6 USD/lot FX",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "cTrader"
+          ],
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ],
+          "notes": "Hedging and Islamic option available"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "10 USD",
+          "spreadFrom": "Average EURUSD 0.00013",
+          "commission": "None on FX",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "cTrader"
+          ],
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ],
+          "notes": "Hedging and Islamic option available"
+        },
+        {
+          "name": "Max",
+          "minDeposit": "10 USD",
+          "spreadFrom": "Average EURUSD 0.0002",
+          "commission": "None on FX",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "cTrader"
+          ],
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ],
+          "notes": "Hedging and Islamic option available"
+        },
+        {
+          "name": "Alpha",
+          "minDeposit": "n/a",
+          "spreadFrom": "n/a",
+          "commission": "From 1.5 USD/lot per instrument",
+          "maxLeverage": "1:1",
+          "platforms": [
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ],
+          "notes": "No hedging, no Islamic option"
+        },
+        {
+          "name": "Zero",
+          "minDeposit": "10 USD",
+          "spreadFrom": "Average EURUSD 0.0",
+          "commission": "Selected pairs per linked PDF; other instruments 6 USD/lot",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "cTrader"
+          ],
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ],
+          "notes": "Hedging and Islamic option available"
+        }
+      ],
+      "source": "https://www.axiory.com/trading-accounts/compare",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Card deposits instant; bank transfer 3-10 business days; ThunderX Pay up to 15 min; bank/Visa withdrawals 3-10 business days",
+        "source": "https://www.axiory.com/trading-conditions/funding-methods",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits 0 on card, bank and Walletory; withdrawals 10 USD/EUR (under 200), ThunderX Pay 20 USD",
+        "source": "https://www.axiory.com/trading-conditions/funding-methods",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "JCB",
+          "UnionPay",
+          "Bank transfer",
+          "ThunderX Pay",
+          "Walletory"
+        ],
+        "source": "https://www.axiory.com/trading-conditions/funding-methods",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 lots (FX)",
+        "source": "https://www.axiory.com/trading-accounts/compare",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://www.axiory.com/trading-accounts/compare",
+        "checkedAt": "2026-11-04",
+        "quote": "Hedging allowed"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.axiory.com/trading-accounts/islamic-accounts",
+        "checkedAt": "2026-11-04",
+        "quote": "Swap-free"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Axiory Global Ltd",
+            "retail": "1:1000 (Nano/Standard/Zero), 1:2000 (Max)"
+          }
+        ],
+        "source": "https://www.axiory.com/trading-accounts/compare",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Max account, USD per lot MT4/cTrader: Bronze 6/3, Silver (100 lots/mo) 7/3.5, Gold (200) 8/4, Platinum (450) 9/4.5, Diamond (650) 10/5",
+        "source": "https://www.axiory.com/partnership",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Commissions paid daily; weekly withdrawals on request; structure exclusive to Max account",
+        "source": "https://www.axiory.com/partnership",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "Multi-tier"
+        ],
+        "source": "https://www.axiory.com/partnership",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.axiory.com/partnership"
+    },
+    "promotions": [
+      {
+        "title": "Gold Leverage up to 1:2000",
+        "type": "other",
+        "terms": "Higher leverage on gold, stepping down as qualifying equity rises; Top Leverage must be enabled in the portal",
+        "eligible": "Max accounts up to 1:2000 at qualifying equity of 2,000 USD or less; Nano/Standard up to 1:1000 at 3,333 USD or less",
+        "excluded": "Wallet and Alpha accounts; residents of restricted countries incl. US, Canada, EU/EEA, Japan",
+        "source": "https://www.axiory.com/promotions/gold-leverage/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Summer Bonus Campaign 2026",
+        "type": "bonus",
+        "terms": "Terms in a separate PDF not read",
+        "source": "https://www.axiory.com/promotions/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2011 (brand conceived)",
+        "source": "https://www.axiory.com/who-we-are/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "headquarters": {
+        "value": "Belize City, Belize (registered address)",
+        "source": "https://www.axiory.com",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "Axiory Global Limited owns the Axiory trademark; Tradit Limited (Mauritius) also authorised under the name",
+        "source": "https://www.axiory.com/who-we-are/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "2013",
+          "event": "Received FSC licensing and launched the MyAxiory client zone.",
+          "source": "https://www.axiory.com/who-we-are/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2018",
+          "event": "Opened a representative office in Dubai and introduced cTrader.",
+          "source": "https://www.axiory.com/who-we-are/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2021",
+          "event": "Became a multi-asset broker and introduced MT5 Alpha and Tera accounts.",
+          "source": "https://www.axiory.com/who-we-are/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2024",
+          "event": "Maximum leverage rose to 1:2000 and the Zero Account was introduced.",
+          "source": "https://www.axiory.com/who-we-are/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "2025",
+          "event": "Launched Clash CFDs and the Premier Club.",
+          "source": "https://www.axiory.com/who-we-are/about-us",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
   }
 }

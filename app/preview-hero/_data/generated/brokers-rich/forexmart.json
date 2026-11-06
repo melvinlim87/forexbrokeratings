@@ -23,7 +23,6 @@
     "Forex, CFDs, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by CySEC",
     "Supports MT4"
   ],
   "cons": [
@@ -151,7 +150,7 @@
       "rating": 1.9,
       "reviews": 13,
       "url": "https://www.trustpilot.com/review/forexmart.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -160,7 +159,7 @@
         "maxScore": 5,
         "reviewCount": 13,
         "url": "https://www.trustpilot.com/review/forexmart.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -214,6 +213,134 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "$15"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "$200"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "$15"
+          },
+          {
+            "name": "Zero Spread",
+            "minDeposit": "$500"
+          }
+        ],
+        "source": "https://www.forexmart.com/account-type",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank transfer",
+          "Skrill",
+          "Neteller",
+          "PayCo",
+          "Qiwi",
+          "Bitcoin",
+          "Bitcoin Cash",
+          "Crypto",
+          "Local bank"
+        ],
+        "source": "https://www.forexmart.com/deposit-withdraw-page",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Bank transfer",
+          "Skrill",
+          "Neteller",
+          "PayCo",
+          "Qiwi",
+          "Bitcoin",
+          "Bitcoin Cash",
+          "Crypto",
+          "Local bank"
+        ],
+        "source": "https://www.forexmart.com/deposit-withdraw-page",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "100+ trading instruments across forex, shares, metals and crypto",
+        "source": "https://www.forexmart.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "$15",
+          "spreadFrom": "1 pip (avg 1.2)",
+          "commission": "None",
+          "maxLeverage": "1:3000"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$200",
+          "spreadFrom": "0.6 pips (avg 0.8)",
+          "commission": "None",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$15",
+          "spreadFrom": "1 pip (avg 1.2)",
+          "commission": "None",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Zero Spread",
+          "minDeposit": "$500",
+          "spreadFrom": "0.0 pips (avg 0.2)",
+          "commission": "From $6",
+          "maxLeverage": "1:200"
+        }
+      ],
+      "source": "https://www.forexmart.com/account-type",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "No deposit fees; withdrawal fees: bank transfer 2.5% (min $2), Skrill 1%, Neteller 2% (min $1, max $30), Bitcoin 0.0002 BTC + $2, crypto 1%, local bank 1.6%",
+        "source": "https://www.forexmart.com/deposit-withdraw-page",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Skrill",
+          "Neteller",
+          "PayCo",
+          "Qiwi",
+          "Bitcoin",
+          "Bitcoin Cash",
+          "Bank transfer"
+        ],
+        "source": "https://www.forexmart.com/deposit-withdraw-page",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "promotions": [
+      {
+        "title": "Sign-up bonus up to $300",
+        "type": "bonus",
+        "terms": "Homepage popup says new sign-ups are eligible for up to $300; conditions, bonus mechanics and end date are not published on the pages read.",
+        "eligible": "New sign-ups",
+        "excluded": "General restrictions: USA, North Korea, Sudan, Syria and some other regions",
+        "validUntil": "ongoing",
+        "source": "https://www.forexmart.com/account-type",
+        "checkedAt": "2026-11-04"
+      }
+    ]
   }
 }

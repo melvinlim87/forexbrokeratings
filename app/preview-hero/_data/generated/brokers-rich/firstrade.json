@@ -160,7 +160,7 @@
       "rating": 1.8,
       "reviews": 53,
       "url": "https://www.trustpilot.com/review/www.firstrade.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -169,7 +169,7 @@
         "maxScore": 5,
         "reviewCount": 53,
         "url": "https://www.trustpilot.com/review/www.firstrade.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -223,7 +223,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -243,5 +243,43 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=FIRSTRADE%20SECURITIES%20INC."
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "instrumentClasses": {
+        "value": [
+          "Stocks",
+          "ETFs",
+          "Options",
+          "Mutual Funds",
+          "Fixed Income"
+        ],
+        "source": "https://www.firstrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/firstrade-invest-trade/id405325225",
+        "rating": 4.71,
+        "ratingCount": 9105,
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Brokerage (Individual/Joint)",
+          "minDeposit": "No Minimums"
+        },
+        {
+          "name": "Retirement (IRA)",
+          "minDeposit": "No Minimums"
+        }
+      ],
+      "source": "https://www.firstrade.com",
+      "checkedAt": "2026-11-04",
+      "quote": "No Minimums, No Inactivity Fees"
+    }
+  }
 }

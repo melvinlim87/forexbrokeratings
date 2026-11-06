@@ -48,7 +48,8 @@ export default function BlogSchema({ title, excerpt, date, slug, category, image
     inLanguage: 'en',
   };
 
-  const breadcrumbSchema = {
+  // Kept for reference; not rendered (see below).
+  const _breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
@@ -62,7 +63,7 @@ export default function BlogSchema({ title, excerpt, date, slug, category, image
         '@type': 'ListItem',
         position: 2,
         name: 'Blog',
-        item: `${baseUrl}/blog`,
+        item: absoluteUrl('/blog/'),
       },
       {
         '@type': 'ListItem',
@@ -79,10 +80,7 @@ export default function BlogSchema({ title, excerpt, date, slug, category, image
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      {/* The visible Breadcrumbs component on the page emits the BreadcrumbList (one list per page). */}
     </>
   );
 }

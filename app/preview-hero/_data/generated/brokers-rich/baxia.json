@@ -23,7 +23,6 @@
     "40+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -163,7 +162,7 @@
       "rating": 4.2,
       "reviews": 254,
       "url": "https://www.trustpilot.com/review/baxiamarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -172,7 +171,7 @@
         "maxScore": 5,
         "reviewCount": 254,
         "url": "https://www.trustpilot.com/review/baxiamarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -228,7 +227,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -248,5 +247,56 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Baxia%20Global%20Ltd"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "MetaTrader 4",
+          "MT4 MultiTerminal",
+          "FIX API"
+        ],
+        "source": "https://www.baxiamarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Bx Standard",
+          "minDeposit": "$10"
+        },
+        {
+          "name": "Bx Zero",
+          "minDeposit": "$1,000"
+        },
+        {
+          "name": "Bx Cent",
+          "minDeposit": "$10"
+        }
+      ],
+      "source": "https://www.baxiamarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa & Mastercard",
+          "AstroPay",
+          "Fasapay",
+          "PayRedeem",
+          "Sticpay",
+          "Neteller",
+          "Skrill",
+          "Perfect Money",
+          "Bank Transfer (SWIFT)",
+          "Local Transfer (JPY, THB, VND, MYR, IDR, INR, ZAR)",
+          "Crypto"
+        ],
+        "source": "https://www.baxiamarkets.com/deposits/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

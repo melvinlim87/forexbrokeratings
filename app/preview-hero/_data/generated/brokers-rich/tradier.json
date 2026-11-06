@@ -174,7 +174,7 @@
       "rating": 2,
       "reviews": 28,
       "url": "https://www.trustpilot.com/review/tradier.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -183,7 +183,7 @@
         "maxScore": 5,
         "reviewCount": 28,
         "url": "https://www.trustpilot.com/review/tradier.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -239,7 +239,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -276,5 +276,37 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=TRADIER%20FUTURES%20%2F%20LAZZARA%20CONSULTING%20INC%20(same%20NFA%20ID)"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "TradingView",
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://tradier.com/trade/forex",
+        "checkedAt": "2026-11-04",
+        "quote": "Forex via IG application; US residents only"
+      },
+      "instrumentCounts": {
+        "value": [
+          "Stocks & options",
+          "Futures",
+          "Crypto",
+          "Forex (85+ pairs, up to 50:1 on majors)"
+        ],
+        "source": "https://tradier.com/trade/forex",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/tradier/id6466657711",
+        "rating": 4.53,
+        "ratingCount": 648,
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

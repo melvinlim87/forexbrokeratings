@@ -219,7 +219,7 @@
       "rating": 1.9,
       "reviews": 555,
       "url": "https://www.trustpilot.com/review/fortrade.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -228,10 +228,18 @@
         "maxScore": 5,
         "reviewCount": 555,
         "url": "https://www.trustpilot.com/review/fortrade.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "It is devastating to discover that a Web3 mobile application used simulated smart contracts to orchestrate a massive theft against me focused on high-yield staking governance tokens. …",
+        "source": "Trustpilot",
+        "date": "23 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6adba03fa075f2a27cfd0d63"
+      },
       {
         "text": "I have always found this company trustworthy and reliable. They give you the correct information and the risks. I have dealt with Josh on a regular basis and he has always been polite and offers help when needed. …",
         "source": "Trustpilot",
@@ -255,24 +263,16 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6a0fa29194c5918318b98ce0"
-      },
-      {
-        "text": "Horrible experience!! Even writing review is not worth it. I created account few month ago and later I decided not to trade. Personal choice. …",
-        "source": "Trustpilot",
-        "date": "20 May 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a0d91f3dc41af892e1836b0"
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 17 of 48 one- and two-star Trustpilot reviews (May 2025 – Jun 2026)"
+      "Reviewers alleging a scam or fraud: 17 of 49 one- and two-star Trustpilot reviews (May 2025 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 48,
+      "criticalReviews": 49,
       "from": "2025-05-30",
-      "to": "2026-06-16",
+      "to": "2026-10-23",
       "themes": {
         "scam": 17
       },
@@ -280,7 +280,7 @@
       "offTopicSkipped": 7,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -400,5 +400,62 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Fortrade%20(DIFC)%20Limited"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Fortrade Limited",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "platforms": {
+        "value": [
+          "Fortrade web platform",
+          "iOS app",
+          "Android app"
+        ],
+        "source": "https://www.fortrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "stocks",
+            "commodities",
+            "crypto",
+            "indices",
+            "US treasuries"
+          ],
+          "total": "500+"
+        },
+        "source": "https://www.fortrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "PayPal",
+          "Apple Pay",
+          "Wire transfer",
+          "Crypto",
+          "UPI",
+          "Skrill",
+          "Neteller"
+        ],
+        "source": "https://www.fortrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

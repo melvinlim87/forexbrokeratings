@@ -1,0 +1,147 @@
+{
+  "slug": "alexis-capital",
+  "name": "Alexis Capital",
+  "type": "broker",
+  "logo": "",
+  "website": "https://alexis.capital",
+  "headquarters": "Mahe, Seychelles (registered office)",
+  "founded": null,
+  "platforms": [
+    "MT5",
+    "Alexis Capital platform",
+    "Simplex"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "ALEXIS CAPITAL LIMITED",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT5, Alexis Capital platform, Simplex"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Sprout",
+            "minDeposit": "$500"
+          },
+          {
+            "name": "Horizon",
+            "minDeposit": "$5,000"
+          },
+          {
+            "name": "Summit",
+            "minDeposit": "$25,000"
+          },
+          {
+            "name": "Cascade",
+            "minDeposit": "$50,000"
+          },
+          {
+            "name": "Aurora",
+            "minDeposit": "$250,000"
+          }
+        ],
+        "source": "https://alexis.capital/account-overview/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Alexis Capital platform",
+          "Simplex Platform",
+          "MetaTrader 5",
+          "TipRanks",
+          "Cooma Social"
+        ],
+        "source": "https://alexis.capital",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "commodities",
+            "indices",
+            "equities",
+            "digital asset CFDs"
+          ]
+        },
+        "source": "https://alexis.capital",
+        "checkedAt": "2026-11-04",
+        "quote": "no counts given"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Sprout",
+          "minDeposit": "$500"
+        },
+        {
+          "name": "Horizon",
+          "minDeposit": "$5,000"
+        },
+        {
+          "name": "Summit",
+          "minDeposit": "$25,000"
+        },
+        {
+          "name": "Cascade",
+          "minDeposit": "$50,000"
+        },
+        {
+          "name": "Aurora",
+          "minDeposit": "$250,000"
+        }
+      ],
+      "source": "https://alexis.capital/account-overview/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$250",
+        "source": "https://alexis.capital/deposits/",
+        "checkedAt": "2026-11-04",
+        "quote": "a minimum deposit of just $250"
+      }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:500 (Aurora); 1:50 (Sprout)"
+          }
+        ],
+        "source": "https://alexis.capital/account-overview/",
+        "checkedAt": "2026-11-04",
+        "quote": "leverage up to 1:500"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Room no 6, 01st floor Vairams Exports Zone 6 Providence Industrial Estate Mahe Seychelles (registered office)",
+        "source": "https://alexis.capital",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

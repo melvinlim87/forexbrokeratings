@@ -22,7 +22,6 @@
     "40+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -156,37 +155,37 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.6,
-      "reviews": 24,
+      "rating": 3,
+      "reviews": 26,
       "url": "https://www.trustpilot.com/review/baazex.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.6,
+        "score": 3,
         "maxScore": 5,
-        "reviewCount": 24,
+        "reviewCount": 26,
         "url": "https://www.trustpilot.com/review/baazex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Overall new staff is good I was doing trading from 7 years. Here with baazx 4 months now team and service is batter then last time special shweta who help me to get my stuck transition of $5900 at payment gateway ty team",
+        "text": "I started here as a IB in just few days ago . …",
         "source": "Trustpilot",
-        "date": "12 Sep 2026",
+        "date": "29 Oct 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6aa553b9c3cd82f3afcc86dd"
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae367c50ad1491fc49d7bd2"
       },
       {
-        "text": "Several years ago, I became aware of an online investment platform operating in the cryptocurrency sector. …",
+        "text": "very good brokerage platform fast withdrawal and overall good service provider",
         "source": "Trustpilot",
-        "date": "14 Jun 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a2ec9bdd9e835c4f9c0fd59"
+        "date": "21 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ad8fa2bc434cb7eca2525fd"
       },
       {
         "text": "Extremely disappointing experience. I deposited $1,800 and traded successfully. After growing my account, I submitted a withdrawal request for $3,079.51. …",
@@ -206,27 +205,27 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 10 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
-      "Unhelpful or unresponsive support: 7 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
-      "Reviewers alleging a scam or fraud: 7 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
-      "Platform, app or login problems: 4 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)"
+      "Withdrawal delays or refusals: 9 of 10 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
+      "Unhelpful or unresponsive support: 7 of 10 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
+      "Reviewers alleging a scam or fraud: 6 of 10 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)",
+      "Platform, app or login problems: 3 of 10 one- and two-star Trustpilot reviews (Oct 2025 – Jun 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 12,
+      "criticalReviews": 10,
       "from": "2025-10-02",
-      "to": "2026-06-14",
+      "to": "2026-06-11",
       "themes": {
-        "withdrawal": 10,
+        "withdrawal": 9,
         "support": 7,
-        "scam": 7,
-        "platform": 4
+        "scam": 6,
+        "platform": 3
       },
-      "reviewsRead": 20,
-      "offTopicSkipped": 3,
+      "reviewsRead": 21,
+      "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -253,5 +252,54 @@
       ],
       "source": "https://search.gleif.org/#/record/984500C7B5FD080B8E67"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "WebTrader",
+          "Mobile app"
+        ],
+        "source": "https://www.baazex.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "_classesOnly": [
+            "stocks",
+            "crypto",
+            "indices",
+            "commodities",
+            "forex",
+            "etfs"
+          ],
+          "total": "1000+ CFDs"
+        },
+        "source": "https://www.baazex.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "From $50",
+        "source": "https://www.baazex.com",
+        "checkedAt": "2026-11-04",
+        "quote": "From $50 minimum deposit"
+      },
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Mastercard",
+          "Visa",
+          "Neteller",
+          "USDT",
+          "Skrill",
+          "Wire transfer"
+        ],
+        "source": "https://www.baazex.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

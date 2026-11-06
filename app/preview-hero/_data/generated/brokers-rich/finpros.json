@@ -174,19 +174,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.1,
-      "reviews": 20,
+      "rating": 3.4,
+      "reviews": 19,
       "url": "https://www.trustpilot.com/review/finpros.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.1,
+        "score": 3.4,
         "maxScore": 5,
-        "reviewCount": 20,
+        "reviewCount": 19,
         "url": "https://www.trustpilot.com/review/finpros.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -199,20 +199,20 @@
         "url": "https://www.trustpilot.com/reviews/69852495f67f23d65a1aebf5"
       },
       {
-        "text": "Support is lazy and they don't entertain if you ask any question. So how can you move forward with an order? Do not trust this Fin service. Do not use!",
-        "source": "Trustpilot",
-        "date": "18 Jan 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/696cf3db07fa6ca7efab3449"
-      },
-      {
         "text": "excellent customer experience , good spreads, nice account types",
         "source": "Trustpilot",
         "date": "15 Oct 2025",
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/68ef5e371afc9bcfdef051b4"
+      },
+      {
+        "text": "STAY AWAY FROM THEM!!! Put in a withdrawal request. I had an account manager who called herself Melanie, all of a sudden she decided she was no longer my account manager and wouldn't deal with any request for withdrawal. …",
+        "source": "Trustpilot",
+        "date": "15 Mar 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/67d59836c5150fa0a6d12763"
       },
       {
         "text": "FinPros has good spreads, great service and fast withdrawals. I would recommend this for other traders trade with FinPros",
@@ -226,15 +226,15 @@
     "commonComplaints": [],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 4,
+      "criticalReviews": 3,
       "from": "2024-04-10",
-      "to": "2026-01-18",
+      "to": "2025-03-15",
       "themes": {},
-      "reviewsRead": 14,
+      "reviewsRead": 13,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -261,5 +261,51 @@
       ],
       "source": "https://search.gleif.org/#/record/894500VJDW8HKD8WVN51"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "Social Trading"
+        ],
+        "source": "https://www.finpros.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "listed",
+          "metals": "listed",
+          "energy": "listed",
+          "indices": "listed",
+          "shares": "listed",
+          "crypto": "listed"
+        },
+        "source": "https://www.finpros.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Cent",
+          "minDeposit": "$10"
+        },
+        {
+          "name": "ClassiQ",
+          "minDeposit": "$50"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$500"
+        },
+        {
+          "name": "Raw+",
+          "minDeposit": "$2,000"
+        }
+      ],
+      "source": "https://www.finpros.com",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

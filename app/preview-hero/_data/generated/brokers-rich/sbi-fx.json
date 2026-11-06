@@ -185,5 +185,31 @@
         }
       ]
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "instrumentCounts": {
+        "value": {
+          "forex": 34
+        },
+        "source": "https://www.sbifxt.co.jp",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "SBI FXTRADE"
+        },
+        {
+          "name": "Tsumitate foreign currency"
+        },
+        {
+          "name": "SBI Bitcoin FX"
+        }
+      ],
+      "source": "https://www.sbifxt.co.jp",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

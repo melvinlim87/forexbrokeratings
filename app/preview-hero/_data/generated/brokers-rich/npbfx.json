@@ -26,7 +26,6 @@
     "40 FX pairs, CFDs on indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -152,5 +151,68 @@
   },
   "quickStats": {},
   "statusNote": "The footer names no financial regulator.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Master",
+            "minDeposit": "10 USD / 10 EUR / 500 RUB"
+          },
+          {
+            "name": "Expert",
+            "minDeposit": "5,000 USD / 5,000 EUR / 300,000 RUB"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "50,000 USD / 50,000 EUR / 3,000,000 RUB"
+          }
+        ],
+        "source": "https://www.nmarkets.org/trading/account_types/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4 (Windows, Android, iOS, web terminal)"
+        ],
+        "source": "https://www.nmarkets.org",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 38,
+          "classes": [
+            "metals",
+            "energy",
+            "indices",
+            "crypto",
+            "stocks"
+          ]
+        },
+        "source": "https://www.nmarkets.org",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Visa Electron",
+          "V PAY",
+          "Mastercard",
+          "Maestro",
+          "Neteller",
+          "Skrill",
+          "Ngan Luong",
+          "WebMoney",
+          "FasaPay",
+          "Payoma",
+          "SWIFT wire transfer"
+        ],
+        "source": "https://www.nmarkets.org",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

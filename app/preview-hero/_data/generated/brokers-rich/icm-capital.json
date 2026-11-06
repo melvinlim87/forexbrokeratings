@@ -202,12 +202,23 @@
   "operationalStatus": "operating",
   "statusNote": "ICM Capital trades from icm.com; Its UK FCA authorisation was relinquished in 2024, and a Seychelles FSA licence was reported in November 2024.",
   "lastVerified": "2026-10-15",
+  "regulatorNotices": [
+    {
+      "date": "2025-06-10",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists icm.com on its investor warning list.",
+      "source": "https://www.cnmv.es/portal/resultadobusqueda.aspx?tipo=1&idAdv=5051",
+      "kind": "unauthorised",
+      "domain": "icm.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 36,
+      "reviews": 37,
       "url": "https://www.trustpilot.com/review/icm.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=38464"
@@ -216,12 +227,12 @@
     "sources": [],
     "quotes": [
       {
-        "text": "They are fraudulently using our address at 48 Wall St. They are no a business here. People keep showing up saying they are scamming them out of money. Stay away.",
+        "text": "Seems to be very much an elaborate scam.",
         "source": "Trustpilot",
-        "date": "8 Jun 2026",
+        "date": "4 Nov 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a26e6cbddf1a5dfad74943f"
+        "url": "https://www.trustpilot.com/reviews/6aea5ad4504ecd70ddf883bd"
       },
       {
         "text": "Ashish Choubey is very nice help progressing my withdrawal and got my payment successfully. Good platform to trade with",
@@ -251,15 +262,15 @@
     "commonComplaints": [],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 3,
+      "criticalReviews": 4,
       "from": "2024-03-21",
-      "to": "2026-06-08",
+      "to": "2026-11-04",
       "themes": {},
-      "reviewsRead": 25,
+      "reviewsRead": 26,
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -296,5 +307,42 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=ICM%20Mena%20Securities%20and%20Financial%20Products%20Promotion%20L.L.C"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://icm.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "commodities",
+            "stocks",
+            "indices",
+            "crypto",
+            "energy futures"
+          ],
+          "shares": "300+"
+        },
+        "source": "https://icm.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Credit/debit cards",
+          "International bank transfer"
+        ],
+        "source": "https://www.icm.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

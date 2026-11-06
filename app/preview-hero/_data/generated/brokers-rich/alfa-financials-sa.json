@@ -22,7 +22,6 @@
     "30+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports Alfa Trader"
   ],
@@ -154,5 +153,43 @@
   },
   "operationalStatus": "operating",
   "statusNote": "Live site with trading content and a South African FSP licence reference; No closure or warning seen. Footer copyright reads 2016, so the footer may be stale.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Forex Live Account",
+            "minDeposit": "from $1,000"
+          },
+          {
+            "name": "Options Live Account",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://www.alfafinancials.co.za",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Alfa Trader"
+        ],
+        "source": "https://www.alfafinancials.co.za",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "40+ pairs",
+          "classes": [
+            "metals",
+            "futures",
+            "indices and stocks",
+            "options"
+          ]
+        },
+        "source": "https://www.alfafinancials.co.za",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

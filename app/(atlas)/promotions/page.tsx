@@ -2,6 +2,7 @@
 // own site on the check date, with who can claim them and when they end.
 // Data: lib/live-offers.json (data-validation/research-v3/build-v3.js).
 
+import { buildMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import offers from '@/lib/live-offers.json';
@@ -12,9 +13,19 @@ type BP = { title: string; type: string; details: string; eligibility: string; m
 type BO = { slug: string; name: string; rating: number | null; page: boolean; promos: BP[] };
 type PC = { code: string; discount: string; appliesTo: string; until: string | null; source: string | null };
 type PO = { slug: string; name: string; rating: number | null; codes: PC[]; sales: { title: string; details: string; until: string | null; source: string | null }[] };
-const data = offers as unknown as { checkedAt: string; brokers: BO[]; props: PO[] };
+const raw = offers as unknown as { checkedAt: string; brokers: BO[]; props: PO[] };
 
-const TODAY = data.checkedAt;
+// The check date, and "today": the day the page was built or served, never earlier than the check.
+const CHECKED = raw.checkedAt;
+const NOW = new Date().toISOString().slice(0, 10);
+const TODAY = NOW > CHECKED ? NOW : CHECKED;
+// An offer whose stated end date has passed is no longer live: leave it out everywhere on the page.
+const live = (until: string | null) => !until || until >= TODAY;
+const data = {
+  checkedAt: CHECKED,
+  brokers: raw.brokers.map((b) => ({ ...b, promos: b.promos.filter((p) => live(p.until)) })).filter((b) => b.promos.length),
+  props: raw.props.map((f) => ({ ...f, codes: f.codes.filter((c) => live(c.until)), sales: f.sales.filter((x) => live(x.until)) })),
+};
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const short = (iso: string) => `${Number(iso.slice(8, 10))} ${MON[Number(iso.slice(5, 7)) - 1]}${iso.slice(0, 4) !== TODAY.slice(0, 4) ? ` ${iso.slice(0, 4)}` : ''}`;
 const longDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -34,31 +45,31 @@ const ending = [
   ...data.brokers.flatMap((b) => b.promos.filter((p) => p.until).map((p) => ({ until: p.until!, label: b.name, sub: p.title, href: `#b-${b.slug}` }))),
 ].filter((x) => daysLeft(x.until) <= 21).sort((a, b) => a.until.localeCompare(b.until)).slice(0, 8);
 
-export const metadata: Metadata = {
-  title: 'Forex Broker Bonuses & Prop Firm Discount Codes, Checked October 2026',
-  description: `${codeCount} live prop-firm codes and ${brokerCount} broker offers, each seen on the firm's own site with who can claim it and when it ends. Expired and unconfirmed offers removed.`,
-  alternates: { canonical: '/promotions/' },
-  robots: { index: true, follow: true },
-};
+export const metadata: Metadata = buildMetadata({
+  path: '/promotions/',
+  title: 'Forex Broker Bonuses and Prop Firm Discount Codes',
+  description: `${codeCount} live prop-firm codes and ${brokerCount} broker offers, each seen on the firm's own site. Expired and unconfirmed offers removed.`,
+});
 
 export default function PromotionsPage() {
   return (
     <div className="atlas-root font-atlas">
       <div className="atl-backdrop" aria-hidden="true" />
       <div className="relative z-10 mx-auto max-w-[1100px] px-4 pb-24 pt-8 md:px-8">
-        <header className="max-w-3xl">
-          <p className="text-[14px] text-atl-steel">Promotions, checked {longDate(TODAY)}</p>
+        <header className="[&>p]:max-w-3xl">
+          <p className="text-[14px] text-atl-steel">Promotions, checked {longDate(CHECKED)}</p>
           <h1 className="mt-2 font-display text-[clamp(2.4rem,6vw,4rem)] font-semibold leading-[1.02] text-atl-ice">Live offers, small print first</h1>
           <p className="mt-4 text-[17px] leading-relaxed text-[#B3C3D6]">
             {codeCount} prop-firm codes and {brokerCount} broker offers we saw live on the firm&apos;s own site. Each one says who can claim it,
-            when it ends and the catch. Offers we couldn&apos;t confirm, or that had already ended, are left out.
+            when it ends and the catch. Offers we couldn&apos;t confirm, or whose end date has passed, are left out. Offers
+            change often, so confirm the terms on the firm&apos;s site before you rely on one.
           </p>
         </header>
 
         {ending.length > 0 && (
           <section aria-labelledby="ending-title" className="mt-10">
             <h2 id="ending-title" className="text-[15px] font-semibold text-atl-ice">Ending in the next three weeks</h2>
-            <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+            <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
               {ending.map((x) => {
                 const d = daysLeft(x.until);
                 return (
@@ -83,7 +94,7 @@ export default function PromotionsPage() {
             </div>
             <Link href="/#calc" className="atl-link text-[14px]">Price a challenge with a code</Link>
           </div>
-          <ul className="grid gap-3 md:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
             {data.props.filter((f) => f.codes.length).map((f) => (
               <li key={f.slug} className="atl-panel p-5">
                 <div className="flex items-baseline justify-between gap-3">

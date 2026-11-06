@@ -3,7 +3,7 @@
   "name": "Golden Brokers",
   "slug": "golden-brokers",
   "logo": "/logos/golden-brokers.png",
-  "rating": 6.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 100,
   "platforms": [
@@ -23,7 +23,6 @@
     "Forex, CFDs, Commodities, Indices"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -144,13 +143,13 @@
     }
   ],
   "scores": {
-    "overall": 6.5,
-    "tradingInstruments": 6.2,
-    "platforms": 6.6,
-    "fees": 6.3,
-    "security": 7.1,
-    "deposit": 6.6,
-    "customerService": 6.2
+    "overall": 5.5,
+    "tradingInstruments": 5.2,
+    "platforms": 5.6,
+    "fees": 5.3,
+    "security": 6,
+    "deposit": 5.6,
+    "customerService": 5.2
   },
   "quickStats": {
     "regulators": "Labuan FSA"
@@ -158,23 +157,29 @@
   "operationalStatus": "operating",
   "statusNote": "Golden Brokers Ltd runs a live broker site at goldenbrokers.my which states it is regulated by the Labuan FSA under licence MB/19/0030; Goldenbrokers.com is an unrelated real-estate site.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2024-03-15",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists goldenbrokers.my under “https://www.goldenbrokers.my/” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.goldenbrokers.my/",
+      "kind": "unauthorised",
+      "domain": "goldenbrokers.my",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.2,
+      "rating": 0,
       "reviews": 118,
       "url": "https://www.trustpilot.com/review/goldenbrokers.my",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=29643"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 3.2,
-        "maxScore": 5,
-        "reviewCount": 118,
-        "url": "https://www.trustpilot.com/review/goldenbrokers.my",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "Had an overall good experience got help guidance support. Recommend!",
@@ -228,7 +233,7 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -255,5 +260,63 @@
       ],
       "source": "https://search.gleif.org/#/record/8945001WCOY3NCHGFM33"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Tier 1",
+            "minDeposit": "10,000 USD"
+          },
+          {
+            "name": "Tier 2",
+            "minDeposit": "250,000 USD"
+          },
+          {
+            "name": "Tier 3",
+            "minDeposit": "500,000 USD"
+          }
+        ],
+        "source": "https://www.goldenbrokers.my/en/trading/trading-account",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "Webtrader 5",
+          "Golden Brokers mobile app"
+        ],
+        "source": "https://www.goldenbrokers.my",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "60+",
+          "classes": [
+            "forex",
+            "share CFDs",
+            "indices",
+            "commodities",
+            "metals",
+            "energies",
+            "futures CFDs"
+          ]
+        },
+        "source": "https://www.goldenbrokers.my",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Payop"
+        ],
+        "source": "https://www.goldenbrokers.my",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

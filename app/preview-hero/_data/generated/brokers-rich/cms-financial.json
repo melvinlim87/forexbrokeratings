@@ -160,7 +160,7 @@
       "rating": 3.7,
       "reviews": 1,
       "url": "https://www.trustpilot.com/review/cmsfinancial.ae",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -169,7 +169,7 @@
         "maxScore": 5,
         "reviewCount": 1,
         "url": "https://www.trustpilot.com/review/cmsfinancial.ae",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [],
@@ -180,7 +180,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -200,5 +200,92 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=CMS%20FINANCIAL%20LLC"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Core",
+            "minDeposit": "$0"
+          },
+          {
+            "name": "Master",
+            "minDeposit": "$5,000"
+          },
+          {
+            "name": "Signature",
+            "minDeposit": "$10,000"
+          }
+        ],
+        "source": "https://cmsfinancial.ae/account-comparison/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5 (desktop, iOS, Android)"
+        ],
+        "source": "https://www.cmsfinancial.ae",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Apple Pay",
+          "Bank transfer",
+          "Samsung Pay",
+          "CPay",
+          "Mastercard",
+          "Visa"
+        ],
+        "source": "https://www.cmsfinancial.ae",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "Forex, commodities, indices and stock CFDs; 2,000+ instruments in total",
+        "source": "https://www.cmsfinancial.ae",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Core",
+          "minDeposit": "$0",
+          "spreadFrom": "1.0 pip",
+          "commission": "0",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Master",
+          "minDeposit": "$5,000",
+          "spreadFrom": "0.6 pip",
+          "commission": "0",
+          "maxLeverage": "1:200"
+        },
+        {
+          "name": "Signature",
+          "minDeposit": "$10,000",
+          "spreadFrom": "0.0 pip",
+          "commission": "$5 flat",
+          "maxLeverage": "1:100"
+        }
+      ],
+      "source": "https://cmsfinancial.ae/account-comparison/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Apple Pay",
+          "Bank transfer",
+          "Samsung Pay",
+          "CPay",
+          "Mastercard",
+          "Visa"
+        ],
+        "source": "https://www.cmsfinancial.ae",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

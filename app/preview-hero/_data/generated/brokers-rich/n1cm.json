@@ -147,12 +147,23 @@
   "quickStats": {},
   "statusNote": "Live forex and CFD site run by Number One Capital Markets Ltd, a Saint Lucia IBC; The site states it is not licensed by Saint Lucia's FSRA and names no other regulator.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2023-07-10",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists n1cm.com under “HTTPS://WWW.N1CM.COM” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.N1CM.COM",
+      "kind": "unauthorised",
+      "domain": "n1cm.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 570,
+      "reviews": 555,
       "url": "https://www.trustpilot.com/review/www.n1cm.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -185,33 +196,94 @@
         "url": "https://www.trustpilot.com/reviews/6a7c8901f6f2e1c65d36dbea"
       },
       {
-        "text": "I am trading here for few months. Best conditions for ea trading.",
+        "text": "they used to call me almost everyday. And the guy said he was my account manager. I didn't reach out to him nor wanted to talk to him. He keep bother me almost everyday. …",
         "source": "Trustpilot",
-        "date": "17 Apr 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69e202a17312c0b1ef470bde"
+        "date": "6 Aug 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6a74714f11b85ccda7d2aa2c"
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 20 of 22 one- and two-star Trustpilot reviews (Nov 2025 – Oct 2026)",
-      "Reviewers alleging a scam or fraud: 10 of 22 one- and two-star Trustpilot reviews (Nov 2025 – Oct 2026)",
-      "Unhelpful or unresponsive support: 9 of 22 one- and two-star Trustpilot reviews (Nov 2025 – Oct 2026)"
+      "Withdrawal delays or refusals: 21 of 23 one- and two-star Trustpilot reviews (Sep 2025 – Aug 2026)",
+      "Reviewers alleging a scam or fraud: 12 of 23 one- and two-star Trustpilot reviews (Sep 2025 – Aug 2026)",
+      "Unhelpful or unresponsive support: 9 of 23 one- and two-star Trustpilot reviews (Sep 2025 – Aug 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 22,
-      "from": "2025-11-10",
-      "to": "2026-10-07",
+      "criticalReviews": 23,
+      "from": "2025-09-29",
+      "to": "2026-08-25",
       "themes": {
-        "withdrawal": 20,
-        "scam": 10,
+        "withdrawal": 21,
+        "scam": 12,
         "support": 9
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 1,
+      "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "WebTrader",
+          "Mobile app"
+        ],
+        "source": "https://www.n1cm.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "listed",
+          "metals": "listed",
+          "commodities": "listed",
+          "indices": "listed",
+          "shares": "listed",
+          "crypto": "listed"
+        },
+        "source": "https://www.n1cm.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Credit/debit card",
+          "Cryptocurrency",
+          "Bank wire",
+          "Mobile Pay"
+        ],
+        "source": "https://www.n1cm.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$10"
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$10"
+        }
+      ],
+      "source": "https://www.n1cm.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Credit/debit card",
+          "cryptocurrency",
+          "bank wire",
+          "Mobile Pay"
+        ],
+        "source": "https://www.n1cm.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

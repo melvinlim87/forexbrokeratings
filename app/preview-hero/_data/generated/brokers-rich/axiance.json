@@ -24,7 +24,6 @@
     "51 FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -163,12 +162,23 @@
   "operationalStatus": "ceased",
   "statusNote": "Axiance's Seychelles licence was surrendered in July 2026, its CySEC licence was sold to M4Markets in 2024, and its domain no longer resolves.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2025-09-23",
+      "issuer": "CySEC (Cyprus)",
+      "summary": "CySEC (Cyprus) lists axiance.com on its investor warning list.",
+      "source": "https://www.cysec.gov.cy/CMSPages/GetFile.aspx?guid=df9ea07a-e99a-4751-bc50-532d2ac91204",
+      "kind": "unauthorised",
+      "domain": "axiance.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 2.7,
       "reviews": 13,
       "url": "https://www.trustpilot.com/review/axiance.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -177,7 +187,7 @@
         "maxScore": 5,
         "reviewCount": 13,
         "url": "https://www.trustpilot.com/review/axiance.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -225,6 +235,6 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

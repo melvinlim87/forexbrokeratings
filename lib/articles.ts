@@ -51,7 +51,7 @@ function extractExcerpt(content: string): string {
   for (const line of lines) {
     if (line.startsWith('#')) continue;
     if (line.startsWith('---')) continue;
-    if (line.startsWith('**')) continue;
+    if (line.startsWith('*')) continue; // bold lines and italic "Last Updated" bylines
     if (line.startsWith('>')) continue;
     if (line.trim().length > 30) return line.trim().slice(0, 200) + '...';
   }

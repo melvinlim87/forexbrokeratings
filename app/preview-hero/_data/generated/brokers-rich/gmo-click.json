@@ -187,5 +187,35 @@
         }
       ]
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "GMO Click FX Neo app",
+          "Hatchukun FX+",
+          "PLATINUM CHART",
+          "GMO Click CFD app"
+        ],
+        "source": "https://www.click-sec.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "stocks",
+            "investment trusts",
+            "FX",
+            "CFD",
+            "bonds",
+            "FX options",
+            "index binary options",
+            "Click 365"
+          ]
+        },
+        "source": "https://www.click-sec.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -19,7 +19,7 @@
     "FSC BVI"
   ],
   "bestFor": "New Listing",
-  "description": "Windsor Brokers is one of the longest-serving forex brokers in the industry, founded in 1988 in Cyprus. With over 35 years of operation, it has a strong track record. However, the broker has shifted from its former CySEC regulation to offshore and mid-tier entities (FSA Seychelles, JSC Jordan, CMA Kenya, BVI FSC). The Zero Account offers raw spreads from 0.0 pips with $6/lot commission. Islamic accounts are available for Middle East clients.",
+  "description": "Windsor Brokers is a Cyprus-based broker founded in 1988 with FSA Seychelles, JSC Jordan, CMA Kenya and FSC BVI entities confirmed on their registers in October 2026. It offers MT4 and MT5 and runs deposit bonuses; clients in Europe, the UK and the US are excluded from promotions.",
   "fullReview": "Windsor Brokers has an impressive 35+ year track record, making it one of the oldest brokers in the industry. However, its reliance on offshore entities (Seychelles, BVI) and mid-tier regulators (Jordan JSC, Kenya CMA) weakens its regulatory standing. No Tier 1 regulation (FCA, ASIC, CySEC) is currently active. The trading conditions are competitive — particularly the Zero Account with raw spreads. Best suited for traders in the Middle East and Africa where regional licenses provide local coverage.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:2000",
@@ -293,7 +293,7 @@
       "rating": 3.5,
       "reviews": 108,
       "url": "https://www.trustpilot.com/review/windsorbrokers.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 8 of 22 one- and two-star Trustpilot reviews (Apr 2024 – Sep 2026)",
@@ -308,7 +308,7 @@
         "maxScore": 5,
         "reviewCount": 108,
         "url": "https://www.trustpilot.com/review/windsorbrokers.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -360,7 +360,7 @@
       "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSA Seychelles, JSC, CMA Kenya, FSC BVI",
@@ -492,6 +492,16 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2026-03-27",
+        "regulator": "OSC (Ontario)",
+        "type": "public-warning",
+        "summary": "The Ontario Securities Commission listed Windsor Brokers (BZ) Ltd (windsorbrokers.bz) in its investor warnings as not registered to deal or advise in Ontario.",
+        "source": "https://www.osc.ca/en/news-events/news/osc-investor-warnings-and-alerts-march-17-april-7-2026",
+        "checkedAt": "2026-11-04"
+      }
+    ],
     "account": {
       "platforms": {
         "value": [
@@ -552,6 +562,161 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300FJLYOGV9HDK059"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Prime",
+          "minDeposit": "$50",
+          "spreadFrom": "1.0 pips",
+          "commission": "$0",
+          "maxLeverage": "1:2000 dynamic (1:400 Windsor Markets Kenya)",
+          "notes": "Min order 0.01; margin call 100%, stop-out 20%"
+        },
+        {
+          "name": "Zero",
+          "minDeposit": "$1,000 (page also shows $50; unclear)",
+          "spreadFrom": "0.0 pips",
+          "commission": "$8 per lot round turn FX and crypto (page also shows $7)",
+          "maxLeverage": "Same as Prime"
+        },
+        {
+          "name": "VIP Zero",
+          "minDeposit": "Enquire",
+          "spreadFrom": "0.0 pips",
+          "commission": "$5 per lot round turn",
+          "maxLeverage": "Same as Prime"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$1 in US cents",
+          "commission": "zero",
+          "platforms": [
+            "MT5"
+          ],
+          "notes": "Forex, crypto, metals; region-specific availability"
+        }
+      ],
+      "source": "https://windsorbrokers.com/products/trading-with-wb/account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Cards and Skrill/Neteller same day for deposits and withdrawals; bank transfer 1-7 working days; withdrawals processed within 1 working day of request",
+        "source": "https://windsorbrokers.com/products/trading-with-wb/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "fees": {
+        "value": "Deposits 0% on cards and e-wallets; card withdrawals 3 USD/EUR/GBP per transaction; Skrill, Neteller, bank transfer withdrawal fees vary; withdrawals return to deposit method",
+        "source": "https://windsorbrokers.com/products/trading-with-wb/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Maestro",
+          "Skrill",
+          "Neteller",
+          "Bank transfer"
+        ],
+        "source": "https://windsorbrokers.com/products/trading-with-wb/deposit-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01",
+        "source": "https://windsorbrokers.com/products/trading-with-wb/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Margin call 100%, stop-out 20%",
+        "source": "https://windsorbrokers.com/products/trading-with-wb/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://windsorbrokers.com/products/trading-with-wb/account-types/",
+        "checkedAt": "2026-11-04",
+        "quote": "Hedging: Allowed (table row)"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Windsor Brokers International / default",
+            "retail": "1:2000 dynamic"
+          },
+          {
+            "entity": "Windsor Markets Kenya",
+            "retail": "1:400"
+          },
+          {
+            "entity": "Seldon Investments (Jordan)",
+            "retail": "1:100 forex, currencies, metals CFDs; 1:500 other CFDs"
+          }
+        ],
+        "source": "https://windsorbrokers.com/products/trading-with-wb/account-types/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Rebates up to 60% of spread revenue, depending on volume and instrument; calculated daily",
+        "source": "https://windsorbrokers.com/company/partners/introducing-brokers/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Apply via Partner Portal, may need identity/business verification; not offered to USA, UK, Europe residents; crypto CFDs unavailable for Jordan/Kenya entities",
+        "source": "https://windsorbrokers.com/company/partners/introducing-brokers/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB (spread rebate)",
+          "Web affiliates, White label, Liquidity services listed in footer without detail"
+        ],
+        "source": "https://windsorbrokers.com/company/partners/introducing-brokers/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://windsorbrokers.com/company/partners/introducing-brokers/"
+    },
+    "promotions": [
+      {
+        "title": "Deposit Bonus up to $60,000",
+        "type": "bonus",
+        "terms": "Each deposit of $100 or more adds up to 100% extra trading power; loyalty tiers raise the cap to $60,000.",
+        "eligible": "All registered clients",
+        "excluded": "Restricted jurisdictions; full terms not on page",
+        "source": "https://windsorbrokers.com/products/trading-with-wb/promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "$30 Free trading account",
+        "type": "bonus",
+        "terms": "$30 credit with no deposit; meet requirements to keep profits.",
+        "eligible": "All registered clients",
+        "excluded": "Restricted jurisdictions; full terms not on page",
+        "source": "https://windsorbrokers.com/products/trading-with-wb/promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Loyalty Rewards",
+        "type": "other",
+        "terms": "Rewards on trades, challenges and passive interest on capital; higher loyalty status raises earnings.",
+        "eligible": "All registered clients",
+        "excluded": "Restricted jurisdictions",
+        "source": "https://windsorbrokers.com/products/trading-with-wb/promotions/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": 1988,
+        "source": "https://windsorbrokers.com/company/",
+        "checkedAt": "2026-11-04",
+        "quote": "the establishment of Windsor Brokers in 1988"
+      }
+    }
   }
 }

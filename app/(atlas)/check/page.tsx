@@ -1,17 +1,17 @@
 // Check a website: clone and look-alike detection for forex broker and prop-firm domains.
 
+import { buildMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import SiteChecker from '@/components/atlas/SiteChecker';
 import ScamRadar from '@/components/atlas/ScamRadar';
 import { getRadarSummary } from '@/lib/radar-feed';
 
-export const metadata: Metadata = {
-  title: 'Is This Forex Broker Website Real? Check for Clones and Fake Sites',
-  description: 'Paste a broker or prop-firm website to see whether it is the firm’s confirmed domain, a clone named by a regulator, a site on the FCA, ASIC or CONSOB warning lists, or a look-alike. Free, instant, with sources.',
-  alternates: { canonical: '/check/' },
-  robots: { index: true, follow: true },
-};
+export const metadata: Metadata = buildMetadata({
+  path: '/check/',
+  title: 'Is This Forex Broker Website Real? Fake Site Checker',
+  description: 'Paste a broker or prop-firm website to see if it is the confirmed domain, a regulator-named clone, a warning-list site or a look-alike.',
+});
 
 const TIPS: [string, string][] = [
   ['Type the address yourself', 'Clone sites spread through ads, social media and messages from "account managers". Go to the official domain directly or from the regulator’s register.'],

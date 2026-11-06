@@ -1,0 +1,189 @@
+{
+  "slug": "myfx-markets",
+  "name": "MYFX Markets",
+  "type": "broker",
+  "logo": "",
+  "website": "https://myfx.group",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "MYFX GROUP LIMITED",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Standard spreads from 1.0 pips, no commission; Pro from 0.0 pips, $7 per lot",
+        "source": "https://www.myfxmarkets.com/accounts/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$0"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "$0"
+          },
+          {
+            "name": "Micro",
+            "minDeposit": "$30"
+          }
+        ],
+        "source": "https://www.myfxmarkets.com/accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5"
+        ],
+        "source": "https://myfx.group/accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "JPY",
+          "AUD",
+          "GBP",
+          "EUR"
+        ],
+        "source": "https://myfx.group/accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Contact page"
+          ],
+          "hours": "24/5"
+        },
+        "source": "https://myfx.group",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Australia",
+          "Canada",
+          "European Union",
+          "Iran",
+          "North Korea",
+          "Belize",
+          "Russia"
+        ],
+        "source": "https://myfx.group",
+        "checkedAt": "2026-11-04",
+        "quote": "Full restriction list; additional restrictions may apply to other countries"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$0",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "JPY",
+            "AUD",
+            "GBP",
+            "EUR"
+          ]
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$0",
+          "platforms": [
+            "MT4",
+            "MT5"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "JPY",
+            "AUD",
+            "GBP",
+            "EUR"
+          ]
+        },
+        {
+          "name": "Micro",
+          "minDeposit": "$30",
+          "platforms": [
+            "MT4"
+          ],
+          "baseCurrencies": [
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://myfx.group/accounts/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$0 (Standard, Pro); $30 (Micro)",
+        "source": "https://myfx.group/accounts/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": 0.01,
+        "source": "https://www.myfxmarkets.com/accounts/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://myfx.group",
+        "checkedAt": "2026-11-04",
+        "quote": "welcomes third-party Expert Advisors"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1000:1 (Standard, balance up to 7,000 USD); 500:1 (Pro, Micr"
+          }
+        ],
+        "source": "https://www.myfxmarkets.com/accounts/account-types",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Business office: IMAD Complex, Office 6, 1st Floor, Ile Du Port, Mahe, Seychelles",
+        "source": "https://myfx.group",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

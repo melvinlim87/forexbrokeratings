@@ -1,0 +1,383 @@
+{
+  "slug": "tabtrade",
+  "name": "TabTrade",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.tabtrade.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MetaTrader 5",
+    "cTrader (listed in navigation, '",
+    "WebTrader"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSC Mauritius",
+      "entity": "TabTrade (Mauritius) Ltd",
+      "licenseNumber": "GB26206419",
+      "status": "unverified",
+      "source": "https://www.tabtrade.com/",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-04",
+      "note": "the licence is stated by the broker; not confirmed on the regulator register"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSC Mauritius",
+    "platforms": "MetaTrader 5, cTrader (listed in navigation, ', WebTrader"
+  },
+  "pros": [],
+  "regulations": [
+    "FSC Mauritius"
+  ],
+  "auditStatus": "unverified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.6,
+      "reviews": 31,
+      "url": "https://www.trustpilot.com/review/tabtrade.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 31,
+        "url": "https://www.trustpilot.com/review/tabtrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Very helpful quick assessment and assisting me I am grateful for the tabtrade team kamille thx for the help I'll be in touch with you as soon as I can if I struggle with something new",
+        "source": "Trustpilot",
+        "date": "28 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae185764d971b48d7ccf608"
+      },
+      {
+        "text": "Great service! Great support team! Great trading conditions!",
+        "source": "Trustpilot",
+        "date": "1 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6abdfc2be08d795cedf5a8b2"
+      },
+      {
+        "text": "I first heard about TabTrade on the Financemagnates website about six months ago. I liked their trading conditions, so I decided to give this young broker a try. Looking back, I can honestly say it was a great decision. …",
+        "source": "Trustpilot",
+        "date": "15 Sep 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6aa9061a45a6ba04f868cf89"
+      },
+      {
+        "text": "Great service and a fantastic team to partner with!",
+        "source": "Trustpilot",
+        "date": "12 Aug 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a7c651fb95f55767e7d8b2e"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 0,
+      "reviewsRead": 24,
+      "offTopicSkipped": 2,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Standard: spreads from 1 pip, no commission; Edge: from 0.0 pips, $3.50 per side; Swap-Free: from 1.3 pips",
+        "source": "https://www.tabtrade.com/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "inactivityFee": {
+        "value": "USD 15 after 6 months of inactivity (may be charged)",
+        "source": "https://files.tabtrade.com/FSC/Terms-and-Conditions.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "inactivity fee of USD 15"
+      },
+      "depositFee": {
+        "value": "None charged by TabTrade",
+        "source": "https://www.tabtrade.com/accounts/funding/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "None charged by TabTrade",
+        "source": "https://www.tabtrade.com/accounts/funding/",
+        "checkedAt": "2026-11-04"
+      },
+      "currencyConversionFee": {
+        "value": "Conversion at reasonably determined market rate; a conversion fee may be included in the rate",
+        "source": "https://files.tabtrade.com/FSC/Terms-and-Conditions.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "may also charge you a conversion fee"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "USD 0"
+          },
+          {
+            "name": "Edge",
+            "minDeposit": "USD 0"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "USD 25,000"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "none stated (no minimum)"
+          },
+          {
+            "name": "Swap-Free",
+            "minDeposit": "none stated (no minimum)"
+          }
+        ],
+        "source": "https://www.tabtrade.com/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5"
+        ],
+        "source": "https://www.tabtrade.com/accounts/",
+        "checkedAt": "2026-11-04",
+        "quote": "cTrader is not currently offered"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 81,
+          "indices": 15,
+          "commodities": 14,
+          "shares": 1009,
+          "crypto": 35
+        },
+        "source": "https://www.tabtrade.com/markets/instruments/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Cryptocurrency",
+          "Bank transfer",
+          "Visa/Mastercard",
+          "Google Pay/Apple Pay",
+          "Skrill",
+          "Neteller",
+          "50+ region-specific options"
+        ],
+        "source": "https://www.tabtrade.com/accounts/funding/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Cryptocurrency",
+          "Bank transfer",
+          "Visa/Mastercard",
+          "Google Pay/Apple Pay",
+          "Skrill",
+          "Neteller",
+          "50+ region-specific options"
+        ],
+        "source": "https://www.tabtrade.com/accounts/funding/",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "support page",
+            "WhatsApp",
+            "contact page"
+          ]
+        },
+        "source": "https://www.tabtrade.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Australia",
+          "New Zealand",
+          "United States",
+          "Iran",
+          "North Korea",
+          "Russia",
+          "Belarus",
+          "Myanmar"
+        ],
+        "source": "https://www.tabtrade.com/about/regulation/",
+        "checkedAt": "2026-11-04",
+        "quote": "not limited to"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "USD 0",
+          "spreadFrom": "1 pip",
+          "commission": "none",
+          "maxLeverage": "1:1000"
+        },
+        {
+          "name": "Edge",
+          "minDeposit": "USD 0",
+          "spreadFrom": "0.0 pips",
+          "commission": "USD 3.5 per side",
+          "maxLeverage": "1:1000"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "USD 25,000",
+          "commission": "custom rates",
+          "maxLeverage": "1:1000"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "none stated",
+          "spreadFrom": "1 pip",
+          "commission": "none",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MetaTrader 5"
+          ]
+        },
+        {
+          "name": "Swap-Free",
+          "minDeposit": "none stated",
+          "spreadFrom": "1.3 pips",
+          "commission": "no separate commission",
+          "maxLeverage": "1:1000"
+        }
+      ],
+      "source": "https://www.tabtrade.com/accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "No internal deposit fees; third parties (banks, processors, crypto networks) may charge their own",
+        "source": "https://www.tabtrade.com/support/deposit-funds/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "Skrill",
+          "Neteller",
+          "Cryptocurrency"
+        ],
+        "source": "https://www.tabtrade.com/support/deposit-funds/",
+        "checkedAt": "2026-11-04",
+        "quote": "may support, depending on region and account status"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Acts as principal (dealing counterparty)",
+        "source": "https://files.tabtrade.com/FSC/Terms-and-Conditions.pdf",
+        "checkedAt": "2026-11-04",
+        "quote": "We act as principal in our dealings with you"
+      },
+      "copyTrading": {
+        "value": true,
+        "source": "https://www.tabtrade.com/",
+        "checkedAt": "2026-11-04",
+        "quote": "Copy trading tools page linked in navigation"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.tabtrade.com/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:1000"
+          }
+        ],
+        "source": "https://www.tabtrade.com/accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Typical rebate about USD 4 per lot on Standard and USD 2 per lot on Edge; master IBs earn an override on sub-IBs; terms agreed at onboarding",
+        "source": "https://www.tabtrade.com/partners/introducing-brokers/ib-program-structure/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "No caps on referrals or network size; rebates credited automatically on verified trading activity",
+        "source": "https://www.tabtrade.com/partners/introducing-brokers/ib-program-structure/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "CPA",
+          "Multi-tier"
+        ],
+        "source": "https://www.tabtrade.com/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.tabtrade.com/partners/introducing-brokers/"
+    },
+    "promotions": [
+      {
+        "title": "10% First Deposit Bonus",
+        "type": "bonus",
+        "terms": "10% on the first eligible deposit, capped at USD 500; minimum first deposit USD 20; bonus stays valid 30 days once applied; ID verification needed",
+        "eligible": "New clients who verify ID",
+        "excluded": "Cannot be combined with other promotions; restricted jurisdictions include Australia, New Zealand and the US",
+        "validUntil": "2026-12-31",
+        "source": "https://www.tabtrade.com/promotions/first-deposit-bonus/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Refer a Friend",
+        "type": "referral",
+        "terms": "Up to USD 250 per referral paid to both accounts, no cap on referrals",
+        "eligible": "not stated",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.tabtrade.com/promotions/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "TabTrade+ 7-Day Free Trial",
+        "type": "other",
+        "terms": "One week free of TabTrade+ benefits such as cash back on trades, VPS hosting and priority support",
+        "eligible": "not stated",
+        "excluded": "not stated",
+        "validUntil": "not stated",
+        "source": "https://www.tabtrade.com/promotions/",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "background": {
+      "headquarters": {
+        "value": "TabTrade (Mauritius) Ltd office: Office 15, Floor 1, CentrePoint, Trianon, Mauritius",
+        "source": "https://www.tabtrade.com/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

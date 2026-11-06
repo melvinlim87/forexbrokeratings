@@ -24,7 +24,6 @@
     "35 FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by Financial Commission",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -184,5 +183,39 @@
       ],
       "source": "https://search.gleif.org/#/record/254900G6F4OG8K4P3833"
     }
-  ]
+  ],
+  "enrichment": {
+    "promotions": [
+      {
+        "title": "First top-up bonus",
+        "type": "bonus",
+        "terms": "100% bonus on first deposit (min $100, EUR/USD, any payment method), up to $3,000; applies to top-ups within 10 hours of first funds. Bonus funds move to a trading account within 30 days, then 60 days to trade; max $2,000 transferred per trading account.",
+        "eligible": "New depositors making a first top-up",
+        "excluded": "No regional exclusion stated on page; full bonus T&C not reviewed",
+        "validUntil": "ongoing",
+        "source": "https://gerchik.co/en/contest/bonuses",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Bonus on every top-up",
+        "type": "bonus",
+        "terms": "70%-100% bonus on later top-ups, up to $3,000 (70% shown for $1,000-$1,999.99), calculated after payment fees; same 30/60-day usage windows and $2,000 per-account transfer cap.",
+        "eligible": "Existing clients topping up in EUR/USD",
+        "excluded": "No regional exclusion stated on page; full bonus T&C not reviewed",
+        "validUntil": "ongoing",
+        "source": "https://gerchik.co/en/contest/bonuses",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Trading Tap Game promo code bonus",
+        "type": "bonus",
+        "terms": "$200 bonus with no deposit, obtained by completing the Telegram Trading Tap Game and submitting details for a promo code; same 30/60-day usage windows.",
+        "eligible": "Players completing the game and submitting the form",
+        "excluded": "None stated on page",
+        "validUntil": "ongoing",
+        "source": "https://gerchik.co/en/contest/bonuses",
+        "checkedAt": "2026-11-04"
+      }
+    ]
+  }
 }

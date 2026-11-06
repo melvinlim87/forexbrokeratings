@@ -1,0 +1,161 @@
+{
+  "slug": "magic-compass",
+  "name": "Magic Compass",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.magiccompass.com",
+  "headquarters": "Sarlo 9, Ayios Athanasios, 4106 Limassol, Cyprus",
+  "founded": null,
+  "platforms": [
+    "MT4"
+  ],
+  "licenses": [
+    {
+      "regulator": "CySEC",
+      "entity": "GREENPOST TRADING EUROPE LTD",
+      "licenseNumber": "LEI",
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "CySEC",
+    "platforms": "MT4"
+  },
+  "pros": [],
+  "regulations": [
+    "CySEC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "GREENPOST TRADING EUROPE LTD",
+        "regulator": null,
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://magiccompass.com/more/faq",
+          "checkedAt": "2026-11-04",
+          "quote": "We offer negative balance protection to ensure that your trading account does not go into negative balance."
+        },
+        "segregation": {
+          "value": true,
+          "source": "https://magiccompass.com/more/faq",
+          "checkedAt": "2026-11-04",
+          "quote": "Client funds are segregated from the company operational accounts."
+        }
+      }
+    ],
+    "costs": {
+      "depositFee": {
+        "value": "No deposit fees",
+        "source": "https://magiccompass.com/more/faq",
+        "checkedAt": "2026-11-04",
+        "quote": "We do not charge any deposit fees."
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Silver",
+            "minDeposit": "100 (currency not stated)"
+          },
+          {
+            "name": "Raw Spread",
+            "minDeposit": "5000 (currency not stated)"
+          },
+          {
+            "name": "Gold",
+            "minDeposit": "2500 (currency not stated)"
+          }
+        ],
+        "source": "https://magiccompass.com/account/overview",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4"
+        ],
+        "source": "https://magiccompass.com/account/overview",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "GBP"
+        ],
+        "source": "https://magiccompass.com/account/overview",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank transfer",
+          "Debit/credit card",
+          "E-wallet"
+        ],
+        "source": "https://magiccompass.com/more/faq",
+        "checkedAt": "2026-11-04",
+        "quote": "You can make deposits to your account via a bank transfer, your debit / credit card or an e-wallet."
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Bank account",
+          "E-wallet"
+        ],
+        "source": "https://magiccompass.com/more/faq",
+        "checkedAt": "2026-11-04",
+        "quote": "You can withdraw funds to your bank account or e-wallet."
+      },
+      "restrictedCountries": {
+        "value": [
+          "Canada",
+          "Cuba",
+          "Iran",
+          "Iraq",
+          "Japan",
+          "Myanmar",
+          "North Korea",
+          "Sudan",
+          "Syria",
+          "Turkey",
+          "United States"
+        ],
+        "source": "https://www.magiccompass.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market, no requotes",
+        "source": "https://magiccompass.com/account/overview",
+        "checkedAt": "2026-11-04",
+        "quote": "Market no requotes"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:5, 1:10, 1:20 (per-account split not stated)"
+          }
+        ],
+        "source": "https://magiccompass.com/account/overview",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Sarlo 9, Ayios Athanasios, 4106 Limassol, Cyprus",
+        "source": "https://www.magiccompass.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

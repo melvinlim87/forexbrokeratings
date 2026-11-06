@@ -20,7 +20,6 @@
     "50+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
-    "Regulated by FCA",
     "Low entry barrier",
     "Supports MT5"
   ],
@@ -156,7 +155,7 @@
       "rating": 3.4,
       "reviews": 94,
       "url": "https://www.trustpilot.com/review/www.cwgmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -165,7 +164,7 @@
         "maxScore": 5,
         "reviewCount": 94,
         "url": "https://www.trustpilot.com/review/www.cwgmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -217,6 +216,109 @@
       "offTopicSkipped": 11,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$50"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "$200"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "$10"
+          }
+        ],
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "GBP",
+          "EUR",
+          "USD"
+        ],
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "500+",
+          "classes": "forex, metals, energy, indices, commodity futures, crypto"
+        },
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$50",
+          "spreadFrom": "1.5 pips",
+          "commission": "per side (amount not stated)",
+          "maxLeverage": "1:1000",
+          "baseCurrencies": [
+            "GBP",
+            "EUR",
+            "USD"
+          ]
+        },
+        {
+          "name": "ECN",
+          "minDeposit": "$200",
+          "spreadFrom": "0.0 pips",
+          "commission": "per side (amount not stated)",
+          "maxLeverage": "1:1000",
+          "baseCurrencies": [
+            "GBP",
+            "EUR",
+            "USD"
+          ]
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$10",
+          "spreadFrom": "2.2 pips",
+          "maxLeverage": "1:500",
+          "baseCurrencies": [
+            "GBP",
+            "EUR",
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://www.cwgmarkets.com",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "No deposit fees",
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "credit cards",
+          "digital wallets",
+          "bank transfers"
+        ],
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

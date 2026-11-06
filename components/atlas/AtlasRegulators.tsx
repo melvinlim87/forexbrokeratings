@@ -10,7 +10,8 @@
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { askAtlas, useAtlasIndex, useStill } from './atlasIndex';
+import { askAtlas, useAtlasIndex, useLite, useStill } from './atlasIndex';
+import AtlasFlatMap from './AtlasFlatMap';
 import type { IdxBroker } from './engine';
 import { brokerPath } from '@/lib/routes';
 
@@ -63,6 +64,7 @@ const ASKABLE = new Set(['gb-fca', 'au-asic', 'cy-cysec', 'us-nfa', 'ch-finma', 
 export default function AtlasRegulators() {
   const { idx, error } = useAtlasIndex();
   const still = useStill();
+  const lite = useLite();
   const [tier, setTier] = useState<Tier>('top');
   const [focus, setFocus] = useState<string>('gb-fca');
   const [touched, setTouched] = useState(false);
@@ -132,9 +134,10 @@ export default function AtlasRegulators() {
         </p>
       </div>
       {error && <p className="text-[14px] text-atl-amber">The registry didn&apos;t load. Refresh to try again.</p>}
-      <div className="grid gap-4 lg:grid-cols-[1.05fr_1fr]">
-        <div className="atl-panel relative h-[320px] overflow-hidden sm:h-[420px] lg:h-auto lg:min-h-[520px]">
-          {idx && glOk && (
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.05fr_1fr]">
+        <div className="atl-panel relative h-[270px] overflow-hidden sm:h-[420px] lg:h-auto lg:min-h-[520px]">
+          {idx && (lite === true || !glOk) && <AtlasFlatMap regs={regs} focus={focus} onPick={pick} />}
+          {idx && glOk && lite === false && (
             <AtlasCore variant="globe" state="idle" regs={coreRegs} highlight={highlight} focus={focus} still={still} onReady={(ok) => setGlOk(ok)} onInteract={() => setTouched(true)} />
           )}
           {cur && (

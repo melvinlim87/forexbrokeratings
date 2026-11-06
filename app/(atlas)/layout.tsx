@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
+import { listedBrokerCount, roundedCount } from '@/lib/seo-index.mjs';
 
 // The Atlas pages: /brokers/, /prop-firms/, /compare/, /promotions/, /safety/, /check/, /watch/, /news/ and /search/.
 // A route group, so it adds nothing to the URL. Their components and data stay in app/preview-hero/_components
 // and _data (private folders: the data pipeline writes there).
 export const metadata: Metadata = {
   title: 'Forex Broker Ratings — Cashback, Reviews & Regulation',
-  description: 'Compare 400+ licence-checked forex brokers. Find cashback rebates, check regulation, and read independent in-depth reviews.',
+  description: `Compare ${roundedCount(listedBrokerCount())} licence-checked forex brokers. Find cashback rebates, check regulation, and read independent in-depth reviews.`,
   robots: { index: true, follow: true },
 };
 

@@ -21,6 +21,7 @@ import atlasIndex from '@/public/atlas-index.json';
 import AtlasHowItWorks from './AtlasHowItWorks';
 import ScamRadar from './ScamRadar';
 import LatestNewsStrip from './LatestNewsStrip';
+import AtlasSectionNav from './AtlasSectionNav';
 import { getRadarSummary } from '@/lib/radar-feed';
 
 
@@ -94,6 +95,19 @@ const topRate = Math.max(
 );
 
 
+// The sticky "On this page" row: heading id and label, in page order.
+const SECTIONS: [string, string][] = [
+  ['calc-title', 'Calculators'],
+  ['how-title', 'How cashback works'],
+  ['best-title', 'Best brokers'],
+  ['regs-title', 'Licences'],
+  ['offers-title', 'Offers'],
+  ['avoid-title', 'Brokers to avoid'],
+  ['radar-title', 'Scam radar'],
+  ['watch-title', 'Broker Watch'],
+  ['faq-title', 'Questions'],
+];
+
 export default function AtlasHome() {
   return (
     <div className="atlas-root font-atlas">
@@ -107,6 +121,8 @@ export default function AtlasHome() {
           regs={jurisdictions.map((j) => ({ id: j.id, lat: j.lat, lng: j.lng }))}
           alerts={(watchFeed as { items: { slug: string; name: string; when: string; status: string; headline: string }[] }).items}
         />
+
+        <AtlasSectionNav items={SECTIONS} />
 
         {/* ---- Below the fold: quiet, exact, readable ---- */}
         <div className="mx-auto max-w-[1100px] space-y-20 px-4 pb-24 pt-8 md:px-8">
@@ -138,7 +154,7 @@ export default function AtlasHome() {
             </div>
           </section>
 
-          <div className="grid gap-12 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
             <section aria-labelledby="watch-title">
               <div className="mb-5 flex items-end justify-between gap-3">
                 <h2 id="watch-title" className="font-display text-[30px] font-semibold leading-tight text-atl-ice">What changed this year</h2>
@@ -184,7 +200,7 @@ export default function AtlasHome() {
                           {money(p.price.discounted, p.pricingCurrency)}{p.pricingPeriod === 'month' ? '/mo' : ''}
                           {p.price.discounted < p.price.standard && <span className="ml-1.5 text-[12px] text-atl-steel line-through">{money(p.price.standard, p.pricingCurrency)}</span>}
                         </td>
-                        <td className="px-4 py-3 text-atl-arc">{p.promoCode?.code ?? '—'}</td>
+                        <td className="px-4 py-3 text-atl-arc">{p.promoCode?.code ?? <span className="text-atl-steel">None</span>}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -196,7 +212,7 @@ export default function AtlasHome() {
 
           <section aria-labelledby="method-title" className="grid gap-8 border-t border-atl-line pt-12 md:grid-cols-[1fr_2fr]">
             <h2 id="method-title" className="font-display text-[30px] font-semibold leading-tight text-atl-ice">How the registry is built</h2>
-            <div className="grid gap-6 sm:grid-cols-3">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
               {[
                 ['Registers first', 'Licence numbers are matched to regulator registers and each firm’s own legal disclosures. Anything we can’t match is labelled as claimed.'],
                 ['Status, not just scores', 'Closures, take-overs and regulator warnings remove a firm from rankings and tools. Its review stays up and explains why.'],

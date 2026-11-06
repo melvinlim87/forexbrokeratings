@@ -3,7 +3,7 @@
   "name": "SuperForex",
   "slug": "superforex",
   "logo": "/logos/superforex.png",
-  "rating": 4.5,
+  "rating": 3,
   "reviews": "New",
   "minDeposit": 1,
   "platforms": [
@@ -24,7 +24,6 @@
     "100+ FX pairs, CFDs on stocks, indices, commodities, crypto, metals"
   ],
   "pros": [
-    "Regulated by Offshore License",
     "Supports MT4"
   ],
   "cons": [
@@ -144,12 +143,23 @@
   "operationalStatus": "unknown",
   "statusNote": "Superforex.com is reported offline and its Belize licence has reportedly been revoked, but no closure notice from the company or the regulator was found.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2024-06-05",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists superforex.com under “https://superforex.com/es” on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=superforex.com/es",
+      "kind": "unauthorised",
+      "domain": "superforex.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.9,
       "reviews": 610,
       "url": "https://www.trustpilot.com/review/superforex.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -158,7 +168,7 @@
         "maxScore": 5,
         "reviewCount": 610,
         "url": "https://www.trustpilot.com/review/superforex.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -214,6 +224,6 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   }
 }

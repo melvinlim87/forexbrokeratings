@@ -1,0 +1,242 @@
+{
+  "slug": "vanto",
+  "name": "Vanto (V Global Markets)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://vantotrade.com",
+  "headquarters": "Mahe, Seychelles (registered office, Ile Du Port)",
+  "founded": null,
+  "platforms": [
+    "MT5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "V GLOBAL MARKETS LIMITED",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.7,
+      "reviews": 2,
+      "url": "https://www.trustpilot.com/review/www.vantotrade.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.7,
+        "maxScore": 5,
+        "reviewCount": 2,
+        "url": "https://www.trustpilot.com/review/www.vantotrade.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "VantoTtade is good broker, the platform is great, fast execution, spread competitive, deposit instant, withdrawal under 1 hour. A book broker as we called STP/ECN broker that provide trader great services.",
+        "source": "Trustpilot",
+        "date": "24 Apr 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/69eb64e915e5536c11ce749a"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 0,
+      "reviewsRead": 2,
+      "offTopicSkipped": 1,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "costs": {
+      "depositFee": {
+        "value": "No deposit fee charged by Vanto",
+        "source": "https://vantotrade.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04",
+        "quote": "Vanto charges no deposit fee. Your bank or the blockchain network may charge its own."
+      },
+      "eurusdCfd": {
+        "value": "Standard: FX spreads from 1.0 pips, no commission; Raw: spreads from 0.0 pips plus $3.50 per lot per side",
+        "source": "https://vantotrade.com/account-types/",
+        "checkedAt": "2026-11-04",
+        "document": "account types page"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "$25"
+          },
+          {
+            "name": "Raw",
+            "minDeposit": "$25"
+          }
+        ],
+        "source": "https://vantotrade.com/account-types/",
+        "checkedAt": "2026-11-04",
+        "quote": "The minimum deposit at Vanto is $25 for both Standard and Raw accounts."
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 42,
+          "indices": 18,
+          "crypto": 13,
+          "commodities": 5
+        },
+        "source": "https://vantotrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5 (web, Windows, macOS, Android, iOS)"
+        ],
+        "source": "https://vantotrade.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "International bank transfer",
+          "USDT (TRC-20, ERC-20)",
+          "USDC (ERC-20, Solana, Base)",
+          "Local payments MYR/PHP/IDR/VND/INR"
+        ],
+        "source": "https://vantotrade.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Visa/Mastercard card",
+          "International bank transfer",
+          "Crypto (USDT, USDC)",
+          "Local payments (MYR, PHP, IDR, VND, INR)"
+        ],
+        "source": "https://vantotrade.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Telegram",
+            "WhatsApp"
+          ],
+          "hours": "24/7"
+        },
+        "source": "https://vantotrade.com/",
+        "checkedAt": "2026-11-04",
+        "quote": "24/7 Support"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States"
+        ],
+        "source": "https://vantotrade.com/",
+        "checkedAt": "2026-11-04",
+        "quote": "This site is not intended for residents of the United States"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$25",
+          "spreadFrom": "1.0 pips",
+          "commission": "none on FX and metals",
+          "platforms": [
+            "MT5"
+          ]
+        },
+        {
+          "name": "Raw",
+          "minDeposit": "$25",
+          "spreadFrom": "0.0 pips",
+          "commission": "$3.50 per lot per side",
+          "platforms": [
+            "MT5"
+          ]
+        }
+      ],
+      "source": "https://vantotrade.com/account-types/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$25",
+        "source": "https://vantotrade.com/account-types/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Bank wire",
+          "USDT",
+          "USDC",
+          "Local rails (MYR, PHP, IDR, VND, INR)"
+        ],
+        "source": "https://vantotrade.com/deposits-withdrawals/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP",
+        "source": "https://vantotrade.com/account-types/",
+        "checkedAt": "2026-11-04",
+        "quote": "Both account types use STP execution."
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://vantotrade.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://vantotrade.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:500 (forex and metals)"
+          }
+        ],
+        "source": "https://vantotrade.com/account-types/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Office 12, 3rd Floor, IMAD Complex, Ile Du Port, Mahe, Seychelles (V Global Markets Limited registered office)",
+        "source": "https://vantotrade.com/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

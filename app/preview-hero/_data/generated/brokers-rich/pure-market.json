@@ -25,7 +25,6 @@
     "Forex, Metals, Indices, Commodities"
   ],
   "pros": [
-    "Regulated by CySEC",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -181,19 +180,19 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4,
-      "reviews": 37,
+      "rating": 3.5,
+      "reviews": 39,
       "url": "https://www.trustpilot.com/review/www.puremarketbroker.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4,
+        "score": 3.5,
         "maxScore": 5,
-        "reviewCount": 37,
+        "reviewCount": 39,
         "url": "https://www.trustpilot.com/review/www.puremarketbroker.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -231,21 +230,21 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 3 of 6 one- and two-star Trustpilot reviews (Jan 2021 – May 2026)"
+      "Withdrawal delays or refusals: 4 of 7 one- and two-star Trustpilot reviews (Jan 2021 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 6,
+      "criticalReviews": 7,
       "from": "2021-01-13",
-      "to": "2026-05-18",
+      "to": "2026-11-02",
       "themes": {
-        "withdrawal": 3
+        "withdrawal": 4
       },
-      "reviewsRead": 18,
+      "reviewsRead": 20,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -265,5 +264,29 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=PURE%20M%20GLOBAL%20LIMITED"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5"
+        ],
+        "source": "https://puremarketbroker.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 75,
+          "indices": 13,
+          "commodities": 3,
+          "shares": 292,
+          "crypto": 23,
+          "metals": 8
+        },
+        "source": "https://puremarketbroker.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

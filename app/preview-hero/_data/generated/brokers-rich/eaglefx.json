@@ -166,5 +166,84 @@
   },
   "operationalStatus": "rebranded",
   "statusNote": "Review sites report EagleFX's client base was merged into the LHFX brand (Longhorn Ltd) in 2025, and eaglefx.com now redirects to a Hugo's Way sign-up page.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-10-15",
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "LHFX WebTrader"
+        ],
+        "source": "https://www.lhfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 41,
+          "commodities": 8,
+          "indices": 13,
+          "shares": 75,
+          "crypto": 14
+        },
+        "source": "https://www.lhfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bitcoin",
+          "Ethereum",
+          "USDT",
+          "USDC",
+          "Solana",
+          "TRON",
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "QRIS",
+          "Pix",
+          "GCash",
+          "VietQR",
+          "Nequi",
+          "Yape"
+        ],
+        "source": "https://www.lhfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "LHFX STP/ECN Account",
+          "minDeposit": "$10 (crypto), $20 (card)"
+        }
+      ],
+      "source": "https://www.lhfx.com/account-types",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "Crypto from US$10, cards from US$20",
+        "source": "https://www.lhfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Visa",
+          "Mastercard",
+          "Apple Pay",
+          "Google Pay",
+          "QRIS",
+          "Pix",
+          "GCash",
+          "VietQR",
+          "Nequi",
+          "Yape",
+          "crypto (BTC, ETH, USDT, USDC, SOL, TRON)"
+        ],
+        "source": "https://www.lhfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

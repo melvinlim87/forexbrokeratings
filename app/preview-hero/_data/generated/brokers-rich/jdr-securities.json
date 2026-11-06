@@ -172,7 +172,7 @@
       "rating": 4.6,
       "reviews": 18,
       "url": "https://www.trustpilot.com/review/jdrsecurities.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
@@ -181,7 +181,7 @@
         "maxScore": 5,
         "reviewCount": 18,
         "url": "https://www.trustpilot.com/review/jdrsecurities.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -225,6 +225,44 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "depositMethods": {
+        "value": [
+          "Digital payments (USDT)",
+          "Bank transfer (USD)"
+        ],
+        "source": "https://www.jdrsecurities.com/deposit",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Pro",
+          "minDeposit": "$0",
+          "commission": "$7 per standard lot round turn"
+        },
+        {
+          "name": "Standard",
+          "minDeposit": "$0",
+          "spreadFrom": "1.0 pips"
+        }
+      ],
+      "source": "https://www.jdrsecurities.com/account-features",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "USDT",
+          "bank transfer (USD)"
+        ],
+        "source": "https://www.jdrsecurities.com/deposit",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

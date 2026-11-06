@@ -170,66 +170,70 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.7,
-      "reviews": 2850,
+      "reviews": 2905,
       "url": "https://www.trustpilot.com/review/lightyear.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.7,
         "maxScore": 5,
-        "reviewCount": 2850,
+        "reviewCount": 2905,
         "url": "https://www.trustpilot.com/review/lightyear.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "Simply to use, no unusable spams, just needed information notifications, fastly growing and developing investment items.",
+        "text": "Super easy investing and good choice of vehicles.",
         "source": "Trustpilot",
-        "date": "12 Oct 2026",
+        "date": "3 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6accf22102224f9eb49bd797"
+        "url": "https://www.trustpilot.com/reviews/6aea1c04b3a10b88dc8a9164"
       },
       {
-        "text": "I appreciate the additional information when a stock unexpectedly falls or rises.",
+        "text": "Very user friendly app with ever improving capabilities and very reasonable prices/ charges.",
         "source": "Trustpilot",
-        "date": "12 Oct 2026",
+        "date": "2 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6acce5c04276fee34c7f5b34"
+        "url": "https://www.trustpilot.com/reviews/6ae87cd3135aa1b651ccd0c6"
       },
       {
-        "text": "With Di help I open my first portfolio, thanks:)",
+        "text": "Great and easy to use app. Fair pricing, it makes easy to buy or sell whenever you feel like.",
         "source": "Trustpilot",
-        "date": "11 Oct 2026",
+        "date": "1 Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6acb971802e6a67607736df1"
+        "url": "https://www.trustpilot.com/reviews/6ae7539555d770e4938e7b5b"
       },
       {
-        "text": "I’m leaving this review to warn others about how Lightyear handles its referral program. I signed up through a referral link, deposited the required amount, and actually invested it — I did not withdraw my money. …",
+        "text": "Hopeless. First deposit didn't appaer for a while. 1st buy keeps failing. One day turn around for someone to get back to me. No reason given for errors. 2 browers and app tried. Have lost confidence and will be raising a complaint",
         "source": "Trustpilot",
-        "date": "11 Oct 2026",
+        "date": "22 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6acb79d0cca2f6fb3f89dc4d"
+        "url": "https://www.trustpilot.com/reviews/6ada1a214bca0f29c843427d"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Platform, app or login problems: 3 of 6 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+    ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 4,
+      "criticalReviews": 6,
       "from": "2026-09-29",
-      "to": "2026-10-13",
-      "themes": {},
+      "to": "2026-10-24",
+      "themes": {
+        "platform": 3
+      },
       "reviewsRead": 120,
-      "offTopicSkipped": 42,
+      "offTopicSkipped": 39,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -284,5 +288,74 @@
       ],
       "source": "https://search.gleif.org/#/record/254900BBBJZF2IE8EN54"
     }
-  ]
+  ],
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Lightyear U.K. Ltd",
+        "regulator": "FCA",
+        "scheme": {
+          "name": "FSCS (Financial Services Compensation Scheme)",
+          "limit": "£85,000 per person, per firm",
+          "source": "https://www.fscs.org.uk/what-we-cover/investments/",
+          "checkedAt": "2026-10-22"
+        }
+      }
+    ],
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Personal",
+            "minDeposit": "No minimum stated"
+          },
+          {
+            "name": "Business",
+            "minDeposit": "No minimum stated"
+          }
+        ],
+        "source": "https://lightyear.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Lightyear App (iOS, Android)"
+        ],
+        "source": "https://lightyear.com",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank transfer (free, local bank)",
+          "Debit card, Apple Pay, Google Pay (0.6% fee)",
+          "USD wire ($6.11 fixed fee)"
+        ],
+        "source": "https://lightyear.com/en-eu/pricing",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "shares": "US 4,000+ stocks plus European and UK stocks",
+          "crypto": 18,
+          "etfs": "available (count not stated)",
+          "moneyMarketFunds": "available"
+        },
+        "source": "https://lightyear.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Debit card",
+          "Apple Pay",
+          "Google Pay",
+          "USD wire"
+        ],
+        "source": "https://lightyear.com/en-eu/pricing",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

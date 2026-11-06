@@ -67,7 +67,7 @@ function Fact({ label, value }: { label: string; value: React.ReactNode }) {
   return (
     <div className="min-w-0">
       <dt className="text-[12px] text-atl-steel">{label}</dt>
-      <dd className="tnum truncate text-[15px] text-atl-ice">{value ?? '—'}</dd>
+      <dd className="tnum truncate text-[15px] text-atl-ice">{value ?? 'Not listed'}</dd>
     </div>
   );
 }
@@ -104,12 +104,12 @@ function BrokerPanel({ b }: { b: IdxBroker }) {
           {b.w1 && <p className="mt-3 border-l-2 border-atl-red/60 pl-3 text-[13px] text-atl-steel">{b.w1}</p>}
         </section>
         <dl className="grid grid-cols-2 gap-x-4 gap-y-3 self-start">
-          <Fact label="Minimum deposit" value={b.md === null ? '—' : b.md === 0 ? 'None' : fmt(b.md)} />
+          <Fact label="Minimum deposit" value={b.md === null ? 'Not listed' : b.md === 0 ? 'None' : fmt(b.md)} />
           <Fact label="Max leverage" value={b.lev?.replace('Up to ', '')} />
-          <Fact label="EUR/USD avg spread" value={typeof b.sp === 'number' ? pips(b.sp) : '—'} />
-          <Fact label="Commission (round turn)" value={typeof b.cm === 'number' ? (b.cm ? fmt(b.cm) : 'None') : '—'} />
+          <Fact label="EUR/USD avg spread" value={typeof b.sp === 'number' ? pips(b.sp) : 'Not listed'} />
+          <Fact label="Commission (round turn)" value={typeof b.cm === 'number' ? (b.cm ? fmt(b.cm) : 'None') : 'Not listed'} />
           <Fact label="Platforms" value={b.pf.slice(0, 4).join(', ')} />
-          <Fact label="Trustpilot" value={b.tp ? (b.tp[0] === null ? 'Score withheld' : `${b.tp[0]}/5 (${b.tp[1].toLocaleString()})`) : '—'} />
+          <Fact label="Trustpilot" value={b.tp ? (b.tp[0] === null ? 'Score withheld' : `${b.tp[0]}/5 (${b.tp[1].toLocaleString()})`) : 'Not listed'} />
           <Fact label="Founded" value={b.f} />
           <Fact label="Indicative cashback" value={b.cb && (b.st === 'ok' || b.st === 'changing') ? `${fmt(b.cb)}/lot` : 'Not offered'} />
         </dl>
@@ -145,8 +145,8 @@ function BrokerTable({ items, sortedBy }: { items: IdxBroker[]; sortedBy: string
                 <td className="px-4 py-2.5 font-semibold text-atl-ice">{b.n}{b.st !== 'ok' && <span className="ml-2"><StatusChip st={b.st} os={b.os} /></span>}</td>
                 <td className="tnum px-2 py-2.5 text-atl-ice">{b.r.toFixed(1)}</td>
                 <td className="px-2 py-2.5"><Licences b={b} compact /></td>
-                <td className="tnum px-2 py-2.5">{b.md === null ? '—' : b.md === 0 ? 'None' : fmt(b.md)}</td>
-                <td className="tnum px-2 py-2.5">{typeof b.sp === 'number' ? pips(b.sp) : '—'}</td>
+                <td className="tnum px-2 py-2.5">{b.md === null ? 'Not listed' : b.md === 0 ? 'None' : fmt(b.md)}</td>
+                <td className="tnum px-2 py-2.5">{typeof b.sp === 'number' ? pips(b.sp) : 'Not listed'}</td>
                 <td className="px-2 py-2.5 text-atl-steel">{b.pf.slice(0, 3).join(', ')}</td>
                 <td className="px-4 py-2.5 text-right"><Link className="atl-link" href={reviewHref(b.s)}>Review</Link></td>
               </tr>
@@ -179,13 +179,13 @@ function CompareTable({ items }: { items: IdxBroker[] }) {
     ['Rating', (b) => `${b.r.toFixed(1)}/10`, (b) => b.r, 'high'],
     ['Licences', (b) => <Licences b={b} />],
     ['Confirmed licences', (b) => (b.cur ? String(b.lc?.length ?? 0) : 'Not reviewed'), (b) => (b.cur ? b.lc?.length ?? 0 : null), 'high'],
-    ['Minimum deposit', (b) => (b.md === null ? '—' : b.md === 0 ? 'None' : fmt(b.md)), (b) => b.md, 'low'],
-    ['EUR/USD avg spread', (b) => (typeof b.sp === 'number' ? pips(b.sp) : '—'), (b) => (typeof b.sp === 'number' ? b.sp : null), 'low'],
-    ['Commission (round turn)', (b) => (typeof b.cm === 'number' ? (b.cm ? fmt(b.cm) : 'None') : '—'), (b) => (typeof b.cm === 'number' ? b.cm : null), 'low'],
-    ['Max leverage', (b) => b.lev?.replace('Up to ', '') ?? '—'],
+    ['Minimum deposit', (b) => (b.md === null ? 'Not listed' : b.md === 0 ? 'None' : fmt(b.md)), (b) => b.md, 'low'],
+    ['EUR/USD avg spread', (b) => (typeof b.sp === 'number' ? pips(b.sp) : 'Not listed'), (b) => (typeof b.sp === 'number' ? b.sp : null), 'low'],
+    ['Commission (round turn)', (b) => (typeof b.cm === 'number' ? (b.cm ? fmt(b.cm) : 'None') : 'Not listed'), (b) => (typeof b.cm === 'number' ? b.cm : null), 'low'],
+    ['Max leverage', (b) => b.lev?.replace('Up to ', '') ?? 'Not listed'],
     ['Platforms', (b) => b.pf.join(', ')],
-    ['Trustpilot', (b) => (b.tp ? (b.tp[0] === null ? 'Withheld' : `${b.tp[0]}/5`) : '—'), (b) => (b.tp?.[0] ?? null), 'high'],
-    ['Indicative cashback', (b) => (b.cb ? `${fmt(b.cb)}/lot` : '—'), (b) => b.cb ?? null, 'high'],
+    ['Trustpilot', (b) => (b.tp ? (b.tp[0] === null ? 'Withheld' : `${b.tp[0]}/5`) : 'Not listed'), (b) => (b.tp?.[0] ?? null), 'high'],
+    ['Indicative cashback', (b) => (b.cb ? `${fmt(b.cb)}/lot` : 'Not listed'), (b) => b.cb ?? null, 'high'],
   ];
   return (
     <div className="atl-panel overflow-x-auto">
@@ -241,7 +241,7 @@ function PropPanel({ p }: { p: IdxProp }) {
                 <tr key={s} className="border-t border-atl-line">
                   <td className="tnum py-1.5 text-atl-ice">{s >= 1_000_000 ? `${s / 1_000_000}M` : `${s / 1000}K`}</td>
                   <td className="tnum py-1.5 text-right text-atl-steel">{fmt(list, p.cur)}</td>
-                  <td className="tnum py-1.5 text-right text-atl-ice">{disc < list ? fmt(disc, p.cur) : '—'}</td>
+                  <td className="tnum py-1.5 text-right text-atl-ice">{disc < list ? fmt(disc, p.cur) : 'No discount'}</td>
                 </tr>
               );
             })}
@@ -284,11 +284,11 @@ function PropTable({ items, size }: { items: IdxProp[]; size?: number }) {
             return (
               <tr key={p.s} className="border-b border-atl-line last:border-0">
                 <td className="px-4 py-2.5 font-semibold text-atl-ice">{p.n}{p.st !== 'ok' && <span className="ml-2"><StatusChip st={p.st} /></span>}</td>
-                <td className="px-2 py-2.5 text-atl-steel">{p.model ?? '—'}</td>
+                <td className="px-2 py-2.5 text-atl-steel">{p.model ?? 'Not listed'}</td>
                 <td className="tnum px-2 py-2.5 text-atl-ice">
-                  {pr && p.st === 'ok' ? `${fmt(pr.v[1], p.cur)}${p.per === 'month' ? '/mo' : ''}${!size ? ` (${pr.k / 1000}K)` : ''}` : '—'}
+                  {pr && p.st === 'ok' ? `${fmt(pr.v[1], p.cur)}${p.per === 'month' ? '/mo' : ''}${!size ? ` (${pr.k / 1000}K)` : ''}` : 'Not listed'}
                 </td>
-                <td className="px-2 py-2.5 text-atl-arc">{p.code?.[0] ?? '—'}</td>
+                <td className="px-2 py-2.5 text-atl-arc">{p.code?.[0] ?? 'None'}</td>
                 <td className="px-4 py-2.5 text-right"><Link className="atl-link" href={firmHref(p.s)}>Review</Link></td>
               </tr>
             );
@@ -305,7 +305,7 @@ function WatchList({ items }: { items: IdxWatch[] }) {
     <ol className="atl-panel divide-y divide-atl-line">
       {items.map((w) => (
         <li key={w.slug} className="grid grid-cols-[72px_1fr] gap-3 px-4 py-3 text-[14px]">
-          <span className="tnum text-[13px] text-atl-steel">{w.when || '—'}</span>
+          <span className="tnum text-[13px] text-atl-steel">{w.when || 'Undated'}</span>
           <span>
             <Link href={reviewHref(w.slug)} className="font-semibold text-atl-ice hover:underline">{w.name}</Link>
             <span className="ml-2 inline-block h-1.5 w-1.5 rounded-full align-middle" style={{ background: tone(w.status) }} />

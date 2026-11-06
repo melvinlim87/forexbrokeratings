@@ -1,0 +1,250 @@
+{
+  "slug": "fxoro-global",
+  "name": "FXORO Global",
+  "type": "broker",
+  "logo": "",
+  "website": "https://fxoroglobal.com",
+  "headquarters": "Mont Fleuri, Mahe, Seychelles",
+  "founded": null,
+  "platforms": [
+    "MT5"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "Oro Fintech Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "MT5"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3.2,
+      "reviews": 12,
+      "url": "https://www.trustpilot.com/review/fxoroglobal.com",
+      "checkedAt": "2026-11-04"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 12,
+        "url": "https://www.trustpilot.com/review/fxoroglobal.com",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "I started working with Fxoro in 2018. At first, the only positive aspect was that withdrawals were processed quickly — usually within 3 days to my bank account. …",
+        "source": "Trustpilot",
+        "date": "3 Oct 2025",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/68e03b286717845fa8037d5b"
+      }
+    ],
+    "commonComplaints": [],
+    "complaintsBasis": {
+      "criticalReviews": 1,
+      "reviewsRead": 4,
+      "offTopicSkipped": 2,
+      "language": "en"
+    },
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "clientProtection": [
+      {
+        "entity": "Oro Fintech Limited",
+        "regulator": "FSA Seychelles",
+        "segregation": {
+          "value": true,
+          "source": "https://fxoroglobal.com/wp-content/uploads/2025/01/Client_s_Agreement.pdf",
+          "checkedAt": "2026-11-04",
+          "quote": "clients' funds are safeguarded and kept in segregated bank accounts from Company's own funds"
+        }
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Spreads from 1.5 pips (Silver), 1.2 (Gold), 0.8 (VIP); $0 commission",
+        "source": "https://fxoroglobal.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "inactivityFee": {
+        "value": "USD/EUR 50 per month for first 11 months of inactivity, 500 in the 12th month, cycle repeats; plus custody fee 5% of balance at 12th month for balances of 2000 or more",
+        "source": "https://fxoroglobal.com/wp-content/uploads/2025/01/Client_s_Agreement.pdf",
+        "checkedAt": "2026-11-04"
+      },
+      "currencyConversionFee": {
+        "value": "Currency Conversion Fee for trades on instruments in a currency different from account currency (rate in agreement clause 6.9)",
+        "source": "https://fxoroglobal.com/wp-content/uploads/2025/01/Client_s_Agreement.pdf",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Silver",
+            "minDeposit": "$100"
+          },
+          {
+            "name": "Gold",
+            "minDeposit": "$1,000"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "$10,000"
+          }
+        ],
+        "source": "https://fxoroglobal.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://fxoroglobal.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "EUR",
+          "USD"
+        ],
+        "source": "https://fxoroglobal.com/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Jeton",
+          "MyFatoorah",
+          "PagSmile",
+          "Zota",
+          "Nuvei"
+        ],
+        "source": "https://fxoroglobal.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 41
+        },
+        "source": "https://fxoroglobal.com/trading-conditions/",
+        "checkedAt": "2026-11-04",
+        "quote": "41 unique currency-pair instruments listed in the Currencies table"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Phone",
+            "Email",
+            "FAQ"
+          ]
+        },
+        "source": "https://fxoroglobal.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Iran",
+          "Canada"
+        ],
+        "source": "https://fxoroglobal.com/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Silver",
+          "minDeposit": "$100",
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ]
+        },
+        {
+          "name": "Gold",
+          "minDeposit": "$1,000",
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ]
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "$10,000",
+          "baseCurrencies": [
+            "EUR",
+            "USD"
+          ]
+        }
+      ],
+      "source": "https://fxoroglobal.com/accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "minDeposit": {
+        "value": "$100 (Silver)",
+        "source": "https://fxoroglobal.com/accounts/",
+        "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Jeton",
+          "MyFatoorah",
+          "PagSmile",
+          "Zota",
+          "Nuvei"
+        ],
+        "source": "https://fxoroglobal.com",
+        "checkedAt": "2026-11-04",
+        "quote": "logos on homepage; some may be unavailable by country"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "Minimum deal size 1000 units (step 1000)",
+        "source": "https://fxoroglobal.com/trading-conditions/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:500"
+          }
+        ],
+        "source": "https://fxoroglobal.com/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Suite 3, Global Village, Jivan's Complex, Mont Fleuri, Mahe, Seychelles (registered address)",
+        "source": "https://fxoroglobal.com/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

@@ -171,22 +171,30 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.5,
-      "reviews": 56,
+      "rating": 3.3,
+      "reviews": 57,
       "url": "https://www.trustpilot.com/review/ingot.io",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.5,
+        "score": 3.3,
         "maxScore": 5,
-        "reviewCount": 56,
+        "reviewCount": 57,
         "url": "https://www.trustpilot.com/review/ingot.io",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "Conversion fees are so high, spreads are too big and very poor support. I suddenly got charged massive swaps. I was not happy with the platform.",
+        "source": "Trustpilot",
+        "date": "21 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ad90603e62265f0f80ffe3a"
+      },
       {
         "text": "They were good at first until this June when they refused our withdrawal. We can accept if there are valid reasons but they (including our manager) won't even reply to us anymore so we do not know what the issue is. …",
         "source": "Trustpilot",
@@ -194,14 +202,6 @@
         "sentiment": "negative",
         "stars": 1,
         "url": "https://www.trustpilot.com/reviews/6a55a1510b3109196848cee5"
-      },
-      {
-        "text": "You think I'm dumb? This company will charge you hidden fees, and ridiculous swap fees without your knowledge. My account got liquidated by just holding. I'm so stressed right now. Do not use thiscompany.",
-        "source": "Trustpilot",
-        "date": "3 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a47cd2addbca3e617b71a0e"
       },
       {
         "text": "Very good Customer care. They're very supportive to the new trades. They give free training a few times each month. They from time to time arrange a Master class in the office. …",
@@ -221,27 +221,27 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 10 of 19 one- and two-star Trustpilot reviews (Jun 2023 – Jul 2026)",
-      "Reviewers alleging a scam or fraud: 8 of 19 one- and two-star Trustpilot reviews (Jun 2023 – Jul 2026)",
-      "Spreads, fees or hidden charges: 6 of 19 one- and two-star Trustpilot reviews (Jun 2023 – Jul 2026)",
-      "Unhelpful or unresponsive support: 4 of 19 one- and two-star Trustpilot reviews (Jun 2023 – Jul 2026)"
+      "Withdrawal delays or refusals: 10 of 20 one- and two-star Trustpilot reviews (Jun 2023 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 8 of 20 one- and two-star Trustpilot reviews (Jun 2023 – Oct 2026)",
+      "Spreads, fees or hidden charges: 7 of 20 one- and two-star Trustpilot reviews (Jun 2023 – Oct 2026)",
+      "Unhelpful or unresponsive support: 5 of 20 one- and two-star Trustpilot reviews (Jun 2023 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 19,
+      "criticalReviews": 20,
       "from": "2023-06-23",
-      "to": "2026-07-14",
+      "to": "2026-10-21",
       "themes": {
         "withdrawal": 10,
         "scam": 8,
-        "costs": 6,
-        "support": 4
+        "costs": 7,
+        "support": 5
       },
-      "reviewsRead": 48,
+      "reviewsRead": 49,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -292,5 +292,45 @@
       ],
       "source": "https://search.gleif.org/#/record/636700Q4VKMIH7069M05"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "INGOT Copy Trader",
+          "INGOT Mobile App"
+        ],
+        "source": "https://www.ingot.io/SC/en-SC/ingot/account-types",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentClasses": {
+        "value": [
+          "forex",
+          "stocks",
+          "etfs",
+          "crypto",
+          "indices",
+          "commodities"
+        ],
+        "source": "https://www.ingot.io",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "EVO Account",
+          "minDeposit": "$10 (USD or equivalent)"
+        },
+        {
+          "name": "Standard Account",
+          "minDeposit": "$100 (USD or equivalent)"
+        }
+      ],
+      "source": "https://www.ingot.io/SC/en-SC/ingot/account-types",
+      "checkedAt": "2026-11-04"
+    }
+  }
 }

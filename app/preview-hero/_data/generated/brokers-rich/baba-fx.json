@@ -1,0 +1,117 @@
+{
+  "slug": "baba-fx",
+  "name": "BABA FX",
+  "type": "broker",
+  "logo": "",
+  "website": "https://babafx.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "BABA Trader"
+  ],
+  "licenses": [
+    {
+      "regulator": "FSA Seychelles",
+      "entity": "BABA INVESTMENT (SEYCHELLES) LTD",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "FSA Seychelles",
+    "platforms": "BABA Trader"
+  },
+  "pros": [],
+  "regulations": [
+    "FSA Seychelles"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Standard",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "ECN",
+            "minDeposit": "not stated"
+          },
+          {
+            "name": "Baba",
+            "minDeposit": "not stated"
+          }
+        ],
+        "source": "https://babafx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "BABA Trader"
+        ],
+        "source": "https://babafx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": 80,
+          "crypto": 27,
+          "shares": 474,
+          "indices": 17,
+          "metals": 8,
+          "futures": 29
+        },
+        "source": "https://babafx.com",
+        "checkedAt": "2026-11-04",
+        "quote": "Explore 600+ underlying assets of babafx"
+      },
+      "restrictedCountries": {
+        "value": [
+          "USA",
+          "Canada",
+          "North Korea"
+        ],
+        "source": "https://babafx.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "notes": "minimum deposit not stated"
+        },
+        {
+          "name": "Cent",
+          "notes": "minimum deposit not stated"
+        },
+        {
+          "name": "ECN",
+          "notes": "minimum deposit not stated"
+        },
+        {
+          "name": "Baba",
+          "platforms": [
+            "BABA Trader"
+          ],
+          "notes": "minimum deposit not stated"
+        }
+      ],
+      "source": "https://babafx.com",
+      "checkedAt": "2026-11-04"
+    }
+  }
+}

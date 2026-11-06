@@ -1,0 +1,141 @@
+{
+  "slug": "ecn-trade",
+  "name": "ECN Trade",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.ecntrade.com.au",
+  "headquarters": "Sydney, NSW, Australia (listed address: Level 10, 20 Martin Place)",
+  "founded": null,
+  "platforms": [
+    "MT4"
+  ],
+  "licenses": [
+    {
+      "regulator": "ASIC",
+      "entity": "ECN TRADE PTY LTD",
+      "licenseNumber": "388737",
+      "status": "regulated",
+      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Authorised"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "ASIC",
+    "platforms": "MT4"
+  },
+  "pros": [],
+  "regulations": [
+    "ASIC"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "costs": {
+      "depositFee": {
+        "value": "Zero for Australian bank transfers",
+        "source": "https://www.ecntrade.com.au/accounts/fund/",
+        "checkedAt": "2026-11-04"
+      },
+      "withdrawalFee": {
+        "value": "Zero on domestic bank wire transfers",
+        "source": "https://www.ecntrade.com.au/accounts/withdrawal/",
+        "checkedAt": "2026-11-04",
+        "quote": "there are no withdrawal fees applied on any domestic bank wire transfers."
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Live",
+            "minDeposit": "AUD 1,000 (minimum deposit per fund page, shown as $1,000.00)"
+          },
+          {
+            "name": "Demo",
+            "minDeposit": "n/a"
+          }
+        ],
+        "source": "https://www.ecntrade.com.au/accounts/fund/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4 (PC, iPhone, Android, iPad)"
+        ],
+        "source": "https://www.ecntrade.com.au",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Same-bank transfer in Australia",
+          "Bank wire transfer from other Australian banks"
+        ],
+        "source": "https://www.ecntrade.com.au/accounts/fund/",
+        "checkedAt": "2026-11-04",
+        "quote": "ZERO fees within Australian bank wire transfer."
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Same-bank transfer within Australia",
+          "Bank wire transfer to other Australian banks"
+        ],
+        "source": "https://www.ecntrade.com.au/accounts/withdrawal/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "forex",
+            "indices",
+            "commodities",
+            "crypto"
+          ]
+        },
+        "source": "https://www.ecntrade.com.au/accounts/live-account/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "notes": "Retail clients; minimum deposit not stated on page"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$2000",
+          "baseCurrencies": [
+            "USD",
+            "AUD"
+          ],
+          "notes": "Wholesale and sophisticated clients"
+        }
+      ],
+      "source": "https://www.ecntrade.com.au/accounts/live-account/",
+      "checkedAt": "2026-11-04",
+      "quote": "Minimum opening deposit"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank wire transfer (same bank in Australia)",
+          "Bank wire transfer (other banks in Australia)"
+        ],
+        "source": "https://www.ecntrade.com.au/accounts/fund/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Level 10, 20 Martin Place, Sydney NSW 2000, Australia",
+        "source": "https://www.ecntrade.com.au",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

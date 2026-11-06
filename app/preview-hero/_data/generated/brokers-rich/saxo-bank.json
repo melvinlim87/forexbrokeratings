@@ -21,8 +21,8 @@
     "JFSA"
   ],
   "bestFor": "New Listing",
-  "description": "Saxo Bank is the Rolls-Royce of online brokers — a licensed European bank with maximum Trust Score (99/99), four confirmed Tier-1 regulatory licenses, and access to over 71,000 instruments, the largest selection of any retail broker. The SaxoTraderGO platform alone justifies the premium: it's the most complete retail trading platform available, combining advanced charting, research integration, and multi-asset access in a single, elegant interface. The desktop SaxoTraderPRO provides professional-level screen management. Recent removal of inactivity fees and reduction of the Classic minimum deposit to $0 has made Saxo significantly more accessible. Best-in-class research and market analysis (award-winning), TradingView integration with direct order execution, and a comprehensive API for algorithmic traders round out the offering.",
-  "fullReview": "Saxo Bank is the Rolls-Royce of online brokers. If you're looking for the most comprehensive, well-regulated, and professionally managed trading platform in the world, Saxo Bank is it. The combination of a banking license, four confirmed Tier-1 regulators, 71,000+ tradeable instruments, and award-winning proprietary platforms makes it the undisputed premium choice for serious traders and investors. The SaxoTraderGO platform alone justifies the premium for many traders — it's the most complete retail trading platform available. The recent removal of inactivity fees and reduction of the Classic minimum deposit to $0 has made Saxo significantly more accessible. However, Classic account spreads (0.8 pips on EUR/USD) are higher than what you'd pay with a Razor-style broker like Pepperstone.",
+  "description": "Saxo Bank is a Danish bank and multi-asset broker founded in 1992, with entities confirmed on the Danish FSA, FCA, FINMA and JFSA registers as of 16 October 2026. It has no minimum initial funding on its Classic tier. Spreads were not verified.",
+  "fullReview": "Saxo Bank is a Danish bank and multi-asset broker. Its website says it was founded in Copenhagen in 1992, and Saxo Bank A/S is based in Hellerup, Denmark. On 2 March 2026 J. Safra Sarasin Group completed its purchase of roughly 71% of the bank, according to Finance Magnates, and co-founder Kim Fournais became chairman. The bank's own site names J. Safra Sarasin Group as its parent.\n\nOn regulation, four entities were confirmed on registers on 16 October 2026. Saxo Bank A/S is listed in the ESMA register and is regulated by the Danish FSA. Saxo Capital Markets UK Ltd is on the FCA register under number 551422. Saxo Bank (Schweiz) AG is on the FINMA list of supervised institutions, and Saxo Bank Securities Ltd is on the JFSA list of financial instruments business operators (Kanto Local Finance Bureau No. 239). Which entity serves you depends on your country of residence.\n\nTwo further licences are claimed by Saxo and are not confirmed. A Singapore MAS licence claimed for Saxo Capital Markets Pte. Ltd. could not be checked because the register blocked automated access. A Hong Kong SFC licence claimed for Saxo Capital Markets HK Limited could not be checked either, because the register robots file disallows access. Listings note that Saxo's Hong Kong offices closed in September 2024 and that the Saxo page says operations there are being discontinued. Saxo Australia was sold in 2025 and is now Totality Wealth Ltd, no longer a Saxo entity.\n\nRegulatory actions are on record. In January 2026 the Danish FSA fined Saxo Bank DKK 313 million after an inspection of its anti-money-laundering controls over white-label oversight, and Finance Magnates reported no finding of actual money laundering. In January 2026 the Hong Kong regulator fined Saxo Capital Markets HK HK$4 million for offering professional-only crypto products mostly to retail clients between November 2018 and November 2022. Saxo is operating as of November 2026.\n\nAccounts follow a tier model. The Classic tier has no minimum initial funding. Platinum needs EUR 200,000 of initial funding or 120,000 points, and VIP needs EUR 1,000,000 or 500,000 points. Saxo Rewards is a loyalty scheme rather than a cash bonus, and Platinum lists up to 30% lower prices and priority support. New clients earn 0.5 points per USD of net funding in their first 30 days. Platforms are SaxoTrader (GO and PRO), SaxoInvestor and TradingView. Listings show more than 71,000 instruments across forex, stocks, ETFs, bonds, options, futures and CFDs, and leverage is listed as up to 1:200. The only instrument count we could confirm on the pages read was more than 5,200 bonds.\n\nCosts: Saxo's commissions and charges schedule says it charges no deposit or withdrawal fees, though payment intermediaries may charge, and shows an inactivity fee of EUR 0. Currency conversion is stated as no more than 0.25%, and it is not applied to margin collateral. A EUR/USD spread is not published on the pages we read, so spreads were not verified. Payment methods and margin call or stop-out levels were also not found.\n\nClient protection: the legal page and the page on protection of client funds showed no wording on segregation or negative balance protection when we read them on 4 November 2026. Check the terms of your own Saxo entity before funding an account. We found no Trustpilot figures for Saxo in our checks.\n\nFor introducers, Saxo runs an affiliate scheme by application, with review in two to five working days and unique tracking links after approval. Its introducing broker route requires the partner to hold a financial licence and is aimed at professional clients, with no rates published. A refer-a-friend page exists but shows no reward terms.\n\nSaxo suits traders who want a bank-backed, multi-asset platform with several confirmed regulators and no minimum initial funding. It is less suited to anyone who needs published forex spreads, as those were not verified, or to US residents, who are listed as a restricted region.",
   "spreads": "From 0.4 pips",
   "leverage": "Up to 1:200",
   "features": [
@@ -100,12 +100,13 @@
     {
       "regulator": "MAS",
       "entity": "Saxo Capital Markets Pte. Ltd.",
-      "licenseNumber": "Co. reg. 200601141M",
-      "status": "unverified",
-      "source": "https://www.home.saxo/en-sg/legal",
-      "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-16",
-      "note": "eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "licenseNumber": "MAS Co. reg. 200601141M",
+      "status": "regulated",
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/1553-SAXO-CAPITAL-MARKETS-PTE-LTD",
+      "checkOutcome": "confirmed",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Capital Markets Services Licensee (entry updated 26 Sep 2026)",
+      "note": "MAS Financial Institutions Directory (read 2026-11-06; entry last updated 26 Sep 2026): SAXO CAPITAL MARKETS PTE. LTD., incorporated in Singapore, Capital Markets Services Licensee: dealing in securities, collective investment schemes, exchange-traded and OTC derivatives, spot FX for leveraged FX trading, product financing; custodial services; exempt financial adviser. The directory lists the firm and its licence type, not the licence number, so the claimed number \"MAS Co. reg. 200601141M\" is not matched digit by digit."
     },
     {
       "regulator": "SFC",
@@ -234,7 +235,7 @@
   "faqData": [
     {
       "question": "Is Saxo Bank a legitimate broker?",
-      "answer": "Saxo Bank holds the following licences, checked on 2026-10-16: Saxo Bank A/S — Danish FSA 1149 (CVR 15731249); Saxo Capital Markets UK Ltd — FCA 551422; SAXO BANK (SCHWEIZ) AG — FINMA UID CHE-106.787.764 (bank + securities dealer licence); Saxo Bank Securities Ltd. — JFSA Kanto Local Finance Bureau (FIBO) No. 239. Also claimed but not yet confirmed on the regulator's register: MAS Co. reg. 200601141M; SFC CE AVD061. No longer valid: DFSA F001886 (lapsed). Always confirm on the regulator’s own register before depositing."
+      "answer": "Saxo Bank holds the following licences, checked on 2026-10-16 and 2026-11-06: Saxo Bank A/S — Danish FSA 1149 (CVR 15731249); Saxo Capital Markets UK Ltd — FCA 551422; SAXO BANK (SCHWEIZ) AG — FINMA UID CHE-106.787.764 (bank + securities dealer licence); Saxo Capital Markets Pte. Ltd. — MAS Co. reg. 200601141M; Saxo Bank Securities Ltd. — JFSA Kanto Local Finance Bureau (FIBO) No. 239. Also claimed but not yet confirmed on the regulator's register: SFC CE AVD061. No longer valid: DFSA F001886 (lapsed). Always confirm on the regulator’s own register before depositing."
     },
     {
       "question": "What is the minimum deposit for Saxo Bank?",
@@ -254,7 +255,7 @@
     },
     {
       "question": "Are my funds safe with Saxo Bank?",
-      "answer": "Saxo Bank holds the following licences, checked on 2026-10-16: Saxo Bank A/S — Danish FSA 1149 (CVR 15731249); Saxo Capital Markets UK Ltd — FCA 551422; SAXO BANK (SCHWEIZ) AG — FINMA UID CHE-106.787.764 (bank + securities dealer licence); Saxo Bank Securities Ltd. — JFSA Kanto Local Finance Bureau (FIBO) No. 239. Also claimed but not yet confirmed on the regulator's register: MAS Co. reg. 200601141M; SFC CE AVD061. No longer valid: DFSA F001886 (lapsed). Always confirm on the regulator’s own register before depositing."
+      "answer": "Saxo Bank holds the following licences, checked on 2026-10-16 and 2026-11-06: Saxo Bank A/S — Danish FSA 1149 (CVR 15731249); Saxo Capital Markets UK Ltd — FCA 551422; SAXO BANK (SCHWEIZ) AG — FINMA UID CHE-106.787.764 (bank + securities dealer licence); Saxo Capital Markets Pte. Ltd. — MAS Co. reg. 200601141M; Saxo Bank Securities Ltd. — JFSA Kanto Local Finance Bureau (FIBO) No. 239. Also claimed but not yet confirmed on the regulator's register: SFC CE AVD061. No longer valid: DFSA F001886 (lapsed). Always confirm on the regulator’s own register before depositing."
     }
   ],
   "scores": {
@@ -305,16 +306,15 @@
     },
     {
       "name": "Saxo Capital Markets Pte. Ltd.",
-      "status": "unverified",
-      "licenseType": "Capital Markets Services Licence",
+      "status": "regulated",
+      "licenseType": "Capital Markets Services licence · register lists the firm, not the number",
       "licenseNumber": "MAS Co. reg. 200601141M",
       "regulator": "MAS",
       "country": "Singapore",
       "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://www.home.saxo/en-sg/legal",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): eservices.mas.gov.sg answered the robots.txt request (two tries, 16 Oct 2026) with an F5 bot-defence JavaScript challenge page (\"DOSL7.challenge\", TSPD), so robots.txt could not be read; per the access rules no FID page was requested."
+      "source": "https://eservices.mas.gov.sg/fid/institution/detail/1553-SAXO-CAPITAL-MARKETS-PTE-LTD",
+      "checkedAt": "2026-11-06"
     },
     {
       "name": "Saxo Capital Markets HK Limited",
@@ -358,6 +358,7 @@
     "Danish FSA 1149 (CVR 15731249)",
     "FCA 551422",
     "FINMA UID CHE-106.787.764 (bank + securities dealer licence)",
+    "MAS Co. reg. 200601141M",
     "JFSA Kanto Local Finance Bureau (FIBO) No. 239"
   ],
   "regulatoryWarnings": [
@@ -385,82 +386,80 @@
   "statusNote": "Operating, but ownership changed: J. Safra Sarasin Group completed purchase of ~71% on 2 Mar 2026 (from Geely Financials Denmark 49.88%, Mandatum/Sampo 19.83%, minorities); Co-founder Kim Fournais keeps ~28% (JSS agreed 6 Jul 2026 to buy that too, pending approval). Saxo Australia was sold in 2025 and is now Totality Wealth Ltd (no longer a Saxo entity). Hong Kong: offices closed Sep 2024, SFC fined Saxo HK HK$4m Jan 2026, Saxo page says HK operations being discontinued.",
   "verification": {
     "checkedAt": "2026-10-15",
-    "confirmedLicences": 4,
-    "unverifiedLicences": 2,
+    "confirmedLicences": 5,
+    "unverifiedLicences": 1,
     "corrections": 11,
     "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.7,
-      "reviews": 8934,
+      "rating": 3.6,
+      "reviews": 9119,
       "url": "https://www.trustpilot.com/review/home.saxo",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 6 of 13 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Platform, app or login problems: 6 of 13 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
-      "Identity checks (KYC) blocking accounts or withdrawals: 5 of 13 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 12 of 16 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
+      "Platform, app or login problems: 4 of 16 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.7,
+        "score": 3.6,
         "maxScore": 5,
-        "reviewCount": 8934,
+        "reviewCount": 9119,
         "url": "https://www.trustpilot.com/review/home.saxo",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
       {
-        "text": "My experience with SaxoInvestor has been extremely disappointing. Their customer service is absolutely appalling, and there are numerous hidden fees and restrictions that are not clearly communicated. …",
+        "text": "Jaya on the team was superb and extremely helpful, super responsive and always going out of her way to help. Best customer service you could possibly ask for.",
         "source": "Trustpilot",
-        "date": "15 Oct 2026",
+        "date": "30 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae4e5fa0dd8785024e905b3"
+      },
+      {
+        "text": "Has always been a quality platform. Recently introduced a new system which delays trades meaning you are delayed by around a minute before you can trade. Defeats the object of real time trading. …",
+        "source": "Trustpilot",
+        "date": "29 Oct 2026",
         "sentiment": "negative",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad0a60222ae269f5a14bd7c"
+        "url": "https://www.trustpilot.com/reviews/6ae3aab7b6bfb856ea3f839b"
       },
       {
-        "text": "Divesh was fantastic, understood my issue, discussed it internally and solved it, thank you for your support Divesh.",
+        "text": "Had two issues while and after creating my account. Both took weeks to reply. The first one, after 10 days delay, he tells me I should delete my account and create a new one. …",
         "source": "Trustpilot",
-        "date": "14 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6acfdda17d16da2182c7fec3"
+        "date": "29 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae31701b7caf9fd3f1a2f16"
       },
       {
-        "text": "To be able to communicate direct to your service through phone makes the difference. Speaking to not a robot but a human being. Understanding your request made a difference and successful results. Thank you. …",
+        "text": "Very patient support. Profesional and pleasent.",
         "source": "Trustpilot",
-        "date": "13 Oct 2026",
+        "date": "26 Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6acdca961d125ca759969f92"
-      },
-      {
-        "text": "Aditi pointed me to right place to find Move my sub-account... The Help page has the wrong one.",
-        "source": "Trustpilot",
-        "date": "9 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac8af87b3d4e90611f87ef9"
+        "url": "https://www.trustpilot.com/reviews/6adf5c251e96b09f51c113fc"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 13,
-      "from": "2026-09-03",
-      "to": "2026-10-15",
+      "criticalReviews": 16,
+      "from": "2026-09-17",
+      "to": "2026-10-29",
       "themes": {
-        "support": 6,
-        "platform": 6,
-        "kyc": 5
+        "support": 12,
+        "platform": 4
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 17,
+      "offTopicSkipped": 18,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "Danish FSA, FCA, FINMA, MAS, SFC, JFSA",
@@ -655,6 +654,78 @@
         }
       }
     ],
+    "regulatoryHistory": [
+      {
+        "date": "2026-01-06",
+        "regulator": "SFC (Hong Kong)",
+        "type": "fine",
+        "summary": "The SFC reprimanded and fined Saxo Capital Markets HK for letting retail clients trade virtual-asset products meant for professional investors between November 2018 and November 2022.",
+        "amount": "HKD 4,000,000",
+        "source": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR1",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2023-05",
+        "regulator": "ASIC",
+        "type": "sanction",
+        "summary": "ASIC issued interim stop orders stopping Saxo Capital Markets (Australia) from issuing some new CFDs to retail clients over target market determination deficiencies; revoked after Saxo amended them.",
+        "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-127mr-saxo-capital-markets-amends-tmds-following-asic-stop-orders",
+        "checkedAt": "2026-11-04"
+      }
+    ],
+    "costs": {
+      "inactivityFee": {
+        "value": "EUR 0",
+        "source": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule",
+        "checkedAt": "2026-11-04"
+      },
+      "depositFee": {
+        "value": "None charged by Saxo; payment intermediaries may charge",
+        "source": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule",
+        "checkedAt": "2026-11-04",
+        "quote": "Saxo does not charge deposit or withdrawal fees."
+      },
+      "withdrawalFee": {
+        "value": "None charged by Saxo; payment intermediaries may charge",
+        "source": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule",
+        "checkedAt": "2026-11-04"
+      },
+      "currencyConversionFee": {
+        "value": "Up to 0.25%; not applied to margin collateral",
+        "source": "https://www.home.saxo/rates-and-conditions/commissions-charges-and-margin-schedule",
+        "checkedAt": "2026-11-04",
+        "quote": "We charge no more than plus/minus 0.25 percent in currency conversion fees."
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Classic",
+            "minDeposit": "None"
+          },
+          {
+            "name": "Platinum",
+            "minDeposit": "EUR 200,000"
+          },
+          {
+            "name": "VIP",
+            "minDeposit": "EUR 1,000,000"
+          }
+        ],
+        "source": "https://www.home.saxo/accounts/saxo-rewards",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "SaxoInvestor",
+          "SaxoTrader"
+        ],
+        "source": "https://www.home.saxo/platforms/overview",
+        "checkedAt": "2026-11-04",
+        "quote": "Advanced trading platform for web, mobile, or desktop."
+      }
+    },
     "group": [
       {
         "entity": "Saxo Capital Markets UK Ltd",
@@ -722,6 +793,122 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/353800AY50DDF5HB4N02"
       }
-    ]
-  }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "No minimum initial funding",
+          "notes": "Entry tier; Saxo Rewards"
+        },
+        {
+          "name": "Platinum",
+          "minDeposit": "EUR 200,000 initial funding, or 120,000 points",
+          "notes": "Up to 30% lower prices, priority support"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "EUR 1,000,000 initial funding, or 500,000 points",
+          "notes": "Best prices, priority service, event invitations"
+        }
+      ],
+      "source": "https://www.home.saxo/accounts/saxo-rewards",
+      "checkedAt": "2026-11-04",
+      "quote": "No minimum initial funding"
+    },
+    "ibProgramme": {
+      "conditions": {
+        "value": "Affiliate: apply via the request form, review in 2-5 working days, unique tracking links after approval. IB: partner needs a financial licence and the page is for professional clients under MiFID II; end-clients contract with Saxo; no rates published",
+        "source": "https://home.saxo/institutional-and-partners/introducing-broker",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "affiliate (commission, or fixed fee)",
+          "IB (introducing only / power of attorney / money manager)"
+        ],
+        "source": "https://www.home.saxo/cs-cz/campaigns/affiliate",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://home.saxo/institutional-and-partners/introducing-broker"
+    },
+    "background": {
+      "founded": {
+        "value": "1992, Copenhagen, Denmark",
+        "source": "https://www.home.saxo/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "headquarters": {
+        "value": "Saxo Bank A/S, Philip Heymans Alle 15, 2900 Hellerup, Denmark",
+        "source": "https://www.home.saxo/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "parentCompany": {
+        "value": "J. Safra Sarasin Group (part of J. Safra Group)",
+        "source": "https://www.home.saxo/about-us",
+        "checkedAt": "2026-11-04"
+      },
+      "history": [
+        {
+          "date": "1992",
+          "event": "Saxo was founded in Copenhagen.",
+          "source": "https://www.home.saxo/about-us",
+          "checkedAt": "2026-11-04"
+        },
+        {
+          "date": "1998",
+          "event": "Saxo launched one of Europe's first online trading platforms.",
+          "source": "https://www.home.saxo/about-us",
+          "checkedAt": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "date": "2026-03-02",
+      "type": "acquisition",
+      "headline": "J. Safra Sarasin closes Saxo Bank acquisition and installs a new CEO",
+      "summary": "J. Safra Sarasin completed its acquisition of a majority stake in Saxo Bank and installed a new CEO.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/brokers/j-safra-sarasin-closes-saxo-bank-acquisition-installs-new-ceo/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-03-02",
+      "type": "acquisition",
+      "headline": "J. Safra Sarasin completes purchase of about 71% of Saxo Bank",
+      "summary": "J. Safra Sarasin Group completed its acquisition of a majority stake of roughly 71% in Saxo Bank on 2 March 2026, with founder Kim Fournais becoming chairman.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/saxo-bank-hits-15-million-clients-in-2025-as-j-safra-sarasin-completes-majority-stake-deal/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-01-27",
+      "type": "regulatory-action",
+      "headline": "Danish regulator fines Saxo Bank about DKK 313 million over AML controls",
+      "summary": "The Danish FSA fined Saxo Bank DKK 313 million (about USD 49.8 million) after an inspection of its anti-money-laundering controls, with no reported finding of actual money laundering.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/saxo-bank-fined-nearly-50-million-by-danish-watchdog-in-largest-penalty-in-two-years",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-01-26",
+      "type": "regulatory-action",
+      "headline": "Saxo Bank fined nearly USD 50 million in Denmark, its largest penalty in recent years",
+      "summary": "The Danish regulator fined Saxo Bank nearly USD 50 million.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/saxo-bank-fined-nearly-50-million-by-danish-watchdog-in-largest-penalty-in-two-years/",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "date": "2026-01-06",
+      "type": "regulatory-action",
+      "headline": "Hong Kong SFC fines Saxo's local unit HK$4 million over crypto product sales",
+      "summary": "The Hong Kong SFC reprimanded and fined Saxo Capital Markets HK HK$4 million for offering 32 professional-only crypto products mostly to retail clients between November 2018 and November 2022.",
+      "publisher": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/saxo-hong-kong-offered-wrong-crypto-products-to-retail-clients-fined-a-year-after-closure",
+      "checkedAt": "2026-11-04"
+    }
+  ]
 }

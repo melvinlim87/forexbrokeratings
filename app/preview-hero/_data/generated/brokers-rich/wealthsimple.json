@@ -158,9 +158,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 707,
+      "reviews": 706,
       "url": "https://www.trustpilot.com/review/wealthsimple.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -169,56 +169,58 @@
     "sources": [],
     "quotes": [
       {
+        "text": "I’m absolutely fed up with WS. A condo deposit wire to the US, promised same day, took two days and never arrived. Ten calls later, we had to cancel and are still chasing our money. …",
+        "source": "Trustpilot",
+        "date": "1 Nov 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae68f52f16e0a85f8f601de"
+      },
+      {
+        "text": "This is a garbage platform, their services and support are so terrible. I deposited, and later saw that my account has been wiped and no access to my funds again. …",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6ae0a359e828e5771d68f239"
+      },
+      {
+        "text": "These people are 100% the biggest degenerates I've ever dealt with in any buisness situation. You try to report fraud and they ask for documented proof only to ghost you and ignore anything asked. …",
+        "source": "Trustpilot",
+        "date": "23 Oct 2026",
+        "sentiment": "negative",
+        "stars": 1,
+        "url": "https://www.trustpilot.com/reviews/6adbc37716afdc372de61743"
+      },
+      {
         "text": "I've been a Wealthsimple client since 2018. Over-all I've been very happy with them. They offer competitive financial products and a simple, friendly user app and website. …",
         "source": "Trustpilot",
         "date": "15 Oct 2026",
         "sentiment": "positive",
         "stars": 4,
         "url": "https://www.trustpilot.com/reviews/6acf99792977513c7d4edf37"
-      },
-      {
-        "text": "I made a deposit but they blocked access to my account. Shortly after that they wiped my account down to zero. I am completely locked out and all of my money is from the platform. …",
-        "source": "Trustpilot",
-        "date": "15 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad0cd9c07e346f32dc556b9"
-      },
-      {
-        "text": "It's a complete waste of time and money. Once you deposit, they would block your access to your account and later wipe your account to zero. I will never advice anyone to come near. …",
-        "source": "Trustpilot",
-        "date": "14 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6acf850daae0156cbe71f224"
-      },
-      {
-        "text": "I opened an account and completed a transaction which was immediately blocked. Even though I submitted all the requested information they froze the account completely. …",
-        "source": "Trustpilot",
-        "date": "7 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ac645b2714dab3a25769bfe"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 16 of 50 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)",
-      "Platform, app or login problems: 14 of 50 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 20 of 50 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
+      "Platform, app or login problems: 13 of 50 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 10 of 50 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 50,
-      "from": "2026-06-12",
-      "to": "2026-10-15",
+      "from": "2026-06-16",
+      "to": "2026-11-01",
       "themes": {
-        "support": 16,
-        "platform": 14
+        "support": 20,
+        "platform": 13,
+        "scam": 10
       },
       "reviewsRead": 60,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -245,5 +247,55 @@
       ],
       "source": "https://search.gleif.org/#/record/549300TFF7BEQMGPHG77"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "TFSA"
+          },
+          {
+            "name": "RRSP"
+          },
+          {
+            "name": "FHSA"
+          },
+          {
+            "name": "Non-registered"
+          },
+          {
+            "name": "RRIF"
+          },
+          {
+            "name": "RESP"
+          },
+          {
+            "name": "LIRA"
+          },
+          {
+            "name": "Spousal RRSP"
+          }
+        ],
+        "source": "https://www.wealthsimple.com/en-ca/product/trade",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "Web",
+          "Mobile app"
+        ],
+        "source": "https://www.wealthsimple.com/en-ca/product/trade",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/us/app/wealthsimple/id1403491709",
+        "rating": 4.67,
+        "ratingCount": 112,
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

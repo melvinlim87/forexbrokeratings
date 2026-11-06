@@ -15,7 +15,7 @@
     "FCA"
   ],
   "bestFor": "New Listing",
-  "description": "⚠️ FXGiants is operated by Notesco Financial Services Limited and holds a BVI FSC license (#SIBA/L/24/1175) with limited FCA scope (#585561). While the broker offers MT4 with spreads from 0.1 pips and up to 1:1000 leverage, it has an extremely poor TrustPilot rating of 1.8/5 with severe and consistent complaints about withdrawal denials, profit confiscation, and account blocks. Multiple 2025-2026 reports describe clients unable to withdraw initial deposits after months of attempts. The broker's BVI offshore structure provides minimal regulatory recourse. We strongly recommend choosing a more reputable, Tier-1 regulated broker instead.",
+  "description": "FXGiants trades through Notesco (BVI) Limited and NOTESCO UK LIMITED, both listed on regulator registers as of 16 October 2026. It offers MT4, 300+ instruments, leverage up to 1:1000 and bonus offers; regulator warnings exist.",
   "fullReview": "⚠️ FXGiants has severe withdrawal complaints and is not recommended. Choose a Tier-1 regulated broker instead.",
   "spreads": "From 1.0 pips",
   "leverage": "Up to 1:1000",
@@ -186,6 +186,17 @@
       "source": "https://www.daytrading.com/fxgiants-vs-xtrade"
     }
   ],
+  "regulatorNotices": [
+    {
+      "date": "2021-05-04",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists fxgiants.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.FXGIANTS.COM",
+      "kind": "unauthorised",
+      "domain": "fxgiants.com",
+      "fromWarningList": true
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Operating via two separate sites: fxgiants.com (Notesco (BVI) Limited, BVI FSC, global clients, not for UK/EU) and fxgiants.co.uk (Notesco UK Limited, FCA, max 1:30). FCA entity is linked to the IronFX group (IronFX/IronFX Global UK/8safe UK appear as trading names on its FCA record). Not verified directly on the FCA register (register is JS-only); FRN confirmed on the firm's own UK site and an FCA-register mirror (FirmTracer, last verified 18 Aug 2026).",
@@ -198,21 +209,16 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.1,
-      "reviews": 151,
+      "rating": 0,
+      "reviews": 150,
       "url": "https://www.trustpilot.com/review/fxgiants.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=17658"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 2.1,
-        "maxScore": 5,
-        "reviewCount": 151,
-        "url": "https://www.trustpilot.com/review/fxgiants.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "I've had my account (ending 7950) with FXGiants/Notesco (BVI) Limited suspended since June 2025, with $2,227.35 in trading profit reversed on an \"external hedging\" bonus-abuse allegation. …",
@@ -248,17 +254,17 @@
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 19 of 34 one- and two-star Trustpilot reviews (Apr 2024 – Aug 2026)",
+      "Withdrawal delays or refusals: 18 of 34 one- and two-star Trustpilot reviews (Apr 2024 – Aug 2026)",
       "Reviewers alleging a scam or fraud: 18 of 34 one- and two-star Trustpilot reviews (Apr 2024 – Aug 2026)",
       "Unhelpful or unresponsive support: 15 of 34 one- and two-star Trustpilot reviews (Apr 2024 – Aug 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 34,
-      "from": "2024-04-10",
+      "from": "2024-04-05",
       "to": "2026-08-13",
       "themes": {
-        "withdrawal": 19,
+        "withdrawal": 18,
         "scam": 18,
         "support": 15
       },
@@ -266,7 +272,7 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "FSC BVI, FCA",
@@ -348,6 +354,16 @@
   "enrichment": {
     "clientProtection": [
       {
+        "entity": "Notesco (BVI) Limited",
+        "regulator": "BVI FSC",
+        "negativeBalanceProtection": {
+          "value": true,
+          "source": "https://www.fxgiants.com/fxg/ms/fxgiants/faq/",
+          "checkedAt": "2026-11-04",
+          "quote": "clients cannot lose more than their deposit (Malay FAQ, paraphrased)"
+        }
+      },
+      {
         "entity": "NOTESCO UK LIMITED",
         "regulator": "FCA",
         "scheme": {
@@ -358,6 +374,71 @@
         }
       }
     ],
+    "costs": {
+      "depositFee": {
+        "value": "No charge for deposits (bank or payment provider may charge its own fees)",
+        "source": "https://www.fxgiants.com/fxg/ms/fxgiants/faq/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Live Floating Spread",
+            "minDeposit": "Not stated"
+          },
+          {
+            "name": "Live Fixed Spread",
+            "minDeposit": "Not stated"
+          },
+          {
+            "name": "Live Zero Fixed Spread",
+            "minDeposit": "Not stated"
+          },
+          {
+            "name": "STP/ECN No Commission",
+            "minDeposit": "Not stated"
+          },
+          {
+            "name": "STP/ECN Zero Spread",
+            "minDeposit": "Not stated"
+          },
+          {
+            "name": "STP/ECN Absolute Zero",
+            "minDeposit": "Not stated"
+          }
+        ],
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4"
+        ],
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "GBP",
+          "EUR",
+          "JPY"
+        ],
+        "source": "https://www.fxgiants.com/fxg/ms/fxgiants/faq/",
+        "checkedAt": "2026-11-04",
+        "quote": "USD, GBP, EUR and JPY are the main currencies"
+      },
+      "instrumentCounts": {
+        "value": {
+          "total": "300+"
+        },
+        "source": "https://www.fxgiants.com/fxg/ms/trading/",
+        "checkedAt": "2026-11-04",
+        "quote": "more than 300 instruments across forex, spot metals, shares, spot indices and commodities"
+      }
+    },
     "group": [
       {
         "entity": "Notesco (BVI) Limited",
@@ -382,6 +463,178 @@
         },
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800N8F8XBQEVWPB58"
+      }
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Live Floating Spread",
+          "minDeposit": "Not stated",
+          "spreadFrom": "1.0 pips",
+          "commission": "None",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "min lot 0.01"
+        },
+        {
+          "name": "Live Fixed Spread",
+          "minDeposit": "Not stated",
+          "spreadFrom": "1.2 pips",
+          "commission": "None",
+          "maxLeverage": "1:1000",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "min lot 0.01"
+        },
+        {
+          "name": "Live Zero Fixed Spread",
+          "minDeposit": "Not stated",
+          "spreadFrom": "0.0 pips (fixed)",
+          "commission": "$9 per lot per side",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "min lot 0.01"
+        },
+        {
+          "name": "STP/ECN No Commission",
+          "minDeposit": "Not stated",
+          "spreadFrom": "1.7 pips (floating)",
+          "commission": "None",
+          "maxLeverage": "1:200",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "min lot 0.01"
+        },
+        {
+          "name": "STP/ECN Zero Spread",
+          "minDeposit": "Not stated",
+          "spreadFrom": "0.0 pips (floating)",
+          "commission": "$3.75 per lot per side",
+          "maxLeverage": "1:200",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "min lot 0.01"
+        },
+        {
+          "name": "STP/ECN Absolute Zero",
+          "minDeposit": "Not stated",
+          "spreadFrom": "0.2 pips (floating)",
+          "commission": "None",
+          "maxLeverage": "1:200",
+          "platforms": [
+            "MT4"
+          ],
+          "notes": "min lot 0.01"
+        }
+      ],
+      "source": "https://www.fxgiants.com/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "fees": {
+        "value": "No deposit fee from FXGiants (bank or provider may charge). Profits can only be withdrawn by bank wire; initial deposit returned via the original method",
+        "source": "https://www.fxgiants.com/fxg/ms/fxgiants/faq/",
+        "checkedAt": "2026-11-04"
+      },
+      "processingTimes": {
+        "value": "Deposits and withdrawals described as quick; no figures given",
+        "source": "https://www.fxgiants.com/fxg/ms/trading/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 lot",
+        "source": "https://www.fxgiants.com/fxg/ms/fxgiants/faq/",
+        "checkedAt": "2026-11-04"
+      },
+      "marginCallStopOut": {
+        "value": "Stop-out when margin level falls below 20%; least profitable positions close first",
+        "source": "https://www.fxgiants.com/fxg/ms/fxgiants/faq/",
+        "checkedAt": "2026-11-04"
+      },
+      "copyTrading": {
+        "value": "Autotrade copy-trading service available",
+        "source": "https://www.fxgiants.com/fxg/ms/trading/",
+        "checkedAt": "2026-11-04"
+      },
+      "vps": {
+        "value": "VPS hosting offered",
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Notesco (BVI) Limited",
+            "retail": "1:1000 (Live floating/fixed), 1:500 (Live zero fixed), 1:200",
+            "professional": "Not stated"
+          }
+        ],
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Monthly IB Reward Plan cash tiers: Silver $100 (net deposit $5,000, 50 lots, 3-7 new clients), Gold $250 ($10,000, 150 lots, 8-15), Platinum $500 ($25,000, 250 lots, 16-25), Diamond $1,000 ($50,000, 400 lots, 25+); per-lot rebate rates not published",
+        "source": "https://www.fxgiants.com/fxg/ms/partners/introducing-broker/",
+        "checkedAt": "2026-11-04"
+      },
+      "conditions": {
+        "value": "Referral link from Marketing Hub; commissions credited in real time to a commission account; reward plan subject to separate PDF terms",
+        "source": "https://www.fxgiants.com/fxg/ms/partners/introducing-broker/",
+        "checkedAt": "2026-11-04"
+      },
+      "types": {
+        "value": [
+          "IB (monthly reward plan and rebates)",
+          "Affiliate",
+          "White Label"
+        ],
+        "source": "https://www.fxgiants.com/fxg/ms/partners/",
+        "checkedAt": "2026-11-04"
+      },
+      "url": "https://www.fxgiants.com/fxg/ms/partners/"
+    },
+    "promotions": [
+      {
+        "title": "Bonus Maximiser",
+        "type": "bonus",
+        "terms": "100% bonus on all deposits per the site landing page; non-withdrawable, subject to terms (detailed terms page returned 403)",
+        "eligible": "Accounts marked bonus-eligible",
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Bonus Booster",
+        "type": "bonus",
+        "terms": "40% bonus on deposits up to $4,000; non-withdrawable, subject to terms",
+        "eligible": "Accounts marked bonus-eligible",
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "Bonus Advantage",
+        "type": "bonus",
+        "terms": "60% bonus on deposits up to $5,000; non-withdrawable, subject to terms",
+        "eligible": "Accounts marked bonus-eligible",
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "title": "No-deposit bonus",
+        "type": "bonus",
+        "terms": "Offered for verifying email or phone; terms not read",
+        "source": "https://www.fxgiants.com/",
+        "checkedAt": "2026-11-04"
       }
     ]
   }

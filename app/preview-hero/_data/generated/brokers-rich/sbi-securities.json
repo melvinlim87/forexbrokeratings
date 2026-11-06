@@ -1,0 +1,49 @@
+{
+  "slug": "sbi-securities",
+  "name": "SBI Securities (SBI証券)",
+  "type": "broker",
+  "logo": "",
+  "website": "https://www.sbisec.co.jp",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [],
+  "licenses": [
+    {
+      "regulator": "JFSA",
+      "entity": "株式会社ＳＢＩ証券",
+      "licenseNumber": "関東財務局長(金商)第44号",
+      "status": "regulated",
+      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-04",
+      "registerStatus": "Registered"
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-04",
+  "rating": null,
+  "quickStats": {
+    "regulators": "JFSA"
+  },
+  "pros": [],
+  "regulations": [
+    "JFSA"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "instrumentCounts": {
+        "value": {
+          "classes": [
+            "FX",
+            "CFD (Kurikku 365)",
+            "OTC CFD"
+          ]
+        },
+        "source": "https://www.sbisec.co.jp",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
+}

@@ -155,22 +155,30 @@
   "lastVerified": "2026-10-15",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.7,
-      "reviews": 77,
+      "rating": 3.2,
+      "reviews": 72,
       "url": "https://www.trustpilot.com/review/www.yadix.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.7,
+        "score": 3.2,
         "maxScore": 5,
-        "reviewCount": 77,
+        "reviewCount": 72,
         "url": "https://www.trustpilot.com/review/www.yadix.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "I do recommend Yadix. I changed many brokers before because of HFTs. Most of the brokers have restricitions to control their risks and it can affect trading profitability. Here in YAdix? NO LIMIT how many trades or volumes I can execute",
+        "source": "Trustpilot",
+        "date": "22 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ada3d3dc0f19302d39e09f7"
+      },
       {
         "text": "is a scam broker friends.. I wish you would have read my review before choosing yadix.. Because I am a person who has been trading forex for 8 years.. I have traded with many brokers before this..! …",
         "source": "Trustpilot",
@@ -180,51 +188,109 @@
         "url": "https://www.trustpilot.com/reviews/6a7d8f2ce540581a83887336"
       },
       {
-        "text": "Yadix is one of the broker where I trade. Since last year I hold there most of my funds. True STP broker. VPS is for free which give the ultra fast connections!",
+        "text": "Recommend, that's a good broker to start with. The only lack is support chat: it's AI based. I get all of the needed answers but it was a bit strange. …",
         "source": "Trustpilot",
-        "date": "26 Apr 2026",
+        "date": "20 Feb 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69edba278a6ebc9675f79f27"
+        "stars": 4,
+        "url": "https://www.trustpilot.com/reviews/6998a560aecf113fa47c01b0"
       },
       {
-        "text": "Best speed so far for FX trading. After the registration I took for free VPS that works really great. I recommend yadix for pro traders. For HFTs there is cashback bonus, highly recommend.",
+        "text": "Live chat replied within a couple of minutes and fixed the issue with withdrawals and KYC. Thanks!",
         "source": "Trustpilot",
-        "date": "28 Mar 2026",
+        "date": "2 Feb 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69c76784b6471478b701f558"
-      },
-      {
-        "text": "I've took a first-deposit bonus and jumped into a giveaway. Lost the balance, but the promo was fun If fx trading is fun for u then that's a good place for martingale I didn't tested withdrawals but i soppose no problems out there.",
-        "source": "Trustpilot",
-        "date": "8 Mar 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69ad9e4a08e7db1e805f36f5"
+        "url": "https://www.trustpilot.com/reviews/6980ca712dfbd91e2616badb"
       }
     ],
     "commonComplaints": [
-      "Withdrawal delays or refusals: 7 of 13 one- and two-star Trustpilot reviews (Dec 2022 – Aug 2026)",
-      "Reviewers alleging a scam or fraud: 6 of 13 one- and two-star Trustpilot reviews (Dec 2022 – Aug 2026)",
-      "Spreads, fees or hidden charges: 5 of 13 one- and two-star Trustpilot reviews (Dec 2022 – Aug 2026)",
-      "Accounts blocked or profits cancelled: 4 of 13 one- and two-star Trustpilot reviews (Dec 2022 – Aug 2026)"
+      "Withdrawal delays or refusals: 8 of 14 one- and two-star Trustpilot reviews (Dec 2022 – Oct 2026)",
+      "Reviewers alleging a scam or fraud: 6 of 14 one- and two-star Trustpilot reviews (Dec 2022 – Oct 2026)",
+      "Accounts blocked or profits cancelled: 4 of 14 one- and two-star Trustpilot reviews (Dec 2022 – Oct 2026)",
+      "Unhelpful or unresponsive support: 4 of 14 one- and two-star Trustpilot reviews (Dec 2022 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 13,
+      "criticalReviews": 14,
       "from": "2022-12-14",
-      "to": "2026-08-13",
+      "to": "2026-10-27",
       "themes": {
-        "withdrawal": 7,
+        "withdrawal": 8,
         "scam": 6,
-        "costs": 5,
-        "account": 4
+        "account": 4,
+        "support": 4
       },
       "reviewsRead": 60,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "Yadix app (iOS, Android)"
+        ],
+        "source": "https://www.yadix.com/accounts/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Classic",
+          "minDeposit": "$100",
+          "spreadFrom": "1 pip",
+          "commission": "None",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Scalper",
+          "minDeposit": "$500",
+          "spreadFrom": "0 pips (core)",
+          "commission": "$3.5 per 100,000 USD",
+          "maxLeverage": "1:500"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$5,000",
+          "spreadFrom": "0 pips (core)",
+          "commission": "$2.5 per 100,000 USD",
+          "maxLeverage": "1:300"
+        },
+        {
+          "name": "Bonus",
+          "minDeposit": "$250",
+          "spreadFrom": "2 pips (core)",
+          "commission": "None",
+          "maxLeverage": "1:1000"
+        },
+        {
+          "name": "VIP",
+          "minDeposit": "1 million",
+          "spreadFrom": "0 pips (core)",
+          "maxLeverage": "1:200"
+        }
+      ],
+      "source": "https://www.yadix.com/accounts/",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bitcoin",
+          "USDT (ERC20, TRC20)",
+          "Skrill",
+          "Neteller",
+          "Credit/debit card",
+          "Bank transfer (SEPA/SWIFT)"
+        ],
+        "source": "https://www.yadix.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

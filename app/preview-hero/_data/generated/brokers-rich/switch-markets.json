@@ -156,21 +156,29 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.6,
-      "reviews": 959,
+      "reviews": 964,
       "url": "https://www.trustpilot.com/review/switchmarkets.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.6,
         "maxScore": 5,
-        "reviewCount": 959,
+        "reviewCount": 964,
         "url": "https://www.trustpilot.com/review/switchmarkets.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
+      {
+        "text": "I was looking for a Standard no commission account. Actually it was not showing in my site. Your people fix the problem within no time. Thank you so much.",
+        "source": "Trustpilot",
+        "date": "27 Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6ae08318b9bc747f4d15dcfc"
+      },
       {
         "text": "Cecilia from switch markets was very rapid in assisting me with my concerns I had. The customer support service team works around the clock to ensure your experience with them is smooth. Keep it up!",
         "source": "Trustpilot",
@@ -186,14 +194,6 @@
         "sentiment": "positive",
         "stars": 5,
         "url": "https://www.trustpilot.com/reviews/6ad02f07bc8688c661e81f5e"
-      },
-      {
-        "text": "It was an excellent service from the support team especially Ms. Juiletwho was very patient and professional in explaining everything about the platform and bonus and help with the starting the journey ☺️",
-        "source": "Trustpilot",
-        "date": "5 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac40034925aaf709429ca3e"
       },
       {
         "text": "Worst customer care. They asked for credit card screenshots before payment. That is ok but when I deposit I got limit exceeed message even with 100$. …",
@@ -223,6 +223,99 @@
       "offTopicSkipped": 40,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "MetaTrader 4",
+          "WebTrader (MT4)",
+          "WebTrader (MT5)"
+        ],
+        "source": "https://www.switchmarkets.com",
+        "checkedAt": "2026-11-04"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "AUD",
+          "GBP",
+          "CAD",
+          "NZD",
+          "CHF"
+        ],
+        "source": "https://www.switchmarkets.com/account-comparison",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Fasapay",
+          "Digital Currency",
+          "Globepay",
+          "Neteller",
+          "Mastercard",
+          "Visa",
+          "Skrill",
+          "Perfect Money",
+          "Nganluong"
+        ],
+        "source": "https://www.switchmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard",
+          "minDeposit": "$50",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "AUD",
+            "GBP",
+            "CAD",
+            "NZD",
+            "CHF"
+          ]
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$50",
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "AUD",
+            "GBP",
+            "CAD",
+            "NZD",
+            "CHF"
+          ]
+        }
+      ],
+      "source": "https://www.switchmarkets.com/account-comparison",
+      "checkedAt": "2026-11-04"
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Fasapay",
+          "Digital Currency",
+          "Globepay",
+          "Neteller",
+          "Mastercard",
+          "Visa",
+          "Skrill",
+          "Perfect Money",
+          "Nganluong"
+        ],
+        "source": "https://www.switchmarkets.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

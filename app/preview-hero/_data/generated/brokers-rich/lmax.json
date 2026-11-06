@@ -164,7 +164,7 @@
       "rating": 2.1,
       "reviews": 18,
       "url": "https://www.trustpilot.com/review/lmax.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04"
     },
     "commonComplaints": [
       "Reviewers alleging a scam or fraud: 4 of 10 one- and two-star Trustpilot reviews (Feb 2021 – Aug 2026)",
@@ -177,7 +177,7 @@
         "maxScore": 5,
         "reviewCount": 18,
         "url": "https://www.trustpilot.com/review/lmax.com",
-        "checkedAt": "2026-10-16"
+        "checkedAt": "2026-11-04"
       }
     ],
     "quotes": [
@@ -227,7 +227,7 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "companyRecords": [
     {
@@ -258,5 +258,65 @@
       ],
       "source": "https://find-and-update.company-information.service.gov.uk/company/06505809"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Individual (UK)",
+            "minDeposit": "$10,000 or base currency equivalent"
+          },
+          {
+            "name": "Individual (EU)",
+            "minDeposit": "$10,000 or base currency equivalent"
+          },
+          {
+            "name": "Individual (NZ)",
+            "minDeposit": "No minimum initial deposit"
+          }
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04",
+        "quote": "$10,000 (or base currency equivalent) is the minimum initial deposit."
+      },
+      "platforms": {
+        "value": [
+          "FIX 4.4",
+          "API (Java, .NET)",
+          "Web GUI",
+          "Mobile",
+          "MT4/5 bridges (for brokers)"
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
+      },
+      "depositMethods": {
+        "value": [
+          "UK: bank transfer, debit/credit card",
+          "EU: bank transfer",
+          "NZ: bank transfer, debit/credit card, Skrill, Neteller"
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": "Over 100 instruments: FX, metals, equity indices, commodities, crypto CFDs, Weekend FX",
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
+      }
+    },
+    "payments": {
+      "psps": {
+        "value": [
+          "Bank transfer",
+          "Debit/credit card",
+          "Skrill",
+          "Neteller"
+        ],
+        "source": "https://www.lmax.com/global/account-faqs/",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

@@ -158,7 +158,7 @@
       "rating": 0,
       "reviews": 2,
       "url": "https://www.trustpilot.com/review/starffx.com",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=52153"
@@ -173,6 +173,24 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Beginner",
+            "minDeposit": "USD 200"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "USD 10,000"
+          }
+        ],
+        "source": "https://starffx.com/account-types/",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }

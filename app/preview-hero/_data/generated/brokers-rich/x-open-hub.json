@@ -29,7 +29,6 @@
     "80+ FX pairs, CFDs on stocks, indices, commodities, crypto"
   ],
   "pros": [
-    "Regulated by FCA",
     "Low entry barrier",
     "Supports XOH Trader"
   ],
@@ -222,5 +221,26 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=PT%20XTB%20INDONESIA%20BERJANGKA%20d%2Fh%20PT.%20RAJAWALI%20KAPITAL%20BERJANGKA"
     }
-  ]
+  ],
+  "enrichment": {
+    "account": {
+      "instrumentCounts": {
+        "value": {
+          "note": "5,000+ instruments: forex, indices, commodities, crypto, shares and ETFs"
+        },
+        "source": "https://xopenhub.pro",
+        "checkedAt": "2026-11-04"
+      },
+      "platforms": {
+        "value": [
+          "xStation",
+          "xAPI",
+          "FIX",
+          "MT4/MT5 Bridge"
+        ],
+        "source": "https://xopenhub.pro",
+        "checkedAt": "2026-11-04"
+      }
+    }
+  }
 }

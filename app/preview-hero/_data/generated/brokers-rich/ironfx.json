@@ -19,7 +19,7 @@
     "FSC BVI"
   ],
   "bestFor": "New Listing",
-  "description": "IronFX is a solid, established broker that has largely moved past its historical issues. Multi-jurisdictional regulation from the FCA, CySEC and the BVI FSC provides genuine safety for traders, and the range of account types — including Micro, Premium, VIP, Zero Spread, and STP/ECN — caters to everyone from beginners to professionals. The 80+ currency pair selection is above average, and the swap-free option makes it accessible for Islamic traders. Competitive spreads on VIP and Zero Spread accounts make it attractive for active traders, while the no deposit/withdrawal fee policy keeps costs transparent. The trading conditions are competitive across all account types, with fast execution and multiple platform options.",
+  "description": "IronFX is a Cyprus-headquartered forex and CFD broker founded in 2010. The Cypriot, UK and BVI entities were confirmed on registers in October 2026. Trustpilot hides its rating, and regulator warnings are listed.",
   "fullReview": "IronFX is a solid, established broker that has largely moved past its historical issues. Regulation from the FCA, CySEC and the BVI FSC provides genuine safety for traders, and the range of account types caters to everyone from beginners to professionals. The trading conditions are competitive — particularly the Zero Spread and STP/ECN accounts for active traders. The 80+ currency pair selection is above average, and the swap-free option makes it accessible for Muslim traders. However, the history of regulatory complaints cannot be ignored entirely. While the broker has addressed these issues, traders should be aware of the past. Additionally, the proprietary platform adds little value, and the crypto offering is limited.",
   "spreads": "From 0.7 pips",
   "leverage": "Up to 1:500",
@@ -276,6 +276,17 @@
       "source": "https://www.fastbull.com/brokersview/brokers/ironfx"
     }
   ],
+  "regulatorNotices": [
+    {
+      "date": "2022-10-11",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists ironfx.com on its investor warning list.",
+      "source": "https://www.iosco.org/i-scan/?id=22466",
+      "kind": "unauthorised",
+      "domain": "ironfx.com",
+      "fromWarningList": true
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Third-party aggregator (FastBull, page 'last updated June 2026') shows IronFX still operating; CySEC entity Notesco Financial Services Ltd (125/10) is on CySEC's CIF list of 04 May 2026 with no suspension flag. Official site could not be fetched (connection refused). FastBull reports ~150 staff (10%) laid off, 16 Mar 2026. Status 'operating' is medium confidence; Official site/FCA/ASIC registers not checked directly.",
@@ -288,27 +299,22 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.3,
+      "rating": 0,
       "reviews": 723,
       "url": "https://www.trustpilot.com/review/ironfx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=22466"
+      ]
     },
     "commonComplaints": [
-      "Withdrawal delays or refusals: 20 of 35 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)",
-      "Unhelpful or unresponsive support: 16 of 35 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)",
-      "Reviewers alleging a scam or fraud: 14 of 35 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)",
-      "Accounts blocked or profits cancelled: 10 of 35 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)"
+      "Withdrawal delays or refusals: 20 of 33 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)",
+      "Unhelpful or unresponsive support: 14 of 33 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)",
+      "Reviewers alleging a scam or fraud: 14 of 33 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)",
+      "Accounts blocked or profits cancelled: 8 of 33 one- and two-star Trustpilot reviews (Jun 2025 – Jul 2026)"
     ],
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 2.3,
-        "maxScore": 5,
-        "reviewCount": 723,
-        "url": "https://www.trustpilot.com/review/ironfx.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "Its always a pleasure to work with IronFx.",
@@ -335,30 +341,30 @@
         "url": "https://www.trustpilot.com/reviews/6a3b84b0634f39d6f01749f4"
       },
       {
-        "text": "I used this broker for like 2 years, never had issues and everything seemed to be perfect until yesterday. …",
+        "text": "A very reliable and good company; deposit and withdrawal transactions are easy and fast.",
         "source": "Trustpilot",
-        "date": "18 Jun 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a33a387a0c3abf70f86914a"
+        "date": "11 Jun 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "url": "https://www.trustpilot.com/reviews/6a2a9c0c038883ffeb1163e1"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 35,
+      "criticalReviews": 33,
       "from": "2025-06-24",
       "to": "2026-07-31",
       "themes": {
         "withdrawal": 20,
-        "support": 16,
+        "support": 14,
         "scam": 14,
-        "account": 10
+        "account": 8
       },
       "reviewsRead": 60,
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
   },
   "quickStats": {
     "regulators": "CySEC, FCA, FSCA, FSC BVI"
@@ -487,6 +493,24 @@
           "source": "https://www.fscs.org.uk/what-we-cover/investments/",
           "checkedAt": "2026-10-22"
         }
+      }
+    ],
+    "regulatoryHistory": [
+      {
+        "date": "2022-10-10",
+        "regulator": "CNMV",
+        "type": "public-warning",
+        "summary": "The CNMV issued a public warning that ironfx.com / Notesco Limited is not authorised to provide investment services in Spain.",
+        "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=KBmeSxJOVocOSvoxS93205qsmhmHlGKVzGKYDPXP7jQPj57IXgF7VdIcuAns0KKL",
+        "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2015",
+        "regulator": "ASIC",
+        "type": "sanction",
+        "summary": "ASIC required IronFX Australia to correct website and disclosure statements about Australian regulation and counterparty arrangements; no fine.",
+        "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2015-releases/15-395mr-ironfx-corrects-disclosure-about-australian-regulation-and-counterparty-arrangements",
+        "checkedAt": "2026-11-04"
       }
     ],
     "group": [

@@ -142,23 +142,29 @@
   "quickStats": {},
   "statusNote": "The UK FCA warned in June 2022 that CIBfx (Capital Investment Brokers) offers financial services without authorisation, and the site's expired certificate left its current operation unconfirmed.",
   "lastVerified": "2026-10-15",
+  "regulatoryWarnings": [
+    {
+      "date": "2019-07-16",
+      "issuer": "CNMV (Spain)",
+      "summary": "CNMV (Spain) lists cibfx.com on its investor warning list.",
+      "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.CIBFX.COM",
+      "kind": "unauthorised",
+      "domain": "cibfx.com",
+      "fromWarningList": true
+    }
+  ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 1.3,
+      "rating": 0,
       "reviews": 83,
       "url": "https://www.trustpilot.com/review/cibfx.com",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-04",
+      "ratingHidden": true,
+      "alerts": [
+        "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=8523"
+      ]
     },
-    "sources": [
-      {
-        "platform": "Trustpilot",
-        "score": 1.3,
-        "maxScore": 5,
-        "reviewCount": 83,
-        "url": "https://www.trustpilot.com/review/cibfx.com",
-        "checkedAt": "2026-10-16"
-      }
-    ],
+    "sources": [],
     "quotes": [
       {
         "text": "I invested 5500 along 2 years and when i try to retire my money i can't they only gave me excuses this cibfx is fake",
@@ -208,6 +214,25 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-10-16"
+    "checkedAt": "2026-11-04"
+  },
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MTT Trading"
+        ],
+        "source": "https://www.cibfx.com",
+        "checkedAt": "2026-11-04"
+      },
+      "instrumentCounts": {
+        "value": {
+          "forex": "60+ pairs",
+          "cfds": "500+ instruments"
+        },
+        "source": "https://www.cibfx.com",
+        "checkedAt": "2026-11-04"
+      }
+    }
   }
 }
