@@ -18,7 +18,10 @@ import { loadAtlasIndex } from './atlasIndex';
 import { ask, buildAliases } from './engine';
 import { brokerPath, firmPath } from '@/lib/routes';
 
-const API = process.env.NEXT_PUBLIC_ATLAS_AI_URL || '/api/atlas-ai';
+const RAW_ATLAS_AI_URL = process.env.NEXT_PUBLIC_ATLAS_AI_URL || '';
+const API = process.env.NODE_ENV === 'production' && /localhost|127\.0\.0\.1/.test(RAW_ATLAS_AI_URL)
+  ? '/api/atlas-ai'
+  : RAW_ATLAS_AI_URL || '/api/atlas-ai';
 const MAX = 500;
 const STORE = 'atlas-ai-thread';
 const SUGGEST = [
