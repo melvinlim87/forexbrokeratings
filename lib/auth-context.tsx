@@ -24,7 +24,7 @@ export interface UserProfile {
 }
 
 export type AuthMode = 'supabase' | 'preview';
-export type AuthReason = 'reveal' | 'ai-limit' | 'ai' | 'alerts' | 'general';
+export type AuthReason = 'reveal' | 'ai-limit' | 'ai' | 'alerts' | 'cashback' | 'general';
 type Result = { ok: boolean; error?: string; needsConfirm?: boolean };
 type Creds = { email: string; password?: string; name?: string };
 

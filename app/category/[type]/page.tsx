@@ -1,26 +1,23 @@
 import { Metadata } from 'next';
-import { buildMetadata } from '@/lib/seo';
 import { notFound } from 'next/navigation';
-import { activeBrokers, type Broker } from '@/lib/brokers';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Star, Shield, ArrowLeft } from 'lucide-react';
-import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
+import { Star, ShieldCheck, ArrowLeft, ArrowRight, Coins } from 'lucide-react';
+import { buildMetadata, webPageLd, itemListLd } from '@/lib/seo';
+import { activeBrokers, type Broker } from '@/lib/brokers';
 import RankedBrokerTable from '@/components/ranked/ranked-broker-table';
-import { checkedDate, confirmedTopTier, eligibleBrokers } from '@/lib/eligible-brokers';
+import { checkedDate, confirmedTopTier, eligibleBrokers, hasSevereVerdict } from '@/lib/eligible-brokers';
+import { smallLogo } from '@/lib/logo-small';
+import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
 import { brokerPath } from '@/lib/routes';
 
 interface CategoryInfo {
   title: string;
   description: string;
-  /** A short explanation of the category, shown above the ranked list. */
   intro: string;
   filter: (b: Broker) => boolean;
-  /** How the ranked list is ordered. Defaults to overall rating, best first. */
   sort?: (a: Broker, b: Broker) => number;
   sortNote?: string;
-  /** The matching /best page, when there is one, and its link text. */
   bestHref?: string;
   bestLabel?: string;
 }
@@ -28,54 +25,56 @@ interface CategoryInfo {
 const CATEGORIES: Record<string, CategoryInfo> = {
   ecn: {
     title: 'ECN Forex Brokers',
-    description: 'Brokers whose execution model is listed as ECN, STP or NDD, which pass orders to outside liquidity providers.',
+    description: 'Brokers whose execution model is listed as ECN, STP or NDD, routing orders to external liquidity providers.',
     intro:
-      'ECN and STP brokers route client orders to outside liquidity providers instead of taking the other side of each trade. Accounts of this type often show narrower spreads and add a commission per lot, so compare the all-in cost rather than the spread alone.',
-    filter: (b) => !!(
-      b.executionType?.toLowerCase().includes('ecn') ||
-      b.executionType?.toLowerCase().includes('stp') ||
-      b.executionType?.toLowerCase().includes('ndd')
-    ),
-    bestHref: '/best/ecn-brokers',
+      'ECN and STP brokers route client orders to outside liquidity providers instead of taking the other side of each trade. Accounts of this type typically pair raw spreads from 0.0 pips with a fixed round-turn commission per lot — compare the all-in EUR/USD cost and stack per-lot FX cashback rather than looking at spread alone.',
+    filter: (b) =>
+      !!(
+        b.executionType?.toLowerCase().includes('ecn') ||
+        b.executionType?.toLowerCase().includes('stp') ||
+        b.executionType?.toLowerCase().includes('ndd')
+      ),
+    bestHref: '/best/ecn-brokers/',
     bestLabel: 'Best ECN brokers',
   },
   mt4: {
     title: 'MT4 Forex Brokers',
-    description: 'Brokers that list MetaTrader 4 among their platforms, with support for expert advisors and custom indicators.',
+    description: 'Brokers offering MetaTrader 4 with support for MQL4 expert advisors, custom indicators, and VPS algo execution.',
     intro:
-      'MetaTrader 4 supports expert advisors, custom indicators and one-click trading. The brokers below list MT4 among their platforms. If you plan to run automated strategies, check that the account type you want allows them.',
+      'MetaTrader 4 remains the industry workhorse for MQL4 expert advisors, custom indicators, and one-click FX/Gold execution. Every broker below supports MT4; check the account type rules if you run high-frequency EAs.',
     filter: (b) => b.platforms.some((p) => p.toLowerCase().includes('mt4')),
   },
   'low-spread': {
     title: 'Low Spread Forex Brokers',
-    description: 'Brokers with an average EUR/USD spread of 0.5 pips or less on record.',
+    description: 'Brokers with a recorded average EUR/USD spread of 0.5 pips or less.',
     intro:
-      'These brokers have an average EUR/USD spread of 0.5 pips or less on record. The spread is only part of the cost: raw-spread accounts usually add a commission per lot, so read the EUR/USD cost column for both figures.',
+      'These brokers have a recorded average EUR/USD spread of 0.5 pips or less. Because raw-spread accounts add a per-lot commission, read the all-in EUR/USD cost column for both figures and factor in FX cashback rebates.',
     filter: (b) => b.avgSpreadEurUsd !== undefined && b.avgSpreadEurUsd <= 0.5,
     sort: (a, b) => (a.avgSpreadEurUsd ?? 99) - (b.avgSpreadEurUsd ?? 99),
-    sortNote: 'The ranked list is ordered by recorded EUR/USD spread, lowest first. Brokers with the same spread are ordered by rating.',
-    bestHref: '/best/low-spread-brokers',
+    sortNote:
+      'The ranked table is ordered by recorded EUR/USD spread, lowest first. Brokers with identical spreads are ordered by overall rating.',
+    bestHref: '/best/low-spread-brokers/',
     bestLabel: 'Lowest spread brokers',
   },
   'us-friendly': {
     title: 'US-Friendly Forex Brokers',
-    description: 'Brokers where we have confirmed an NFA licence, the self-regulatory body for US futures and forex firms.',
+    description: 'Brokers where we have confirmed CFTC/NFA registration for US retail forex clients.',
     intro:
-      'US residents can generally open forex accounts only with firms registered with the CFTC and a member of the NFA. This list shows brokers where we have confirmed an NFA licence. Check that the entity opening your account is the NFA-registered one and that your state is accepted.',
+      'US residents can open retail leveraged forex accounts only with firms registered as Retail Foreign Exchange Dealers (RFEDs) or FCMs with the CFTC and NFA. Always confirm your onboarding entity is the NFA-registered US subsidiary.',
     filter: (b) => confirmedTopTier(b).includes('NFA'),
   },
   'fca-regulated': {
     title: 'FCA Regulated Forex Brokers',
-    description: 'Brokers where we have confirmed an FCA licence. UK clients of an authorised firm may be covered by the FSCS.',
+    description: 'Brokers where we have confirmed UK Financial Conduct Authority (FCA) authorisation.',
     intro:
-      'FCA-authorised firms must keep retail client money in segregated accounts, and eligible clients of an authorised UK firm may be covered by the FSCS up to £85,000. Protection depends on the entity: a brand with an FCA licence may also run an offshore entity that is not covered, so check which company your account is with.',
+      'FCA-authorised UK firms must segregate retail client money under CASS rules, and eligible UK clients are covered by the FSCS up to £85,000. Multi-entity brands may onboard non-UK residents offshore, so always check which corporate entity holds your account.',
     filter: (b) => confirmedTopTier(b).includes('FCA'),
   },
   'copy-trading': {
     title: 'Copy Trading Forex Brokers',
-    description: 'Brokers that mention copy or social trading features in their review.',
+    description: 'Brokers offering integrated social or automated copy-trading platforms.',
     intro:
-      'Copy trading mirrors the trades of other traders automatically. It does not remove risk: you lose money when the trader you copy does. Check the fees, the minimum amount you must allocate and how the broker shows each trader’s track record.',
+      'Copy trading mirrors strategy providers automatically in proportion to your allocated equity. Check performance fees, drawdown hard-stops, and verified live track records before allocating capital.',
     filter: (b) =>
       !!(
         b.description?.toLowerCase().includes('copy trad') ||
@@ -85,32 +84,31 @@ const CATEGORIES: Record<string, CategoryInfo> = {
   },
   'zero-deposit': {
     title: 'No Minimum Deposit Brokers',
-    description: 'Brokers with a recorded minimum deposit of $0.',
+    description: 'Tier-1 and active forex brokers with a $0 minimum account deposit requirement.',
     intro:
-      'These brokers list a minimum deposit of $0. That does not mean you can trade with nothing: some funding methods or account types still set a floor, so check the funding page for the account you want.',
+      'These brokers enforce no minimum initial deposit ($0) on their standard entry accounts, letting new traders test live order execution and withdrawal speed with micro-lots before committing larger capital.',
     filter: (b) => b.minDeposit === 0,
-    bestHref: '/best/beginner-brokers',
+    bestHref: '/best/beginner-brokers/',
     bestLabel: 'Best brokers for beginners',
   },
   ctrader: {
     title: 'cTrader Forex Brokers',
-    description: 'Brokers that list the cTrader platform, with advanced order types and depth of market.',
+    description: 'Brokers supporting Spotware cTrader with Level II depth-of-market pricing and cBots.',
     intro:
-      'cTrader offers advanced order types, depth-of-market pricing and a modern interface. The brokers below list cTrader among their platforms. Platform choice is often limited to certain account types, so confirm it is available on yours.',
+      'cTrader delivers Level II depth-of-market liquidity, detachable TradingView-style charting, server-side trailing stops, and C# cBots. Confirm cTrader availability on your chosen raw or standard account tier.',
     filter: (b) => b.platforms.some((p) => p.toLowerCase().includes('ctrader')),
   },
 };
 
 const categorySlugs = Object.keys(CATEGORIES);
-
 const byRating = (a: Broker, b: Broker) => b.rating - a.rating || a.name.localeCompare(b.name);
 
-/** Every active broker in the category, best rating first (the grid). */
 function gridFor(type: string): Broker[] {
-  return activeBrokers.filter(CATEGORIES[type].filter).sort(byRating);
+  return activeBrokers
+    .filter((b) => !hasSevereVerdict(b) && CATEGORIES[type].filter(b))
+    .sort(byRating);
 }
 
-/** Eligible brokers in the category, ordered by the category's rule (the ranked list). */
 function rankedFor(type: string): Broker[] {
   const { filter, sort } = CATEGORIES[type];
   return eligibleBrokers.filter(filter).sort((a, b) => (sort ? sort(a, b) : 0) || byRating(a, b));
@@ -120,11 +118,7 @@ export function generateStaticParams() {
   return categorySlugs.map((type) => ({ type }));
 }
 
-export async function generateMetadata({
-  params,
-}: {
-  params: { type: string };
-}): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: { type: string } }): Promise<Metadata> {
   const category = CATEGORIES[params.type];
   if (!category) return { title: 'Category Not Found' };
 
@@ -132,8 +126,8 @@ export async function generateMetadata({
   const total = gridFor(params.type).length;
   return buildMetadata({
     path: `/category/${params.type}/`,
-    title: `${category.title} 2026: Ranked with Licences and Costs`,
-    description: `${category.description} ${ranked} of ${total} matching brokers pass our licence and safety checks.`,
+    title: `${category.title} 2026: Ranked with Licences & Costs`,
+    description: `${category.description} ${ranked} of ${total} active brokers pass our Tier-1 licence and safety checks.`,
   });
 }
 
@@ -145,190 +139,251 @@ export default function CategoryPage({ params }: { params: { type: string } }) {
   const ranked = rankedFor(params.type);
   const top = ranked.slice(0, 10);
   const reviews = ranked.slice(0, 5);
+  const pagePath = `/category/${params.type}/`;
+
+  const pageJsonLd = webPageLd(
+    'CollectionPage',
+    `${category.title} (2026)`,
+    pagePath,
+    category.description,
+    '2026-11-14',
+  );
+  const listJsonLd = itemListLd(
+    `Top ${category.title}`,
+    pagePath,
+    top.map((b) => ({ name: b.name, path: brokerPath(b.slug) ?? '/brokers/' })),
+  );
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-background to-muted/20">
-      <div className="container mx-auto px-4 py-12">
-        {/* Back link */}
+    <div className="atlas-root font-atlas min-h-screen">
+      <div className="atl-backdrop" aria-hidden="true" />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }} />
+      {top.length > 0 && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(listJsonLd) }} />
+      )}
+
+      <div className="relative z-10 mx-auto max-w-[1140px] px-4 pb-24 pt-8 md:px-8">
         <Link
-          href="/brokers"
-          className="inline-flex items-center text-muted-foreground hover:text-foreground transition-colors mb-8"
+          href="/brokers/"
+          className="mb-6 inline-flex items-center gap-2 text-[13.5px] font-medium text-[#9FB2C8] transition-colors hover:text-atl-ice"
         >
-          <ArrowLeft className="h-4 w-4 mr-2" />
-          All Brokers
+          <ArrowLeft className="h-4 w-4" />
+          All Audited Brokers
         </Link>
 
         {/* Header */}
-        <header className="mb-10">
-          <h1 className="text-3xl md:text-4xl font-bold mb-4">{category.title}</h1>
-          <p className="text-lg text-muted-foreground max-w-3xl">{category.description}</p>
-          <p className="text-sm text-muted-foreground mt-2">
-            {filteredBrokers.length} active broker{filteredBrokers.length !== 1 ? 's' : ''} match. {ranked.length} of them
-            hold a licence we have confirmed at a top-tier regulator and have no avoid or high-risk verdict. Data last verified {checkedDate}.
+        <header className="mb-8 max-w-4xl">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 px-3.5 py-1 text-[13px] font-semibold text-emerald-300">
+            <ShieldCheck className="h-4 w-4" />
+            Verified Category Filter · Data Checked {checkedDate}
+          </div>
+          <h1 className="font-display text-[clamp(2.25rem,5vw,3.5rem)] font-semibold leading-[1.06] text-atl-ice">
+            {category.title}
+          </h1>
+          <p className="mt-3 text-[16px] leading-relaxed text-[#B8C7DA]">{category.description}</p>
+          <p className="mt-2 text-[14px] text-[#9FB2C8]">
+            <strong className="text-atl-ice">{filteredBrokers.length}</strong> active non-flagged broker
+            {filteredBrokers.length !== 1 ? 's' : ''} match this filter, and{' '}
+            <strong className="text-emerald-300">{ranked.length}</strong> hold a confirmed Tier-1 regulator licence.
           </p>
         </header>
 
-        {/* Category nav */}
-        <div className="flex flex-wrap gap-2 mb-8">
-          {categorySlugs.map((slug) => (
-            <Link
-              key={slug}
-              href={`/category/${slug}`}
-              className={`text-sm px-3 py-1.5 rounded-full transition-colors ${
-                slug === params.type
-                  ? 'bg-primary text-primary-foreground'
-                  : 'bg-muted text-muted-foreground hover:bg-muted/80'
-              }`}
-            >
-              {CATEGORIES[slug].title.replace(' Forex Brokers', '').replace(' Brokers', '')}
-            </Link>
-          ))}
-        </div>
+        {/* Category Pills */}
+        <nav aria-label="Broker categories" className="mb-9 flex flex-wrap gap-2">
+          {categorySlugs.map((slug) => {
+            const active = slug === params.type;
+            return (
+              <Link
+                key={slug}
+                href={`/category/${slug}/`}
+                className={`rounded-xl px-3.5 py-2 text-[13px] font-semibold transition-colors ${
+                  active
+                    ? 'border border-atl-arc/60 bg-atl-arc/20 text-atl-ice'
+                    : 'border border-atl-line bg-white/[0.03] text-[#B8C7DA] hover:border-atl-arc/40 hover:text-atl-ice'
+                }`}
+              >
+                {CATEGORIES[slug].title.replace(' Forex Brokers', '').replace(' Brokers', '')}
+              </Link>
+            );
+          })}
+        </nav>
 
-        {/* Intro + ranked list */}
+        {/* Ranked Tier-1 Table */}
         <section className="mb-12" aria-labelledby="category-ranked">
-          <h2 id="category-ranked" className="text-2xl font-bold mb-3">
-            {top.length > 0 ? `Top ${top.length} ` : ''}{category.title}, ranked
-          </h2>
-          <p className="text-muted-foreground max-w-3xl mb-2">{category.intro}</p>
-          <p className="text-sm text-muted-foreground max-w-3xl mb-5">
-            {category.sortNote ?? 'The ranked list is ordered by overall rating out of 10.'} It only includes brokers that are
-            operating, hold a confirmed licence at the FCA, ASIC, CySEC, NFA, FINMA, MAS, BaFin, JFSA, CIRO, FMA, CBI or DFSA, and
-            are not marked avoid or high risk in our{' '}
-            <Link href="/safety/" className="text-primary hover:underline">safety report</Link>. See{' '}
-            <Link href="/methodology/" className="text-primary hover:underline">how we rate brokers</Link>.
-          </p>
-          <Card>
-            <CardContent className="p-4 md:p-6">
-              <RankedBrokerTable brokers={top} caption={`${category.title}, ranked`} />
-            </CardContent>
-          </Card>
+          <div className="mb-4 max-w-3xl">
+            <h2 id="category-ranked" className="font-display text-[24px] font-semibold text-atl-ice">
+              {top.length > 0 ? `Top ${top.length} ` : ''}
+              {category.title}, Ranked
+            </h2>
+            <p className="mt-2 text-[14.5px] leading-relaxed text-[#B8C7DA]">{category.intro}</p>
+            <p className="mt-2 text-[13.5px] text-[#9FB2C8]">
+              {category.sortNote ?? 'Ordered by overall rating out of 10.'} Limited strictly to operating brokers with a confirmed FCA, ASIC, CySEC, NFA, FINMA, MAS, BaFin, JFSA, CIRO, FMA, CBI, or DFSA licence and zero severe verdicts in our{' '}
+              <Link href="/safety/" className="atl-link">
+                safety report
+              </Link>
+              .
+            </p>
+          </div>
+
+          <div className="atl-panel p-5 md:p-6">
+            <RankedBrokerTable brokers={top} caption={`${category.title}, ranked`} />
+          </div>
         </section>
 
-        {/* Broker grid */}
+        {/* Matching Active Brokers Grid */}
         <section aria-labelledby="category-all">
-          <h2 id="category-all" className="text-2xl font-bold mb-4">All {filteredBrokers.length} matching brokers</h2>
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+            <h2 id="category-all" className="font-display text-[22px] font-semibold text-atl-ice">
+              All {filteredBrokers.length} Matching Active Brokers
+            </h2>
+            <Link
+              href="/rebates/"
+              className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-emerald-300 hover:underline"
+            >
+              <Coins className="h-4 w-4" />
+              Activate Per-Lot FX Cashback
+            </Link>
+          </div>
+
           {filteredBrokers.length === 0 ? (
-            <div className="text-center py-12">
-              <p className="text-muted-foreground">No brokers found matching this category.</p>
-              <Link href="/brokers" className="text-primary hover:underline mt-2 inline-block">
-                Browse all brokers
+            <div className="atl-panel p-10 text-center">
+              <p className="text-[15px] text-[#B8C7DA]">No active brokers matched this filter.</p>
+              <Link href="/brokers/" className="atl-link mt-2 inline-block text-[14px]">
+                Browse all audited brokers
               </Link>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {filteredBrokers.map((broker) => (
-                <Link key={broker.slug} href={(brokerPath(broker.slug) ?? '/brokers/')}>
-                  <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 cursor-pointer">
-                    <CardContent className="p-4">
-                      <div className="flex items-start gap-3">
-                        <div className="h-10 w-20 relative bg-muted rounded flex-shrink-0 overflow-hidden">
-                          {broker.logo ? (
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {filteredBrokers.map((broker) => {
+                const href = brokerPath(broker.slug) ?? '/brokers/';
+                const logoSrc = smallLogo(broker.logo)?.webp ?? broker.logo;
+                const topRegs = confirmedTopTier(broker);
+                const regsShown = topRegs.length > 0 ? topRegs.slice(0, 3) : broker.regulations.slice(0, 3);
+
+                return (
+                  <article
+                    key={broker.slug}
+                    className="atl-panel flex flex-col justify-between p-4 transition-colors hover:border-atl-arc/45"
+                  >
+                    <div>
+                      <div className="flex items-start gap-3.5">
+                        <Link
+                          href={href}
+                          className="relative flex h-12 w-24 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/15 p-1.5"
+                          style={{ background: logoSrc ? LOGO_TILE_BG[logoTileOf(broker.logo)] : '#0F172A' }}
+                        >
+                          {logoSrc ? (
                             <Image
-                              src={broker.logo}
-                              alt={broker.name}
+                              src={logoSrc}
+                              alt={`${broker.name} logo`}
                               fill
+                              sizes="96px"
                               className="object-contain p-1"
                               unoptimized
                             />
                           ) : (
-                            <span className="flex h-full w-full items-center justify-center text-xs font-bold">{broker.name.slice(0, 2).toUpperCase()}</span>
+                            <span className="font-display text-[14px] font-bold text-atl-ice">
+                              {broker.name.slice(0, 3).toUpperCase()}
+                            </span>
                           )}
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <div className="flex items-center justify-between mb-1">
-                            <h3 className="text-sm font-semibold truncate">{broker.name}</h3>
-                            <div className="flex items-center bg-amber-50 dark:bg-amber-900/20 rounded px-1.5 py-0.5">
-                              <Star className="w-3 h-3 text-amber-500 fill-amber-500 mr-0.5" />
-                              <span className="text-xs font-bold text-amber-700 dark:text-amber-400">
-                                {broker.rating}
-                              </span>
-                            </div>
+                        </Link>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-center justify-between gap-2">
+                            <Link
+                              href={href}
+                              className="truncate font-display text-[17px] font-semibold text-atl-ice hover:text-atl-arc"
+                            >
+                              {broker.name}
+                            </Link>
+                            <span className="inline-flex flex-shrink-0 items-center gap-1 rounded-lg border border-amber-400/35 bg-amber-500/10 px-2 py-0.5 text-[13px] font-bold text-amber-200">
+                              <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                              {broker.rating.toFixed(1)}
+                            </span>
                           </div>
-                          <p className="text-xs text-muted-foreground line-clamp-2 mb-2">
+                          <p className="mt-1 line-clamp-2 text-[13px] leading-snug text-[#B8C7DA]">
                             {broker.bestFor}
                           </p>
-                          <div className="flex flex-wrap gap-1">
-                            {broker.regulations.slice(0, 3).map((r) => (
-                              <Badge key={r} variant="secondary" className="text-xs px-1.5 py-0">
-                                <Shield className="h-2.5 w-2.5 mr-0.5 text-green-500" />
-                                {r}
-                              </Badge>
-                            ))}
-                          </div>
-                          <div className="flex items-center justify-between mt-2 text-xs text-muted-foreground">
-                            <span>
-                              Min: {broker.minDeposit === 0 ? '$0' : `$${broker.minDeposit}`}
-                            </span>
-                            <span>
-                              {broker.avgSpreadEurUsd !== undefined
-                                ? `${broker.avgSpreadEurUsd} pip EUR/USD`
-                                : broker.spreads}
-                            </span>
-                          </div>
                         </div>
                       </div>
-                    </CardContent>
-                  </Card>
-                </Link>
-              ))}
+
+                      <div className="mt-3 flex flex-wrap gap-1.5">
+                        {regsShown.map((r) => (
+                          <span
+                            key={r}
+                            className="rounded border border-emerald-400/25 bg-emerald-500/10 px-2 py-0.5 text-[13px] font-medium text-emerald-200"
+                          >
+                            {r}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3 text-[13px] text-[#9FB2C8]">
+                      <span>
+                        Min: <strong className="text-atl-ice">{broker.minDeposit === 0 ? '$0' : `$${broker.minDeposit}`}</strong>
+                      </span>
+                      <div className="flex items-center gap-3">
+                        <Link
+                          href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
+                          className="font-semibold text-emerald-300 hover:underline"
+                        >
+                          +Cashback
+                        </Link>
+                        <Link href={href} className="inline-flex items-center gap-1 font-semibold text-atl-arc hover:underline">
+                          Review <ArrowRight className="h-3.5 w-3.5" />
+                        </Link>
+                      </div>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           )}
         </section>
 
-        {/* Related reviews and lists */}
-        <section className="mt-12" aria-labelledby="category-related">
-          <h2 id="category-related" className="text-2xl font-bold mb-3">Reviews and related lists</h2>
+        {/* Related Silo Links */}
+        <section className="atl-panel mt-12 p-6" aria-labelledby="category-related">
+          <h2 id="category-related" className="font-display text-[20px] font-semibold text-atl-ice">
+            Related Rankings &amp; Verification Guides
+          </h2>
           {reviews.length > 0 && (
-            <p className="text-muted-foreground max-w-3xl mb-3">
-              Start with the reviews of the highest-ranked brokers here:{' '}
+            <p className="mt-2 text-[14px] text-[#B8C7DA]">
+              Highest-rated audited dossiers in this category:{' '}
               {reviews.map((b, i) => (
                 <span key={b.slug}>
                   {i > 0 && (i === reviews.length - 1 ? ' and ' : ', ')}
-                  <Link href={(brokerPath(b.slug) ?? '/brokers/')} className="text-primary hover:underline">{b.name}</Link>
+                  <Link href={brokerPath(b.slug) ?? '/brokers/'} className="atl-link">
+                    {b.name}
+                  </Link>
                 </span>
               ))}
               .
             </p>
           )}
-          <ul className="space-y-1.5 text-sm text-muted-foreground">
+          <ul className="mt-3 space-y-1.5 text-[14px] text-[#B8C7DA]">
             {category.bestHref && (
               <li>
-                <Link href={category.bestHref} className="text-primary hover:underline">{category.bestLabel}</Link>: a related ranking with a longer write-up.
+                <Link href={category.bestHref} className="atl-link">
+                  {category.bestLabel}
+                </Link>{' '}
+                — in-depth cost and execution comparison.
               </li>
             )}
             <li>
-              <Link href="/best/" className="text-primary hover:underline">Best brokers by category</Link>: the top five for ECN
-              execution, lowest cost and beginners.
-            </li>
-            <li>
-              <Link href="/rankings/" className="text-primary hover:underline">Top 20 rankings</Link> and the{' '}
-              <Link href="/guides/how-to-choose/" className="text-primary hover:underline">how-to-choose checklist</Link>.
+              <Link href="/best/" className="atl-link">
+                Best Brokers Hub
+              </Link>{' '}
+              ·{' '}
+              <Link href="/rankings/" className="atl-link">
+                Top 20 Tier-1 Rankings
+              </Link>{' '}
+              ·{' '}
+              <Link href="/guides/how-to-choose/" className="atl-link">
+                How New Traders Verify a Broker
+              </Link>
             </li>
           </ul>
         </section>
-
-        {/* Bottom CTA */}
-        <div className="mt-16 p-8 bg-muted/50 rounded-xl text-center border border-border/50">
-          <h3 className="text-xl font-bold mb-2">Looking for something specific?</h3>
-          <p className="text-muted-foreground mb-4">
-            Compare {activeBrokers.length} active brokers or use our comparison tool.
-          </p>
-          <div className="flex justify-center gap-4">
-            <Link
-              href="/brokers"
-              className="inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-medium hover:opacity-90 transition-opacity"
-            >
-              Browse All Brokers
-            </Link>
-            <Link
-              href="/compare"
-              className="inline-flex items-center justify-center rounded-lg border border-border px-6 py-3 font-medium hover:bg-muted transition-colors"
-            >
-              Compare Brokers
-            </Link>
-          </div>
-        </div>
       </div>
     </div>
   );

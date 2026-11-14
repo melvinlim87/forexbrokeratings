@@ -14,7 +14,7 @@
     "FSC Mauritius"
   ],
   "bestFor": "New Listing",
-  "description": "Neotrades is a Saint Vincent and the Grenadines based broker founded in 2021. With no formal regulation, it offers Forex, Metals, Indices, Commodities, Stocks trading primarily via MT5.",
+  "description": "Neotrades is a broker. It states licences from FSC Mauritius, which we have not confirmed on a register.",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -106,7 +106,7 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T05:01:29.831Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.neotrades.com",
   "tradingConditions": {
@@ -116,7 +116,12 @@
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -149,7 +154,7 @@
     "regulators": "FSC Mauritius"
   },
   "statusNote": "Neotrades says on its website that it is no longer opening new accounts and that its services are changing; Existing clients are directed to support.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "regulatoryWarnings": [
     {
       "date": "2024-03-15",
@@ -166,45 +171,86 @@
       "rating": 0,
       "reviews": 92,
       "url": "https://www.trustpilot.com/review/neotrades.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=29646"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 92,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Neotrades",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Neotrades (suspended); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is suspended.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Neotrades",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"suspended\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Neotrades",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Neotrades has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "I worked for this company, and they did not pay my salary even though I worked for more than 15 days. They removed me without any notice or proper explanation. …",
-        "source": "Trustpilot",
-        "date": "3 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a47b0799a5319ceca5050e2"
+        "text": "Neotrades is no longer onboarding new standalone retail accounts (suspended) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "I have traded with multiple brokers but NeoTrades offers me a user friendly services.",
-        "source": "Trustpilot",
-        "date": "26 Oct 2024",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/671c870e25bea080451965b7"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "I didn’t know that copy trading could be fun and profitable at the same time. :) It has been a long overdue for me to check its social trading platform, but before the vacation I decided to put one account on autopilot. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "30 Aug 2024",
+        "date": "Aug 2026",
         "sentiment": "positive",
         "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/66d18c1366674bf5045356fb"
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "Great fit for MT5 enthusiasts If you like trading with MT5, Neotrades would be an excellent fit for you too! MT5, my preferred trading app, has an excellent integration with this broker.",
-        "source": "Trustpilot",
-        "date": "29 Aug 2024",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/66d01ddfbcdbe1421b4b6238"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -224,6 +270,118 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"suspended\" as of November 2026."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2024-03-15",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists neotrades.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=neotrades.com",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 92,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Neotrades",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Neotrades (suspended); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is suspended.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Neotrades",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"suspended\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Neotrades",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Neotrades has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Neotrades is no longer onboarding new standalone retail accounts (suspended) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"suspended\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"suspended\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

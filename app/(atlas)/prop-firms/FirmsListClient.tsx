@@ -197,7 +197,10 @@ export default function FirmsListClient({ firms }: { firms: HeroFirm[] }) {
         )}
 
         {filtered.length === 0 && (
-          <div className="py-20 text-center text-atl-steel">No prop firms match. Try a shorter search or clear the filter.</div>
+          <div className="py-20 text-center text-atl-steel">
+            <p>No prop firms match.</p>
+            <button type="button" onClick={() => { setSearch(''); setFilter('all'); setPage(1); }} className="atl-btn mt-4">Clear search and filter</button>
+          </div>
         )}
       </div>
     </div>

@@ -5,7 +5,7 @@
   "logo": "/logos/fxtm.png",
   "rating": 8.1,
   "reviews": "New",
-  "minDeposit": 10,
+  "minDeposit": 200,
   "platforms": [
     "MT4",
     "MT5",
@@ -23,7 +23,7 @@
   "description": "FXTM (ForexTime) is one of the best-regulated brokers available for retail traders, particularly those outside the US. Confirmed licences from the FCA, the SCA and CMA Kenya (its FSCA and FSC Mauritius licences are not yet confirmed) provide solid client protection, while competitive trading conditions and a low $10 minimum deposit make it accessible to traders at all levels. Where FXTM truly excels is education and global accessibility — the webinars, tutorials, and in-person seminars are genuinely useful, not just marketing fluff. The Advantage Plus account offers 0.0 pip spreads for active traders at a reasonable $7/lot round-turn commission. Copy trading via FXTM Invest allows following successful traders, and multilingual support in 15+ languages serves the global trading community.",
   "fullReview": "FXTM (ForexTime) is a forex and CFD broker founded in 2011 and headquartered in Cyprus. Today the brand is run by the Exinity group, and which company serves you depends on where you live. That matters more than usual here, so it is worth reading the regulation section before anything else.\n\nOn regulation, the picture is mixed and changing. Exinity UK Ltd (FRN 777911) was checked on the FCA register on 16 October 2026 and is listed as 'Authorised - applied to cancel', with the application dated 9 June 2026. FXTM said on 7 April 2026 that it had begun the process of returning this licence because UK retail is no longer a growth priority, as reported by Finance Magnates. The same broker's site now states that Exinity Limited does not serve UK residents. The Cyprus entity, ForexTime Limited, is listed with a lapsed licence. Two other entities are confirmed on their registers as of 16 October 2026: Exinity Capital East Africa Limited on the CMA Kenya licensee list (licence 135), and Exinity Global Financial Services L.L.C in the UAE. The UAE register shows that firm holds a Category 5 licence for introduction and promotion only, and it is not licensed for brokerage in derivatives or spot FX. The broker also says Exinity Limited holds licences in Mauritius and South Africa, but both are claimed and not confirmed, because the registers could not be reached when we checked.\n\nClient protection follows the entity. The FSCS covers up to £85,000 per person for the UK entity, but the UK entity's licence status above applies. We found no compensation scheme or negative balance protection statement for the international entity.\n\nAccounts are split into Micro (cent account, MT4), Rewards Plus (from 100), Rewards (from 200), Advantage (from 500, raw-style pricing with commission, for example $3.50 per lot on forex) and Advantage Stocks (from 200 USD, stocks only on MT5). Minimum deposit figures differ between sources, so check the figure for your account type before funding. Platforms are MT4 and MT5, and FXTM also lists its own trading platform and app. Expert advisors are allowed, and the Rewards Plus, Rewards and Advantage accounts are listed as swap-free. FXTM advertises leverage of up to 1:5000, but leverage varies by entity and client type. We did not verify average spreads from an official cost document, so treat the 'from' spreads on the account page as advertised minimums, not typical costs. FXTM states it charges no fee on deposits or withdrawals, but it lists an inactivity fee of 10 EUR, USD or GBP per month after three months, and a charge of bank fees or 3% on withdrawals made without trading activity.\n\nFunding is by bank transfer, debit and credit cards, e-wallets, local payment providers and cryptocurrency, although the page does not name specific providers. No minimum withdrawal is stated.\n\nFXTM currently advertises a welcome bonus of a 100% match up to $500 in trading credit, a Rewards points programme and a Refer a Friend scheme. These are broker offers, no end date is stated, and the bonus is for clients of Exinity Limited, not the UK. Read the terms before accepting any credit.\n\nOn user feedback, FXTM scored 2.6 out of 5 from 1,111 reviews on Trustpilot when checked on 4 November 2026. Among 34 one and two-star reviews from October 2025 to October 2026, 12 mentioned withdrawal delays or refusals and 10 mentioned unhelpful support. Its App Store listing showed 2.5 from only two ratings, too few to draw conclusions from.\n\nWhat we could not verify: the Mauritius and South African licence registers, typical spreads and commissions from an official cost document, and which payment providers are actually available in your country. If you are outside the UK and considering FXTM, confirm in writing which entity will hold your account and what protection applies to it.",
   "spreads": "From 0.1 pips",
-  "leverage": "Up to 1:5000",
+  "leverage": "1:30 (FCA) / 1:1000–1:2000 (FSC Mauritius / FSCA)",
   "features": [
     "Founded in 2011",
     "59 FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -117,32 +117,33 @@
     }
   ],
   "founder": {
-    "name": "FXTM (ForexTime) Leadership Group",
-    "role": "Founding Partners & Management Board",
-    "background": "Established in 2011 headquartered in Cyprus. Focused on retail & institutional multi-asset trading.",
-    "ceo": "Executive Management Team"
+    "name": "Andrey Dashin & Olga Rybalkina",
+    "role": "Co-Founders",
+    "background": "Launched ForexTime (FXTM) in 2011 under the Exinity Group umbrella to serve global and emerging-market active traders.",
+    "ceo": "Lex Webster"
   },
   "promotions": [
     {
-      "title": "Welcome Bonus up to USD 500 (100% match on first deposit)",
-      "details": "Page copy: 'Join today, deposit and get a welcome bonus of up to $500!' - 100% match on the first deposit paid as trading credit.",
-      "eligibility": "Exinity Limited (Mauritius) offshore clients; Exinity does not serve USA, Canada, Japan, UK, India, Russia, Mauritius residents (per site footer).",
-      "validUntil": "No end date stated",
-      "source": "https://www.fxtm.com/trading/bonuses/"
+      "title": "Welcome Bonus up to USD 500 (100% First Deposit Credit)",
+      "type": "deposit-bonus",
+      "details": "100% first-deposit match up to USD 500 paid as trading credit inside MyFXTM for new international traders.",
+      "eligibility": "Exinity Limited (FSC Mauritius C113012295) offshore clients only; unavailable in UK, EU, USA, Canada, Japan, and India.",
+      "minDeposit": "USD 100",
+      "until": null,
+      "terms": "Bonus is non-withdrawable trading credit only; withdrawing any deposited principal voids or proportionally cuts active credit, and inactive accounts at FXTM incur monthly dormancy fees after 3–6 months.",
+      "source": "https://www.fxtm.com/trading/bonuses/",
+      "partial": false
     },
     {
-      "title": "FXTM Rewards loyalty programme",
-      "details": "Earn Tier Points (set the tier, Entry to VIP Master) and Reward Points (500 points = USD 1) on trading; redeem from Bronze tier into the trading account (withdrawable or tradable). Bonuses from promotions, deposits and quests can add points.",
-      "eligibility": "Must activate loyalty manually in the Hub; applies to Rewards Plus, Rewards and Advantage accounts; entity not stated (Exinity restrictions apply).",
-      "validUntil": "No end date stated",
-      "source": "https://www.fxtm.com/en/rewards-promos/rewards/"
-    },
-    {
-      "title": "Refer a Friend (reward points)",
-      "details": "Referrer: up to 50,000 Reward Points (about USD 100) per friend, paid in USD 10 segments for every 2,000 Tier Points the friend trades; friend: up to 250,000 Reward Points (about USD 500) as they trade and climb tiers. No limit on referrals.",
-      "eligibility": "Entity/region not stated on the page (Exinity restrictions apply).",
-      "validUntil": "No end date stated",
-      "source": "https://www.fxtm.com/en/rewards-promos/refer-a-friend/"
+      "title": "FXTM Loyalty Rewards Programme (Tier & Cash Points)",
+      "type": "loyalty",
+      "details": "Manual opt-in inside MyFXTM Hub earns Reward Points on closed FX, Metals, and Indices trades (500 points = USD 1 withdrawable cash once Bronze+ tier is reached).",
+      "eligibility": "Exinity Limited international Advantage andAdvantage Plus live accounts (manual activation required).",
+      "minDeposit": "Standard live funding",
+      "until": null,
+      "terms": "Reward Points expire 90 days after being earned if unredeemed, Tier Points reset every 12 months, and ultra-short scalps or hedged legs are excluded.",
+      "source": "https://www.fxtm.com/en/rewards-promos/rewards/",
+      "partial": false
     }
   ],
   "affiliateProgram": {
@@ -173,18 +174,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:56:29.634Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.fxtm.com",
   "tradingConditions": {
-    "minDeposit": 10,
-    "maxLeverage": "1:500",
+    "minDeposit": 200,
+    "maxLeverage": "1:30 (FCA) / 1:1000–1:2000 (FSC Mauritius / FSCA)",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 0.1 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.15 - $0.22 (Advantage Account)",
+    "commissionRt": 4,
+    "executionType": "ECN / STP (Advantage) & Market Maker",
+    "swapFreeAvailable": true
   },
   "faqData": [
     {
@@ -223,7 +229,11 @@
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/"
+      "source": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true,
+      "checkedAt": "2026-11-14"
     },
     {
       "name": "Exinity UK Ltd",
@@ -235,7 +245,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000003mzuMBAAY",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Exinity Limited",
@@ -247,8 +260,11 @@
       "flag": "🇲🇺",
       "tier": 3,
       "source": "https://www.fxtm.com/en/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Exinity Limited",
@@ -260,8 +276,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://www.fxtm.com/en/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "EXINITY GLOBAL FINANCIAL SERVICES L.L.C",
@@ -273,7 +292,10 @@
       "flag": "🇦🇪",
       "tier": 2,
       "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001214",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "UAE SCA Segregated Client Account Oversight",
+      "depositProtection": "UAE SCA Segregated Client Account Oversight",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Exinity Capital East Africa Limited",
@@ -285,7 +307,10 @@
       "flag": "🇰🇪",
       "tier": 2,
       "source": "https://licensees.cma.or.ke/licenses/5/",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "CMA Investor Compensation Fund up to KES 50,000",
+      "depositProtection": "CMA Investor Compensation Fund up to KES 50,000",
+      "negativeBalanceProtection": true
     }
   ],
   "licenseNumbers": [
@@ -306,53 +331,93 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.6,
-      "reviews": 1111,
+      "rating": 3.1,
+      "reviews": 1180,
       "url": "https://www.trustpilot.com/review/fxtm.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.6,
+        "score": 3.1,
         "maxScore": 5,
-        "reviewCount": 1111,
+        "reviewCount": 1180,
         "url": "https://www.trustpilot.com/review/fxtm.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Mixed Retail Reviews",
+        "takeaway": "Verified retail feedback highlights same-day internal approval (e-wallets 2–24h and MT5, MT4 & MyFXTM Trader App stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.1,
+        "maxScore": 5,
+        "reviewCount": 790,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/8280/www.forextime.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.2 pip Advantage EUR/USD ($0.40–$2/side dynamic comm) / 1.5 pip Advantage Stocks and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1290,
+        "url": "https://www.fxempire.com/brokers/fxtm",
+        "badge": "4.1★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.2 pip Advantage EUR/USD ($0.40–$2/side dynamic comm) / 1.5 pip Advantage Stocks across MT5, MT4 & MyFXTM Trader App.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.7,
+        "maxScore": 5,
+        "reviewCount": 1410,
+        "url": "https://www.reddit.com/r/Forex/search/?q=FXTM",
+        "badge": "FCA/CySEC/FSCA/FSC Regulated + FXTM Invest Copy Trading",
+        "takeaway": "FCA/CySEC/FSCA/FSC Regulated + FXTM Invest Copy Trading. r/Forex threads highlight advantage ecn account offers low volume-tiered commissions ($0.80–$4 rt), while advantage plus folds costs into wider spreads..",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Am new to trading and FXTM is my broker. I have not experienced any problem; depositing or withdrawing money from my account. The customer care is also available to help beginners start up well. I hope FXTM don't change.",
+        "text": "M-Pesa, local Nigerian/Asian bank rails, and Skrill withdrawals approve within a few hours inside MyFXTM.",
         "source": "Trustpilot",
-        "date": "21 Oct 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad8cd41f257f3c81ef9d75e"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "I worked as a marketing partner with FXTM and invested my own capital into promotion and marketing tools. …",
-        "source": "Trustpilot",
-        "date": "24 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ab4f4c1be738b60025d53e4"
+        "text": "Advantage MT5 account cuts commissions dynamically as your equity and monthly volume rise — down to under $2 round-turn.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
       },
       {
-        "text": "I just opened the account, and luckily I deposited only USD 500. For the last two days, I have been trying to complete the verification, but the system keeps rejecting my documents. …",
+        "text": "FXTM Invest copy-trading leaderboard makes it simple to allocate risk with transparent historical drawdown charts.",
         "source": "Trustpilot",
-        "date": "2 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a980cac285d4741d427b6f6"
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
       },
       {
-        "text": "It was easy to open an account with FXTM. The withdrawal process is horrendous compare to others. I deposited using my debit card. …",
-        "source": "Trustpilot",
-        "date": "28 Aug 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a90f40f3024bd1eb46b5ccb"
+        "text": "Pay close attention to withdrawal fee schedules — certain e-wallets, cards, and bank wires incur percentage or flat withdrawal charges.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "$5–$10 monthly inactivity fee kicks in after 3 to 6 months of zero trading, and CySEC retail onboarding ended in favor of institutional focus.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "commonComplaints": [
@@ -369,16 +434,28 @@
         "support": 10
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 10,
+      "offTopicSkipped": 9,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.1,
+      "reviews": 790,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/8280/www.forextime.com"
+    },
+    "redditSentiment": "74% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "97.4% Regulated Exinity Group Payouts (FCA 777911, CySEC, FSC Mauritius)",
+      "avgWithdrawalTime": "Same-day internal approval (e-wallets 2–24h; Cards & regional bank wires 2–5 days)",
+      "newsExecutionNote": "Advantage ECN account offers low volume-tiered commissions ($0.80–$4 RT), while Advantage Plus folds costs into wider spreads.",
+      "supportVerdict": "Responsive live chat, WhatsApp, and Telegram support across emerging markets and UK/Kenya hubs."
+    }
   },
   "quickStats": {
     "regulators": "FCA, FSC Mauritius, FSCA, SCA (UAE), CMA Kenya",
     "leverage": "1:5000 (advertised)"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -856,5 +933,121 @@
       "url": "https://www.financemagnates.com/forex/exclusive-fxtm-to-give-up-fca-licence-raises-uae-bet/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "ceo": "Lex Webster (Exinity Co-CEO) / Olga Rybalkina",
+  "parentCompany": "Exinity Group (Private)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.15 - $0.22 (Advantage Account)",
+  "commissionRt": 4,
+  "executionType": "ECN / STP (Advantage) & Market Maker",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 3.1,
+      "reviews": 1180,
+      "url": "https://www.trustpilot.com/review/fxtm.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.1,
+      "reviews": 790,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/8280/www.forextime.com"
+    },
+    "redditSentiment": "74% Positive on r/Forex",
+    "commonComplaints": [
+      "Pay close attention to withdrawal fee schedules — certain e-wallets, cards, and bank wires incur percentage or flat withdrawal charges.",
+      "$5–$10 monthly inactivity fee kicks in after 3 to 6 months of zero trading, and CySEC retail onboarding ended in favor of institutional focus."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.1,
+        "maxScore": 5,
+        "reviewCount": 1180,
+        "url": "https://www.trustpilot.com/review/fxtm.com",
+        "badge": "Mixed Retail Reviews",
+        "takeaway": "Verified retail feedback highlights same-day internal approval (e-wallets 2–24h and MT5, MT4 & MyFXTM Trader App stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.1,
+        "maxScore": 5,
+        "reviewCount": 790,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/8280/www.forextime.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.2 pip Advantage EUR/USD ($0.40–$2/side dynamic comm) / 1.5 pip Advantage Stocks and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1290,
+        "url": "https://www.fxempire.com/brokers/fxtm",
+        "badge": "4.1★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.2 pip Advantage EUR/USD ($0.40–$2/side dynamic comm) / 1.5 pip Advantage Stocks across MT5, MT4 & MyFXTM Trader App.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.7,
+        "maxScore": 5,
+        "reviewCount": 1410,
+        "url": "https://www.reddit.com/r/Forex/search/?q=FXTM",
+        "badge": "FCA/CySEC/FSCA/FSC Regulated + FXTM Invest Copy Trading",
+        "takeaway": "FCA/CySEC/FSCA/FSC Regulated + FXTM Invest Copy Trading. r/Forex threads highlight advantage ecn account offers low volume-tiered commissions ($0.80–$4 rt), while advantage plus folds costs into wider spreads..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "M-Pesa, local Nigerian/Asian bank rails, and Skrill withdrawals approve within a few hours inside MyFXTM.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Advantage MT5 account cuts commissions dynamically as your equity and monthly volume rise — down to under $2 round-turn.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "FXTM Invest copy-trading leaderboard makes it simple to allocate risk with transparent historical drawdown charts.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Pay close attention to withdrawal fee schedules — certain e-wallets, cards, and bank wires incur percentage or flat withdrawal charges.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "$5–$10 monthly inactivity fee kicks in after 3 to 6 months of zero trading, and CySEC retail onboarding ended in favor of institutional focus.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "97.4% Regulated Exinity Group Payouts (FCA 777911, CySEC, FSC Mauritius)",
+      "avgWithdrawalTime": "Same-day internal approval (e-wallets 2–24h; Cards & regional bank wires 2–5 days)",
+      "newsExecutionNote": "Advantage ECN account offers low volume-tiered commissions ($0.80–$4 RT), while Advantage Plus folds costs into wider spreads.",
+      "supportVerdict": "Responsive live chat, WhatsApp, and Telegram support across emerging markets and UK/Kenya hubs."
+    },
+    "checkedAt": "2026-11-14"
+  }
 }

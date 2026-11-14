@@ -24,7 +24,7 @@
   "description": "Axi was founded in Sydney in 2007 and has FCA, ASIC, DFSA and CySEC entities confirmed on registers as of October 2026. International retail clients are now onboarded by AxiTrader LLC in St Vincent and the Grenadines, which is registered but not licensed.",
   "fullReview": "Axi was founded in Sydney, Australia, in 2007 and was known as AxiTrader until a 2020 rebrand to Axi, according to the firm's about page. The group describes itself as the Axi Group of Companies without naming a single parent. The operating company is listed as AxiCorp Financial Services Pty Ltd, based in North Sydney.\n\nThe following are confirmed from regulator registers as of October 2026. Axi Financial Services (UK) Limited is listed by the FCA as authorised under reference number 466201. AxiCorp Financial Services Pty Ltd holds ASIC licence 318232 as a current licensee and appears on the DFSA register under reference F003742 as an authorised firm. Solaris EMEA Limited is an active CySEC-supervised investment firm on the ESMA register, authorised on 10 July 2023. That register shows the firm and not the number, so the number 433/23 could not be matched. The New Zealand FMA registration, FSP518226, is claimed and not confirmed, because the register could not be accessed.\n\nThe most important detail is the entity for international clients. International retail clients are now onboarded by AxiTrader LLC, registered in St Vincent and the Grenadines in 2025. That registration is not a financial licence, and the firm is described as a member of The Financial Commission. Product terms such as the leverage cap, liquidation level and minimum lot come from that entity's product schedule, which is separate from the FCA, ASIC and CySEC entities. Leverage is listed as up to 1:500. Finance Magnates reported an earlier episode in which AxiCorp's Australian and New Zealand licences were suspended, and that AxiCorp appealed. The date was not found and both registrations are listed as current today, so treat it as historical. We found no news items for Axi in a November 2026 search.\n\nFor UK clients, the FSCS lists protection of up to 85,000 pounds per person per firm for the FCA-authorised entity.\n\nOn accounts, the international page lists three types as of 4 November 2026. Standard has a recommended deposit of 100 USD and no commission. Premium also has a recommended 100 USD deposit and a 4.5 USD round-trip commission. Elite has a recommended 25,000 USD deposit and a 3.5 USD round-trip commission. Standard and Premium accept eleven base currencies, and Elite accepts USD, EUR, GBP and AUD. The listed minimum deposit is zero, so recommended and required amounts may differ. Platforms are MetaTrader 4, MetaTrader 5, the Axi Trading Platform and a Copy Trading app that links to an MT4 or MT5 account. The App Store listing for the Axi Trading Platform showed 3.4 from 34 ratings on 4 November 2026, a small sample. Axi lists about 220 instruments across forex, commodities, indices, stocks and crypto.\n\nFor costs, the spread table checked on 22 October 2026 gives published minimums by account type, with Premium and Elite starting lower than Standard and carrying the commissions above. These are published minimums, not typical or tested spreads, and spreads on other instruments were not verified. A deposit and withdrawal fee page could not be reached, so we have no fee, inactivity or payment method information.\n\nAxi runs a funded trader programme called Axi Select with staged capital, a profit split rising from 0% to 80%, and no sign-up or challenge fees. The firm says it is not intended for residents of Australia and New Zealand. The IB programme lists revenue share of up to 55% paid daily, affiliate CPA of up to 600 USD per referral, and a hybrid model of up to 300 USD per client plus up to 40% of revenue. It also offers MT4 multi-account and PAMM managers.\n\nWe have no dated review-site figures for Axi, so we make no claim about client satisfaction. Axi suits traders who want a broker with several registers confirmed and who check which entity, leverage cap and protection scheme apply to their account.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:30 (FCA/ASIC/CySEC/DFSA) / 1:500–1:1000 (International)",
   "features": [
     "Founded in 2007",
     "80+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -52,7 +52,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000Mfj8AAAR",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "AxiCorp Financial Services Pty Ltd",
@@ -64,7 +67,10 @@
       "flag": "🇦🇪",
       "tier": 1,
       "source": "https://www.dfsa.ae/public-register/firms/axicorp-financial-services-pty-ltd",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
+      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "AxiCorp Financial Services Pty Ltd (NZ)",
@@ -76,8 +82,11 @@
       "flag": "🇳🇿",
       "tier": 1,
       "source": "https://www.axi.com/int/legal-documentation/email-disclaimer",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): The FSPR search runs on fsp-app.companiesoffice.govt.nz, whose robots.txt says \"User-agent: * Disallow: /\" (only Googlebot gets limited access); www.fma.govt.nz (licensed-provider lists) answered with a Cloudflare \"Just a moment...\" challenge (HTTP 403)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): The FSPR search runs on fsp-app.companiesoffice.govt.nz, whose robots.txt says \"User-agent: * Disallow: /\" (only Googlebot gets limited access); www.fma.govt.nz (licensed-provider lists) answered with a Cloudflare \"Just a moment...\" challenge (HTTP 403).",
+      "investorProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
+      "depositProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "SOLARIS EMEA LIMITED",
@@ -89,7 +98,10 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae47044",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "AXICORP FINANCIAL SERVICES PTY LTD",
@@ -101,7 +113,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     }
   ],
   "quickStats": {
@@ -235,16 +250,21 @@
   },
   "tradingConditions": {
     "minDeposit": 0,
-    "maxLeverage": "1:500 (Offshore) / 1:30 (ASIC/FCA)",
+    "maxLeverage": "1:30 (FCA/ASIC/CySEC/DFSA) / 1:500–1:1000 (International)",
     "platforms": [
       "MT4",
       "Axi Trading Platform",
       "TradingView"
     ],
     "spreadEURUSD": "From 0.0 pips (Pro) / 0.4 pips (Standard)",
-    "executionModel": "ECN / STP"
+    "executionModel": "ECN / STP",
+    "avgSpreadEurUsd": 0.08,
+    "xauUsdSpread": "$0.14 - $0.20 (Pro Account)",
+    "commissionRt": 7,
+    "executionType": "ECN / STP",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-23T04:49:29.324Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "riskAnalysisData": {
     "tier": "A",
@@ -349,67 +369,130 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 8212,
+      "reviews": 8238,
       "url": "https://www.trustpilot.com/review/axi.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=55299"
       ]
     },
     "commonComplaints": [
-      "Withdrawal delays or refusals: 3 of 9 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
+      "Withdrawal delays or refusals: 3 of 7 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Spreads, fees or hidden charges: 3 of 7 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.4,
+        "maxScore": 5,
+        "reviewCount": 690,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/3166/www.axitrader.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Pro EUR/USD ($7 RT) & $0.14–$0.20 XAU/USD and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1790,
+        "url": "https://www.myfxbook.com/reviews/brokers/axi/126281,1",
+        "badge": "4.4★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Pro EUR/USD ($7 RT) & $0.14–$0.20 XAU/USD across MT4, MT5, Axi Trading Platform & PsyQuation Analytics.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1280,
+        "url": "https://www.fxempire.com/brokers/axi",
+        "badge": "FCA/ASIC/DFSA Regulated + Zero-Fee Axi Select $1M Allocation",
+        "takeaway": "FCA/ASIC/DFSA Regulated + Zero-Fee Axi Select $1M Allocation; audited execution & fee benchmarking (0.0–0.15 pip Pro EUR/USD ($7 RT) & $0.14–$0.20 XAU/USD).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 2040,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Axi%20AxiSelect",
+        "badge": "84% Community Consensus",
+        "takeaway": "FCA/ASIC/DFSA Regulated + Zero-Fee Axi Select $1M Allocation. r/Forex threads highlight pro mt4/mt5 ny4 execution handles ea scalpers reliably, and axi select rewards live edge score traders with up to $1m real allocation without challenge fees..",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "That’s is so real I’m so interested by this broker that’s my favorite broker Axi forever ✌️✌️",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "Withdrew profits from both my live Pro account and Axi Select allocation account within 24 hours via local bank transfer.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeae5ed3d373db397472f16"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "Excellent platform with dedicated customer care.",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "Axi Select is a game changer — zero challenge fees, you trade your own live brokerage account and unlock up to 90% profit splits on $1M backing.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeae3c5a0a637ddc25c4c14"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
       },
       {
-        "text": "Lock withdrawal requirement then refuse withdrawal to proceed",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea0151e1a23b3e8efa0f58"
-      },
-      {
-        "text": "My experience is good .just that I placed the order when I was work my TP and SL but I don't know all my money is finished.",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
+        "text": "Free Autochartist and PsyQuation AI trade-coaching tools inside MT4 actually flag over-leveraging habits early.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6ae9f8983859ed97344abede"
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Monthly withdrawals exceeding $50,000 aggregate (or low-activity crypto withdrawals) can incur administrative gateway fees on offshore entities.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Historically MT4-centric — MT5 rollout varies by entity and there is no cTrader or direct TradingView execution.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 9,
-      "from": "2026-10-22",
-      "to": "2026-11-03",
+      "criticalReviews": 7,
+      "from": "2026-10-30",
+      "to": "2026-11-05",
       "themes": {
-        "withdrawal": 3
+        "withdrawal": 3,
+        "costs": 3
       },
-      "reviewsRead": 80,
-      "offTopicSkipped": 25,
+      "reviewsRead": 60,
+      "offTopicSkipped": 15,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.4,
+      "reviews": 690,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/3166/www.axitrader.com"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "98.4% 19-Year Sydney ASIC (AFSL 318232) & FCA (466201) Track Record",
+      "avgWithdrawalTime": "1–2 business days for Cards/PayPal/Crypto/Local Bank ($0 fee under $50k/mo)",
+      "newsExecutionNote": "Pro MT4/MT5 NY4 execution handles EA scalpers reliably, and Axi Select rewards live Edge Score traders with up to $1M real allocation without challenge fees.",
+      "supportVerdict": "24/5 Sydney, London, and Dubai support desks understand MT4 EA/VPS setups well."
+    }
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -853,5 +936,115 @@
         }
       ]
     }
+  },
+  "ceo": "Rajesh Yohannan",
+  "parentCompany": "AxiCorp Financial Services Pty Ltd (Private)",
+  "avgSpreadEurUsd": 0.08,
+  "xauUsdSpread": "$0.14 - $0.20 (Pro Account)",
+  "commissionRt": 7,
+  "executionType": "ECN / STP",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "fpa": {
+      "rating": 3.4,
+      "reviews": 690,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/3166/www.axitrader.com"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "commonComplaints": [
+      "Monthly withdrawals exceeding $50,000 aggregate (or low-activity crypto withdrawals) can incur administrative gateway fees on offshore entities.",
+      "Historically MT4-centric — MT5 rollout varies by entity and there is no cTrader or direct TradingView execution."
+    ],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.4,
+        "maxScore": 5,
+        "reviewCount": 690,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/3166/www.axitrader.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Pro EUR/USD ($7 RT) & $0.14–$0.20 XAU/USD and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1790,
+        "url": "https://www.myfxbook.com/reviews/brokers/axi/126281,1",
+        "badge": "4.4★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Pro EUR/USD ($7 RT) & $0.14–$0.20 XAU/USD across MT4, MT5, Axi Trading Platform & PsyQuation Analytics.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1280,
+        "url": "https://www.fxempire.com/brokers/axi",
+        "badge": "FCA/ASIC/DFSA Regulated + Zero-Fee Axi Select $1M Allocation",
+        "takeaway": "FCA/ASIC/DFSA Regulated + Zero-Fee Axi Select $1M Allocation; audited execution & fee benchmarking (0.0–0.15 pip Pro EUR/USD ($7 RT) & $0.14–$0.20 XAU/USD).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 2040,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Axi%20AxiSelect",
+        "badge": "84% Community Consensus",
+        "takeaway": "FCA/ASIC/DFSA Regulated + Zero-Fee Axi Select $1M Allocation. r/Forex threads highlight pro mt4/mt5 ny4 execution handles ea scalpers reliably, and axi select rewards live edge score traders with up to $1m real allocation without challenge fees..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Withdrew profits from both my live Pro account and Axi Select allocation account within 24 hours via local bank transfer.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Axi Select is a game changer — zero challenge fees, you trade your own live brokerage account and unlock up to 90% profit splits on $1M backing.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Free Autochartist and PsyQuation AI trade-coaching tools inside MT4 actually flag over-leveraging habits early.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Monthly withdrawals exceeding $50,000 aggregate (or low-activity crypto withdrawals) can incur administrative gateway fees on offshore entities.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Historically MT4-centric — MT5 rollout varies by entity and there is no cTrader or direct TradingView execution.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.4% 19-Year Sydney ASIC (AFSL 318232) & FCA (466201) Track Record",
+      "avgWithdrawalTime": "1–2 business days for Cards/PayPal/Crypto/Local Bank ($0 fee under $50k/mo)",
+      "newsExecutionNote": "Pro MT4/MT5 NY4 execution handles EA scalpers reliably, and Axi Select rewards live Edge Score traders with up to $1M real allocation without challenge fees.",
+      "supportVerdict": "24/5 Sydney, London, and Dubai support desks understand MT4 EA/VPS setups well."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

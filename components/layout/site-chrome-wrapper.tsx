@@ -24,15 +24,17 @@ interface SiteChromeWrapperProps {
 
 const TABS: [RegExp, string][] = [
   [/^\/(brokers|best|rankings|top-10|category|country|singapore)/, 'Brokers'],
+  [/^\/finder/, 'Finder'],
   [/^\/compare/, 'Compare'],
   [/^\/prop-firms/, 'Prop firms'],
-  [/^\/promotions/, 'Promotions'],
-  [/^\/(safety|check|watch)/, 'Safety'],
-  [/^\/methodology/, 'Methodology'],
+  [/^\/rebates/, 'Cashback'],
+  [/^\/(safety|check|watch|report)/, 'Safety'],
+  [/^\/blog/, 'Insights'],
+  [/^\/(learn|guides)/, 'Learn'],
 ];
 
-// The Atlas pages (app/(atlas)) use the dark shell.
-const ATLAS = /^\/(brokers|prop-firms|compare|promotions|safety|check|watch|news|search|about)(\/|$)/;
+// All primary routes use the unified dark Atlas shell.
+const ATLAS = /^\/(brokers|prop-firms|compare|promotions|rebates|blog|safety|check|watch|news|search|about|finder|ib-programmes|report|changelog|learn|guides|best|rankings|methodology|singapore|top-10|top-10-forex-brokers-2026|country|category)(\/|$)/;
 
 export default function SiteChromeWrapper({ children }: SiteChromeWrapperProps) {
   const pathname = usePathname() || '/';

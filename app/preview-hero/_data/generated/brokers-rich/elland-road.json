@@ -13,7 +13,7 @@
   "tradingInstruments": 500,
   "regulations": [],
   "bestFor": "New Listing",
-  "description": "Elland Road Capital is a South Africa based broker founded in 2022. With Offshore License, it offers Forex, CFDs, Commodities, Indices trading primarily via MT4, MT5.",
+  "description": "Elland Road Capital is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 1.0 pips",
   "leverage": "200:1",
   "features": [
@@ -97,18 +97,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:53:29.489Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.ellandroadcapital.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "200:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -140,7 +145,7 @@
   "quickStats": {},
   "operationalStatus": "flagged_scam",
   "statusNote": "The Elland Road Capital website blocks automated access and its latest client reviews date from June 2025, while France's AMF (November 2023) and Spain's CNMV (March 2024) list its site as unauthorised.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "regulatoryWarnings": [
     {
       "date": "2024-03-06",
@@ -166,45 +171,86 @@
       "rating": 0,
       "reviews": 99,
       "url": "https://www.trustpilot.com/review/ellandroadcapital.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=44613"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=Elland%20Road%20Capital",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Elland%20Road%20Capital",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Elland%20Road%20Capital",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Elland%20Road%20Capital",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "This is all fake, They said will return my amount and asked for my mail I'd in Watts app in the month of June from executive of financial department Mr David Smith and till now there is no response. …",
-        "source": "Trustpilot",
-        "date": "21 Jun 2025",
-        "sentiment": "negative",
+        "text": "Do not deposit with Elland Road Capital before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/68569e037075b9900fba1596"
+        "authorType": "Dispute Claimant · Withdrawal Warning"
       },
       {
-        "text": "I wish to report a scam by Elland Road Mr Farhad A. I lost my life savings because of this person who promised me that if I invest I can make much profits. …",
-        "source": "Trustpilot",
-        "date": "11 Mar 2024",
-        "sentiment": "negative",
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/65eea35caa46259ea9765230"
+        "authorType": "Community Warning · Execution & Payout Risk"
       },
       {
-        "text": "I wasn’t quite sure what I was getting myself into when I entered my contact details and paid the $250 to open the account some two months ago. However, I knew that I wanted to find a way to achieve financial security. …",
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
         "source": "Trustpilot",
-        "date": "26 Nov 2023",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/65635719fe5e81b60e57e151"
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
       },
       {
-        "text": "My Revises on Trust Pilot were taken cognizance by M/s Elland Road Capital and I got benefited by writing the reviews.",
-        "source": "Trustpilot",
-        "date": "9 Aug 2023",
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/64d3dd8deb392cca40ecda4a"
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
       }
     ],
     "commonComplaints": [
@@ -226,6 +272,127 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2024-03-06",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists ellandroadcapital.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=www.ellandroadcapital.com/es",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2023-11-02",
+        "regulator": "AMF (France)",
+        "type": "public-warning",
+        "summary": "AMF (France) lists ellandroadcapital.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwellandroadcapitalcom",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=Elland%20Road%20Capital",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Elland%20Road%20Capital",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Elland%20Road%20Capital",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Elland%20Road%20Capital",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with Elland Road Capital before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

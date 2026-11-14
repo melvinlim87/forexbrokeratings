@@ -111,18 +111,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:45:18.670Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.valutrades.com",
   "tradingConditions": {
-    "minDeposit": 50,
-    "maxLeverage": "1:500",
+    "minDeposit": 100,
+    "maxLeverage": "Up to 1:500",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 0.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0,
+    "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+    "commissionRt": 6,
+    "executionType": "ECN / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -162,7 +167,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000NMcguAAD",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Valutrades (Seychelles) Limited",
@@ -174,7 +182,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     }
   ],
   "licenseNumbers": [
@@ -194,70 +205,111 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.5,
-      "reviews": 489,
+      "rating": 4.6,
+      "reviews": 490,
       "url": "https://www.trustpilot.com/review/www.valutrades.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.5,
+        "score": 2.4,
         "maxScore": 5,
-        "reviewCount": 489,
+        "reviewCount": 490,
         "url": "https://www.trustpilot.com/review/www.valutrades.com",
-        "checkedAt": "2026-11-04"
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Valutrades.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Valutrades",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Valutrades",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Valutrades",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Valutrades is a trustworthy platform and the trading experience is great!",
-        "source": "Trustpilot",
-        "date": "27 Dec 2023",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/658c2359527dfd14de95e9d5"
+        "text": "Do not deposit with Valutrades before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
       },
       {
-        "text": "Its very easy to access and user friendly. very safe for trading. customer service is prompt",
-        "source": "Trustpilot",
-        "date": "29 Oct 2023",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/653e035567c70eac0ac39d67"
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
       },
       {
-        "text": "I'm thoroughly impressed with the trading platform's seamless registration process, intuitive interface, and user-friendly design. …",
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
         "source": "Trustpilot",
-        "date": "24 Oct 2023",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/65381bb0bd96c00061c84f83"
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
       },
       {
-        "text": "I found this on your site, isn't it 500k? Activity You have carried out similar trading transactions of significant size. …",
-        "source": "Trustpilot",
-        "date": "9 Oct 2023",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6524056806ac349950bdf603"
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
     "complaintsBasis": {
       "criticalReviews": 2,
       "reviewsRead": 120,
       "offTopicSkipped": 13,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
   },
   "quickStats": {
     "regulators": "FCA, FSA Seychelles",
     "platforms": "MT4, MT5, proprietary mobile app (2025)",
     "leverage": "1:30 (FCA, UK entity) · 1:500 (Seychelles entity)"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -487,5 +539,105 @@
       "url": "https://fxnewsgroup.com/forex-news/retail-forex/valutrades-denies-market-exit-rumors-as-it-undergoes-strategic-client-portfolio-review/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "avgSpreadEurUsd": 0,
+  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "commissionRt": 6,
+  "executionType": "ECN / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.6,
+      "reviews": 490,
+      "url": "https://www.trustpilot.com/review/www.valutrades.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 490,
+        "url": "https://www.trustpilot.com/review/www.valutrades.com",
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Valutrades.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Valutrades",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Valutrades",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Valutrades",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with Valutrades before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

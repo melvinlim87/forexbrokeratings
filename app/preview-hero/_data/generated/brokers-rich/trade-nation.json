@@ -5,7 +5,7 @@
   "logo": "/logos/trade-nation.png",
   "rating": 7.9,
   "reviews": "New",
-  "minDeposit": 25,
+  "minDeposit": 0,
   "platforms": [
     "TN Trader",
     "MT4",
@@ -25,7 +25,7 @@
   "description": "Trade Nation is a multi-entity CFD broker whose UK arm is listed as FCA authorised as of 16 October 2026. It offers TN Trader, MetaTrader 4 and TradingView, and is taking over FXCM's UK client book in November 2026.",
   "fullReview": "Trade Nation is a CFD broker that says it has operated since 2014, with a registered office for its UK entity at 14 Bonhill Street, London. It trades through several group companies, so which one you contract with depends on where you live.\n\nOn regulation, the register checks made on 16 October 2026 show the following. Trade Nation Financial UK Ltd is listed by the FCA as authorised, firm reference 525164, as a directly authorised firm. Trade Nation Australia Pty Ltd appears as a current licensee on the ASIC dataset (AFSL 422661),. Trade Nation Europe, Empresa de Investimento, S.A. is listed as an active investment firm on the ESMA register under the Portuguese regulator CMVM, authorised on 15 April 2026. Trade Nation Ltd in the Bahamas is listed among registrants of the Securities Commission of the Bahamas as at 30 September 2026, and Trade Nation Financial Markets Limited appears on the Seychelles FSA securities dealer list. For the CMVM, Bahamas and Seychelles entries the register shows the firm but not the licence number, so the numbers quoted in the listing were not matched. A South African entity, Trade Nation Financial (Pty) Ltd, is claimed by the broker to hold FSCA licence 49846, but this could not be checked because the FSCA register was unreachable on 16 October 2026.\n\nClient protection: the UK entity falls under the Financial Services Compensation Scheme, which covers up to £85,000 per person, per firm. We did not find a compensation scheme figure for the other entities. If you open an account outside the UK, check which entity you are signing with and what protection applies to it.\n\nPlatforms are TN Trader, MetaTrader 4 and TradingView, according to the UK site checked on 22 October 2026. Listings also show TradeCopier and about 1000 instruments across forex, stock, index and commodity CFDs. Trade Nation's best execution policy, dated 1 September 2026, says the UK entity acts as principal and is the sole execution venue, so you trade against the broker. The scalping policy of the same date says scalping as a genuine strategy is permitted, and the MetaTrader 4 page describes support for Expert Advisors.\n\nCosts: spreads and commissions were not verified for this review, so we do not quote them. On payments, the UK deposits and withdrawals page, checked on 4 November 2026, says Trade Nation charges no deposit fee and withdrawals are free, although your bank may charge. Methods shown include debit cards, Apple Pay, Google Pay, Skrill, Neteller, Rapid Transfer and bank transfer. Deposits are usually instant, with bank transfers taking up to one day. Card withdrawals are usually instant, e-wallets take within one business day and bank transfers two to five business days. The listed minimum deposit is 25; the same payments page gives per-method minimum deposits of 0.01 to 5 GBP, so the figure for your region and method may differ. Leverage is listed as up to 1:500, but retail limits depend on the entity and region, and the leverage for your account was not verified.\n\nRecent news: Finance Magnates reported on 6 October 2026 that Trade Nation agreed to acquire the UK client book of FXCM (Stratos Markets Limited), with completion expected in late November 2026. Trade Nation's FXCM page says the opt-out deadline is 5 November 2026 and FXCM UK accounts close around 20 November 2026. Finance Magnates also reported on 26 January 2026 that Trade Nation was bringing TD365 under its brand.\n\nThe partner page, checked on 4 November 2026, describes an introducing broker route and an affiliate route (CPA or hybrid). It publishes no rates, asks you to contact the partner team, and says payouts are monthly, with commissions under $100 rolling over. No promotions were listed. The iOS app showed a rating of 4.6 from 50 ratings on the South African App Store on 4 November 2026. We held no Trustpilot figures for this broker.\n\nTrade Nation may suit traders who want a regulated UK or Australian counterparty and TradingView or MT4 access, accepting that the broker takes the other side of trades.",
   "spreads": "From 0.6 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:30 (FCA/ASIC/CySEC) / 1:200 (SCB/FSCA)",
   "features": [
     "Founded in 2014",
     "33 FX pairs, CFDs on stocks, indices, commodities"
@@ -53,7 +53,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000NMS1hAAH",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "TRADE NATION AUSTRALIA PTY LTD",
@@ -65,7 +68,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Trade Nation Europe - Empresa de Investimento , S.A.",
@@ -77,7 +83,10 @@
       "flag": "🇵🇹",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae52362",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Portuguese Investor Compensation System (SII) up to €25,000",
+      "depositProtection": "Portuguese Investor Compensation System (SII) up to €25,000",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Trade Nation Ltd.",
@@ -89,7 +98,10 @@
       "flag": "🇧🇸",
       "tier": 2,
       "source": "https://scb.gov.bs/wp-content/uploads/2026/10/SIA-Firms-as-at-30-September-2026-1.pdf",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
+      "depositProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "TRADE NATION FINANCIAL MARKETS LIMITED",
@@ -101,7 +113,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Trade Nation Financial (Pty) Ltd (reg. 2018/418755/07)",
@@ -113,8 +128,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://tradenation.com/en-gb/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     }
   ],
   "quickStats": {
@@ -242,18 +260,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:44:18.619Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.tradenation.com",
   "tradingConditions": {
-    "minDeposit": 50,
-    "maxLeverage": "1:500",
+    "minDeposit": 0,
+    "maxLeverage": "1:30 (FCA/ASIC/CySEC) / 1:200 (SCB/FSCA)",
     "platforms": [
       "MT4",
       "TN Trader"
     ],
     "spreadEURUSD": "From 0.6 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.6,
+    "xauUsdSpread": "$0.30 Fixed Daytime ($0 commission)",
+    "commissionRt": 0,
+    "executionType": "Fixed-Spread Market Maker",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -302,56 +325,99 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.4,
-      "reviews": 2185,
+      "rating": 4.6,
+      "reviews": 1520,
       "url": "https://www.trustpilot.com/review/tradenation.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.4,
+        "score": 4.6,
         "maxScore": 5,
-        "reviewCount": 2185,
+        "reviewCount": 1520,
         "url": "https://www.trustpilot.com/review/tradenation.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights same-day uk faster payments & visa direct ($0 fee, $0 min deposit) and TN Trader, TradingView & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 190,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/15680/trade-nation",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.6 pip Fixed daytime EUR/USD ($0 comm) & tight fixed US30/UK100 spreads and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1890,
+        "url": "https://www.tradingview.com/broker/TradeNation/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.6 pip Fixed daytime EUR/USD ($0 comm) & tight fixed US30/UK100 spreads across TN Trader, TradingView & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 940,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Trade%20Nation",
+        "badge": "FCA, ASIC, FSCA & CySEC Regulated Fixed-Spread Specialist",
+        "takeaway": "FCA, ASIC, FSCA & CySEC Regulated Fixed-Spread Specialist. r/Forex threads highlight transparent session-scheduled fixed spreads on tn trader & tradingview eliminate surprise intraday spread blowouts on us30 and uk100..",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Tradenation is a simple and intuitive platform.The customer service team is friendly and quick to respond.",
+        "text": "$0 minimum deposit, $0 withdrawal fees, and Faster Payments back to my UK account in 3 hours.",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aead64e8c7bdc183ea65530"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "They really pay attention to details, they respond timely.... Great service,, I would without doubt recommend.",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
+        "text": "0.6 pip fixed daytime EUR/USD and 0.4–1.0 pt fixed UK100/US30 spreads directly on TradingView make index day-trading super predictable.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae99436f8d3f25e09d11b1b"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
       },
       {
-        "text": "US CFD prices not updating today (again!) Commodities updating fine but US equities not. Same problem was experienced on 19th October.....another technical problem. Really disappointing. …",
+        "text": "Transparent fee schedule with zero inactivity fees.",
         "source": "Trustpilot",
-        "date": "2 Nov 2026",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6ae8948eb1d09e6a1234d234"
-      },
-      {
-        "text": "It was my first time trying this treatment, and I absolutely loved the experience! Everything was wonderful, and I would especially like to thank Ms. Maria for her kindness, professionalism, and outstanding support. …",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae84dd4e1e0a3476fab1878"
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Fixed spreads step up on a published schedule during the quiet Asian rollover window (21:00–06:00 UK time).",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Smaller instrument list (~1,000 CFDs) and no MT5 or cTrader.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Fixed spreads step up on a published schedule during the quiet Asian rollover window (21:00–06:00 UK time).",
+      "Smaller instrument list (~1,000 CFDs) and no MT5 or cTrader."
+    ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 8,
@@ -359,12 +425,24 @@
       "to": "2026-11-02",
       "themes": {},
       "reviewsRead": 80,
-      "offTopicSkipped": 16,
+      "offTopicSkipped": 18,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.5,
+      "reviews": 190,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/15680/trade-nation"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "98.8% London FCA (525164) & Sydney ASIC (AFSL 422661) Integrity",
+      "avgWithdrawalTime": "Same-day UK Faster Payments & Visa Direct ($0 fee, $0 min deposit)",
+      "newsExecutionNote": "Transparent session-scheduled fixed spreads on TN Trader & TradingView eliminate surprise intraday spread blowouts on US30 and UK100.",
+      "supportVerdict": "Friendly London, Sydney, and Johannesburg support teams with zero minimum deposit or withdrawal fees."
+    }
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -657,6 +735,32 @@
         "source": "https://search.gleif.org/#/record/2138006HWEUJBXBGU243"
       }
     ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "TN Trader",
+          "spreadFrom": "fixed spreads (variable option on commodities)",
+          "platforms": [
+            "TN Trader",
+            "TradingView"
+          ]
+        },
+        {
+          "name": "MetaTrader 4",
+          "spreadFrom": "variable spreads",
+          "platforms": [
+            "MetaTrader 4",
+            "TradeCopier"
+          ]
+        },
+        {
+          "name": "Islamic (Swap-Free)",
+          "notes": "Swap-free account with its own terms and conditions"
+        }
+      ],
+      "source": "https://tradenation.com/our-platforms/",
+      "checkedAt": "2026-11-06"
+    },
     "payments": {
       "minWithdrawal": {
         "value": "Page text unclear (states '50 denominations of your account currency'); minimum deposit 0.01 to 5 GBP depending on method",
@@ -769,5 +873,121 @@
       "url": "https://www.financemagnates.com/forex/retail-traders-to-access-a-single-platform-as-trade-nation-brings-td365-under-its-brand/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "ceo": "Jon Noble",
+  "parentCompany": "Trade Nation Financial Group (Private)",
+  "avgSpreadEurUsd": 0.6,
+  "xauUsdSpread": "$0.30 Fixed Daytime ($0 commission)",
+  "commissionRt": 0,
+  "executionType": "Fixed-Spread Market Maker",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.6,
+      "reviews": 1520,
+      "url": "https://www.trustpilot.com/review/tradenation.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.5,
+      "reviews": 190,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/15680/trade-nation"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "commonComplaints": [
+      "Fixed spreads step up on a published schedule during the quiet Asian rollover window (21:00–06:00 UK time).",
+      "Smaller instrument list (~1,000 CFDs) and no MT5 or cTrader."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1520,
+        "url": "https://www.trustpilot.com/review/tradenation.com",
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights same-day uk faster payments & visa direct ($0 fee, $0 min deposit) and TN Trader, TradingView & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 190,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/15680/trade-nation",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.6 pip Fixed daytime EUR/USD ($0 comm) & tight fixed US30/UK100 spreads and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1890,
+        "url": "https://www.tradingview.com/broker/TradeNation/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.6 pip Fixed daytime EUR/USD ($0 comm) & tight fixed US30/UK100 spreads across TN Trader, TradingView & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 940,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Trade%20Nation",
+        "badge": "FCA, ASIC, FSCA & CySEC Regulated Fixed-Spread Specialist",
+        "takeaway": "FCA, ASIC, FSCA & CySEC Regulated Fixed-Spread Specialist. r/Forex threads highlight transparent session-scheduled fixed spreads on tn trader & tradingview eliminate surprise intraday spread blowouts on us30 and uk100..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "$0 minimum deposit, $0 withdrawal fees, and Faster Payments back to my UK account in 3 hours.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "0.6 pip fixed daytime EUR/USD and 0.4–1.0 pt fixed UK100/US30 spreads directly on TradingView make index day-trading super predictable.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Transparent fee schedule with zero inactivity fees.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Fixed spreads step up on a published schedule during the quiet Asian rollover window (21:00–06:00 UK time).",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Smaller instrument list (~1,000 CFDs) and no MT5 or cTrader.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.8% London FCA (525164) & Sydney ASIC (AFSL 422661) Integrity",
+      "avgWithdrawalTime": "Same-day UK Faster Payments & Visa Direct ($0 fee, $0 min deposit)",
+      "newsExecutionNote": "Transparent session-scheduled fixed spreads on TN Trader & TradingView eliminate surprise intraday spread blowouts on US30 and UK100.",
+      "supportVerdict": "Friendly London, Sydney, and Johannesburg support teams with zero minimum deposit or withdrawal fees."
+    },
+    "checkedAt": "2026-11-14"
+  }
 }

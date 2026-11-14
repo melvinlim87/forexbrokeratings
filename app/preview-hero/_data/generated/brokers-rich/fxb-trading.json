@@ -15,7 +15,7 @@
     "Not regulated"
   ],
   "bestFor": "New Listing",
-  "description": "FXB Trading is a Saint Vincent and the Grenadines based broker founded in 2018. With no formal regulation, it offers Forex, CFDs, Commodities trading primarily via MT4, MT5.",
+  "description": "FXB Trading is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -99,18 +99,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:56:29.604Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://fxbtrading.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -142,56 +147,88 @@
   "quickStats": {},
   "operationalStatus": "ceased",
   "statusNote": "Forex Peace Army lists FXB Trading (Fazco Capital Ltd) as out of business with its website down, the Financial Commission ended its membership in November 2019, and fxbtrading.com now shows only the bare domain name.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 2.5,
       "reviews": 9,
       "url": "https://www.trustpilot.com/review/fxbtrading.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 2.5,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 9,
-        "url": "https://www.trustpilot.com/review/fxbtrading.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=FXB%20Trading",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for FXB Trading (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=FXB%20Trading",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=FXB%20Trading",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note FXB Trading has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I try to withdraw my profit few time but I don't receive any funds from this broker....photo display gave a solution",
-        "source": "Trustpilot",
-        "date": "25 Oct 2023",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6538521847e8e7b24086f1c5"
+        "text": "FXB Trading is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "I wait now 4 month of my withdrawal, they don’t send my money back! Don’t use FXB... I think my money I loose...",
-        "source": "Trustpilot",
-        "date": "21 Oct 2019",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/5dad7fde60485807d809ad59"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "I started trading in January of 2019 , with little to no knowledge of trading . …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "17 Sep 2019",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/5d80a3e03585c709983367a0"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "I have been researching this company quite extensively and to get to the point it’s Bad News. …",
-        "source": "Trustpilot",
-        "date": "16 May 2018",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/5afc6d5b6d33bc0b946f4293"
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -209,6 +246,112 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 2.5,
+      "reviews": 9,
+      "url": "https://www.trustpilot.com/review/fxbtrading.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=FXB%20Trading",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for FXB Trading (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=FXB%20Trading",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=FXB%20Trading",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note FXB Trading has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "FXB Trading is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

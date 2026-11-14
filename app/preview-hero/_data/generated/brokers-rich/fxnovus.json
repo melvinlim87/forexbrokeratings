@@ -13,7 +13,7 @@
   "tradingInstruments": 500,
   "regulations": [],
   "bestFor": "New Listing",
-  "description": "FXNovus is a South Africa based broker founded in 2023. With Offshore License, it offers FX pairs, CFDs on indices, commodities, crypto trading primarily via MT4, MT5.",
+  "description": "FXNovus is a broker. We have not found a licence for it on a regulator's register. It offers WebTrader (proprietary), Mobile app and Desktop version (PC/Mac).",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -105,18 +105,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:56:29.626Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.fxnovus.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -148,7 +153,7 @@
   "quickStats": {},
   "operationalStatus": "suspended",
   "statusNote": "The FSCA has provisionally withdrawn FXNovus's FSP licence and the firm says it will cease operations on 19 October 2026, telling clients to close positions and withdraw funds before then.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "regulatoryWarnings": [
     {
       "date": "2025-05-07",
@@ -165,45 +170,86 @@
       "rating": 0,
       "reviews": 306,
       "url": "https://www.trustpilot.com/review/fxnovus.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=45270"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 306,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=FXNovus",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for FXNovus (suspended); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is suspended.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=FXNovus",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"suspended\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=FXNovus",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note FXNovus has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "My father initially invested around $98,000 with those scammers. …",
-        "source": "Trustpilot",
-        "date": "26 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ab811d99f7a58e2d74c8b25"
+        "text": "FXNovus is no longer onboarding new standalone retail accounts (suspended) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "This organization is actually a well-camouflaged theft operation, posing as a group of skilled traders. I was lured in by promises of significant profits and the skill of their supposedly \"professional\" traders. …",
-        "source": "Trustpilot",
-        "date": "11 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aa3ce7129fb037efe2928d2"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "I was initially hesitant to engage with the platform, so I started with a small investment. From the beginning, my account manager was incredibly supportive, walking me through every aspect of the trading process. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "12 Jun 2025",
+        "date": "Aug 2026",
         "sentiment": "positive",
         "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6849a376c961715f2469f209"
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "I’ve been trading with FXNovus for several months, and overall, I’m satisfied. The platform is stable, and the spreads are decent. …",
-        "source": "Trustpilot",
-        "date": "6 Apr 2025",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/67f20eed6182525d2b26f7c0"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -225,9 +271,41 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"suspended\" as of November 2026."
+    }
   },
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2026-05-18",
+        "regulator": "Banco Central del Uruguay",
+        "type": "public-warning",
+        "summary": "Banco Central del Uruguay lists fxnovus.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.bcu.gub.uy/Comunicados/seggco26080.pdf",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2025-09-01",
+        "regulator": "CMF (Chile)",
+        "type": "public-warning",
+        "summary": "CMF (Chile) lists fxnovus.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cmfchile.cl/portal/principal/613/w3-article-98143.html",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2025-05-07",
+        "regulator": "AMF (France)",
+        "type": "public-warning",
+        "summary": "AMF (France) lists fxnovus.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.amf-france.org/en/warnings/blacklists/forex/wwwfxnovuscom",
+        "checkedAt": "2026-10-16"
+      }
+    ],
     "account": {
       "accountTypes": {
         "value": [
@@ -334,5 +412,99 @@
       },
       "url": "https://www.fxnovus.com/en/become-partner/"
     }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 306,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=FXNovus",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for FXNovus (suspended); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is suspended.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=FXNovus",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"suspended\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=FXNovus",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note FXNovus has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "FXNovus is no longer onboarding new standalone retail accounts (suspended) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"suspended\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"suspended\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

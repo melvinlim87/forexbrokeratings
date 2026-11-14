@@ -20,7 +20,7 @@ export const SKIN = {
   num: 'tnum',
   input: 'min-h-[44px] rounded-lg border border-atl-line bg-[#050B14] px-3 text-[15px] text-atl-ice focus:border-atl-arc focus:outline-none',
   // Chart colours carry meaning (ATLAS_CONCEPT): mint confirmed, amber claimed, red warnings, arc for neutral data.
-  color: { accent: '#64C8FF', confirmed: '#43D9A3', claimed: '#FFB347', warn: '#FF5D5D', track: 'rgba(120,190,255,0.10)', text: '#EAF4FF', muted: '#8193A8' },
+  color: { accent: '#64C8FF', confirmed: '#43D9A3', claimed: '#FFB347', warn: '#FF5D5D', track: 'rgba(120,190,255,0.10)', cell: '#050B14', text: '#EAF4FF', muted: '#8193A8' },
 };
 
 export type Skin = typeof SKIN;

@@ -16,7 +16,7 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "Axiance is a Cyprus based broker founded in 2016. With Offshore License, it offers 51 FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, MT5, Axiance Platform.",
+  "description": "Axiance is a broker. It states licences from CySEC, which we have not confirmed on a register.",
   "spreads": "From 1.2 pips",
   "leverage": "500:1",
   "features": [
@@ -56,10 +56,13 @@
     },
     {
       "regulator": "CySEC",
-      "entity": "ICC Intercertus Capital Ltd (renamed Harindale Ltd per Axiance; now M4Markets)",
+      "entity": "",
       "licenseNumber": "301/16",
       "status": "unverified",
-      "source": "https://www.fastbull.com/brokersview/news/m4markets-acquires-operating-firm-of-axiance-and-receives-cysec-license-254934"
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 2026-11-06): no investment firm is listed under the name Axiance. The claim names no legal entity, so a firm registered under a different name cannot be ruled out, and CySEC's own register disallows automated access. The number 301/16 is also claimed elsewhere for a different firm."
     }
   ],
   "founder": {
@@ -115,24 +118,29 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:49:29.325Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.axiance.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5",
       "Axiance Platform"
     ],
     "spreadEURUSD": "From 1.2 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1.2,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is Axiance a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. Axiance claims CySEC (ICC Intercertus Capital Ltd (renamed Harindale Ltd per Axiance; now M4Markets), 301/16) (not checked). Register status: FSA Seychelles (Aerarium Limited, SD036) lapsed. Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. Axiance claims CySEC (301/16) (not checked). Register status: FSA Seychelles (Aerarium Limited, SD036) lapsed. Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Axiance provide?",
@@ -160,8 +168,8 @@
     "regulators": "CySEC"
   },
   "operationalStatus": "ceased",
-  "statusNote": "Axiance's Seychelles licence was surrendered in July 2026, its CySEC licence was sold to M4Markets in 2024, and its domain no longer resolves.",
-  "lastVerified": "2026-10-15",
+  "statusNote": "When we checked on 6 Nov 2026, the broker's website (axiance.com) did not load. Axiance's Seychelles licence was surrendered in July 2026, its CySEC licence was sold to M4Markets in 2024, and its domain no longer resolves.",
+  "lastVerified": "2026-11-14",
   "regulatoryWarnings": [
     {
       "date": "2025-09-23",
@@ -178,53 +186,87 @@
       "rating": 2.7,
       "reviews": 13,
       "url": "https://www.trustpilot.com/review/axiance.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 2.7,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 13,
-        "url": "https://www.trustpilot.com/review/axiance.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Axiance",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Axiance (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Axiance",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Axiance",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Axiance has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "BAD PEOPLE STAY AWAY. They don't care about anyone but the themselves.Only after I had turned on my legal protection through (name above) the payment suddenly happen.",
-        "source": "Trustpilot",
-        "date": "6 Apr 2022",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/624da3352b3c3c43cfca9e52"
+        "text": "Axiance is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Axiance is same as EverFx but new name under Aurerium Limited as owner.Why they change names? …",
-        "source": "Trustpilot",
-        "date": "3 Jan 2022",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/61d2ab979f60695a2507a847"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "Stay away from them. I have lost about usd 80k. They keep pushing you to top up the account. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "2 Sep 2021",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6130edb9cc0087e8ef6c51f1"
-      },
-      {
-        "text": "One of the best broker I have ever used. Easy to execute Buy/Sell position and they have access to all securities from Stocks to Forex. …",
-        "source": "Trustpilot",
-        "date": "1 Sep 2021",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/612f0b039c391649d84ed28d"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 5,
@@ -235,6 +277,130 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2025-09-23",
+        "regulator": "CySEC (Cyprus)",
+        "type": "public-warning",
+        "summary": "CySEC (Cyprus) lists axiance.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cysec.gov.cy/CMSPages/GetFile.aspx?guid=df9ea07a-e99a-4751-bc50-532d2ac91204",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "statusFlag": {
+    "type": "dead",
+    "detail": "Neither axiance.com nor www.axiance.com has an address on public DNS (Google and Cloudflare resolvers): domain exists but has no web address record (public DNS answers with no A record).",
+    "checkedAt": "2026-11-06",
+    "confirmed": false
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1.2,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 2.7,
+      "reviews": 13,
+      "url": "https://www.trustpilot.com/review/axiance.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Axiance",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Axiance (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Axiance",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Axiance",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Axiance has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Axiance is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

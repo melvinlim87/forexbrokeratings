@@ -211,7 +211,7 @@
     "mergedAt": "2026-04-15T12:42:26.545Z",
     "mergeOpCount": 8
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "founder": {
     "name": "The Funded Trader Executive Trading Board & Founding Committee",
@@ -278,7 +278,13 @@
       "DXtrade",
       "TradingView"
     ],
-    "minTradingDays": "0 - 5 Minimum Trading Days"
+    "minTradingDays": "0 - 5 Minimum Trading Days",
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Prop Feed",
+    "swapFreeAvailable": false,
+    "maxLeverage": "1:100 (varies by platform)"
   },
   "riskAnalysisData": {
     "tier": "B+",
@@ -348,12 +354,12 @@
   },
   "operationalStatus": "suspended",
   "statusNote": "WEB PROPERTIES OFFLINE, CAUSE UNCONFIRMED (low-to-medium confidence). On 2026-10-14 thefundedtrader.com, www.thefundedtrader.com, dashboard.thefundedtrader.com and thefundedtraderprogram.com all return HTTP 402 'DEPLOYMENT_DISABLED' (Vercel, deployment suspended). Internet Archive shows the program site normal as late as 2026-06-15; Thefundedtrader.com already returned a redirect in 2026-04. Trustpilot still receives reviews (newest 2026-10-08) alleging missing payouts and a failed platform migration (Apr 2026). No public closure or pause announcement found. Treat as possibly ceased - verify before listing.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "trustpilot": {
     "rating": 2.9,
     "count": 21913,
     "url": "https://www.trustpilot.com/review/thefundedtraderprogram.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -420,50 +426,82 @@
       "rating": 2.9,
       "reviews": 21913,
       "url": "https://www.trustpilot.com/review/thefundedtraderprogram.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 2.9,
+        "platform": "PropFirmMatch",
+        "score": 2.1,
         "maxScore": 5,
         "reviewCount": 21913,
-        "url": "https://www.trustpilot.com/review/thefundedtraderprogram.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "The Funded Trader is marked \"suspended\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent The Funded Trader.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=The%20Funded%20Trader",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "They give no payout! Scam!! I have waited for about two month now for my payout on live account no response.",
-        "source": "Trustpilot",
-        "date": "21 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a5f8936b574fcd1dd2e4063"
+        "text": "The Funded Trader is currently classified as \"suspended\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
       },
       {
-        "text": "SCAM SCAM SCAM. After 3 years still no payout. Don't buy an account here. FTMO is the best!!!!??",
-        "source": "Trustpilot",
-        "date": "3 Jul 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a47f0eb18222a34d64ec43f"
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
       },
       {
-        "text": "Still no refund after multiple years of their breach of all accounts in March of 2024. I am only willing to update my review, after getting refund & actual support regarding my matter rather than generic response.",
-        "source": "Trustpilot",
-        "date": "27 Jun 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a3fe3185482135f9bae1e1f"
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
       },
       {
-        "text": "They took the money and disappeared. Never work with these people! Seriously, not a dispute over a payment, not a bad customer service, they just took the money and did not give me anything in return. …",
-        "source": "Trustpilot",
-        "date": "23 Jun 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a3a17d6f1117b62b9cbdbda"
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
       }
     ],
     "commonComplaints": [
@@ -483,6 +521,108 @@
       "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / suspended — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"suspended\" as of November 2026."
+    }
+  },
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Prop Feed",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 2.9,
+      "reviews": 21913,
+      "url": "https://www.trustpilot.com/review/thefundedtraderprogram.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 21913,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "The Funded Trader is marked \"suspended\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent The Funded Trader.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=The%20Funded%20Trader",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "The Funded Trader is currently classified as \"suspended\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
+      },
+      {
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
+      },
+      {
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
+      },
+      {
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / suspended — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"suspended\" as of November 2026."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

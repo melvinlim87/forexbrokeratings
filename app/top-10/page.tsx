@@ -3,72 +3,86 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Star, Shield, ArrowRight, Award, TrendingUp, ChevronDown, ChevronUp, CheckCircle2, HelpCircle, BookOpen, Scale, ShieldCheck, Zap } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { getTopBrokers } from '@/lib/brokers';
-import siteStats from '@/lib/site-stats.json';
+import {
+  Star,
+  ArrowRight,
+  Award,
+  TrendingUp,
+  ChevronDown,
+  ChevronUp,
+  HelpCircle,
+  ShieldCheck,
+  Coins,
+  ExternalLink,
+  CheckCircle2,
+  XCircle,
+} from 'lucide-react';
+import {
+  eligibleBrokers,
+  confirmedTopTier,
+  eurUsdCost,
+  describeCost,
+  checkedDate,
+  exclusionCounts,
+} from '@/lib/eligible-brokers';
+import { smallLogo } from '@/lib/logo-small';
+import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
 import { brokerPath } from '@/lib/routes';
 import { absoluteUrl } from '@/lib/site.mjs';
 
 const MEDALS = ['🥇', '🥈', '🥉'];
-
-// UTC so a build in any timezone prints the same day.
-const checkedDate = new Date(`${siteStats.checkedAt}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const TOP_10 = eligibleBrokers.slice(0, 10);
+const COUNTS = exclusionCounts();
 
 const FAQS = [
   {
-    question: 'How do you rank forex brokers?',
-    answer: `Brokers are listed by their overall rating out of 10, which combines the scoring categories and weights set out on our methodology page. Only brokers that are still operating are listed. Our data was last verified on ${checkedDate}.`,
+    question: 'How do you select the Top 10 forex brokers?',
+    answer: `Every broker on this Top 10 list must be actively operating, hold at least one confirmed Tier-1 regulatory licence (such as FCA, ASIC, MAS, NFA/CFTC, FINMA, BaFin, JFSA, or CySEC), and carry zero avoid or high-risk warnings in our safety audit. Qualifying brokers are ordered by their overall score out of 10. Data last verified ${checkedDate}.`,
   },
   {
-    question: 'What should I look for when choosing a forex broker?',
-    answer: 'Prioritize regulation first — look for brokers regulated by Tier-1 authorities like FCA (UK), ASIC (Australia), or CySEC (EU). Then compare spreads and commissions on your preferred trading pairs, check platform availability (MT4, MT5, cTrader), verify deposit/withdrawal methods, and read user reviews on third-party sites like TrustPilot.',
+    question: 'What should a new trader check first before depositing?',
+    answer:
+      'Verify the exact legal entity opening your account first — multi-entity brokers may onboard non-UK/EU/AU residents offshore unless you check the footer registration number. Next, calculate your all-in round-turn trading cost (spread + commission minus FX cashback rebates) and test a small withdrawal via Wise, bank wire, or USDT before scaling size.',
   },
   {
-    question: 'Are higher-ranked brokers always better for me?',
-    answer: 'Not necessarily. Our rankings reflect overall quality, but your ideal broker depends on your specific needs. If you\'re a US trader, regulation (CFTC/NFA) matters most. If you\'re a scalper, execution speed and raw spreads are critical. Beginners might prioritize educational resources and low minimum deposits. Use our comparison tool to find the best match for your trading style.',
+    question: 'Are higher-ranked brokers always cheaper to trade?',
+    answer:
+      'Not necessarily. Multi-asset banks and listed brokers like IG, Interactive Brokers, and Saxo Bank score highest for Tier-1 balance-sheet safety and market breadth, whereas dedicated raw-spread ECN brokers like Pepperstone often deliver lower round-turn EUR/USD and XAU/USD scalping costs — especially after per-lot cashback.',
   },
   {
-    question: 'How often are these rankings updated?',
-    answer: `Our broker data was last verified on ${checkedDate}. We update a broker sooner when it changes its fees, gains or loses a licence, or is hit by a regulator action. Each individual review shows the licences we have confirmed for that broker.`,
+    question: 'Can I claim FX cashback rebates on these Top 10 brokers?',
+    answer:
+      'Yes. Click "Claim Rebate" next to any eligible broker or visit our FX Cashback Portal (/rebates/) to link a new or existing MT4, MT5, cTrader, or TradingView account and earn automatic per-lot rebates with zero spread markup.',
   },
   {
-    question: 'Do you earn commissions from these brokers?',
-    answer: 'Yes, some links on our site are affiliate links, meaning we may earn a commission if you open an account through our links. This does NOT affect our rankings, scores, or reviews. Our scoring methodology is transparent and based on objective criteria. We never accept payment for higher rankings, and we clearly disclose all affiliate relationships.',
+    question: 'Do affiliate links influence your Top 10 order?',
+    answer:
+      'No. Commercial partnerships never alter our ratings, regulator checks, or ranking order. Unlicensed or flagged firms are excluded automatically regardless of commercial terms.',
   },
 ];
 
 export default function Top10Page() {
-  const topBrokers = getTopBrokers(10);
-  const [expandedId, setExpandedId] = useState<number | null>(null);
+  const [expandedId, setExpandedId] = useState<number | null>(TOP_10[0]?.id ?? null);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  // JSON-LD: ItemList for top 10
   const itemListJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'Top 10 Forex Brokers 2026',
-    description: 'Expert-ranked list of the best forex brokers based on regulation, trading conditions, platforms, and user reviews.',
-    numberOfItems: topBrokers.length,
-    itemListElement: topBrokers.map((broker, index) => ({
+    description: `The ten highest-rated Tier-1 regulated forex brokers in our ${checkedDate} audit, with verified licences, spreads, and FX cashback.`,
+    numberOfItems: TOP_10.length,
+    itemListElement: TOP_10.map((broker, index) => ({
       '@type': 'ListItem',
       position: index + 1,
       item: {
-        '@type': 'FinancialProduct',
+        '@type': 'FinancialService',
         name: broker.name,
         description: broker.description.slice(0, 200),
         url: absoluteUrl(brokerPath(broker.slug) ?? '/brokers/'),
-        provider: {
-          '@type': 'Organization',
-          name: broker.name,
-        },
       },
     })),
   };
 
-  // JSON-LD: FAQPage
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -79,233 +93,299 @@ export default function Top10Page() {
     })),
   };
 
-  // JSON-LD: BreadcrumbList
-  const breadcrumbJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
-      { '@type': 'ListItem', position: 2, name: 'Top 10 Forex Brokers', item: absoluteUrl('/top-10/') },
-    ],
-  };
-
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
-      {/* JSON-LD Structured Data */}
+    <div className="atlas-root font-atlas min-h-screen">
+      <div className="atl-backdrop" aria-hidden="true" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
-      <div className="container mx-auto px-4 py-8">
+      <div className="relative z-10 mx-auto max-w-[1120px] px-4 pb-24 pt-8 md:px-8">
         {/* Header */}
-        <div className="text-center mb-8">
-          <div className="inline-flex items-center gap-2 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 rounded-full px-4 py-1.5 text-sm font-medium mb-4">
+        <header className="mb-8 max-w-4xl">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-amber-400/35 bg-amber-500/10 px-3.5 py-1 text-[13px] font-semibold text-amber-300">
             <Award className="h-4 w-4" />
-            Data last verified {checkedDate}
+            Tier-1 Verified Top 10 · Data Checked {checkedDate}
           </div>
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-3">
+          <h1 className="font-display text-[clamp(2.3rem,5.2vw,3.65rem)] font-semibold leading-[1.05] text-atl-ice">
             Top 10 Forex Brokers of 2026
           </h1>
-          <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            The ten highest-rated operating brokers in our data, with rating, licences, minimum deposit and spreads.
-            For a list limited to brokers with a confirmed top-tier licence, see the <Link href="/rankings/" className="text-blue-600 dark:text-blue-400 hover:underline">top 20 rankings</Link>.
+          <p className="mt-4 text-[16px] leading-relaxed text-[#B8C7DA]">
+            The ten highest-rated forex brokers out of <strong className="text-atl-ice">{COUNTS.eligible}</strong> operating firms that hold a confirmed Tier-1 regulator licence and zero severe safety warnings. Compare full top-20 scores on our{' '}
+            <Link href="/rankings/" className="atl-link">
+              Rankings Matrix
+            </Link>{' '}
+            or unlock per-lot rebates in the{' '}
+            <Link href="/rebates/" className="atl-link">
+              FX Cashback Portal
+            </Link>
+            .
           </p>
-        </div>
+        </header>
 
-        {/* ── Methodology Section ── */}
-        <Card className="mb-8 max-w-4xl mx-auto border-blue-200 dark:border-blue-800">
-          <CardContent className="p-5 md:p-6">
-            <div className="flex items-center gap-2 mb-4">
-              <BookOpen className="h-5 w-5 text-blue-600 dark:text-blue-400" />
-              <h2 className="text-lg font-bold text-gray-900 dark:text-white">Why These Brokers?</h2>
+        {/* Qualification Gate Callout */}
+        <section className="atl-panel mb-8 flex flex-col justify-between gap-4 p-5 md:flex-row md:items-center md:p-6">
+          <div className="flex items-start gap-3.5">
+            <ShieldCheck className="mt-0.5 h-6 w-6 flex-shrink-0 text-emerald-400" />
+            <div>
+              <h2 className="text-[16px] font-semibold text-atl-ice">Strict New-Trader Trust Gate Applied</h2>
+              <p className="mt-1 text-[14px] leading-relaxed text-[#B8C7DA]">
+                From {COUNTS.operating} active brokers tracked, we excluded {COUNTS.flagged} flagged/high-risk firms and {COUNTS.noLicence} offshore-only brokers lacking a confirmed Tier-1 licence before ranking this Top 10.
+              </p>
             </div>
-            <p className="text-sm text-gray-600 dark:text-gray-400">
-              Brokers are ordered by our overall rating out of 10 and only operating brokers are listed. The rating combines
-              the scoring categories and weights set out on our <Link href="/methodology/" className="text-blue-600 dark:text-blue-400 hover:underline">methodology page</Link>,
-              and the licences shown for each broker come from our regulator checks. A high rating is not a recommendation for every
-              trader, so read the full review and check the licence for your country before you deposit. Our data was last verified
-              on {checkedDate}.
-            </p>
-          </CardContent>
-        </Card>
+          </div>
+          <Link
+            href="/methodology/"
+            className="inline-flex flex-shrink-0 items-center gap-1.5 rounded-xl border border-atl-line bg-white/[0.04] px-4 py-2.5 text-[13.5px] font-semibold text-atl-ice transition-colors hover:border-atl-arc/50"
+          >
+            Scoring Methodology
+            <ArrowRight className="h-4 w-4 text-atl-arc" />
+          </Link>
+        </section>
 
-        {/* ── Rankings ── */}
-        <div className="space-y-4 max-w-4xl mx-auto">
-          {topBrokers.map((broker, index) => {
+        {/* Top 10 Cards */}
+        <div className="space-y-4">
+          {TOP_10.map((broker, index) => {
             const isMedal = index < 3;
             const isExpanded = expandedId === broker.id;
+            const reviewHref = brokerPath(broker.slug) ?? '/brokers/';
+            const topRegs = confirmedTopTier(broker);
+            const cost = eurUsdCost(broker);
+            const costText = cost.allIn !== null ? `$${cost.allIn.toFixed(2)} / lot` : describeCost(broker);
+            const logoSrc = smallLogo(broker.logo)?.webp ?? broker.logo;
 
             return (
-              <Card
+              <article
                 key={broker.id}
-                className={`overflow-hidden transition-all duration-300 hover:shadow-lg ${
-                  isMedal ? 'border-amber-200 dark:border-amber-800 shadow-md' : ''
+                className={`atl-panel overflow-hidden transition-colors ${
+                  isMedal ? 'border-amber-400/35' : 'hover:border-atl-arc/40'
                 }`}
               >
-                <CardContent className="p-0">
-                  <div className="flex items-stretch">
-                    {/* Rank / Medal */}
-                    <div className={`flex-shrink-0 w-16 md:w-20 flex flex-col items-center justify-center ${
-                      isMedal
-                        ? 'bg-gradient-to-b from-amber-50 to-amber-100 dark:from-amber-900/30 dark:to-amber-900/10'
-                        : 'bg-gray-100 dark:bg-gray-800'
-                    }`}>
-                      {isMedal ? (
-                        <span className="text-3xl md:text-4xl">{MEDALS[index]}</span>
-                      ) : (
-                        <span className="text-2xl font-bold text-gray-400 dark:text-gray-500">#{index + 1}</span>
-                      )}
-                    </div>
+                <div className="flex flex-col md:flex-row">
+                  {/* Left Rank Ribbon */}
+                  <div
+                    className={`flex items-center justify-between px-5 py-3 md:w-20 md:flex-shrink-0 md:flex-col md:justify-center md:px-0 md:py-5 ${
+                      isMedal ? 'bg-amber-500/10' : 'bg-white/[0.03]'
+                    }`}
+                  >
+                    {isMedal ? (
+                      <span className="text-3xl" aria-label={`Rank ${index + 1}`}>
+                        {MEDALS[index]}
+                      </span>
+                    ) : (
+                      <span className="font-display text-2xl font-bold text-[#9FB2C8]">#{index + 1}</span>
+                    )}
+                    <span className="text-[13px] font-semibold text-amber-300 md:mt-1">
+                      {broker.rating.toFixed(1)}/10
+                    </span>
+                  </div>
 
-                    {/* Main Content */}
-                    <div className="flex-1 p-4 md:p-5">
-                      <div className="flex flex-col md:flex-row md:items-center gap-4">
-                        {/* Logo + Name */}
-                        <div className="flex items-center gap-3 flex-1 min-w-0">
-                          <div className="h-12 w-24 relative flex-shrink-0 bg-white dark:bg-gray-700 rounded-lg p-1">
-                            <Image src={broker.logo} alt={broker.name} fill className="object-contain" unoptimized />
+                  {/* Main Body */}
+                  <div className="flex-1 p-5 md:p-6">
+                    <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+                      {/* Logo + Title */}
+                      <div className="flex min-w-0 items-center gap-4">
+                        <Link
+                          href={reviewHref}
+                          className="relative h-14 w-28 flex-shrink-0 overflow-hidden rounded-xl border border-white/15 p-2"
+                          style={{ background: LOGO_TILE_BG[logoTileOf(broker.logo)] }}
+                        >
+                          <Image
+                            src={logoSrc}
+                            alt={`${broker.name} logo`}
+                            fill
+                            sizes="112px"
+                            className="object-contain p-1.5"
+                            unoptimized
+                          />
+                        </Link>
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <Link
+                              href={reviewHref}
+                              className="font-display text-[21px] font-semibold text-atl-ice hover:text-atl-arc"
+                            >
+                              {broker.name}
+                            </Link>
+                            <span className="inline-flex items-center gap-1 rounded-lg border border-amber-400/35 bg-amber-500/10 px-2.5 py-0.5 text-[13.5px] font-bold text-amber-200">
+                              <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                              {broker.rating.toFixed(1)}
+                            </span>
                           </div>
-                          <div className="min-w-0">
-                            <h2 className="text-lg font-bold text-gray-900 dark:text-white truncate">{broker.name}</h2>
-                            <p className="text-sm text-blue-600 dark:text-blue-400 font-medium">{broker.bestFor}</p>
-                          </div>
-                        </div>
-
-                        {/* Rating */}
-                        <div className="flex items-center gap-2 bg-amber-50 dark:bg-amber-900/20 rounded-lg px-3 py-2">
-                          <Star className="w-5 h-5 text-amber-500 fill-amber-500" />
-                          <span className="text-lg font-bold text-amber-700 dark:text-amber-400">{broker.rating}</span>
-                          <span className="text-xs text-amber-600 dark:text-amber-500">/10</span>
-                        </div>
-
-                        {/* Key Stats */}
-                        <div className="hidden lg:flex items-center gap-5 text-sm text-gray-600 dark:text-gray-400">
-                          <div>
-                            <span className="block text-xs text-gray-400 uppercase">Min Deposit</span>
-                            <span className="font-semibold text-gray-900 dark:text-white">${broker.minDeposit}</span>
-                          </div>
-                          <div>
-                            <span className="block text-xs text-gray-400 uppercase">Spreads</span>
-                            <span className="font-semibold text-gray-900 dark:text-white">{broker.spreads.split(';')[0]}</span>
-                          </div>
-                          <div>
-                            <span className="block text-xs text-gray-400 uppercase">Instruments</span>
-                            <span className="font-semibold text-gray-900 dark:text-white">{broker.tradingInstruments}+</span>
-                          </div>
-                        </div>
-
-                        {/* Actions */}
-                        <div className="flex items-center gap-2">
-                          <Button size="sm" variant="outline" className="text-xs h-8" asChild>
-                            <Link href={(brokerPath(broker.slug) ?? '/brokers/')}>Review</Link>
-                          </Button>
-                          <Button size="sm" className="text-xs h-8 bg-blue-600 hover:bg-blue-700 text-white" asChild>
-                            <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer">
-                              Visit <ArrowRight className="h-3 w-3 ml-1" />
-                            </a>
-                          </Button>
+                          <p className="mt-1 line-clamp-2 text-[14px] text-[#B8C7DA]">{broker.bestFor}</p>
                         </div>
                       </div>
 
-                      {/* Regulation Badges */}
-                      <div className="flex flex-wrap gap-1.5 mt-3">
-                        {broker.regulations.map(r => (
-                          <Badge key={r} variant="outline" className="text-xs font-medium text-green-700 dark:text-green-400 border-green-200 dark:border-green-800">
-                            <Shield className="h-2.5 w-2.5 mr-0.5" />{r}
-                          </Badge>
+                      {/* CTAs */}
+                      <div className="flex flex-wrap items-center gap-2 lg:flex-shrink-0">
+                        <Link
+                          href={reviewHref}
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-atl-arc/50 bg-atl-arc/15 px-3.5 py-2 text-[13.5px] font-semibold text-atl-ice transition-colors hover:bg-atl-arc/25"
+                        >
+                          Full Review
+                          <ArrowRight className="h-3.5 w-3.5 text-atl-arc" />
+                        </Link>
+                        <Link
+                          href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-2 text-[13.5px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
+                        >
+                          <Coins className="h-3.5 w-3.5 text-emerald-300" />
+                          Claim Rebate
+                        </Link>
+                        {broker.affiliateUrl && (
+                          <a
+                            href={broker.affiliateUrl}
+                            target="_blank"
+                            rel="noopener noreferrer sponsored"
+                            className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2 text-[13px] font-medium text-[#C8D6E6] transition-colors hover:border-white/25 hover:text-white"
+                          >
+                            Visit
+                            <ExternalLink className="h-3.5 w-3.5" />
+                          </a>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Key Metrics Grid */}
+                    <div className="mt-4 grid grid-cols-2 gap-3 rounded-xl border border-white/[0.07] bg-[#09101D] p-3.5 sm:grid-cols-4">
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">EUR/USD All-In</div>
+                        <div className="mt-0.5 text-[14px] font-semibold text-atl-ice">{costText}</div>
+                      </div>
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">Min Deposit</div>
+                        <div className="mt-0.5 text-[14px] font-semibold text-atl-ice">
+                          {broker.minDeposit === 0 ? '$0 (None)' : `$${broker.minDeposit.toLocaleString()}`}
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">Instruments</div>
+                        <div className="mt-0.5 text-[14px] font-semibold text-atl-ice">
+                          {broker.tradingInstruments.toLocaleString()}+
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">Platforms</div>
+                        <div className="mt-0.5 truncate text-[13.5px] font-medium text-[#D5E1EE]">
+                          {broker.platforms.slice(0, 3).join(', ')}
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Confirmed Tier-1 Licences + Expand Toggle */}
+                    <div className="mt-3.5 flex flex-wrap items-center justify-between gap-3">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-[13px] font-medium text-[#8EA3BC]">Confirmed Tier-1:</span>
+                        {topRegs.map((reg) => (
+                          <span
+                            key={reg}
+                            className="rounded-md border border-emerald-400/30 bg-emerald-500/10 px-2 py-0.5 text-[13px] font-semibold text-emerald-200"
+                          >
+                            {reg}
+                          </span>
                         ))}
                       </div>
 
-                      {/* Mobile stats */}
-                      <div className="flex lg:hidden items-center gap-4 mt-3 text-xs text-gray-600 dark:text-gray-400">
-                        <span>Min Deposit: <strong className="text-gray-900 dark:text-white">${broker.minDeposit}</strong></span>
-                        <span>Spreads: <strong className="text-gray-900 dark:text-white">{broker.spreads.split(';')[0]}</strong></span>
-                        <span>Instruments: <strong className="text-gray-900 dark:text-white">{broker.tradingInstruments}+</strong></span>
-                      </div>
-
-                      {/* Expandable Details */}
                       <button
+                        type="button"
                         onClick={() => setExpandedId(isExpanded ? null : broker.id)}
-                        className="mt-3 text-xs text-blue-600 dark:text-blue-400 hover:underline"
+                        className="inline-flex items-center gap-1 text-[13.5px] font-semibold text-atl-arc hover:underline"
                       >
-                        {isExpanded ? 'Show less' : 'Show pros & cons'}
+                        {isExpanded ? 'Hide pros & cons' : 'View pros & cons'}
+                        {isExpanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
                       </button>
-
-                      {isExpanded && (
-                        <div className="mt-3 pt-3 border-t border-gray-200 dark:border-gray-700 grid grid-cols-1 md:grid-cols-2 gap-4">
-                          <div>
-                            <h4 className="text-sm font-semibold text-green-600 dark:text-green-400 mb-2">Pros</h4>
-                            <ul className="space-y-1">
-                              {broker.pros.slice(0, 5).map((p, i) => (
-                                <li key={i} className="text-xs text-gray-600 dark:text-gray-400 flex items-start gap-1.5">
-                                  <span className="text-green-500 mt-0.5">✓</span> {p}
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                          <div>
-                            <h4 className="text-sm font-semibold text-red-600 dark:text-red-400 mb-2">Cons</h4>
-                            <ul className="space-y-1">
-                              {broker.cons.slice(0, 5).map((c, i) => (
-                                <li key={i} className="text-xs text-gray-600 dark:text-gray-400 flex items-start gap-1.5">
-                                  <span className="text-red-500 mt-0.5">✗</span> {c}
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        </div>
-                      )}
                     </div>
+
+                    {isExpanded && (
+                      <div className="mt-4 grid gap-4 border-t border-white/10 pt-4 md:grid-cols-2">
+                        <div>
+                          <h3 className="mb-2 text-[14px] font-semibold text-emerald-300">Audited Strengths</h3>
+                          <ul className="space-y-1.5">
+                            {broker.pros.slice(0, 4).map((p) => (
+                              <li key={p} className="flex items-start gap-2 text-[13.5px] text-[#C8D6E6]">
+                                <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-400" />
+                                <span>{p}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                        <div>
+                          <h3 className="mb-2 text-[14px] font-semibold text-rose-300">Trade-Offs to Watch</h3>
+                          <ul className="space-y-1.5">
+                            {broker.cons.slice(0, 4).map((c) => (
+                              <li key={c} className="flex items-start gap-2 text-[13.5px] text-[#C8D6E6]">
+                                <XCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-rose-400" />
+                                <span>{c}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    )}
                   </div>
-                </CardContent>
-              </Card>
+                </div>
+              </article>
             );
           })}
         </div>
 
-        {/* ── FAQ Section ── */}
-        <div className="max-w-4xl mx-auto mt-12">
-          <div className="flex items-center gap-2 mb-4">
-            <HelpCircle className="h-5 w-5 text-blue-600 dark:text-blue-400" />
-            <h2 className="text-xl font-bold text-gray-900 dark:text-white">Frequently Asked Questions</h2>
+        {/* FAQ */}
+        <section className="mt-12">
+          <div className="mb-4 flex items-center gap-2">
+            <HelpCircle className="h-5 w-5 text-atl-arc" />
+            <h2 className="font-display text-[22px] font-semibold text-atl-ice">Questions Traders Ask</h2>
           </div>
-          <div className="space-y-2">
+          <div className="space-y-3">
             {FAQS.map((faq, i) => (
-              <Card key={i} className="overflow-hidden">
+              <div key={faq.question} className="atl-panel overflow-hidden">
                 <button
+                  type="button"
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full flex items-center justify-between px-4 py-3 text-left hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors"
+                  className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-[15px] font-semibold text-atl-ice hover:bg-white/[0.02]"
                 >
-                  <span className="text-sm font-medium text-gray-900 dark:text-white pr-4">{faq.question}</span>
+                  <span>{faq.question}</span>
                   {openFaq === i ? (
-                    <ChevronUp className="h-4 w-4 text-gray-400 flex-shrink-0" />
+                    <ChevronUp className="h-4 w-4 flex-shrink-0 text-atl-arc" />
                   ) : (
-                    <ChevronDown className="h-4 w-4 text-gray-400 flex-shrink-0" />
+                    <ChevronDown className="h-4 w-4 flex-shrink-0 text-[#9FB2C8]" />
                   )}
                 </button>
                 {openFaq === i && (
-                  <div className="px-4 pb-4 border-t border-gray-100 dark:border-gray-800">
-                    <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mt-3">{faq.answer}</p>
+                  <div className="border-t border-white/10 px-5 py-4 text-[14px] leading-relaxed text-[#B8C7DA]">
+                    {faq.answer}
                   </div>
                 )}
-              </Card>
+              </div>
             ))}
           </div>
-        </div>
+        </section>
 
-        {/* CTA */}
-        <div className="mt-12 text-center">
-          <div className="bg-gradient-to-r from-blue-600 to-emerald-600 rounded-xl p-8 max-w-2xl mx-auto">
-            <h3 className="text-xl font-bold text-white mb-2">Need help choosing?</h3>
-            <p className="text-blue-100 text-sm mb-4">Use our interactive comparison tool to find the perfect broker for your trading style.</p>
-            <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100 font-semibold" asChild>
-              <Link href="/compare/">
-                <TrendingUp className="h-4 w-4 mr-2" />
-                Compare Brokers Now
-              </Link>
-            </Button>
+        {/* Bottom Conversion Banner */}
+        <section className="atl-panel mt-12 flex flex-col items-center justify-between gap-5 p-6 text-center md:flex-row md:p-8 md:text-left">
+          <div>
+            <h3 className="font-display text-[22px] font-semibold text-atl-ice">
+              Compare Net Spread Costs Side by Side
+            </h3>
+            <p className="mt-1.5 max-w-xl text-[14.5px] text-[#B8C7DA]">
+              Benchmark up to 4 Tier-1 brokers on EUR/USD &amp; Gold XAU/USD spreads, regulator entities, and monthly FX cashback payouts.
+            </p>
           </div>
-        </div>
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link
+              href="/compare/"
+              className="inline-flex items-center gap-2 rounded-xl border border-atl-arc/50 bg-atl-arc/20 px-5 py-3 text-[14px] font-semibold text-atl-ice transition-colors hover:bg-atl-arc/30"
+            >
+              <TrendingUp className="h-4 w-4 text-atl-arc" />
+              Compare Brokers Now
+            </Link>
+            <Link
+              href="/rebates/"
+              className="inline-flex items-center gap-2 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-5 py-3 text-[14px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
+            >
+              <Coins className="h-4 w-4 text-emerald-300" />
+              Open Cashback Portal
+            </Link>
+          </div>
+        </section>
       </div>
     </div>
   );

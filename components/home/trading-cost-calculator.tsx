@@ -110,7 +110,7 @@ export default function TradingCostCalculator() {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 text-xs font-medium mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 text-[13px] font-medium mb-3">
             <Calculator className="h-3.5 w-3.5" />
             Trading Cost Calculator
           </div>
@@ -125,7 +125,7 @@ export default function TradingCostCalculator() {
         {/* Pair Selector */}
         <div className="max-w-2xl mx-auto mb-6">
           <div className="flex items-center justify-center gap-2 flex-wrap">
-            <span className="text-xs text-gray-500 dark:text-gray-400 mr-1">Currency pair:</span>
+            <span className="text-[13px] text-gray-500 dark:text-gray-400 mr-1">Currency pair:</span>
             {TRADING_PAIRS.map(pair => (
               <button
                 key={pair.key}
@@ -167,19 +167,19 @@ export default function TradingCostCalculator() {
                 aria-label="Monthly trading volume in lots"
               />
               <div className="flex justify-between mt-2">
-                <span className="text-xs text-gray-400">1 lot</span>
-                <span className="text-xs text-gray-400">500 lots</span>
+                <span className="text-[13px] text-gray-400">1 lot</span>
+                <span className="text-[13px] text-gray-400">500 lots</span>
               </div>
 
               {/* Preset Buttons */}
               <div className="flex flex-wrap gap-2 mt-4">
-                <span className="text-xs text-gray-500 dark:text-gray-400 self-center mr-1">Quick set:</span>
+                <span className="text-[13px] text-gray-500 dark:text-gray-400 self-center mr-1">Quick set:</span>
                 {LOT_PRESETS.map(preset => (
                   <button
                     key={preset}
                     onClick={() => setLotsPerMonth(preset)}
                     className={cn(
-                      'px-3 py-1 rounded-full text-xs font-medium transition-all',
+                      'px-3 py-1 rounded-full text-[13px] font-medium transition-all',
                       lotsPerMonth === preset
                         ? 'bg-emerald-500 text-white shadow-sm'
                         : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-emerald-100 dark:hover:bg-emerald-900/30'
@@ -210,7 +210,7 @@ export default function TradingCostCalculator() {
           <Card className="overflow-hidden shadow-lg">
             <CardContent className="p-0">
               {/* Table Header */}
-              <div className="grid grid-cols-12 gap-2 bg-gray-50 dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 px-4 py-3 text-xs font-medium text-gray-500 dark:text-gray-400">
+              <div className="grid grid-cols-12 gap-2 bg-gray-50 dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 px-4 py-3 text-[13px] font-medium text-gray-500 dark:text-gray-400">
                 <div className="col-span-4 md:col-span-4">Broker</div>
                 <div className="col-span-2 md:col-span-2 text-center">Spread Cost</div>
                 <div className="col-span-2 md:col-span-2 text-center">Commission</div>
@@ -238,7 +238,7 @@ export default function TradingCostCalculator() {
                     {/* Rank + Broker */}
                     <div className="col-span-4 flex items-center gap-2">
                       <span className={cn(
-                        'text-xs font-bold w-5 text-center',
+                        'text-[13px] font-bold w-5 text-center',
                         isCheapest ? 'text-emerald-600' : 'text-gray-400'
                       )}>
                         #{idx + 1}
@@ -249,12 +249,12 @@ export default function TradingCostCalculator() {
                       <div className="min-w-0">
                         <Link
                           href={(brokerPath(broker.slug) ?? '/brokers/')}
-                          className="text-xs font-semibold text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors truncate block"
+                          className="text-[13px] font-semibold text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors truncate block"
                         >
                           {broker.name}
                         </Link>
                         {isCheapest && (
-                          <Badge className="mt-0.5 bg-emerald-500 text-white text-xs px-1.5 py-0 h-4">
+                          <Badge className="mt-0.5 bg-emerald-500 text-white text-[13px] px-1.5 py-0 h-4">
                             <Zap className="h-2 w-2 mr-0.5" /> Cheapest
                           </Badge>
                         )}
@@ -263,14 +263,14 @@ export default function TradingCostCalculator() {
 
                     {/* Spread Cost */}
                     <div className="col-span-2 text-center">
-                      <span className="text-xs text-gray-600 dark:text-gray-400">
+                      <span className="text-[13px] text-gray-600 dark:text-gray-400">
                         ${broker.cost.spreadCost.toFixed(0)}
                       </span>
                     </div>
 
                     {/* Commission */}
                     <div className="col-span-2 text-center">
-                      <span className="text-xs text-gray-600 dark:text-gray-400">
+                      <span className="text-[13px] text-gray-600 dark:text-gray-400">
                         {broker.cost.commissionCost > 0 ? `$${broker.cost.commissionCost.toFixed(0)}` : '—'}
                       </span>
                     </div>
@@ -302,7 +302,7 @@ export default function TradingCostCalculator() {
               {!showAll && selectedBrokers.length > 5 && (
                 <button
                   onClick={() => setShowAll(true)}
-                  className="w-full py-3 text-xs font-medium text-blue-600 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors flex items-center justify-center gap-1"
+                  className="w-full py-3 text-[13px] font-medium text-blue-600 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors flex items-center justify-center gap-1"
                 >
                   Show {selectedBrokers.length - 5} more brokers
                   <ChevronDown className="h-3 w-3" />
@@ -311,7 +311,7 @@ export default function TradingCostCalculator() {
               {showAll && (
                 <button
                   onClick={() => setShowAll(false)}
-                  className="w-full py-3 text-xs font-medium text-gray-500 hover:bg-gray-50 dark:hover:bg-gray-900/20 transition-colors"
+                  className="w-full py-3 text-[13px] font-medium text-gray-500 hover:bg-gray-50 dark:hover:bg-gray-900/20 transition-colors"
                 >
                   Show less
                 </button>
@@ -321,7 +321,7 @@ export default function TradingCostCalculator() {
               <div className="px-4 py-3 bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
                 <div className="flex items-start gap-2">
                   <Info className="h-3.5 w-3.5 text-gray-400 flex-shrink-0 mt-0.5" />
-                  <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
+                  <p className="text-[13px] text-gray-500 dark:text-gray-400 leading-relaxed">
                     Costs calculated using average EUR/USD spreads on standard accounts + round-turn commissions. 
                     Actual costs may vary based on account type, market conditions, and time of trading. 
                     Data updated regularly from broker disclosures and independent testing.

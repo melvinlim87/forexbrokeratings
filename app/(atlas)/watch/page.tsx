@@ -79,7 +79,7 @@ function FirmCard({ name, href, tone, label, note }: { name: string; href?: stri
     <div className="group h-full rounded-2xl p-4 ph-glass transition-colors hover:border-white/20" style={{ borderLeft: `3px solid ${tone}` }}>
       <div className="mb-1 flex items-center justify-between gap-2">
         <span className="font-semibold" style={{ color: 'var(--ph-text-1)' }}>{name}</span>
-        <span className="shrink-0 rounded-full px-2 py-0.5 text-[12px] font-semibold uppercase tracking-wider" style={{ background: `${tone}1f`, color: tone }}>{label}</span>
+        <span className="shrink-0 rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider" style={{ background: `${tone}1f`, color: tone }}>{label}</span>
       </div>
       {note && <p className="text-[13.5px] leading-relaxed" style={{ color: 'var(--ph-text-2)' }}>{note.length > 260 ? `${note.slice(0, 257)}…` : note}</p>}
       {href && (
@@ -166,7 +166,7 @@ export default function BrokerWatchPage() {
             <div className="overflow-x-auto rounded-2xl ph-glass">
               <table className="w-full min-w-[560px] text-left text-[14px]">
                 <thead>
-                  <tr style={{ color: 'var(--ph-text-3)' }} className="text-[12px] uppercase tracking-wider">
+                  <tr style={{ color: 'var(--ph-text-3)' }} className="text-[13px] uppercase tracking-wider">
                     <th className="px-4 py-3">Firm</th><th className="px-4 py-3">Licence</th><th className="px-4 py-3">Entity</th><th className="px-4 py-3">Status</th>
                   </tr>
                 </thead>
@@ -177,8 +177,8 @@ export default function BrokerWatchPage() {
                       <td className="px-4 py-3 ph-money">{entity.licenseNumber}</td>
                       <td className="px-4 py-3">{entity.name}</td>
                       <td className="px-4 py-3">
-                        <span className="rounded-full px-2 py-0.5 text-[12px] font-semibold capitalize" style={{ background: 'rgba(248,113,113,0.12)', color: RED }}>{entity.status}</span>
-                        {entity.source && <a href={entity.source} target="_blank" rel="noopener noreferrer nofollow" className="ml-2 text-[12px] underline" style={{ color: 'var(--ph-text-3)' }}>source</a>}
+                        <span className="rounded-full px-2 py-0.5 text-[13px] font-semibold capitalize" style={{ background: 'rgba(248,113,113,0.12)', color: RED }}>{entity.status}</span>
+                        {entity.source && <a href={entity.source} target="_blank" rel="noopener noreferrer nofollow" className="ml-2 text-[13px] underline" style={{ color: 'var(--ph-text-3)' }}>source</a>}
                       </td>
                     </tr>
                   ))}
@@ -196,7 +196,7 @@ export default function BrokerWatchPage() {
                   <span className="text-[14px]" style={{ color: 'var(--ph-text-2)' }}>
                     <NameLink slug={broker.slug} name={broker.name} />
                     {': '}{w.summary}
-                    {w.source && <> <a href={w.source} target="_blank" rel="noopener noreferrer nofollow" className="text-[12px] underline" style={{ color: 'var(--ph-text-3)' }}>source</a></>}
+                    {w.source && <> <a href={w.source} target="_blank" rel="noopener noreferrer nofollow" className="text-[13px] underline" style={{ color: 'var(--ph-text-3)' }}>source</a></>}
                   </span>
                 </li>
               ))}

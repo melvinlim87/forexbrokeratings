@@ -5,8 +5,11 @@ import { JsonLd } from '@/components/seo/json-ld';
 import { allGuides, getGuide } from '@/content/learn';
 import { GuideView, faqJsonLd } from '../_components/GuideView';
 import { absoluteUrl } from '@/lib/site.mjs';
+import { ORG_ID, SITE_ID } from '@/lib/seo';
+import RelatedLinks from '@/components/seo/RelatedLinks';
+import { landingData } from '@/lib/landing.mjs';
+import { guideLinks } from '@/lib/seo-links';
 
-export const dynamicParams = false;
 
 export function generateStaticParams() {
   return allGuides().map((g) => ({ slug: g.slug }));
@@ -35,11 +38,17 @@ export default function LearnGuidePage({ params }: { params: { slug: string } })
     description: g.description,
     dateModified: g.updated,
     mainEntityOfPage: absoluteUrl(`/learn/${g.slug}/`),
+    url: absoluteUrl(`/learn/${g.slug}/`),
+    author: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    isPartOf: { '@id': SITE_ID },
   };
   return (
     <>
       <JsonLd data={faq ? [article, faq] : [article]} />
       <GuideView guide={g} />
+      <RelatedLinks title="Put this into practice" groups={guideLinks(g.slug, g.topic, landingData())} />
     </>
   );
 }
+

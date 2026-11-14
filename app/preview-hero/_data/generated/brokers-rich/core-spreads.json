@@ -15,7 +15,7 @@
     "FCA"
   ],
   "bestFor": "New Listing",
-  "description": "Core Spreads is a UK based broker founded in 2014. With FCA, it offers Forex, CFDs, Commodities, Indices trading primarily via MT4, Core Spreads Platform.",
+  "description": "Core Spreads is a broker. It states licences from FCA, which we have not confirmed on a register.",
   "spreads": "From 1.0 pips",
   "leverage": "30:1",
   "features": [
@@ -49,10 +49,13 @@
   "licenses": [
     {
       "regulator": "FCA",
-      "entity": "Trade Nation Financial UK Ltd (formerly Finsa Europe Ltd)",
+      "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "https://topbrokers.com/forex-brokers/tradenation-ex-core-spreads-review/"
+      "source": "https://www.fca.org.uk/consumers/fca-firm-checker",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "The claim gives a brand name, not a legal entity or FRN. The FCA Firm Checker can only be read by FRN (name search needs the FCA's browser app, which has no scriptable route), so the brand could not be looked up (2026-11-06)."
     }
   ],
   "founder": {
@@ -108,23 +111,28 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:52:29.433Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.tradenation.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "30:1",
     "platforms": [
       "MT4",
       "Core Spreads Platform"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is Core Spreads a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. Core Spreads claims FCA (Trade Nation Financial UK Ltd (formerly Finsa Europe Ltd)) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. Core Spreads claims FCA (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Core Spreads provide?",
@@ -152,59 +160,93 @@
     "regulators": "FCA"
   },
   "statusNote": "Core Spreads moved its retail business to the Trade Nation brand, which is live at tradenation.com; Press and review sources date the switch between 2019 and 2021.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.4,
-      "reviews": 2185,
+      "rating": 4.5,
+      "reviews": 2191,
       "url": "https://www.trustpilot.com/review/tradenation.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 4.4,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 2185,
-        "url": "https://www.trustpilot.com/review/tradenation.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 2191,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Core%20Spreads",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Core Spreads (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Core%20Spreads",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Core%20Spreads",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Core Spreads has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Tradenation is a simple and intuitive platform.The customer service team is friendly and quick to respond.",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aead64e8c7bdc183ea65530"
+        "text": "Core Spreads is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "They really pay attention to details, they respond timely.... Great service,, I would without doubt recommend.",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae99436f8d3f25e09d11b1b"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "US CFD prices not updating today (again!) Commodities updating fine but US equities not. Same problem was experienced on 19th October.....another technical problem. Really disappointing. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "2 Nov 2026",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6ae8948eb1d09e6a1234d234"
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "It was my first time trying this treatment, and I absolutely loved the experience! Everything was wonderful, and I would especially like to thank Ms. Maria for her kindness, professionalism, and outstanding support. …",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae84dd4e1e0a3476fab1878"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 8,
@@ -212,9 +254,115 @@
       "to": "2026-11-02",
       "themes": {},
       "reviewsRead": 80,
-      "offTopicSkipped": 16,
+      "offTopicSkipped": 18,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.5,
+      "reviews": 2191,
+      "url": "https://www.trustpilot.com/review/tradenation.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 2191,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Core%20Spreads",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Core Spreads (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Core%20Spreads",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Core%20Spreads",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Core Spreads has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Core Spreads is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

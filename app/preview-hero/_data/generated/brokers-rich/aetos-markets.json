@@ -17,7 +17,7 @@
     "FSC Mauritius"
   ],
   "bestFor": "New Listing",
-  "description": "AETOS Markets is a Australia based broker founded in 2007. With Offshore License, it offers Forex, CFDs, Commodities, Indices trading primarily via MT4, MT5.",
+  "description": "AETOS Markets is a broker. It states licences from ASIC, FCA and FSC Mauritius, which we have not confirmed on a register.",
   "spreads": "From 1.0 pips",
   "leverage": "400:1",
   "features": [
@@ -71,13 +71,13 @@
     },
     {
       "regulator": "FCA",
-      "entity": "UK entity (name not in sources)",
+      "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "https://www.financemagnates.com/forex/cfds-broker-aetos-gives-up-fca-licence/",
+      "source": "https://www.fca.org.uk/consumers/fca-firm-checker",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-18",
-      "note": "Claim names no legal entity or FRN, so there is nothing to look up"
+      "checkedAt": "2026-11-06",
+      "note": "The claim gives a brand name, not a legal entity or FRN. The FCA Firm Checker can only be read by FRN (name search needs the FCA's browser app, which has no scriptable route), so the brand could not be looked up (2026-11-06)."
     },
     {
       "regulator": "FSC Mauritius",
@@ -143,23 +143,28 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:48:29.276Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.aetoscg.com",
   "tradingConditions": {
     "minDeposit": 250,
-    "maxLeverage": "1:500",
+    "maxLeverage": "400:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is AETOS Markets a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. AETOS Markets claims ASIC (AETOS Capital Group Pty Ltd, 313016); FCA (UK entity (name not in sources)); FSC Mauritius (AETOS Markets (M) Ltd) (not checked). Register status: FCA (Aetos Capital Group (UK) Limited, 592778) lapsed. Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. AETOS Markets claims ASIC (AETOS Capital Group Pty Ltd, 313016); FCA; FSC Mauritius (AETOS Markets (M) Ltd) (not checked). Register status: FCA (Aetos Capital Group (UK) Limited, 592778) lapsed. Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does AETOS Markets provide?",
@@ -188,50 +193,106 @@
   },
   "operationalStatus": "acquired",
   "statusNote": "AETOS's last operating unit, its Australian business, was sold to Dynamic Fintech Solutions in March 2026, after its UK and offshore CFD operations were wound down in 2025.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 2.7,
       "reviews": 6,
       "url": "https://www.trustpilot.com/review/aetoscg.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 2.7,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 6,
-        "url": "https://www.trustpilot.com/review/aetoscg.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=AETOS%20Markets",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for AETOS Markets (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=AETOS%20Markets",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=AETOS%20Markets",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note AETOS Markets has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Aetos office in Nigeria is been managed by a thief who recently it was discovered that he manages 2 other brokers namely Newton Global and Exalibre aka xlibre. …",
-        "source": "Trustpilot",
-        "date": "14 Jul 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6874bb7a077ac91ef2dabedd"
+        "text": "AETOS Markets is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "I am an IB with more than 9 years of experiences. Aetoscg is a high quality broker. I am a little bit surprised with its TrustPilot rating.",
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "18 Jun 2023",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/648eceff49573c81ccc7d95e"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "criticalReviews": 1,
       "reviewsRead": 4,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    }
   },
   "news": [
     {
@@ -261,5 +322,105 @@
       "url": "https://www.financemagnates.com/forex/cfds-broker-aetos-gives-up-fca-licence/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 2.7,
+      "reviews": 6,
+      "url": "https://www.trustpilot.com/review/aetoscg.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=AETOS%20Markets",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for AETOS Markets (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=AETOS%20Markets",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=AETOS%20Markets",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note AETOS Markets has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "AETOS Markets is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

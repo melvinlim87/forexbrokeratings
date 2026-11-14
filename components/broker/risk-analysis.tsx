@@ -49,7 +49,7 @@ export function RiskAnalysis({ tier, overallScore, factors, summary }: RiskAnaly
         <Icon className={`h-6 w-6 ${config.color}`} />
         <div className="flex-1 min-w-0">
           <div className={`text-base font-bold ${config.color}`}>{config.label}</div>
-          <div className="text-xs text-gray-400 truncate">{(config as any).summary || summary.slice(0, 80)}...</div>
+          <div className="text-[13px] text-gray-400 truncate">{(config as any).summary || summary.slice(0, 80)}...</div>
         </div>
         <div className={`text-2xl font-black ${config.color} tabular-nums`}>{overallScore}<span className="text-base text-gray-500">/100</span></div>
       </div>
@@ -77,7 +77,7 @@ export function RiskAnalysis({ tier, overallScore, factors, summary }: RiskAnaly
         {(['SS', 'S', 'A', 'B', 'C'] as RiskTier[]).map((t) => {
           const tc = TIER_CONFIG[t];
           return (
-            <div key={t} className={`flex-1 text-center py-1 rounded text-xs font-semibold ${
+            <div key={t} className={`flex-1 text-center py-1 rounded text-[13px] font-semibold ${
               t === tier ? `${tc.bgColor} ${tc.color} ${tc.borderColor} border` : 'bg-gray-800/50 text-gray-400'
             }`}>
               {t}

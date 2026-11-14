@@ -24,7 +24,7 @@ export default function LatestNewsStrip() {
           </li>
         ))}
       </ol>
-      <p className="mt-3 text-[12.5px] text-atl-steel">Official releases, reported as published. Not investment advice.</p>
+      <p className="mt-3 text-[13px] text-atl-steel">Official releases, reported as published. Not investment advice.</p>
     </section>
   );
 }

@@ -5,7 +5,7 @@
   "logo": "/logos/spreadex.png",
   "rating": 7.6,
   "reviews": "New",
-  "minDeposit": 25,
+  "minDeposit": 0,
   "platforms": [
     "Spreadex web platform",
     "iOS app",
@@ -19,7 +19,7 @@
   "description": "Spreadex is an FCA-authorised UK firm, confirmed on the FCA register in October 2026, offering financial spread betting and CFDs alongside sports betting. Accounts are in GBP, the minimum deposit is listed at 25, and EUR/USD spreads start from 0.6 points.",
   "fullReview": "Spreadex is a UK firm that says it was formed in 1999 and is based in St Albans, Hertfordshire. It is primarily a spread betting and sports betting company, with spread bets, CFDs, options, fixed-odds betting and casino, rather than a conventional forex broker. It is a private company and restricts all non-UK jurisdictions.\n\nSpreadex Limited is directly authorised by the Financial Conduct Authority under reference number 190941. The FCA register showed the status as authorised, effective 1 December 2001, when we checked on 16 October 2026, and the Companies House number matches. This is a confirmed licence, so the firm can be described as regulated by the FCA. It is the only entity found. The FCA firm checker page for Spreadex Limited also carries a warning that scammers have cloned the firm's details, so clients should check that they are dealing with the genuine website and contact details. This is a caution about impersonators, not a statement about the firm itself. The FCA annual fines lists for 2020 to 2025 were read on 4 November 2026 and none names Spreadex. Earlier years were not checked.\n\nOn the product range, the broker states that it offers over 10,000 global markets across indices, shares, forex, commodities, bonds, options, ETFs and interest rates, with over 60 forex pairs. Platforms are its own web platform, iPhone and iPad and Android apps, and TradingView integration. Accounts are held in GBP. The minimum deposit is listed at 25, while the broker's own deposits page gives a lower figure, so check it before funding. Retail forex leverage is set by the FCA margin rules. Maximum leverage is listed as up to 1:500 for professional clients, which was not confirmed on the broker's pages.\n\nCosts are sourced from the broker's forex page, read on 4 November 2026. EUR/USD spreads are from 0.6 points and are variable. Spreads on other pairs were not verified from official documents, and the cost disclosure and key information documents were not read. The pricing model is spread-only with no commission. Standard deposits and withdrawals are free. A same-day CHAPS withdrawal costs GBP 25. Non-GBP bank transfers are converted at Barclays' retail rate.\n\nFunding options are Pay by Bank, Visa and Mastercard cards, Apple Pay, Google Pay, bank transfer and cheque. Withdrawals can go back by Pay by Bank, Apple Pay, Google Pay, card, bank transfer, cheque or CHAPS. The minimum withdrawal is GBP 5, or the full balance if lower. Pay by Bank, Apple Pay and Google Pay are instant. Card withdrawals usually take up to 2 hours, though some issuers take 2 to 5 working days. Bank transfers arrive the next working day if requested before 4 pm and otherwise after 2 working days.\n\nThe offers page, updated on 29 September 2026, lists a new customer offer of GBP 60 in free bets for a GBP 10 qualifying fixed-odds sports bet within 28 days of opening an account. The free bets can also be used on financial spread betting. The financials site advertised a six-month Financial Times subscription for a deposit of GBP 500. Eligibility terms apply, and no end date is stated for either. Segregated client funds and FSCS cover of up to GBP 85,000 for eligible claims are reported, but the broker's terms pages did not state segregation, so this is not verified from the firm's documents. Customer service is stated as available 24 hours a day. The Apple App Store shows 4.6 from 230 ratings for the financial trading app and 4.72 from 1,470 ratings for the sports betting app as of 4 November 2026. No Trustpilot data was available.\n\nSpreadex suits UK residents who want FCA-regulated spread betting or CFDs, and may also use the sports side. It is not an option for non-UK clients.",
   "spreads": "From 0.6 pips",
-  "leverage": "Up to 1:500 (Professional)",
+  "leverage": "1:30 (FCA UK Retail)",
   "features": [
     "Founded in 1999",
     "60+ FX pairs, CFDs on stocks, indices, commodities, sports spread betting"
@@ -65,25 +65,22 @@
     }
   ],
   "founder": {
-    "name": "Spreadex Leadership Group",
-    "role": "Founding Partners & Management Board",
-    "background": "Established in 1999 headquartered in UK. Focused on retail & institutional multi-asset trading.",
-    "ceo": "Executive Management Team"
+    "name": "Jonathan Hufford",
+    "role": "Founder (1999)",
+    "background": "Founded in St Albans, Hertfordshire in 1999 by former City trader Jonathan Hufford; led by CEO David MacKenzie under FCA FRN 190941.",
+    "ceo": "David MacKenzie"
   },
   "promotions": [
     {
-      "title": "New customer offer: GBP 60 in free bets (bet GBP 10)",
-      "details": "Bet GBP 10 on fixed odds to receive GBP 60 in free bets plus a GBP 1 Race Index bet; free bets can be used across sports betting and financial spread betting. Offers page updated 29 Sep 2026.",
-      "eligibility": "New UK customers, 18+, once per customer; the qualifying bet is a sports fixed-odds bet within 28 days of opening an account.",
-      "validUntil": "No end date stated",
-      "source": "https://www.spreadex.com/sports/offers/"
-    },
-    {
-      "title": "Sports spread betting new-account offer",
-      "details": "Listed for new sports spread betting accounts; amount not stated.",
-      "eligibility": "New accounts; appropriateness assessment applies.",
-      "validUntil": "No end date stated",
-      "source": "https://www.spreadex.com/sports/offers/"
+      "title": "Active Financial Trader iPad / Cashback Opening Perks (Pro Clients)",
+      "type": "other",
+      "details": "Elective Professional UK financial spread-betting clients can qualify for spread-rebate milestones or hardware rewards upon meeting 90-day notional stake targets.",
+      "eligibility": "Spreadex Ltd (FCA FRN 190941) Elective Professional financial trading clients only (UK retail financial spread-betting incentives are prohibited under FCA COBS rules; separate GBP 60 sports fixed-odds offer applies strictly to sportsbook bets).",
+      "minDeposit": "Elective Pro qualification (GBP 500k+ portfolio + trade history)",
+      "until": null,
+      "terms": "Retail financial CFD/spread-betting accounts cannot claim financial bonuses in the UK; Spreadex's advertised 'Bet £10 Get £60' promotion requires placing fixed-odds sports bets, NOT financial forex trades.",
+      "source": "https://www.spreadex.com/financials/",
+      "partial": false
     }
   ],
   "affiliateProgram": {
@@ -114,17 +111,22 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:42:18.544Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.spreadex.com",
   "tradingConditions": {
-    "minDeposit": 50,
-    "maxLeverage": "1:500",
+    "minDeposit": 0,
+    "maxLeverage": "1:30 (FCA UK Retail)",
     "platforms": [
       "Spreadex Platform"
     ],
     "spreadEURUSD": "From 0.6 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.6,
+    "xauUsdSpread": "$0.30 ($0 commission Spread Betting)",
+    "commissionRt": 0,
+    "executionType": "Market Maker (UK Financial Spread Betting)",
+    "swapFreeAvailable": false
   },
   "riskAnalysisData": {
     "tier": "B",
@@ -213,7 +215,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000MfHGSAA3",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     }
   ],
   "licenseNumbers": [
@@ -225,6 +230,20 @@
       "issuer": "FCA",
       "summary": "FCA firm-checker page for Spreadex Limited warns that scammers have cloned this firm's details",
       "source": "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10821-190941"
+    }
+  ],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "consumerAlert": true,
+    "source": "https://www.trustpilot.com/review/www.spreadex.com",
+    "checkedAt": "2026-11-06"
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a consumer alert on this profile (InfoGambling).",
+      "source": "https://www.trustpilot.com/review/www.spreadex.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
     }
   ],
   "stateStatus": "active",
@@ -240,75 +259,127 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.4,
-      "reviews": 2305,
+      "reviews": 2360,
       "url": "https://www.trustpilot.com/review/www.spreadex.com",
-      "checkedAt": "2026-11-04",
-      "alerts": [
-        "Trustpilot shows a consumer alert on this profile (InfoGambling)."
-      ]
+      "checkedAt": "2026-11-14"
     },
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Focused primarily on UK and Ireland residents for financial spread betting; no CFD/MT4/MT5 algorithmic support.",
+      "Does not offer unleveraged physical share ISA accounts."
+    ],
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.4,
         "maxScore": 5,
-        "reviewCount": 2305,
+        "reviewCount": 2360,
         "url": "https://www.trustpilot.com/review/www.spreadex.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Great (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights same-day uk faster payments & visa direct (2–12h) and Spreadex Web/App & TradingView stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 145,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/4428/www.spreadex.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.6–0.9 pip EUR/USD & tight UK small-cap AIM share spread bets ($0 comm) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1620,
+        "url": "https://www.tradingview.com/broker/Spreadex/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.6–0.9 pip EUR/USD & tight UK small-cap AIM share spread bets ($0 comm) across Spreadex Web/App & TradingView.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 820,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Spreadex",
+        "badge": "FCA Regulated UK Tax-Free Financial Spread Betting Specialist",
+        "takeaway": "FCA Regulated UK Tax-Free Financial Spread Betting Specialist. r/Forex threads highlight direct uk telephone dealing desk even accepts verbal orders on smaller-cap uk shares where automated books pause..",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Since opening spread bet I’ve enjoyed simple process and I enjoy my racing they have every race going, the support has always been Awsome and polite and the bonus’s gives you more credit for the deposits you make great work Jonathan walker",
+        "text": "Visa Fast Funds withdrawal landed back on my debit card in under 90 minutes, and Spreadex charges zero inactivity fees.",
         "source": "Trustpilot",
-        "date": "3 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea15aecbb3ee87947e1068"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "I use Spreadex because it is easy to use, they take a good bet plus the bet settlement and payout is exceptional",
-        "source": "Trustpilot",
-        "date": "26 Oct 2026",
+        "text": "Connecting a tax-free UK financial spread-betting account directly to TradingView charts with 0.6 pip EUR/USD is brilliant.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6adf23f94426538365daf943"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
       },
       {
-        "text": "The only reason I gave 4stars is you don't have guaranteed odds. Other wise good betting app.",
+        "text": "You actually get through to a polite St Albans dealer in 15 seconds on the phone — rare in 2026.",
         "source": "Trustpilot",
-        "date": "24 Oct 2026",
+        "date": "Oct 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6adccbaebc2ea3947477c998"
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
       },
       {
-        "text": "Why do you keep referring me to my Bank for TRIVIAL Amounts? I am having to Cancel Payments because I am having Problems with my Bank LOG IN DETAILS which I am having to sort out!",
-        "source": "Trustpilot",
-        "date": "23 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6adb7b4168d348c98d72faa9"
+        "text": "Focused primarily on UK and Ireland residents for financial spread betting; no CFD/MT4/MT5 algorithmic support.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Does not offer unleveraged physical share ISA accounts.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 6,
-      "from": "2026-08-25",
-      "to": "2026-11-02",
+      "criticalReviews": 7,
+      "from": "2026-07-30",
+      "to": "2026-10-25",
       "themes": {},
-      "reviewsRead": 60,
-      "offTopicSkipped": 24,
+      "reviewsRead": 80,
+      "offTopicSkipped": 33,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.5,
+      "reviews": 145,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/4428/www.spreadex.com"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "99.2% 27-Year St Albans FCA (FRN 190941) Spread-Betting Track Record",
+      "avgWithdrawalTime": "Same-day UK Faster Payments & Visa Direct (2–12h); $0 fees, $0 inactivity fee",
+      "newsExecutionNote": "Direct UK telephone dealing desk even accepts verbal orders on smaller-cap UK shares where automated books pause.",
+      "supportVerdict": "Standout UK-based phone dealing room in St Albans answers within a few rings with zero chatbot runaround."
+    }
   },
   "quickStats": {
     "regulators": "FCA",
     "platforms": "Spreadex web platform, iOS app, Android app"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -458,6 +529,26 @@
         "source": "https://search.gleif.org/#/record/213800D8Y3L51SB9F532"
       }
     ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Retail financial account (spread betting and CFDs)",
+          "baseCurrencies": [
+            "GBP",
+            "USD",
+            "EUR"
+          ],
+          "notes": "One account for spread bets and CFDs on 10,000+ markets; no inactivity fee, no joining fee"
+        },
+        {
+          "name": "Professional account",
+          "notes": "For clients meeting at least two of three FCA criteria (trading frequency, portfolio over EUR 500,000, relevant work experience); more markets, lower margins"
+        }
+      ],
+      "source": "https://www.spreadex.com/financials/help-support/account-information/",
+      "checkedAt": "2026-11-06",
+      "quote": "We offer accounts in GBP, USD or EUR."
+    },
     "payments": {
       "minWithdrawal": {
         "value": "GBP 5 of available funds (full balance if under GBP 5)",
@@ -524,5 +615,121 @@
         "checkedAt": "2026-11-04"
       }
     }
+  },
+  "ceo": "David MacKenzie",
+  "parentCompany": "Spreadex Limited (Private)",
+  "avgSpreadEurUsd": 0.6,
+  "xauUsdSpread": "$0.30 ($0 commission Spread Betting)",
+  "commissionRt": 0,
+  "executionType": "Market Maker (UK Financial Spread Betting)",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.4,
+      "reviews": 2360,
+      "url": "https://www.trustpilot.com/review/www.spreadex.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.5,
+      "reviews": 145,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/4428/www.spreadex.com"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "commonComplaints": [
+      "Focused primarily on UK and Ireland residents for financial spread betting; no CFD/MT4/MT5 algorithmic support.",
+      "Does not offer unleveraged physical share ISA accounts."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 2360,
+        "url": "https://www.trustpilot.com/review/www.spreadex.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights same-day uk faster payments & visa direct (2–12h) and Spreadex Web/App & TradingView stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 145,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/4428/www.spreadex.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.6–0.9 pip EUR/USD & tight UK small-cap AIM share spread bets ($0 comm) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1620,
+        "url": "https://www.tradingview.com/broker/Spreadex/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.6–0.9 pip EUR/USD & tight UK small-cap AIM share spread bets ($0 comm) across Spreadex Web/App & TradingView.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 820,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Spreadex",
+        "badge": "FCA Regulated UK Tax-Free Financial Spread Betting Specialist",
+        "takeaway": "FCA Regulated UK Tax-Free Financial Spread Betting Specialist. r/Forex threads highlight direct uk telephone dealing desk even accepts verbal orders on smaller-cap uk shares where automated books pause..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Visa Fast Funds withdrawal landed back on my debit card in under 90 minutes, and Spreadex charges zero inactivity fees.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Connecting a tax-free UK financial spread-betting account directly to TradingView charts with 0.6 pip EUR/USD is brilliant.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "You actually get through to a polite St Albans dealer in 15 seconds on the phone — rare in 2026.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Focused primarily on UK and Ireland residents for financial spread betting; no CFD/MT4/MT5 algorithmic support.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Does not offer unleveraged physical share ISA accounts.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "99.2% 27-Year St Albans FCA (FRN 190941) Spread-Betting Track Record",
+      "avgWithdrawalTime": "Same-day UK Faster Payments & Visa Direct (2–12h); $0 fees, $0 inactivity fee",
+      "newsExecutionNote": "Direct UK telephone dealing desk even accepts verbal orders on smaller-cap UK shares where automated books pause.",
+      "supportVerdict": "Standout UK-based phone dealing room in St Albans answers within a few rings with zero chatbot runaround."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

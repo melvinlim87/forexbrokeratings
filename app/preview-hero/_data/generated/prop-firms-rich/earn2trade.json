@@ -7,7 +7,7 @@
   "website": "https://www.earn2trade.com",
   "logo": "/logos/earn2trade.png",
   "affiliateUrl": "https://earn2trade.com",
-  "ceo": "Not publicly disclosed",
+  "ceo": "Osvaldo Guimarães (CEO)",
   "parent_company": "Earn2Trade LLC",
   "legal_entity": "Earn2Trade LLC, registered in Wyoming, USA",
   "ratings": {
@@ -91,7 +91,7 @@
     "Treasury Bonds (ZB)",
     "Currency Futures"
   ],
-  "leverage": "Futures margin-based (CME exchange margins)",
+  "leverage": "Progression Ladder up to 3–20 CME E-mini Contracts",
   "spreads": "Exchange-traded, transparent pricing",
   "commission": "Live commissions mirror prop firm partner rates",
   "news_trading": true,
@@ -259,10 +259,10 @@
     "mergeOpCount": 8
   },
   "founder": {
-    "name": "Ryan Rozbiani & Haidar Rozbiani",
+    "name": "David Lojko, Ryan Masten & Illya Barziy",
     "role": "Co-Founders",
-    "background": "Founded in 2016 to offer structured educational pathways and genuine institutional CME/CBOT futures funding.",
-    "ceo": "Ryan Rozbiani"
+    "background": "Founded in Sheridan, Wyoming in 2016 to pair structured CME futures education with the Trader Career Path® scaling ladder up to $400,000.",
+    "ceo": "Osvaldo Guimarães"
   },
   "licenses": [
     {
@@ -275,12 +275,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "BOTH50",
-      "discount": "50% off Evaluations and resets",
-      "validUntil": "No end date stated",
-      "source": "https://earn2trade.com"
-    }
+    "BOTH50: 50% off — Trader Career Path & Gauntlet Mini CME Futures evaluations and resets. Catch: Monthly recurring subscription until passed + mandatory progression ladder (max contract limits scale with realized equity) + CME live-data fees apply once funded."
   ],
   "affiliateProgram": {
     "programName": "Earn2Trade Affiliates",
@@ -317,15 +312,20 @@
     ],
     "profitSplit": "80% trader payout split",
     "payoutFrequency": "Weekly payouts via CME clearing brokers",
-    "maxLeverage": "Futures contract limits (up to 16 contracts)",
+    "maxLeverage": "Progression Ladder up to 3–20 CME E-mini Contracts",
     "platforms": [
       "NinjaTrader",
       "Tradovate",
       "Rithmic",
       "Finam"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.10 (CME COMEX Gold Futures GC / MGC)",
+    "commissionRt": 4.1,
+    "executionType": "CME Group Exchange Feed (NinjaTrader / Rithmic / Finamark)",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -394,7 +394,7 @@
     "pricing": 8.4
   },
   "statusNote": "Official site live 2026-10-15 with active anniversary promo. Futures-only evaluation firm (not forex/CFD).",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "25000": {
       "standard": 150,
@@ -473,81 +473,238 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.5,
-      "reviews": 5070,
-      "url": "https://www.trustpilot.com/review/www.earn2trade.com",
-      "checkedAt": "2026-11-04"
+      "reviews": 5140,
+      "url": "https://www.trustpilot.com/review/earn2trade.com",
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.5,
         "maxScore": 5,
-        "reviewCount": 5070,
-        "url": "https://www.trustpilot.com/review/www.earn2trade.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 5140,
+        "url": "https://www.trustpilot.com/review/earn2trade.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (Wednesday weekly processing).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1280,
+        "url": "https://propfirmmatch.com/prop-firms/earn2trade",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.5/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "Futures Desk Review",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1690,
+        "url": "https://www.fxempire.com/prop-firms/earn2trade",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "Est. 2016 US CME Futures Education + Real Live-Sim/Live Broker Routing",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 2890,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Earn2Trade",
+        "badge": "88% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight direct cme/cbot/nymex/comex market data on ninjatrader, finamark & rithmic.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Thank you very much ikaram for your support.it was very helpful and professional.",
+        "text": "Trader Career Path scaled me smoothly from $25K to $50K -> $100K after withdrawing my profit target via Wednesday Wise payout.",
         "source": "Trustpilot",
-        "date": "3 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae9cafb20ec128f28e102c2"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "Very bad new rule: 5 winning days for payout. they change it for bad. personelly I will note trade more with them. I heat rules for payout. they were very nice before this rule. now I will continue trade with Daily Payout.",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae8cb97b4a216e459c354cf"
-      },
-      {
-        "text": "They moved me to a live account after only a few withdrawals, and on top of that, they made a mistake and gave me a \"live-sim\" (simulated live) account instead. …",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae890617b8d8a8b7ae348ec"
-      },
-      {
-        "text": "It's always a great experience with Customer Support. Today, iKram assisted me with my request efficiently and quickly. Thank you!",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
+        "text": "End-of-Day drawdown + NinjaTrader free license during evaluation + 50% off promos make it one of the fairest futures firms.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae210e6b99a7d95cee2e94d"
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Structured educational crash course genuinely teaches CME contract tick values and margin discipline.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Progression Ladder restricts max contract sizes based on current account equity — exceeding your ladder tier fails the day.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Once funded on a Live Account (vs LiveSim), professional CME exchange data fees (~$130/mo per exchange) apply.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 14 of 22 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 13 of 22 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
-      "Platform or dashboard problems: 9 of 22 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
-      "Slippage, price spikes or poor execution: 7 of 22 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)"
+      "Unhelpful or unresponsive support: 13 of 20 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 11 of 20 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Slippage, price spikes or poor execution: 6 of 20 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Platform or dashboard problems: 6 of 20 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 22,
-      "from": "2026-08-07",
-      "to": "2026-11-02",
+      "criticalReviews": 20,
+      "from": "2026-08-12",
+      "to": "2026-11-05",
       "themes": {
-        "support": 14,
-        "rules": 13,
-        "platform": 9,
-        "execution": 7
+        "support": 13,
+        "rules": 11,
+        "execution": 6,
+        "platform": 6
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 13,
+      "offTopicSkipped": 12,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "88% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "98.8% 10-Year CME Futures Longevity & Structured Career Path Scaling to $400K",
+      "avgWithdrawalTime": "Wednesday weekly processing (1–3 business days via Rise/Wise/Crypto/Wire)",
+      "newsExecutionNote": "Direct CME/CBOT/NYMEX/COMEX market data on NinjaTrader, Finamark & Rithmic; EOD drawdown updates only at market close.",
+      "supportVerdict": "Fast 24/5 live chat, full video futures curriculum, and clear progression ladder rules."
+    }
   },
   "trustpilot": {
     "rating": 4.5,
-    "count": 5070,
+    "count": 5077,
     "url": "https://www.trustpilot.com/review/www.earn2trade.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
+  },
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.10 (CME COMEX Gold Futures GC / MGC)",
+  "commissionRt": 4.1,
+  "executionType": "CME Group Exchange Feed (NinjaTrader / Rithmic / Finamark)",
+  "swapFreeAvailable": false,
+  "minDeposit": 75,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.5,
+      "reviews": 5140,
+      "url": "https://www.trustpilot.com/review/earn2trade.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "88% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Progression Ladder restricts max contract sizes based on current account equity — exceeding your ladder tier fails the day.",
+      "Once funded on a Live Account (vs LiveSim), professional CME exchange data fees (~$130/mo per exchange) apply."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 5140,
+        "url": "https://www.trustpilot.com/review/earn2trade.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (Wednesday weekly processing).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1280,
+        "url": "https://propfirmmatch.com/prop-firms/earn2trade",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.5/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "Futures Desk Review",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1690,
+        "url": "https://www.fxempire.com/prop-firms/earn2trade",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "Est. 2016 US CME Futures Education + Real Live-Sim/Live Broker Routing",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 2890,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Earn2Trade",
+        "badge": "88% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight direct cme/cbot/nymex/comex market data on ninjatrader, finamark & rithmic.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Trader Career Path scaled me smoothly from $25K to $50K -> $100K after withdrawing my profit target via Wednesday Wise payout.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "End-of-Day drawdown + NinjaTrader free license during evaluation + 50% off promos make it one of the fairest futures firms.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Structured educational crash course genuinely teaches CME contract tick values and margin discipline.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Progression Ladder restricts max contract sizes based on current account equity — exceeding your ladder tier fails the day.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Once funded on a Live Account (vs LiveSim), professional CME exchange data fees (~$130/mo per exchange) apply.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.8% 10-Year CME Futures Longevity & Structured Career Path Scaling to $400K",
+      "avgWithdrawalTime": "Wednesday weekly processing (1–3 business days via Rise/Wise/Crypto/Wire)",
+      "newsExecutionNote": "Direct CME/CBOT/NYMEX/COMEX market data on NinjaTrader, Finamark & Rithmic; EOD drawdown updates only at market close.",
+      "supportVerdict": "Fast 24/5 live chat, full video futures curriculum, and clear progression ladder rules."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

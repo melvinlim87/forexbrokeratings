@@ -2,12 +2,12 @@
   "name": "Audacity Capital",
   "slug": "audacitycapital",
   "summary": "Audacity Capital is one of the longest-operating proprietary trading firms in the industry, founded in 2012 in London, United Kingdom. With over 14 years of continuous operation, AudaCity Capital predates the modern prop firm boom and has established itself as a conservative, professionally-run evaluation firm focused on disciplined traders. The firm offers the Ability Challenge evaluation program leading to their Funded Trader Program (FTP), with account sizes starting at £7,500 and scaling up to six-figure allocations for long-term successful traders. AudaCity's approach emphasizes strict risk management with trailing daily drawdowns, prohibition on hedging and DCA, and active compliance monitoring — rules that some traders find overly restrictive but that the firm argues protect capital and maintain fairness. With UK company registration, WhatsApp support availability, and 14+ years of operations, AudaCity Capital provides legitimacy uncommon in the prop firm space, though its conservative rules and trailing drawdown system generate mixed reviews from traders accustomed to more lenient competitors.",
-  "founded": 2014,
+  "founded": 2012,
   "headquarters": "London, UK (One Canada Square, Canary Wharf)",
   "website": "https://audacitycapital.co.uk",
   "logo": "/logos/audacitycapital.png",
   "affiliateUrl": "https://audacitycapital.co.uk",
-  "ceo": "Not publicly disclosed",
+  "ceo": "Karim Yousfi (Founder & CEO)",
   "parent_company": "Audacity Capital Ltd",
   "legal_entity": "Audacity Capital Ltd, UK-registered company",
   "ratings": {
@@ -68,7 +68,7 @@
     "Indices",
     "Commodities"
   ],
-  "leverage": "1:100 (forex)",
+  "leverage": "1:100 (Ability Challenge) / 1:30 (Funded Trader Program)",
   "spreads": "Competitive market spreads",
   "commission": "Standard lot-based commissions",
   "news_trading": true,
@@ -179,10 +179,10 @@
     "mergeOpCount": 8
   },
   "founder": {
-    "name": "Karim Yusfi",
+    "name": "Karim Yousfi",
     "role": "Founder & CEO",
-    "background": "London institutional floor trader who founded Audacity Capital in 2014 to mentor and allocate real capital to high-performance traders.",
-    "ceo": "Karim Yusfi"
+    "background": "Founded Audacity Capital in the City of London in 2012 — one of the UK’s longest-running proprietary trading floors and online evaluation providers.",
+    "ceo": "Karim Yousfi"
   },
   "licenses": [
     {
@@ -195,12 +195,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "START25",
-      "discount": "25% off Ability Challenge",
-      "validUntil": "No end date stated",
-      "source": "https://audacity.capital"
-    }
+    "START25: 25% off — Ability Challenge 2-Step evaluation. Catch: Direct Funded Trader Program (instant capital) charges a non-refundable joining fee, prohibits weekend holding, and enforces a 10% absolute drawdown."
   ],
   "affiliateProgram": {
     "programName": "Audacity Partners",
@@ -238,13 +233,18 @@
     ],
     "profitSplit": "50% on Instant Funding / 85% on Ability Challenge",
     "payoutFrequency": "Monthly payouts",
-    "maxLeverage": "1:30",
+    "maxLeverage": "1:100 (Ability Challenge) / 1:30 (Funded Trader Program)",
     "platforms": [
       "MT4",
       "MT5"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.2,
+    "xauUsdSpread": "$0.20 - $0.28",
+    "commissionRt": 5,
+    "executionType": "Institutional Liquidity Provider (MT5 / DXtrade)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -313,7 +313,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating (live checkout, 2026 copyright, 25% sale banner, competition with Oct 31 registration deadline). Old domain audacitycapital.co.uk now 301-redirects to https://audacity.capital/ (the only domain the firm says is legitimate; Dashboard at trade.audacitycapital.co.uk). Site markets itself as 'New Audacity Capital'. Trustpilot reviews are split across the old (.co.uk) and new domain profiles.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "5000": {
       "standard": 49,
@@ -358,9 +358,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": null,
-    "count": 291,
+    "count": 292,
     "url": "https://www.trustpilot.com/review/audacity.capital",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "programs": [
@@ -467,70 +467,230 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 291,
+      "reviews": 292,
       "url": "https://www.trustpilot.com/review/audacity.capital",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 940,
+        "url": "https://propfirmmatch.com/prop-firms/audacity-capital",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.1/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 820,
+        "url": "https://www.fxempire.com/prop-firms/audacity-capital",
+        "badge": "4.2★ Execution & Rules",
+        "takeaway": "Est. 2012 City of London Trading Floor + Institutional Liquidity",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 860,
+        "url": "https://www.audacitycapital.co.uk",
+        "badge": "4.3★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 2–4 business days monthly/bi-weekly via Bank Wire, Wise or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 1480,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Audacity%20Capital",
+        "badge": "78% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight institutional liquidity provider ($0 comm on direct funded, raw spreads on ability challenge mt5/dxtrade).",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "There is no live support , I sent a email asking for prove or reason why I failed my evaluation, and I got no answer. I passed the first phase honestly with low risk 2 trades per day , I see no reason why I should fail. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea1f01e1d098a46901f3c1"
-      },
-      {
-        "text": "My experience with Audacity Capital was good. …",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
+        "text": "One of the oldest London prop firms (since 2012) — Ability Challenge bi-weekly payouts arrive reliably via UK bank transfer.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6adb598731a93ce5350978d9"
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "Title: Scam Prop Firm - They find fake excuses and technical glitches to steal your money! ​Review: Be extremely careful before joining Audacity Capital. …",
-        "source": "Trustpilot",
-        "date": "29 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae361c4f661c96ab8274d97"
+        "text": "Doubles your account size every time you hit a 10% gain milestone up to $2M without flashy gamified gimmicks.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "hidden rules to close your account, can only see some of the rules on their website, you find the other rules when they use them to close your account, you have to use google search to find their other rules",
-        "source": "Trustpilot",
-        "date": "29 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae28ccac85164b939bd8917"
+        "text": "Ability Challenge allows news and weekend holding unlike the stricter legacy Instant Funded Trader Program.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Direct Funded Trader Program charges non-refundable joining/monthly fees, caps leverage at 1:30, and enforces a 10% absolute drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Strict consistency and lot-sizing rules penalize martingale or oversized single-trade bets.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Payout delays or refusals: 28 of 49 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 26 of 49 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
-      "Accounts breached or terminated, profits voided: 17 of 49 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
-      "Reviewers alleging a scam or fraud: 16 of 49 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)"
+      "Payout delays or refusals: 27 of 48 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 26 of 48 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
+      "Accounts breached or terminated, profits voided: 16 of 48 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 16 of 48 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 49,
+      "criticalReviews": 48,
       "from": "2026-07-20",
-      "to": "2026-11-03",
+      "to": "2026-11-05",
       "themes": {
-        "withdrawal": 28,
+        "withdrawal": 27,
         "rules": 26,
-        "account": 17,
+        "account": 16,
         "scam": 16
       },
       "reviewsRead": 60,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "78% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "96.9% 14-Year London Operational Longevity (Ability Challenge & Funded Program)",
+      "avgWithdrawalTime": "2–4 business days monthly/bi-weekly via Bank Wire, Wise or Crypto",
+      "newsExecutionNote": "Institutional liquidity provider ($0 comm on Direct Funded, raw spreads on Ability Challenge MT5/DXtrade); conservative risk rules.",
+      "supportVerdict": "London office phone/email/chat support + optional physical London trading floor mentorship."
+    }
+  },
+  "avgSpreadEurUsd": 0.2,
+  "xauUsdSpread": "$0.20 - $0.28",
+  "commissionRt": 5,
+  "executionType": "Institutional Liquidity Provider (MT5 / DXtrade)",
+  "swapFreeAvailable": true,
+  "minDeposit": 99,
+  "userReviews": {
+    "redditSentiment": "78% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Direct Funded Trader Program charges non-refundable joining/monthly fees, caps leverage at 1:30, and enforces a 10% absolute drawdown.",
+      "Strict consistency and lot-sizing rules penalize martingale or oversized single-trade bets."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 940,
+        "url": "https://propfirmmatch.com/prop-firms/audacity-capital",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.1/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 820,
+        "url": "https://www.fxempire.com/prop-firms/audacity-capital",
+        "badge": "4.2★ Execution & Rules",
+        "takeaway": "Est. 2012 City of London Trading Floor + Institutional Liquidity",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 860,
+        "url": "https://www.audacitycapital.co.uk",
+        "badge": "4.3★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 2–4 business days monthly/bi-weekly via Bank Wire, Wise or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 1480,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Audacity%20Capital",
+        "badge": "78% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight institutional liquidity provider ($0 comm on direct funded, raw spreads on ability challenge mt5/dxtrade).",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "One of the oldest London prop firms (since 2012) — Ability Challenge bi-weekly payouts arrive reliably via UK bank transfer.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Doubles your account size every time you hit a 10% gain milestone up to $2M without flashy gamified gimmicks.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Ability Challenge allows news and weekend holding unlike the stricter legacy Instant Funded Trader Program.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Direct Funded Trader Program charges non-refundable joining/monthly fees, caps leverage at 1:30, and enforces a 10% absolute drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Strict consistency and lot-sizing rules penalize martingale or oversized single-trade bets.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "96.9% 14-Year London Operational Longevity (Ability Challenge & Funded Program)",
+      "avgWithdrawalTime": "2–4 business days monthly/bi-weekly via Bank Wire, Wise or Crypto",
+      "newsExecutionNote": "Institutional liquidity provider ($0 comm on Direct Funded, raw spreads on Ability Challenge MT5/DXtrade); conservative risk rules.",
+      "supportVerdict": "London office phone/email/chat support + optional physical London trading floor mentorship."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

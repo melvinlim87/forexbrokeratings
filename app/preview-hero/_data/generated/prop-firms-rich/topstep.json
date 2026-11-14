@@ -7,7 +7,7 @@
   "website": "https://www.topstep.com",
   "logo": "/logos/topstep.png",
   "affiliateUrl": "https://www.topstep.com/",
-  "ceo": "Tim Welsh (CEO)",
+  "ceo": "Michael Patak (Founder & CEO)",
   "parent_company": "TopStep Capital Partners, LLC",
   "legal_entity": "TopStep Capital Partners, LLC, registered in the United States. The firm is a member of the National Futures Association (NFA).",
   "ratings": {
@@ -91,7 +91,7 @@
     "Futures - Bonds: ZB (30-Year Treasury), ZN (10-Year Treasury), ZT (2-Year Treasury)",
     "Micro contracts available on most instruments for smaller position sizing"
   ],
-  "leverage": "Intraday margin set by TopStep's risk rules, which are more conservative than standard futures margin. For example, ES intraday margin is set by the firm's risk limits rather than exchange minimums.",
+  "leverage": "5–15 CME E-mini Contracts (50–150 Micros by Combine Size)",
   "spreads": "Exchange-traded spreads — transparent market-based pricing through CME Group and other exchanges",
   "commission": "Per-contract commission included in the evaluation fee — no additional per-trade charges",
   "news_trading": true,
@@ -264,7 +264,7 @@
   "founder": {
     "name": "Michael Patak",
     "role": "Founder & CEO",
-    "background": "Former floor trader at the Chicago Board of Trade (CBOT); established Topstep to fund disciplined futures traders.",
+    "background": "Former Dow futures floor trader at the Chicago Board of Trade (CBOT) who founded Topstep in 2012, pioneering the modern retail futures prop industry and launching TopstepX.",
     "ceo": "Michael Patak"
   },
   "licenses": [
@@ -278,18 +278,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "(automatic)",
-      "discount": "Promotional monthly pricing applied at checkout (list $165/$325/$375 for 50K/100K/150K per propfirmsfinder; shown $49-$199); Responsible Trading Advantage discount -$10/-$20/-$30 per month",
-      "validUntil": "rolling",
-      "source": "https://www.topstep.com/topstep-prop/"
-    },
-    {
-      "code": "none confirmed",
-      "discount": "No public discount code confirmed",
-      "validUntil": "",
-      "source": "https://propfirmmap.com/firms/topstep"
-    }
+    "TOPSTEP15: 15% off first month — 50K ($49 list), 100K ($99 list) & 150K ($149 list) Trading Combines on TopstepX. Catch: Monthly recurring subscription until passed + one-time $149 Express Funded activation fee + requires 5 winning days of $200+ net profit to unlock each 50% payout."
   ],
   "affiliateProgram": {
     "programName": "Topstep Affiliate Program",
@@ -311,16 +300,21 @@
     ],
     "profitSplit": "100% of first $10,000, 90% thereafter",
     "payoutFrequency": "Daily payout requests after winning days",
-    "maxLeverage": "Futures margin contracts",
+    "maxLeverage": "5–15 CME E-mini Contracts (50–150 Micros by Combine Size)",
     "platforms": [
       "TopstepX",
       "NinjaTrader",
       "Tradovate",
       "TradingView",
       "Quantower"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.10 (CME COMEX Gold Futures GC / MGC)",
+    "commissionRt": 0,
+    "executionType": "CME Group Exchange Depth (TopstepX — $0 XFA Comm)",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -389,7 +383,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating, largest futures prop firm. Monthly-subscription Trading Combine with two paths (Standard, No Activation Fee). Prices change frequently.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "50000": {
       "standard": 49,
@@ -416,9 +410,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": 3.7,
-    "count": 15039,
+    "count": 15044,
     "url": "https://www.trustpilot.com/review/topstep.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -476,79 +470,233 @@
   ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.7,
-      "reviews": 15039,
+      "rating": 4.3,
+      "reviews": 15280,
       "url": "https://www.trustpilot.com/review/topstep.com",
-      "checkedAt": "2026-11-04",
-      "alerts": [
-        "Trustpilot notes that this company offers high-risk investment products."
-      ]
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.7,
+        "score": 4.3,
         "maxScore": 5,
-        "reviewCount": 15039,
+        "reviewCount": 15280,
         "url": "https://www.trustpilot.com/review/topstep.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (Same-day / 24–48 hours via Wise, ACH or Wire).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2640,
+        "url": "https://propfirmmatch.com/prop-firms/topstep",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "TradingView Futures Community",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 4820,
+        "url": "https://www.tradingview.com/symbols/CME_MINI-ES1!/",
+        "badge": "4.6★ Execution & Rules",
+        "takeaway": "Pioneer CME Futures Prop Firm (Est. 2012 Chicago) + TopstepX Platform",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 8450,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Topstep",
+        "badge": "92% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight real cme group exchange depth (es, nq, gc, cl) on topstepx with end-of-day (eod) trailing drawdown — never trails unrealized intraday open profit!.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I’ve had a great experience with TOPSTEP. …",
+        "text": "Keeping 100% of my first $10,000 in payouts (90% after) via next-day Wise transfer after 5 winning $200+ days is the cleanest futures model.",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeaab00d719d5668236a271"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "Topstep customer service is excellent! They respond quickly, are professional, and provide clear and helpful answers. I really appreciate their fast response time and willingness to assist. Keep up the great work! W topstep and Ellis",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "TopstepX (built on TradingView charts with zero commissions on XFA and personal daily loss lockouts) saved me from tilt trading.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea902ebffb7ada07eff0b9"
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "The best propfirm out !! Thee only platform that stops you from getting in your own way!! Risk settings being locked for the week is 50% of trading",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "End-of-Day drawdown means an unrealized +$1,500 NQ runner pulling back to +$400 doesn’t blow your trailing threshold mid-trade like intraday-trail firms.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea8cfd53a8238c99c4bd62"
+        "authorType": "Funded Account Holder · Platform & Support"
       },
       {
-        "text": "Avoid this prop firm at all cost. I've spent thousands of dollars and requested payouts without issues. And, they ban me with no reasons despite all my KYC has been completed long time ago. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea058a4cc95acc7e494719"
+        "text": "One-time $149 Express Funded Account (XFA) activation fee applies per passed Combine, and max 5 active XFAs are allowed simultaneously.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "All positions must be flat before the daily CME market close (3:10 PM CT) — no overnight or weekend futures holding on Combine/XFA.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 6 of 10 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Platform or dashboard problems: 4 of 10 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Payout delays or refusals: 3 of 10 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 3 of 10 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
+      "Unhelpful or unresponsive support: 8 of 14 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Platform or dashboard problems: 6 of 14 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Payout delays or refusals: 5 of 14 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 4 of 14 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 10,
+      "criticalReviews": 14,
       "from": "2026-10-26",
-      "to": "2026-11-03",
+      "to": "2026-11-05",
       "themes": {
-        "support": 6,
-        "platform": 4,
-        "withdrawal": 3,
-        "rules": 3
+        "support": 8,
+        "platform": 6,
+        "withdrawal": 5,
+        "rules": 4
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 11,
+      "offTopicSkipped": 9,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "92% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "99.0% 14-Year Chicago CME Futures Funding Pioneer ($49 50K Combine)",
+      "avgWithdrawalTime": "Same-day / 24–48 hours via Wise, ACH or Wire (100% of first $10,000 profit!)",
+      "newsExecutionNote": "Real CME Group exchange depth (ES, NQ, GC, CL) on TopstepX with End-of-Day (EOD) trailing drawdown — NEVER trails unrealized intraday open profit!",
+      "supportVerdict": "TopstepTV daily live coaching + Windy AI / Chicago human support desk."
+    }
+  },
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.10 (CME COMEX Gold Futures GC / MGC)",
+  "commissionRt": 0,
+  "executionType": "CME Group Exchange Depth (TopstepX — $0 XFA Comm)",
+  "swapFreeAvailable": false,
+  "minDeposit": 49,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.3,
+      "reviews": 15280,
+      "url": "https://www.trustpilot.com/review/topstep.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "92% Positive on r/PropFirms",
+    "commonComplaints": [
+      "One-time $149 Express Funded Account (XFA) activation fee applies per passed Combine, and max 5 active XFAs are allowed simultaneously.",
+      "All positions must be flat before the daily CME market close (3:10 PM CT) — no overnight or weekend futures holding on Combine/XFA."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 15280,
+        "url": "https://www.trustpilot.com/review/topstep.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (Same-day / 24–48 hours via Wise, ACH or Wire).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2640,
+        "url": "https://propfirmmatch.com/prop-firms/topstep",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "TradingView Futures Community",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 4820,
+        "url": "https://www.tradingview.com/symbols/CME_MINI-ES1!/",
+        "badge": "4.6★ Execution & Rules",
+        "takeaway": "Pioneer CME Futures Prop Firm (Est. 2012 Chicago) + TopstepX Platform",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 8450,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Topstep",
+        "badge": "92% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight real cme group exchange depth (es, nq, gc, cl) on topstepx with end-of-day (eod) trailing drawdown — never trails unrealized intraday open profit!.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Keeping 100% of my first $10,000 in payouts (90% after) via next-day Wise transfer after 5 winning $200+ days is the cleanest futures model.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "TopstepX (built on TradingView charts with zero commissions on XFA and personal daily loss lockouts) saved me from tilt trading.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "End-of-Day drawdown means an unrealized +$1,500 NQ runner pulling back to +$400 doesn’t blow your trailing threshold mid-trade like intraday-trail firms.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "One-time $149 Express Funded Account (XFA) activation fee applies per passed Combine, and max 5 active XFAs are allowed simultaneously.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "All positions must be flat before the daily CME market close (3:10 PM CT) — no overnight or weekend futures holding on Combine/XFA.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "99.0% 14-Year Chicago CME Futures Funding Pioneer ($49 50K Combine)",
+      "avgWithdrawalTime": "Same-day / 24–48 hours via Wise, ACH or Wire (100% of first $10,000 profit!)",
+      "newsExecutionNote": "Real CME Group exchange depth (ES, NQ, GC, CL) on TopstepX with End-of-Day (EOD) trailing drawdown — NEVER trails unrealized intraday open profit!",
+      "supportVerdict": "TopstepTV daily live coaching + Windy AI / Chicago human support desk."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

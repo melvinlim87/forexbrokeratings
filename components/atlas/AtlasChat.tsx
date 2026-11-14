@@ -182,7 +182,7 @@ export default function AtlasChat() {
           <header className="flex items-center justify-between gap-3 border-b border-atl-line px-4 py-3">
             <div>
               <h2 id="atlas-ai-title" className="text-[16px] font-semibold text-atl-ice">Atlas AI</h2>
-              <p className="text-[12.5px] text-atl-steel">
+              <p className="text-[13px] text-atl-steel">
                 {quota
                   ? `${quota.tier === 'member' ? (user?.name ? `${user.name}, ` : 'Member, ') : 'Guest, '}${left} of ${quota.limit} questions left today`
                   : 'Answers from our verified registry'}
@@ -213,14 +213,14 @@ export default function AtlasChat() {
                 ? <div key={i} className="ml-8 rounded-[10px] border border-atl-line bg-white/[0.04] px-3 py-2 text-atl-ice">{m.content}</div>
                 : (
                   <div key={i}>
-                    {m.note && <p className="mb-1.5 text-[12.5px] text-atl-amber">{m.note}</p>}
+                    {m.note && <p className="mb-1.5 text-[13px] text-atl-amber">{m.note}</p>}
                     <Rich text={m.content} />
                     {m.gate === 'signup' && (
                       <button type="button" onClick={() => openAuthModal('ai-limit')} className="mt-3 flex h-10 w-full items-center justify-center rounded-lg bg-atl-arc text-[14.5px] font-semibold text-atl-void">Create free account</button>
                     )}
                     {!!m.sources?.length && (
                       <div className="mt-2 flex flex-wrap gap-1.5">
-                        {m.sources.map((s) => <Link key={s.href} href={s.href} className="rounded-md border border-atl-line px-2 py-0.5 text-[12.5px] text-[#B3C3D6] hover:border-atl-arc hover:text-atl-ice">{s.label}</Link>)}
+                        {m.sources.map((s) => <Link key={s.href} href={s.href} className="rounded-md border border-atl-line px-2 py-0.5 text-[13px] text-[#B3C3D6] hover:border-atl-arc hover:text-atl-ice">{s.label}</Link>)}
                       </div>
                     )}
                   </div>
@@ -242,7 +242,7 @@ export default function AtlasChat() {
               />
               <button type="submit" disabled={!q.trim() || busy} className="atl-send h-10 w-10" aria-label="Send"><ArrowUp className="h-5 w-5" /></button>
             </div>
-            <p className="mt-2 text-[11.5px] leading-snug text-atl-steel">Answers come from our verified registry. AI can still make mistakes: check the review and the regulator&apos;s register before you deposit. Not financial advice.</p>
+            <p className="mt-2 text-[13px] leading-snug text-atl-steel">Answers come from our verified registry. AI can still make mistakes: check the review and the regulator&apos;s register before you deposit. Not financial advice.</p>
           </form>
         </section>
       )}

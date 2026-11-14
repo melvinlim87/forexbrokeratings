@@ -37,7 +37,7 @@ const rows: CompareRow[] = [
   {
     label: 'Best For',
     icon: <Zap className="h-3.5 w-3.5 text-yellow-500" />,
-    getter: (b) => <span className="text-xs font-medium text-blue-600 dark:text-blue-400">{b.bestFor}</span>,
+    getter: (b) => <span className="text-[13px] font-medium text-blue-600 dark:text-blue-400">{b.bestFor}</span>,
   },
   {
     label: 'Min Deposit',
@@ -67,7 +67,7 @@ const rows: CompareRow[] = [
     getter: (b) => (
       <div className="flex flex-wrap gap-1">
         {b.platforms.slice(0, 3).map(p => (
-          <span key={p} className="text-xs px-1.5 py-0.5 bg-gray-100 dark:bg-gray-800 rounded text-gray-600 dark:text-gray-400">{p}</span>
+          <span key={p} className="text-[13px] px-1.5 py-0.5 bg-gray-100 dark:bg-gray-800 rounded text-gray-600 dark:text-gray-400">{p}</span>
         ))}
       </div>
     ),
@@ -78,10 +78,10 @@ const rows: CompareRow[] = [
     getter: (b) => (
       <div className="flex flex-wrap gap-1">
         {b.regulations.slice(0, 3).map(r => (
-          <span key={r} className="text-xs font-medium px-1.5 py-0.5 bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 rounded">{r}</span>
+          <span key={r} className="text-[13px] font-medium px-1.5 py-0.5 bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 rounded">{r}</span>
         ))}
         {b.regulations.length > 3 && (
-          <span className="text-xs text-gray-400">+{b.regulations.length - 3}</span>
+          <span className="text-[13px] text-gray-400">+{b.regulations.length - 3}</span>
         )}
       </div>
     ),
@@ -102,7 +102,7 @@ export default function QuickCompareWidget() {
     <section className="py-8 bg-white dark:bg-gray-950">
       <div className="container mx-auto px-4">
         <div className="text-center mb-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs font-medium mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-[13px] font-medium mb-3">
             <ArrowLeftRight className="h-3.5 w-3.5" />
             Quick Compare
           </div>
@@ -130,7 +130,7 @@ export default function QuickCompareWidget() {
                   </div>
                   <div className="flex-1 text-left">
                     <div className="text-sm font-semibold text-gray-900 dark:text-white">{selected.name}</div>
-                    <div className="text-xs text-gray-500">{selected.bestFor}</div>
+                    <div className="text-[13px] text-gray-500">{selected.bestFor}</div>
                   </div>
                   <ChevronDown className={cn('h-4 w-4 text-gray-400 transition-transform', isOpen && 'rotate-180')} />
                 </button>
@@ -156,11 +156,11 @@ export default function QuickCompareWidget() {
                             <Image src={b.logo} alt={b.name} fill className="object-contain" unoptimized />
                           </div>
                           <div className="flex-1 min-w-0">
-                            <div className="text-xs font-medium text-gray-900 dark:text-white truncate">{b.name}</div>
-                            <div className="text-xs text-gray-400 truncate">{b.bestFor}</div>
+                            <div className="text-[13px] font-medium text-gray-900 dark:text-white truncate">{b.name}</div>
+                            <div className="text-[13px] text-gray-400 truncate">{b.bestFor}</div>
                           </div>
                           <span className={cn(
-                            'text-xs font-bold',
+                            'text-[13px] font-bold',
                             b.rating >= 9 ? 'text-emerald-600' : b.rating >= 8 ? 'text-blue-600' : 'text-amber-600'
                           )}>{b.rating}</span>
                         </button>
@@ -191,7 +191,7 @@ export default function QuickCompareWidget() {
                     </div>
                     <span className="text-sm font-bold text-gray-900 dark:text-white group-hover:text-blue-600 transition-colors">{broker1.name}</span>
                     {broker1.rating >= broker2.rating && (
-                      <Badge className="mt-1 bg-emerald-500 text-white text-xs px-1.5 py-0">★ Top Pick</Badge>
+                      <Badge className="mt-1 bg-emerald-500 text-white text-[13px] px-1.5 py-0">★ Top Pick</Badge>
                     )}
                   </div>
                 </Link>
@@ -204,7 +204,7 @@ export default function QuickCompareWidget() {
                     </div>
                     <span className="text-sm font-bold text-gray-900 dark:text-white group-hover:text-blue-600 transition-colors">{broker2.name}</span>
                     {broker2.rating > broker1.rating && (
-                      <Badge className="mt-1 bg-emerald-500 text-white text-xs px-1.5 py-0">★ Top Pick</Badge>
+                      <Badge className="mt-1 bg-emerald-500 text-white text-[13px] px-1.5 py-0">★ Top Pick</Badge>
                     )}
                   </div>
                 </Link>
@@ -222,7 +222,7 @@ export default function QuickCompareWidget() {
               >
                 <div className="px-4 py-3 flex items-center gap-1.5">
                   {row.icon}
-                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{row.label}</span>
+                  <span className="text-[13px] font-medium text-gray-600 dark:text-gray-400">{row.label}</span>
                 </div>
                 <div className="px-4 py-3 text-center border-x border-gray-200/50 dark:border-gray-800/50">
                   {row.getter(broker1)}
@@ -241,7 +241,7 @@ export default function QuickCompareWidget() {
                   <Button size="sm" className="w-full max-w-[140px] bg-blue-600 hover:bg-blue-700 text-white" asChild>
                     <a href={broker1.affiliateUrl} target="_blank" rel="noopener noreferrer sponsored">Visit {broker1.name}</a>
                   </Button>
-                  <Link href={`/broker/${broker1.slug}`} className="text-xs text-blue-600 dark:text-blue-400 hover:underline">
+                  <Link href={`/broker/${broker1.slug}`} className="text-[13px] text-blue-600 dark:text-blue-400 hover:underline">
                     Full Review →
                   </Link>
                 </div>
@@ -251,7 +251,7 @@ export default function QuickCompareWidget() {
                   <Button size="sm" className="w-full max-w-[140px] bg-blue-600 hover:bg-blue-700 text-white" asChild>
                     <a href={broker2.affiliateUrl} target="_blank" rel="noopener noreferrer sponsored">Visit {broker2.name}</a>
                   </Button>
-                  <Link href={`/broker/${broker2.slug}`} className="text-xs text-blue-600 dark:text-blue-400 hover:underline">
+                  <Link href={`/broker/${broker2.slug}`} className="text-[13px] text-blue-600 dark:text-blue-400 hover:underline">
                     Full Review →
                   </Link>
                 </div>

@@ -47,7 +47,7 @@ const INSTRUMENT_LABEL: Record<string, string> = { forex: 'Forex', indices: 'Ind
 
 function Src({ url, at, label = 'Source' }: { url: string; at?: string; label?: string }) {
   return (
-    <span className="ml-2 inline-flex items-center gap-1.5 whitespace-nowrap text-[12px] text-atl-steel">
+    <span className="ml-2 inline-flex items-center gap-1.5 whitespace-nowrap text-[13px] text-atl-steel">
       {at && <span className="tnum">{fmt(at)}</span>}
       <a href={url} target="_blank" rel="noopener noreferrer nofollow" className="ph-focus-ring inline-flex items-center gap-0.5 text-atl-arc underline-offset-2 hover:underline">
         {label} <ExternalLink className="h-3 w-3" aria-hidden />
@@ -130,7 +130,7 @@ function AccountTypes({ e, name }: { e: ResearchEnrichment; name: string }) {
               </tbody>
             </table>
           </div>
-          <p className="mt-2 text-[12px] text-atl-steel">Account table<Src url={at!.source} at={at!.checkedAt} /></p>
+          <p className="mt-2 text-[13px] text-atl-steel">Account table<Src url={at!.source} at={at!.checkedAt} /></p>
         </>
       )}
       {(counts.length > 0 || classes || plat) && (
@@ -202,7 +202,7 @@ function TradingEnvironment({ e }: { e: ResearchEnrichment }) {
               </tbody>
             </table>
           </div>
-          <p className="mt-2 text-[12px] text-atl-steel">Leverage table<Src url={ml.source} at={ml.checkedAt} /></p>
+          <p className="mt-2 text-[13px] text-atl-steel">Leverage table<Src url={ml.source} at={ml.checkedAt} /></p>
         </div>
       )}
     </Card>
@@ -235,8 +235,8 @@ function Promotions({ e, name }: { e: ResearchEnrichment; name: string }) {
         {list.map((p, i) => (
           <li key={i} className="rounded-2xl border border-atl-line bg-white/[0.02] p-4">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-atl-arc/10 px-2 py-0.5 text-[12px] font-semibold text-atl-arc">{PROMO_LABEL[p.type] || 'Offer'}</span>
-              {p.validUntil && <span className="text-[12px] text-atl-steel">{/^\d{4}-\d{2}/.test(p.validUntil) ? `Until ${fmt(p.validUntil)}` : p.validUntil}</span>}
+              <span className="rounded-full bg-atl-arc/10 px-2 py-0.5 text-[13px] font-semibold text-atl-arc">{PROMO_LABEL[p.type] || 'Offer'}</span>
+              {p.validUntil && <span className="text-[13px] text-atl-steel">{/^\d{4}-\d{2}/.test(p.validUntil) ? `Until ${fmt(p.validUntil)}` : p.validUntil}</span>}
             </div>
             <h3 className="mt-2 text-[15.5px] font-semibold leading-snug text-atl-ice ![font-family:var(--font-atlas)]">{p.title}</h3>
             {p.terms && <p className="mt-1.5 text-[14px] leading-relaxed text-atl-ice/90">{p.terms}</p>}
@@ -244,7 +244,7 @@ function Promotions({ e, name }: { e: ResearchEnrichment; name: string }) {
               {p.eligible && <div><dt className="inline text-atl-steel">Who can join: </dt><dd className="inline text-atl-ice">{p.eligible}</dd></div>}
               {p.excluded && <div><dt className="inline text-atl-steel">Not for: </dt><dd className="inline text-atl-amber">{p.excluded}</dd></div>}
             </dl>
-            <p className="mt-2 text-[12px] text-atl-steel">Checked<Src url={p.source} at={p.checkedAt} label="Terms" /></p>
+            <p className="mt-2 text-[13px] text-atl-steel">Checked<Src url={p.source} at={p.checkedAt} label="Terms" /></p>
           </li>
         ))}
       </ul>
@@ -295,7 +295,7 @@ function News({ items, name }: { items: NewsItem[]; name: string }) {
           const t = NEWS_LABEL[n.type] ?? { label: 'News', tone: 'plain' as const };
           return (
             <li key={i} className="py-3 first:pt-0 last:pb-0">
-              <div className="flex flex-wrap items-center gap-2 text-[12px]">
+              <div className="flex flex-wrap items-center gap-2 text-[13px]">
                 <span className="tnum text-atl-steel">{fmt(n.date)}</span>
                 <span className={`rounded px-1.5 py-0.5 font-semibold ${TONE[t.tone]}`}>{t.label}</span>
               </div>
@@ -303,7 +303,7 @@ function News({ items, name }: { items: NewsItem[]; name: string }) {
                 <a href={n.url} target="_blank" rel="noopener noreferrer nofollow" className="ph-focus-ring hover:underline">{n.headline}</a>
               </h3>
               {n.summary && <p className="mt-0.5 text-[14px] leading-relaxed text-atl-ice/85">{n.summary}</p>}
-              <p className="mt-1 text-[12px] text-atl-steel">{n.publisher}<Src url={n.url} at={n.checkedAt} label="Read" /></p>
+              <p className="mt-1 text-[13px] text-atl-steel">{n.publisher}<Src url={n.url} at={n.checkedAt} label="Read" /></p>
             </li>
           );
         })}

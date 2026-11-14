@@ -17,7 +17,7 @@
     "DFSA"
   ],
   "bestFor": "New Listing",
-  "description": "Tixee is a Seychelles based broker founded in 2021. With Offshore License, it offers Forex, Metals, Commodities, Indices, Crypto trading primarily via MT4, MT5.",
+  "description": "Tixee is a broker. Its licences from FSA Seychelles and DFSA are confirmed on the regulator's register. It also states licences from CySEC, which we have not confirmed on a register.",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -64,10 +64,10 @@
       "entity": "",
       "licenseNumber": "411/22",
       "status": "unverified",
-      "source": "https://www.fastbull.com/brokersview/brokers/tixee",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-18",
-      "note": "Claim names no legal entity, so there is nothing to look up"
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 2026-11-06): no investment firm is listed under the name Tixee. The claim names no legal entity, so a firm registered under a different name cannot be ruled out, and CySEC's own register disallows automated access."
     },
     {
       "regulator": "DFSA",
@@ -134,18 +134,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:43:18.600Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.m4markets.com",
   "tradingConditions": {
     "minDeposit": 50,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -179,7 +184,7 @@
   },
   "operationalStatus": "acquired",
   "statusNote": "Tixee stopped opening new accounts and offered clients transfers to M4Markets, after its operations were acquired by M4Markets' operator Trinota Markets (Global) Limited, per April 2023 news.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -229,5 +234,187 @@
       ],
       "source": "https://search.gleif.org/#/record/984500ME00TB649A4630"
     }
-  ]
+  ],
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Tixee",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Tixee (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Tixee",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Tixee",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Tixee has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Tixee is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Tixee",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Tixee (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Tixee",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Tixee",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Tixee has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Tixee is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

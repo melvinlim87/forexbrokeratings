@@ -4,8 +4,10 @@
 import { buildMetadata, newsListLd } from '@/lib/seo';
 import { JsonLd } from '@/components/seo/json-ld';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import NewsFilters from './NewsFilters';
 import { NEWS_CATEGORIES, NEWS_GENERATED_AT, NEWS_ITEMS, newsTime, publisherHost, type NewsImpact } from '@/lib/news';
+import { articlesMeta } from '@/lib/articles-meta';
 
 export const metadata: Metadata = buildMetadata({
   path: '/news/',
@@ -23,6 +25,10 @@ const REGION_ORDER = ['US', 'Eurozone', 'UK', 'Japan', 'Australia', 'Canada', 'N
 const regions = REGION_ORDER.filter((r) => NEWS_ITEMS.some((i) => i.region === r));
 const categories = Object.entries(NEWS_CATEGORIES).filter(([k]) => NEWS_ITEMS.some((i) => i.category === k));
 const rows = NEWS_ITEMS.map((i): [string, string, string] => [i.region, i.category, i.impact]);
+
+const macroBriefings = articlesMeta
+  .filter((a) => ['Market Intelligence', 'Trading Strategy', 'Trader Safety'].includes(a.category))
+  .slice(0, 6);
 
 export default function NewsPage() {
   const updated = newsTime(NEWS_GENERATED_AT);
@@ -43,6 +49,52 @@ export default function NewsPage() {
             This page reports what was published. It does not forecast prices, recommend trades or give investment advice.
           </p>
         </header>
+
+        {macroBriefings.length > 0 && (
+          <section aria-labelledby="briefings-title" className="mt-10 rounded-2xl border border-atl-line bg-[#08121E]/85 p-5 md:p-6">
+            <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <p className="text-[13px] font-semibold uppercase tracking-wider text-emerald-300">
+                  Trending Research · Execution &amp; Macro Correlations
+                </p>
+                <h2 id="briefings-title" className="mt-1 font-display text-[24px] font-semibold leading-tight text-atl-ice">
+                  How macro shocks impact spreads, swaps &amp; CFD execution
+                </h2>
+              </div>
+              <div className="flex flex-wrap items-center gap-3 text-[13.5px]">
+                <Link href="/blog/" className="atl-link">All research guides →</Link>
+                <Link href="/rebates/" className="rounded-lg border border-emerald-500/35 bg-emerald-500/15 px-3 py-1.5 font-semibold text-emerald-300 hover:bg-emerald-500/25">
+                  + Claim FX Cashback
+                </Link>
+              </div>
+            </div>
+            <div className="grid grid-cols-1 gap-3.5 md:grid-cols-3">
+              {macroBriefings.map((art) => (
+                <article key={art.slug} className="atl-panel flex flex-col justify-between p-4 transition-colors hover:border-sky-400/45">
+                  <div>
+                    <div className="flex items-center justify-between gap-2 text-[13px]">
+                      <span className="rounded border border-sky-400/30 bg-sky-500/10 px-2 py-0.5 font-medium text-sky-300">
+                        {art.category}
+                      </span>
+                      <span className="tnum text-atl-steel">{art.readTime}</span>
+                    </div>
+                    <h3 className="mt-2.5 text-[15.5px] font-semibold leading-snug text-atl-ice">
+                      <Link href={`/blog/${art.slug}/`} className="hover:text-sky-300 hover:underline">
+                        {art.title}
+                      </Link>
+                    </h3>
+                  </div>
+                  <div className="mt-3 flex items-center justify-between border-t border-atl-line pt-2.5 text-[13px]">
+                    <span className="tnum text-atl-steel">{art.date}</span>
+                    <Link href={`/blog/${art.slug}/`} className="font-semibold text-emerald-300 hover:underline">
+                      Read playbook →
+                    </Link>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
 
         <section aria-label="Filter news" className="mt-10">
           <NewsFilters rows={rows} regions={regions} categories={categories} />

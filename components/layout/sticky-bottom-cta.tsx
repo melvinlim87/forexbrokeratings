@@ -42,13 +42,13 @@ export default function StickyBottomCTA() {
             <div className="flex items-center justify-between h-14 md:h-16">
               {/* Left: Value proposition */}
               <div className="flex items-center gap-3 md:gap-4">
-                <div className="hidden sm:flex items-center gap-1.5 text-xs md:text-sm">
+                <div className="hidden sm:flex items-center gap-1.5 text-[13px] md:text-sm">
                   <Zap className="h-4 w-4 text-amber-500" />
                   <span className="text-gray-700 dark:text-gray-200 font-medium">
                     Find your ideal broker in <strong className="text-blue-600 dark:text-blue-400">2 minutes</strong>
                   </span>
                 </div>
-                <div className="hidden md:flex items-center gap-1.5 text-xs text-gray-400 dark:text-gray-500">
+                <div className="hidden md:flex items-center gap-1.5 text-[13px] text-gray-400 dark:text-gray-500">
                   <Clock className="h-3 w-3" />
                   <span>Updated March 2026</span>
                 </div>
@@ -60,7 +60,7 @@ export default function StickyBottomCTA() {
 
               {/* Right: CTA + Close */}
               <div className="flex items-center gap-2 md:gap-3">
-                <Button size="sm" className="bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-700 hover:to-blue-600 text-white shadow-md text-xs md:text-sm px-3 md:px-5" asChild>
+                <Button size="sm" className="bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-700 hover:to-blue-600 text-white shadow-md text-[13px] md:text-sm px-3 md:px-5" asChild>
                   <Link href="/#quick-compare">
                     Start Free Quiz
                     <ArrowRight className="ml-1.5 h-3.5 w-3.5" />

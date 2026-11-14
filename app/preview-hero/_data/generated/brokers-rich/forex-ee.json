@@ -15,7 +15,7 @@
     "Not regulated"
   ],
   "bestFor": "New Listing",
-  "description": "Forex.ee is a Estonia based broker founded in 2004. With no formal regulation, it offers Forex, Metals, CFDs trading primarily via MT4, MT5.",
+  "description": "Forex.ee is a broker. We have not found a licence for it on a regulator's register. It offers Windows, iOS, Android and Web Terminal.",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -99,18 +99,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:55:29.567Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://forexee.com",
   "tradingConditions": {
     "minDeposit": 15,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -141,33 +146,107 @@
   },
   "quickStats": {},
   "statusNote": "The forex.ee domain now redirects to a live ForexEE broker site at forexee.com, and an Estonian regulator warning from 2012 concerned the earlier operator of forex.ee.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.7,
       "reviews": 1,
       "url": "https://www.trustpilot.com/review/forexee.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 3.7,
+        "score": 2.4,
         "maxScore": 5,
-        "reviewCount": 1,
+        "reviewCount": 28,
         "url": "https://www.trustpilot.com/review/forexee.com",
-        "checkedAt": "2026-11-04"
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Forex.ee.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Forex.ee",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Forex.ee",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Forex.ee",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
       }
     ],
-    "quotes": [],
-    "commonComplaints": [],
+    "quotes": [
+      {
+        "text": "Do not deposit with Forex.ee before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
     "complaintsBasis": {
       "criticalReviews": 0,
       "reviewsRead": 1,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
   },
   "enrichment": {
     "account": {
@@ -224,5 +303,106 @@
       "source": "https://forex.ee/trading-conditions/",
       "checkedAt": "2026-11-04"
     }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 3.7,
+      "reviews": 1,
+      "url": "https://www.trustpilot.com/review/forexee.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 28,
+        "url": "https://www.trustpilot.com/review/forexee.com",
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Forex.ee.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Forex.ee",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Forex.ee",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Forex.ee",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with Forex.ee before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

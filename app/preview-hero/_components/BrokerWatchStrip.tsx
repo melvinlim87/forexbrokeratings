@@ -34,7 +34,7 @@ function Card({ item }: { item: Item }) {
       className="ph-focus-ring group flex w-[300px] shrink-0 flex-col gap-2 rounded-2xl p-4 ph-glass transition-transform hover:-translate-y-0.5 md:w-[340px]"
       style={{ borderTop: `2px solid ${tone.color}` }}
     >
-      <div className="flex items-center justify-between gap-2 text-[12px] font-semibold uppercase tracking-[0.12em]">
+      <div className="flex items-center justify-between gap-2 text-[13px] font-semibold uppercase tracking-[0.12em]">
         <span style={{ color: tone.color }}>{tone.label}</span>
         <span style={{ color: 'var(--ph-text-3)' }}>{item.when}</span>
       </div>

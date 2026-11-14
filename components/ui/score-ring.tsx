@@ -70,7 +70,7 @@ export default function ScoreRing({
       </svg>
       {showLabel && (
         <div className={cn('absolute inset-0 flex items-center justify-center')}>
-          <span className={cn('text-xs font-bold', color.text)}>
+          <span className={cn('text-[13px] font-bold', color.text)}>
             {score.toFixed(1)}
           </span>
         </div>

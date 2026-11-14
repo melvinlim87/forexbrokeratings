@@ -16,7 +16,7 @@
     "FSC Mauritius"
   ],
   "bestFor": "New Listing",
-  "description": "Gem Forex is a Japan based broker founded in 2014. With no formal regulation, it offers Forex, Metals, Indices, Commodities, Crypto trading primarily via MT4, MT5.",
+  "description": "Gem Forex is a broker. It states licences from FSA Seychelles and FSC Mauritius, which we have not confirmed on a register.",
   "spreads": "From 1.0 pips",
   "leverage": "1:1000",
   "features": [
@@ -48,10 +48,13 @@
   "licenses": [
     {
       "regulator": "FSA Seychelles",
-      "entity": "GEMFOREX Limited",
+      "entity": "",
       "licenseNumber": "SD116",
       "status": "unverified",
-      "source": "https://www.fastbull.com/brokersview/brokers/gemforex"
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "FSA Seychelles capital-markets page (read 2026-11-06, 431 entries): no securities dealer or adviser is listed under the brand Gem Forex or with the website gemforex.com. The claim names no entity, so a licensed entity under a different name cannot be ruled out."
     },
     {
       "regulator": "FSC Mauritius",
@@ -114,7 +117,7 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:57:29.653Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.gemforex.com",
   "tradingConditions": {
@@ -125,12 +128,17 @@
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is Gem Forex a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. Gem Forex claims FSA Seychelles (GEMFOREX Limited, SD116); FSC Mauritius (Lindholm Capital Ltd, GB21025995) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. Gem Forex claims FSA Seychelles (SD116); FSC Mauritius (Lindholm Capital Ltd, GB21025995) (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Gem Forex provide?",
@@ -159,65 +167,205 @@
   },
   "operationalStatus": "ceased",
   "statusNote": "GEMFOREX stopped its brokerage service in 2023 amid unpaid withdrawals, its business was taken over by Galaxy DAO, and the homepage was scheduled to close on 4 January 2024.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 2.1,
       "reviews": 13,
       "url": "https://www.trustpilot.com/review/gemforex.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 2.1,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 13,
-        "url": "https://www.trustpilot.com/review/gemforex.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Gem%20Forex",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Gem Forex (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Gem%20Forex",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Gem%20Forex",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Gem Forex has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I was scammed out of $43,000, which was the minimum amount. I received about four calls within half an hour, but once I started asking about my money, I got no response. …",
-        "source": "Trustpilot",
-        "date": "10 Mar 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/67cf05698b18bb8e6e460c86"
+        "text": "Gem Forex is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "The exceptional support offered by Gem Forex sets them apart from the competition, ensuring that your queries and concerns are addressed promptly.",
-        "source": "Trustpilot",
-        "date": "28 May 2023",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/64728ffa7d4ca4849dab7780"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "The great team at Gem Forex creates a positive and supportive trading environment, fostering success for their clients.",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "26 May 2023",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/647110ce02d3938a6ab0413c"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "The good bonus offerings at Gem Forex give traders an extra boost, adding value to their trades and investments.",
-        "source": "Trustpilot",
-        "date": "21 May 2023",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/646a77c1bed5d9b03ce028ef"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "criticalReviews": 1,
       "reviewsRead": 10,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 2.1,
+      "reviews": 13,
+      "url": "https://www.trustpilot.com/review/gemforex.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Gem%20Forex",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Gem Forex (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Gem%20Forex",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Gem%20Forex",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Gem Forex has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Gem Forex is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

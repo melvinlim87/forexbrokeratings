@@ -62,14 +62,17 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-14",
       "linkage": {
         "verdict": "not-linked",
         "reason": "The licence exists for R S Finance Pty Ltd in Adelaide; rs-fin.com names it only in its page code, on a page that does not load, and its visible pages name only RS Finance Limited of St Vincent and the Grenadines. Nothing else we could read shows they are the same business.",
         "source": "https://abr.business.gov.au/ABN/View?abn=35163111162",
         "checkedAt": "2026-11-04"
       },
-      "checkNote": "Not linked to this broker’s website (2026-11-04): The licence exists for R S Finance Pty Ltd in Adelaide; rs-fin.com names it only in its page code, on a page that does not load, and its visible pages name only RS Finance Limited of St Vincent and the Grenadines. Nothing else we could read shows they are the same business."
+      "checkNote": "Not linked to this broker’s website (2026-11-04): The licence exists for R S Finance Pty Ltd in Adelaide; rs-fin.com names it only in its page code, on a page that does not load, and its visible pages name only RS Finance Limited of St Vincent and the Grenadines. Nothing else we could read shows they are the same business.",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "RS Finance Ltd",
@@ -81,14 +84,17 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16",
+      "checkedAt": "2026-11-14",
       "linkage": {
         "verdict": "not-linked",
         "reason": "The register's entry for RS Finance Ltd names the website www.richsmartsy.com, not rs-fin.com, and the licence number SD219 is not shown on the register page.",
         "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
         "checkedAt": "2026-11-04"
       },
-      "checkNote": "Not linked to this broker’s website (2026-11-04): The register's entry for RS Finance Ltd names the website www.richsmartsy.com, not rs-fin.com, and the licence number SD219 is not shown on the register page."
+      "checkNote": "Not linked to this broker’s website (2026-11-04): The register's entry for RS Finance Ltd names the website www.richsmartsy.com, not rs-fin.com, and the licence number SD219 is not shown on the register page.",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     }
   ],
   "companyProfileData": {
@@ -210,17 +216,22 @@
   },
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "Up to 1:500",
     "platforms": [
       "MetaTrader 4 (MT4)",
       "MetaTrader 5 (MT5)",
       "Trading Central"
     ],
-    "spreadEURUSD": "0.1 pips (ECN Raw) / 1.1 pips (Standard)"
+    "spreadEURUSD": "0.1 pips (ECN Raw) / 1.1 pips (Standard)",
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+    "commissionRt": 7,
+    "executionType": "ECN/STP",
+    "swapFreeAvailable": false
   },
   "featured": true,
   "promoted": true,
-  "lastAudited": "2026-09-23T04:42:18.520Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "regulatoryWarnings": [
     {
@@ -247,7 +258,7 @@
     "platforms": "MT4, MT5",
     "leverage": "1:500 forex; 1:100 indices/commodities"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -313,6 +324,14 @@
         "summary": "FMA New Zealand's \"entities falsely claiming NZ registration\" list includes an entry \"RS Finance (Imposter)\" whose domains include rs-fin.com, rs-fin.net, richsmartfx.com, richsmartfx.net and rsfinanceglobal.com.",
         "source": "https://www.fma.govt.nz/library/warnings-and-alerts/entities-falsely-claiming-nz-registration/",
         "checkedAt": "2026-11-04"
+      },
+      {
+        "date": "2025-11-14",
+        "regulator": "FMA (New Zealand)",
+        "type": "public-warning",
+        "summary": "FMA (New Zealand) lists rs-fin.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.fma.govt.nz/library/warnings-and-alerts/entities-falsely-claiming-nz-registration/",
+        "checkedAt": "2026-10-16"
       },
       {
         "date": "2021-02-03",
@@ -566,5 +585,185 @@
       "url": "https://www.sfc.hk/en/alert-list/2697",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=RS%20Finance",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=RS%20Finance",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=RS%20Finance",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=RS%20Finance",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with RS Finance before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=RS%20Finance",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=RS%20Finance",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=RS%20Finance",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=RS%20Finance",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with RS Finance before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

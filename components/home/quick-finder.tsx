@@ -156,7 +156,7 @@ export default function QuickFinder() {
                           </div>
                           <div className="flex-1">
                             <div className="font-semibold text-gray-900 dark:text-white">{opt.label}</div>
-                            <div className="text-xs text-gray-500 dark:text-gray-400">{opt.desc}</div>
+                            <div className="text-[13px] text-gray-500 dark:text-gray-400">{opt.desc}</div>
                           </div>
                           <ChevronRight className="h-4 w-4 text-gray-400 group-hover:text-blue-500 transition-colors" />
                         </button>
@@ -196,7 +196,7 @@ export default function QuickFinder() {
                           </div>
                           <div className="flex-1">
                             <div className="font-semibold text-gray-900 dark:text-white">{opt.label}</div>
-                            <div className="text-xs text-gray-500 dark:text-gray-400">{opt.desc}</div>
+                            <div className="text-[13px] text-gray-500 dark:text-gray-400">{opt.desc}</div>
                           </div>
                           <ChevronRight className="h-4 w-4 text-gray-400 group-hover:text-blue-500 transition-colors" />
                         </button>
@@ -259,7 +259,7 @@ export default function QuickFinder() {
                           {/* Info */}
                           <div className="flex-1 min-w-0">
                             <div className="font-semibold text-gray-900 dark:text-white text-sm">{broker.name}</div>
-                            <div className="text-xs text-blue-600 dark:text-blue-400">{broker.bestFor}</div>
+                            <div className="text-[13px] text-blue-600 dark:text-blue-400">{broker.bestFor}</div>
                             <div className="flex items-center gap-2 mt-1">
                               {/* Rating bar */}
                               <div className="flex-1 max-w-24">
@@ -277,16 +277,16 @@ export default function QuickFinder() {
                                   />
                                 </div>
                               </div>
-                              <span className="text-xs font-bold text-gray-700 dark:text-gray-300">{broker.rating}/10</span>
+                              <span className="text-[13px] font-bold text-gray-700 dark:text-gray-300">{broker.rating}/10</span>
                             </div>
                           </div>
                           
                           {/* Actions */}
                           <div className="flex gap-2 flex-shrink-0">
-                            <Button size="sm" variant="outline" className="h-7 text-xs" asChild>
+                            <Button size="sm" variant="outline" className="h-7 text-[13px]" asChild>
                               <Link href={`/broker/${broker.slug}`}>Review</Link>
                             </Button>
-                            <Button size="sm" className="h-7 text-xs bg-blue-600 hover:bg-blue-700" asChild>
+                            <Button size="sm" className="h-7 text-[13px] bg-blue-600 hover:bg-blue-700" asChild>
                               <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer">
                                 Visit <ArrowRight className="h-3 w-3 ml-1" />
                               </a>

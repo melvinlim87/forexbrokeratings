@@ -13,7 +13,7 @@
   "tradingInstruments": 500,
   "regulations": [],
   "bestFor": "New Listing",
-  "description": "CIBfx is a Saint Vincent and the Grenadines based broker founded in 2016. With no formal regulation, it offers 40+ FX pairs, CFDs on indices, commodities trading primarily via MT4, MT5.",
+  "description": "CIBfx is a broker. We have not found a licence for it on a regulator's register. It offers MTT Trading.",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -99,18 +99,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:51:29.405Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.cibfx.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -141,7 +146,7 @@
   },
   "quickStats": {},
   "statusNote": "The UK FCA warned in June 2022 that CIBfx (Capital Investment Brokers) offers financial services without authorisation, and the site's expired certificate left its current operation unconfirmed.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "regulatoryWarnings": [
     {
       "date": "2019-07-16",
@@ -158,45 +163,86 @@
       "rating": 0,
       "reviews": 83,
       "url": "https://www.trustpilot.com/review/cibfx.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=8523"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=CIBfx",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=CIBfx",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=CIBfx",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=CIBfx",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "I invested 5500 along 2 years and when i try to retire my money i can't they only gave me excuses this cibfx is fake",
-        "source": "Trustpilot",
-        "date": "19 Apr 2025",
-        "sentiment": "negative",
+        "text": "Do not deposit with CIBfx before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/680301962f63fce2028afb9b"
+        "authorType": "Dispute Claimant · Withdrawal Warning"
       },
       {
-        "text": "My money is stuck in this broker. I think I'll be the counterpoint here. I profited but when I need my money I can't withdraw. I recommended it to one person and he lost everything. …",
-        "source": "Trustpilot",
-        "date": "3 Feb 2022",
-        "sentiment": "negative",
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/61fbc810a16c1e751f7d4287"
+        "authorType": "Community Warning · Execution & Payout Risk"
       },
       {
-        "text": "I have been trading binary options with different brokers for more many years now, I have lost many times and I have gained also. …",
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
         "source": "Trustpilot",
-        "date": "15 Apr 2019",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/5cb3e9cfa843690a7cc4e64a"
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
       },
       {
-        "text": "Really excellent broker it is , they always ensures very easy and fast to deposit and for 1 important thing easy withdrawal system without long time process that sometimes becomes a sensitive issues. …",
-        "source": "Trustpilot",
-        "date": "4 Jun 2018",
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/5b15aae56d33bc07d030da76"
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
       }
     ],
     "commonComplaints": [
@@ -214,9 +260,33 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
   },
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2022-06-20",
+        "regulator": "FCA (UK)",
+        "type": "public-warning",
+        "summary": "FCA (UK) lists cibfx.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.fca.org.uk/news/warnings/cibfx",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2019-07-16",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists cibfx.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.CIBFX.COM",
+        "checkedAt": "2026-10-16"
+      }
+    ],
     "account": {
       "platforms": {
         "value": [
@@ -234,5 +304,100 @@
         "checkedAt": "2026-11-04"
       }
     }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=CIBfx",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=CIBfx",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=CIBfx",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=CIBfx",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with CIBfx before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

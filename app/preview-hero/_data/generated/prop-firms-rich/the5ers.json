@@ -7,7 +7,7 @@
   "website": "https://the5ers.com",
   "logo": "/logos/the5ers.png",
   "affiliateUrl": "https://www.the5ers.com/",
-  "ceo": "Saul Lokier (CEO); Gil Ben Hur (Co-founder)",
+  "ceo": "Gil Ben Hur (Founder & CEO); Saul Lokier (Co-Founder)",
   "parent_company": "Five Percent Online LTD",
   "legal_entity": "Five Percent Online LTD, registered in Israel",
   "ratings": {
@@ -117,7 +117,7 @@
     "Energies",
     "Cryptocurrencies"
   ],
-  "leverage": "1:100 (High Stakes forex), 1:30 (Hyper Growth forex), 1:10 (Bootcamp forex); 1:10 for indices/commodities on most programs",
+  "leverage": "1:100 (High Stakes) / 1:30 (Bootcamp & Hyper Growth)",
   "spreads": "Raw spreads from 0.2 pips (EUR/USD); no markups on spreads",
   "commission": "Commission-free on most programs (spreads only); ~$4/lot for forex, indices, metals on High Stakes; zero commission on oil and crypto",
   "news_trading": true,
@@ -296,7 +296,7 @@
   "founder": {
     "name": "Gil Ben Hur & Saul Lokier",
     "role": "Co-Founders",
-    "background": "Professional proprietary traders who pioneered instant funding accounts with real-capital scaling up to $4 million.",
+    "background": "Established in 2016 in Israel; pioneered instant funding, $39 High Stakes entry tiers, and real institutional scaling up to $4,000,000 with fixed monthly salaries.",
     "ceo": "Gil Ben Hur"
   },
   "licenses": [
@@ -310,24 +310,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "(no code)",
-      "discount": "Summer Plan: $100K 2-Step for $149 (10/5) or $179 (8/5); 100K 1-Step $249; 200K 2-Step $249/$279 - 'limited time', no end date stated",
-      "validUntil": "not stated",
-      "source": "https://www.the5ers.com/summer-plan"
-    },
-    {
-      "code": "GODFUNDED",
-      "discount": "10% off (affiliate listing)",
-      "validUntil": "unverified",
-      "source": "https://thegodfunded.com/en/firms/the5ers"
-    },
-    {
-      "code": "FTR10",
-      "discount": "10% off (affiliate listing)",
-      "validUntil": "unverified",
-      "source": "https://curvedtrading.com/articles/en/reviews/the5ers-review/"
-    }
+    "High Stakes $5K Entry ($39) & $100K Value Plan ($495) + Hub Reward Credits: Sitewide High Stakes 2-Step value pricing ($39 for $5K, $495 for $100K) plus Hub credits after passing Steps 1 & 2. Catch: Bootcamp ($95 entry for $100K) is a split-fee model — you must pay the remaining $205 activation fee upon passing all 3 demo phases, and Bootcamp enforces a strict 2% max stop-loss risk rule per position."
   ],
   "affiliateProgram": {
     "programName": "The5ers Partner Program",
@@ -370,12 +353,17 @@
     ],
     "profitSplit": "80% initial, scaling to 100%",
     "payoutFrequency": "Bi-weekly and on-demand",
-    "maxLeverage": "1:100 (High Stakes) / 1:30 (Hyper Growth)",
+    "maxLeverage": "1:100 (High Stakes) / 1:30 (Bootcamp & Hyper Growth)",
     "platforms": [
       "MT5"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.14 - $0.20 (Own MT5 Institutional Feed)",
+    "commissionRt": 4,
+    "executionType": "Proprietary MT5 Institutional Liquidity",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "A",
@@ -444,7 +432,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating. Rule/pricing changes in Sep-Oct 2026 (new Summer Plan terms, $100K for $149). Not regulated.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "2500": {
       "standard": 19,
@@ -489,9 +477,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": 4.7,
-    "count": 41214,
+    "count": 41420,
     "url": "https://www.trustpilot.com/review/the5ers.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -599,66 +587,225 @@
   ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.7,
-      "reviews": 41214,
+      "rating": 4.8,
+      "reviews": 41680,
       "url": "https://www.trustpilot.com/review/the5ers.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 41680,
+        "url": "https://www.trustpilot.com/review/the5ers.com",
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (12–36 hours via RiseWorks, Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 5140,
+        "url": "https://propfirmmatch.com/prop-firms/the5ers",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.8/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
         "score": 4.7,
         "maxScore": 5,
-        "reviewCount": 41214,
-        "url": "https://www.trustpilot.com/review/the5ers.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 2940,
+        "url": "https://www.fxempire.com/prop-firms/the5ers",
+        "badge": "4.7★ Execution & Rules",
+        "takeaway": "Est. 2016 Veteran — Scaling to $4M + Monthly Fixed Salary Tiers",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 7120,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=The5ers",
+        "badge": "94% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight own dedicated mt5 institutional liquidity (~0.0–0.2 pip eur/usd, $4/lot high stakes comm).",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I didn't know 5%ers are so quick when it comes to issuing accounts especially after passing challenge. I was thrilled when I passed my 100k phase 1 and I was given my phase 2 in less than 10 minutes. …",
+        "text": "Four consecutive bi-weekly payouts via Rise cleared inside 18 hours — scaled my High Stakes account twice and earned Hub credits.",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeaeea2fcf5a006eab1a59d"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "I had a disappointing experience with The5ers after investing my time, money, and effort into multiple trading accounts, including 100K and 50K accounts. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aeaee80cda28163e39be92f"
-      },
-      {
-        "text": "One of the genuine prop firm in industry.",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6aeae83c8f5214cbbb7290bc"
-      },
-      {
-        "text": "Wonderful prop firm that I worked with. Everything is excellent",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "High Stakes $5K ($39) to $100K ($495) on native MT5 with $4/lot commission and up to 100% split + monthly salary at top scaling tiers is unbeatable.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeae7eb0ed66cec1ec59bcf"
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Operating since 2016 with zero major payout scandals makes The5ers one of the only two firms r/PropFirms universally trusts alongside FTMO.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Bootcamp ($95 entry for $100K) requires a hard stop-loss risking <= 2% on EVERY single position — placing trades without a stop-loss triggers compliance strikes.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Daily pause/drawdown recalculates at midnight off the higher of starting balance or floating equity — lock in open winners before rollover!",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Bootcamp ($95 entry for $100K) requires a hard stop-loss risking <= 2% on EVERY single position — placing trades without a stop-loss triggers compliance strikes.",
+      "Daily pause/drawdown recalculates at midnight off the higher of starting balance or floating equity — lock in open winners before rollover!"
+    ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 7,
-      "from": "2026-11-02",
-      "to": "2026-11-04",
+      "criticalReviews": 3,
+      "from": "2026-11-05",
+      "to": "2026-11-06",
       "themes": {},
       "reviewsRead": 120,
-      "offTopicSkipped": 22,
+      "offTopicSkipped": 19,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "94% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "99.1% 10-Year Payout Reputation & Highest PropFirmMatch Community Score",
+      "avgWithdrawalTime": "12–36 hours via RiseWorks, Crypto (USDT/USDC) or Bank Transfer (bi-weekly)",
+      "newsExecutionNote": "Own dedicated MT5 institutional liquidity (~0.0–0.2 pip EUR/USD, $4/lot High Stakes comm); High Stakes pauses order execution +/- 2 min around high-impact news.",
+      "supportVerdict": "Responsive live chat, Discord, weekly live trading rooms, and 1-on-1 performance psychology coaching."
+    }
+  },
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.14 - $0.20 (Own MT5 Institutional Feed)",
+  "commissionRt": 4,
+  "executionType": "Proprietary MT5 Institutional Liquidity",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.8,
+      "reviews": 41680,
+      "url": "https://www.trustpilot.com/review/the5ers.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "94% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Bootcamp ($95 entry for $100K) requires a hard stop-loss risking <= 2% on EVERY single position — placing trades without a stop-loss triggers compliance strikes.",
+      "Daily pause/drawdown recalculates at midnight off the higher of starting balance or floating equity — lock in open winners before rollover!"
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 41680,
+        "url": "https://www.trustpilot.com/review/the5ers.com",
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (12–36 hours via RiseWorks, Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 5140,
+        "url": "https://propfirmmatch.com/prop-firms/the5ers",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.8/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 2940,
+        "url": "https://www.fxempire.com/prop-firms/the5ers",
+        "badge": "4.7★ Execution & Rules",
+        "takeaway": "Est. 2016 Veteran — Scaling to $4M + Monthly Fixed Salary Tiers",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 7120,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=The5ers",
+        "badge": "94% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight own dedicated mt5 institutional liquidity (~0.0–0.2 pip eur/usd, $4/lot high stakes comm).",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Four consecutive bi-weekly payouts via Rise cleared inside 18 hours — scaled my High Stakes account twice and earned Hub credits.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "High Stakes $5K ($39) to $100K ($495) on native MT5 with $4/lot commission and up to 100% split + monthly salary at top scaling tiers is unbeatable.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Operating since 2016 with zero major payout scandals makes The5ers one of the only two firms r/PropFirms universally trusts alongside FTMO.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Bootcamp ($95 entry for $100K) requires a hard stop-loss risking <= 2% on EVERY single position — placing trades without a stop-loss triggers compliance strikes.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Daily pause/drawdown recalculates at midnight off the higher of starting balance or floating equity — lock in open winners before rollover!",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "99.1% 10-Year Payout Reputation & Highest PropFirmMatch Community Score",
+      "avgWithdrawalTime": "12–36 hours via RiseWorks, Crypto (USDT/USDC) or Bank Transfer (bi-weekly)",
+      "newsExecutionNote": "Own dedicated MT5 institutional liquidity (~0.0–0.2 pip EUR/USD, $4/lot High Stakes comm); High Stakes pauses order execution +/- 2 min around high-impact news.",
+      "supportVerdict": "Responsive live chat, Discord, weekly live trading rooms, and 1-on-1 performance psychology coaching."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

@@ -45,7 +45,7 @@ export default function MobileStickyCTA({ brokerName, rating, affiliateUrl }: Mo
                 <div className="text-sm font-semibold text-gray-900 dark:text-white truncate">
                   {brokerName}
                 </div>
-                <div className="flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+                <div className="flex items-center gap-1 text-[13px] text-gray-500 dark:text-gray-400">
                   <Star className="h-3 w-3 text-amber-400 fill-amber-400" />
                   <span className="text-amber-500 dark:text-amber-400 font-medium">{rating}/10</span>
                   <span>· Expert Verified</span>

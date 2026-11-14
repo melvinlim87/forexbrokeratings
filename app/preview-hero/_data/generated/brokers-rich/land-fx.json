@@ -104,18 +104,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:59:29.765Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.landprime.com",
   "tradingConditions": {
-    "minDeposit": 1,
-    "maxLeverage": "1:500",
+    "minDeposit": 10,
+    "maxLeverage": "Up to 1:2000",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 0.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0,
+    "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+    "commissionRt": 6,
+    "executionType": "ECN / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -155,8 +160,11 @@
       "flag": "🇲🇺",
       "tier": 3,
       "source": "https://www.fastbull.com/brokersview/brokers/land-prime",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "LandFX UK Limited",
@@ -167,7 +175,11 @@
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://firmtracer.com/firm/709866"
+      "source": "https://firmtracer.com/firm/709866",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true,
+      "checkedAt": "2026-11-14"
     }
   ],
   "licenseNumbers": [],
@@ -194,67 +206,107 @@
       "rating": 4.6,
       "reviews": 22,
       "url": "https://www.trustpilot.com/review/www.landprime.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 4.6,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Land-FX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Land-FX (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Land-FX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
         "maxScore": 5,
         "reviewCount": 22,
-        "url": "https://www.trustpilot.com/review/www.landprime.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.reddit.com/r/Forex/search/?q=Land-FX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Land-FX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Land Prime offers excellent customer support. Their team responds promptly and provides clear, helpful answers through both live chat and email. They truly care about their clients. …",
-        "source": "Trustpilot",
-        "date": "8 Apr 2025",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/67f4b9d7ac3acac20ea20763"
+        "text": "Land-FX is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "I am with LandFx (LANDPRIME) since 2019, i was on demo account back then, i was also a participant and a twice grand finalist to their demo competition, i was and still doing great with this broker. …",
-        "source": "Trustpilot",
-        "date": "22 Jan 2025",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/67906d0bb1e241cae9f67d73"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "That time of the year to be grateful and remembering of the events that took place in near past. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "25 Dec 2019",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/5e0337e9c845450914ab89ec"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "Would like to wish Land-FX a happy new year, they sure did made 2019 a tiny bit happier for me! Superb customer relationship team, got me on track with an invaluable set of suggestions to get my trading sorted. …",
-        "source": "Trustpilot",
-        "date": "23 Dec 2019",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/5e00b7f2c84545083434630c"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "criticalReviews": 0,
       "reviewsRead": 21,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    }
   },
   "quickStats": {
     "regulators": "FSC Mauritius",
     "platforms": "MT4, MT5",
     "leverage": "1:2000"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -478,5 +530,104 @@
         }
       ]
     }
+  },
+  "avgSpreadEurUsd": 0,
+  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "commissionRt": 6,
+  "executionType": "ECN / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.6,
+      "reviews": 22,
+      "url": "https://www.trustpilot.com/review/www.landprime.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Land-FX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Land-FX (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Land-FX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Land-FX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Land-FX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Land-FX is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

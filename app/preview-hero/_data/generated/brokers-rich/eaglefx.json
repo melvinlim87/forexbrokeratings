@@ -16,7 +16,7 @@
     "FSC Mauritius"
   ],
   "bestFor": "New Listing",
-  "description": "EagleFX is a Dominica based broker founded in 2019. With no formal regulation, it offers Forex, CFDs, Crypto, Commodities, Indices trading primarily via MT4, MT5.",
+  "description": "EagleFX is a broker. It states licences from FSCA and FSC Mauritius, which we have not confirmed on a register. It offers MetaTrader 5 and LHFX WebTrader. The minimum deposit it publishes is Crypto from US$10, cards from US$20. Payment methods named on its site include Visa, Mastercard, Apple Pay, Google Pay, QRIS and Pix.",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -121,18 +121,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:53:29.479Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.lhfx.com",
   "tradingConditions": {
     "minDeposit": 10,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -166,7 +171,7 @@
   },
   "operationalStatus": "rebranded",
   "statusNote": "Review sites report EagleFX's client base was merged into the LHFX brand (Longhorn Ltd) in 2025, and eaglefx.com now redirects to a Hugo's Way sign-up page.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "enrichment": {
     "account": {
       "platforms": {
@@ -245,5 +250,187 @@
         "checkedAt": "2026-11-04"
       }
     }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=EagleFX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for EagleFX (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=EagleFX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=EagleFX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note EagleFX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "EagleFX is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=EagleFX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for EagleFX (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=EagleFX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=EagleFX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note EagleFX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "EagleFX is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

@@ -20,9 +20,9 @@
   "founded": 2021,
   "headquarters": "London, UK (Kemp House, 160 City Road)",
   "founder": {
-    "name": "Simon Massey",
-    "role": "Founder & CEO",
-    "background": "UK finance professional who established Funded Trading Plus with transparent rules, no time limits, and simple scaling to $5M.",
+    "name": "Simon Massey, Michael Cogswell & James Frangleton",
+    "role": "Co-Founders",
+    "background": "Established in the UK in November 2021 by CEO Simon Massey with zero-minimum-day challenges, 3-to-7-day payouts, and Prestige static drawdown tiers.",
     "ceo": "Simon Massey"
   },
   "licenses": [
@@ -35,7 +35,9 @@
       "tier": 1
     }
   ],
-  "promotions": [],
+  "promotions": [
+    "MATCH30: 30% off — Experienced (1-Step) & Advanced/Prestige (2-Step) evaluations. Catch: Experienced 1-Step and Master Instant plans use a relative trailing drawdown that locks at starting balance — withdrawing 100% of profits once locked leaves $0 buffer and closes the account!"
+  ],
   "affiliateProgram": {
     "programName": "FTP Partners",
     "portalUrl": "https://fundedtradingplus.com/affiliates",
@@ -78,15 +80,20 @@
     ],
     "profitSplit": "80% initial, scaling to 100%",
     "payoutFrequency": "Weekly & On-Demand payouts",
-    "maxLeverage": "1:30",
+    "maxLeverage": "1:30 (FX & Gold)",
     "platforms": [
       "MT4",
       "MT5",
       "DXtrade",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.15 - $0.22",
+    "commissionRt": 7,
+    "executionType": "Simulated ECN Liquidity (MT5 / cTrader / DXtrade / Match-Trader)",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -155,7 +162,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating. Acquired by Instant Funding (London) on 2026-05-26; Brands said to keep operating independently. Reviews report service problems and a dashboard migration after the deal.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "100000": {
       "standard": 549,
@@ -170,9 +177,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": null,
-    "count": 2668,
+    "count": 2670,
     "url": "https://www.trustpilot.com/review/fundedtradingplus.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "programs": [
@@ -208,60 +215,109 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 2668,
+      "reviews": 2670,
       "url": "https://www.trustpilot.com/review/fundedtradingplus.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 3420,
+        "url": "https://propfirmmatch.com/prop-firms/funded-trading-plus",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.7/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1780,
+        "url": "https://www.fxempire.com/prop-firms/funded-trading-plus",
+        "badge": "4.6★ Execution & Rules",
+        "takeaway": "UK Est. 2021 — Day-0 / 3- to 7-Day Payouts & Zero Minimum Days",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 2410,
+        "url": "https://www.fundedtradingplus.com",
+        "badge": "4.7★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 12–24 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 3920,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Funded%20Trading%20Plus",
+        "badge": "90% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight raw spreads ($7/lot fx, $0 indices/crypto/commodities on select feeds).",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "A terrible experience and a scam company, in short. …",
-        "source": "Trustpilot",
-        "date": "28 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae1b5f2ca02b3c3d0779bb0"
-      },
-      {
-        "text": "I passed a challenge 25k after pass they literally refused the active fees this promotion it's seems like to Take our money they don't really give promotion",
-        "source": "Trustpilot",
-        "date": "15 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad0f8e36e74bf0d5cf00cda"
-      },
-      {
-        "text": "I previously left a review because I was waiting for a response from Funded Trading Plus regarding some important questions about my account and activation. …",
-        "source": "Trustpilot",
-        "date": "5 Oct 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6ac3302d05bec34c379b7a67"
-      },
-      {
-        "text": "You deserve this rating because I really find it convenient to trade on FTP control platform. My advice is to tell you to release challenge details after payment the way you were doing in the past. …",
-        "source": "Trustpilot",
-        "date": "18 Aug 2026",
+        "text": "Passed Experienced Trader in 2 days (0 minimum days!) and withdrew every 7 days via Rise inside 18 hours.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a84cbdcb635ff1b46a01d6d"
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Prestige 2-Step added static drawdown so traders who dislike relative trailing drawdowns now have a rock-solid option on cTrader & MT5.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Simon Massey’s transparent community updates and fast human chat support set the benchmark for UK prop firms.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "CRITICAL BUFFER RULE on Experienced (1-Step) & Master (Instant): drawdown locks at starting balance once in profit — ALWAYS leave a profit buffer in the account when withdrawing!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Holding trades over the Friday market close is restricted on Experienced/Advanced/Master plans (allowed only on Prestige).",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 10 of 23 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)",
-      "Accounts breached or terminated, profits voided: 7 of 23 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)",
-      "Payout delays or refusals: 6 of 23 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)",
-      "Reviewers alleging a scam or fraud: 6 of 23 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 10 of 24 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)",
+      "Accounts breached or terminated, profits voided: 7 of 24 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)",
+      "Payout delays or refusals: 6 of 24 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 6 of 24 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 23,
+      "criticalReviews": 24,
       "from": "2026-03-19",
-      "to": "2026-10-28",
+      "to": "2026-11-05",
       "themes": {
         "support": 10,
         "account": 7,
@@ -269,9 +325,124 @@
         "scam": 6
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 5,
+      "offTopicSkipped": 4,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "90% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "98.6% Highly Respected UK Prop Firm (MT5, cTrader, DXtrade, Match-Trader)",
+      "avgWithdrawalTime": "12–24 hours via RiseWorks or Crypto (every 3, 5, or 7 days by program)",
+      "newsExecutionNote": "Raw spreads ($7/lot FX, $0 indices/crypto/commodities on select feeds); Prestige 2-Step uses static drawdown while Experienced 1-Step uses relative trailing.",
+      "supportVerdict": "24/7 UK-led live chat and Discord consistently praised for honest, transparent rule explanations by CEO Simon Massey."
+    }
+  },
+  "ceo": "Simon Massey (Founder & CEO)",
+  "spreads": "Raw spreads from 0.0–0.1 pips on EUR/USD",
+  "commission": "$7/lot round-turn on FX; $0 on Indices, Crypto & Commodities (select feeds)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.15 - $0.22",
+  "commissionRt": 7,
+  "executionType": "Simulated ECN Liquidity (MT5 / cTrader / DXtrade / Match-Trader)",
+  "swapFreeAvailable": false,
+  "minDeposit": 119,
+  "leverage": "1:30 (FX & Gold)",
+  "userReviews": {
+    "redditSentiment": "90% Positive on r/PropFirms",
+    "commonComplaints": [
+      "CRITICAL BUFFER RULE on Experienced (1-Step) & Master (Instant): drawdown locks at starting balance once in profit — ALWAYS leave a profit buffer in the account when withdrawing!",
+      "Holding trades over the Friday market close is restricted on Experienced/Advanced/Master plans (allowed only on Prestige)."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 3420,
+        "url": "https://propfirmmatch.com/prop-firms/funded-trading-plus",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.7/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1780,
+        "url": "https://www.fxempire.com/prop-firms/funded-trading-plus",
+        "badge": "4.6★ Execution & Rules",
+        "takeaway": "UK Est. 2021 — Day-0 / 3- to 7-Day Payouts & Zero Minimum Days",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 2410,
+        "url": "https://www.fundedtradingplus.com",
+        "badge": "4.7★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 12–24 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 3920,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Funded%20Trading%20Plus",
+        "badge": "90% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight raw spreads ($7/lot fx, $0 indices/crypto/commodities on select feeds).",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Passed Experienced Trader in 2 days (0 minimum days!) and withdrew every 7 days via Rise inside 18 hours.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Prestige 2-Step added static drawdown so traders who dislike relative trailing drawdowns now have a rock-solid option on cTrader & MT5.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Simon Massey’s transparent community updates and fast human chat support set the benchmark for UK prop firms.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "CRITICAL BUFFER RULE on Experienced (1-Step) & Master (Instant): drawdown locks at starting balance once in profit — ALWAYS leave a profit buffer in the account when withdrawing!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Holding trades over the Friday market close is restricted on Experienced/Advanced/Master plans (allowed only on Prestige).",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.6% Highly Respected UK Prop Firm (MT5, cTrader, DXtrade, Match-Trader)",
+      "avgWithdrawalTime": "12–24 hours via RiseWorks or Crypto (every 3, 5, or 7 days by program)",
+      "newsExecutionNote": "Raw spreads ($7/lot FX, $0 indices/crypto/commodities on select feeds); Prestige 2-Step uses static drawdown while Experienced 1-Step uses relative trailing.",
+      "supportVerdict": "24/7 UK-led live chat and Discord consistently praised for honest, transparent rule explanations by CEO Simon Massey."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

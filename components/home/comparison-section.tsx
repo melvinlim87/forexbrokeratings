@@ -72,7 +72,7 @@ function SpreadBar({ value, max = 2.5, label }: { value: number; max?: number; l
           style={{ width: `${pct}%` }}
         />
       </div>
-      <span className="text-xs font-medium text-gray-700 dark:text-gray-300 w-16 text-right">
+      <span className="text-[13px] font-medium text-gray-700 dark:text-gray-300 w-16 text-right">
         {value.toFixed(1)} pips
       </span>
     </div>
@@ -91,7 +91,7 @@ function DepositBar({ value, max = 500 }: { value: number; max?: number }) {
           style={{ width: `${Math.max(pct, 5)}%` }}
         />
       </div>
-      <span className="text-xs font-medium text-gray-700 dark:text-gray-300 w-14 text-right">
+      <span className="text-[13px] font-medium text-gray-700 dark:text-gray-300 w-14 text-right">
         {value === 0 ? '$0' : `$${value}`}
       </span>
     </div>
@@ -118,7 +118,7 @@ function TotalCostBar({ spread, commission }: { spread: number; commission: numb
           style={{ width: `${Math.max(pct, 8)}%` }}
         />
       </div>
-      <span className="text-xs font-bold text-gray-800 dark:text-gray-200 w-16 text-right">
+      <span className="text-[13px] font-bold text-gray-800 dark:text-gray-200 w-16 text-right">
         ${totalCost.toFixed(2)}/lot
       </span>
     </div>
@@ -132,7 +132,7 @@ export default function ComparisonSection() {
     <section className="py-12 md:py-16 bg-gray-50 dark:bg-gray-900">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-6">
-          <div className="inline-flex items-center gap-1.5 text-xs text-emerald-600 dark:text-emerald-400 font-medium mb-3 bg-emerald-50 dark:bg-emerald-900/20 px-3 py-1 rounded-full">
+          <div className="inline-flex items-center gap-1.5 text-[13px] text-emerald-600 dark:text-emerald-400 font-medium mb-3 bg-emerald-50 dark:bg-emerald-900/20 px-3 py-1 rounded-full">
             <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
             </svg>
@@ -153,7 +153,7 @@ export default function ComparisonSection() {
                 {/* Header Row — Broker Logos & Names */}
                 <thead>
                   <tr className="bg-white dark:bg-gray-950">
-                    <th className="px-4 py-4 text-left text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider w-40 sticky left-0 bg-white dark:bg-gray-950 z-10">
+                    <th className="px-4 py-4 text-left text-[13px] font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider w-40 sticky left-0 bg-white dark:bg-gray-950 z-10">
                       <div className="flex items-center gap-1.5">
                         <TrendingUp className="h-3.5 w-3.5" /> Broker
                       </div>
@@ -244,7 +244,7 @@ export default function ComparisonSection() {
                           {broker.regulations.map((reg) => (
                             <span
                               key={reg}
-                              className="inline-flex items-center gap-0.5 px-1.5 py-0.5 bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded text-xs font-medium"
+                              className="inline-flex items-center gap-0.5 px-1.5 py-0.5 bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded text-[13px] font-medium"
                               title={reg}
                             >
                               {regulationFlags[reg] || '🌐'} {reg}
@@ -304,7 +304,7 @@ export default function ComparisonSection() {
                               <div className="flex items-center gap-1.5">
                                 <TotalCostBar spread={spread} commission={comm} />
                                 {isCheapest && (
-                                  <Badge className="bg-emerald-600 text-white text-xs px-1.5 py-0 h-4 whitespace-nowrap">
+                                  <Badge className="bg-emerald-600 text-white text-[13px] px-1.5 py-0 h-4 whitespace-nowrap">
                                     <Award className="h-2.5 w-2.5 mr-0.5" /> Best
                                   </Badge>
                                 )}
@@ -334,7 +334,7 @@ export default function ComparisonSection() {
                           {broker.platforms.map((p) => (
                             <span
                               key={p}
-                              className="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded text-xs"
+                              className="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded text-[13px]"
                             >
                               {p}
                             </span>
@@ -383,7 +383,7 @@ export default function ComparisonSection() {
                         onMouseEnter={() => setHoveredCol(idx)}
                         onMouseLeave={() => setHoveredCol(null)}
                       >
-                        <span className="text-xs text-gray-600 dark:text-gray-400 italic">
+                        <span className="text-[13px] text-gray-600 dark:text-gray-400 italic">
                           {broker.bestFor?.replace('Best for ', '') || '—'}
                         </span>
                       </td>
@@ -408,7 +408,7 @@ export default function ComparisonSection() {
                           </Button>
                           <Link
                             href={`/broker/${broker.slug}`}
-                            className="text-xs text-blue-600 dark:text-blue-400 hover:underline"
+                            className="text-[13px] text-blue-600 dark:text-blue-400 hover:underline"
                           >
                             Read Review →
                           </Link>
@@ -423,7 +423,7 @@ export default function ComparisonSection() {
         </Card>
 
         <div className="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-gray-500 dark:text-gray-400">
+          <p className="text-[13px] text-gray-500 dark:text-gray-400">
             * Total Cost/Lot = (EUR/USD spread × $10) + round-turn commission per standard lot (100K units).
             Data verified March 2026. Costs may vary by account type.
           </p>

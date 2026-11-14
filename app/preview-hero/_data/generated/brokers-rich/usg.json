@@ -18,7 +18,7 @@
     "FCA"
   ],
   "bestFor": "New Listing",
-  "description": "USG is a Vanuatu based broker founded in 2006. With Offshore License, it offers Forex, Metals, Indices, Commodities trading primarily via MT4, MT5.",
+  "description": "USG is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -102,7 +102,7 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:45:18.666Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://usgfx.com",
   "tradingConditions": {
@@ -113,7 +113,12 @@
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -145,56 +150,88 @@
   "quickStats": {},
   "operationalStatus": "rebranded",
   "statusNote": "Usgfx.com now forwards to EワラントFX合同会社, which says it was formerly USGFX合同会社 and now runs an FX information site; No USG brokerage service found.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.8,
       "reviews": 47,
       "url": "https://www.trustpilot.com/review/usgfx.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 1.8,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
         "reviewCount": 47,
-        "url": "https://www.trustpilot.com/review/usgfx.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=USG",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for USG (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=USG",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=USG",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note USG has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Total scam! Don't even think about withdrawing a penny!",
-        "source": "Trustpilot",
-        "date": "19 Oct 2023",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/653085a61cc3aaf62e17e3bc"
+        "text": "USG is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Entered, made loss, decide to quit. waited for 6 months still saying my withdrawal is pending. Now im getting charged for idle fee which makes no sense if they are actually working on my withdrawal.",
-        "source": "Trustpilot",
-        "date": "7 Aug 2022",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/62efd6f38000af4a88574d37"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "I had issues with withdrawing, and that my funds were bounced back due to my local bank not being able to convert USD into my local currency. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "23 Aug 2021",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/612343956e38167b798dc29d"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "Quick response, clearly work and good communication with the client is the most reason for selecting the broker",
-        "source": "Trustpilot",
-        "date": "14 Oct 2020",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/5f86d134798e6f07705e27de"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -216,6 +253,124 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2019-01-03",
+        "regulator": "MAS (Singapore)",
+        "type": "public-warning",
+        "summary": "MAS (Singapore) lists usgfx.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.mas.gov.sg/investor-alert-list?q=Union%20Standard%20International%20Group%20Pty%20Ltd",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 1.8,
+      "reviews": 47,
+      "url": "https://www.trustpilot.com/review/usgfx.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 47,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=USG",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for USG (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=USG",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=USG",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note USG has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "USG is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

@@ -55,7 +55,7 @@ export default function Header() {
     >
       {/* Trust strip — inspired by forexbrokers.com & BrokerChooser editorial transparency */}
       <div className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-white">
-        <div className="container mx-auto px-4 flex items-center justify-center gap-4 py-1.5 text-xs font-medium">
+        <div className="container mx-auto px-4 flex items-center justify-center gap-4 py-1.5 text-[13px] font-medium">
           <span className="flex items-center gap-1">
             <Shield className="h-3 w-3 text-emerald-400" />
             Independent Reviews
@@ -158,7 +158,7 @@ function NavLinks() {
           Best Brokers <ChevronDown className="h-4 w-4" />
         </DropdownMenuTrigger>
         <DropdownMenuContent className="w-72 p-2">
-          <DropdownMenuLabel className="text-xs text-gray-500 uppercase tracking-wider px-2">
+          <DropdownMenuLabel className="text-[13px] text-gray-500 uppercase tracking-wider px-2">
             Browse by Category
           </DropdownMenuLabel>
           <DropdownMenuSeparator />
@@ -169,7 +169,7 @@ function NavLinks() {
                   <cat.icon className="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0" />
                   <div>
                     <div className="text-sm font-medium text-gray-900 dark:text-white">{cat.title}</div>
-                    <div className="text-xs text-gray-500">{cat.desc}</div>
+                    <div className="text-[13px] text-gray-500">{cat.desc}</div>
                   </div>
                 </Link>
               </DropdownMenuItem>
@@ -190,7 +190,7 @@ function NavLinks() {
         className="text-base font-semibold px-3 py-1.5 rounded-lg bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/30 hover:border-amber-500/60 transition-all duration-300 hover:shadow-md hover:shadow-amber-500/10 flex items-center gap-1.5"
       >
         <span>Prop Firms</span>
-        <span className="text-xs font-bold px-1.5 py-0.5 rounded bg-amber-500 text-white leading-none">
+        <span className="text-[13px] font-bold px-1.5 py-0.5 rounded bg-amber-500 text-white leading-none">
           {siteStats.activePropFirmCount}
         </span>
       </Link>
@@ -256,7 +256,7 @@ function MobileNavLinks() {
   return (
     <>
       <div>
-        <p className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Best Brokers by Category</p>
+        <p className="text-[13px] font-semibold text-gray-500 uppercase tracking-wider mb-3">Best Brokers by Category</p>
         <div className="flex flex-wrap gap-2 mb-6">
           {brokerCategories.map((cat) => (
             <Link

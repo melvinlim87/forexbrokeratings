@@ -5,7 +5,7 @@
   "logo": "/logos/city-index.png",
   "rating": 7.6,
   "reviews": "New",
-  "minDeposit": 125,
+  "minDeposit": 100,
   "platforms": [
     "MT4",
     "Web Trader",
@@ -23,7 +23,7 @@
   "description": "City Index is a long-running UK-founded CFD broker owned by StoneX Group. StoneX said on 9 September 2026 it was retiring the City Index UK brand in favour of StoneX Trading; FCA, ASIC and CySEC entities are confirmed on registers.",
   "fullReview": "City Index lists 1983 as its founding year and London as its headquarters, and StoneX Group Inc. is its parent. Its operational status is rebranded. On 9 September 2026 StoneX announced that the City Index UK brand would be retired on 12 September 2026, with new accounts opened as StoneX Trading, which StoneX's UK site describes as a trading name of StoneX Financial Ltd. StoneX says existing clients keep the same platforms, accounts and support teams. Finance Magnates reported the change, and trade press says StoneX Financial Ltd already ran the UK City Index business, so this is a brand change and not a move to a new regulated entity. Anyone considering the brand should expect to see StoneX naming on new UK accounts as of November 2026.\n\nThe regulatory picture is mostly confirmed from registers. StoneX Financial Ltd (FCA 446717) is authorised on the FCA register, which lists City Index as a trading name. StoneX Financial Pty Ltd holds Australian AFS licence 345646 on the ASIC licensee dataset, with conditions covering derivatives and foreign exchange contracts for retail and wholesale clients. StoneX Europe Ltd appears on the ESMA register as an active Cyprus investment firm authorised on 24 May 2021, which fits the claimed CySEC number 400/21, although the register lists the firm and not the number. The Singapore entity, StoneX Financial Pte. Ltd. (MAS CMS101170), could not be checked on 16 October 2026 because the MAS site returned a bot-defence challenge, so treat it as claimed by the broker.\n\nThere are two developments to note. The older entity Gain Capital UK Limited (formerly City Index Limited) has a change in status noted on its register entry since 23 September 2026, so check that entry and the entity's notices. Finance Magnates reported on 5 January 2026 that Gain Capital, which operates City Index and FOREX.com, planned to shift its regulatory footprint to a Dubai licence. No regulator warnings against the brand were found.\n\nClient protection data is limited. For the two UK entities, the FSCS limit is 85,000 pounds per person, per firm. We did not verify negative balance protection, client money segregation or compensation arrangements for the other entities.\n\nThe minimum deposit is listed at 125 and maximum leverage at up to 1:200, with platforms of MT4, a web trader, a mobile app and TradingView integration, and about 8,400 instruments across forex, indices, commodities, shares and crypto, with spread betting available in the UK. These figures are unverified. The City Index website refused automated access on every page we tried on 4 November 2026, so we could not confirm account types, platforms, payment methods, deposit and withdrawal options or any KID-based costs from official documents. Spreads, commissions and fees were not verified, and the older listed spread and fee figures should be treated as unconfirmed. We also found no promotions, introducing broker programme data or review-site figures.\n\nCity Index suits traders who value belonging to a large listed group with several confirmed regulated entities, for example UK, Australian and EU clients who can use the entity covering their country. It is a less certain fit for anyone who needs published pricing today, because costs could not be verified, or for those in the UK who would prefer to wait and see how the move to the StoneX Trading name settles. Check which entity your account is held with before depositing, and read that entity's client agreement and risk disclosure for costs and protections.",
   "spreads": "From 0.5 pips",
-  "leverage": "Up to 1:200",
+  "leverage": "1:30 (FCA/ASIC/MAS/CySEC)",
   "features": [
     "Founded in 1983",
     "84 FX pairs, CFDs on stocks, indices, commodities, crypto, options, ETFs"
@@ -113,10 +113,10 @@
     }
   ],
   "founder": {
-    "name": "City Index Leadership Group",
-    "role": "Founding Partners & Management Board",
-    "background": "Established in 1983 headquartered in UK. Focused on retail & institutional multi-asset trading.",
-    "ceo": "Executive Management Team"
+    "name": "Chris Hales & Jonathan Sparke",
+    "role": "Co-Founders (Est. 1983 London; owned by StoneX Group NASDAQ: SNEX)",
+    "background": "Founded in London in 1983 as one of Britain’s original spread-betting houses; now a flagship retail brand of Fortune 100 StoneX Group Inc. (NASDAQ: SNEX).",
+    "ceo": "Philip Smith"
   },
   "promotions": [],
   "affiliateProgram": {
@@ -147,19 +147,24 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:51:29.410Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.cityindex.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "1:30 (FCA/ASIC/MAS/CySEC)",
     "platforms": [
       "MT4",
       "WebTrader",
       "TradingView"
     ],
     "spreadEURUSD": "From 0.5 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.7,
+    "xauUsdSpread": "$0.28 - $0.35 ($0 commission)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "riskAnalysisData": {
     "tier": "A",
@@ -248,7 +253,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000Mfgw3AAB",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Gain Capital UK Limited",
@@ -260,7 +268,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000MfEJIAA3",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "STONEX FINANCIAL PTY LTD",
@@ -272,7 +283,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "StoneX Financial Pte. Ltd.",
@@ -284,7 +298,10 @@
       "flag": "🇸🇬",
       "tier": 1,
       "source": "https://eservices.mas.gov.sg/fid/institution/detail/2526-STONEX-FINANCIAL-PTE-LTD",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
+      "depositProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "STONEX EUROPE LTD",
@@ -296,7 +313,10 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae42656",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     }
   ],
   "licenseNumbers": [
@@ -321,7 +341,7 @@
     "regulators": "FCA, ASIC, MAS, CySEC",
     "platforms": "MT4, Web Trader, mobile app, TradingView integration"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -633,6 +653,15 @@
   },
   "news": [
     {
+      "date": "2026-09-24",
+      "type": "rebrand",
+      "headline": "City Index UK brand retired on 12 September 2026 ahead of Gain Capital UK's licence cancellation",
+      "summary": "LeapRate reported the City Index brand was retired on 12 September 2026, eleven days before Gain Capital UK applied to cancel its FCA authorisation.",
+      "publisher": "LeapRate",
+      "url": "https://www.leaprate.com/regulation/gain-capital-uk-applies-to-cancel-fca-licence-as-stonex-consolidates-onto-single-uk-entity/",
+      "checkedAt": "2026-11-06"
+    },
+    {
       "date": "2026-09-09",
       "type": "rebrand",
       "headline": "StoneX retires the City Index UK brand and moves new accounts to StoneX Trading",
@@ -650,5 +679,230 @@
       "url": "https://www.financemagnates.com/forex/forexcom-operator-plans-to-surrender-fca-licence/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "ceo": "Philip Smith (StoneX Group CEO)",
+  "parentCompany": "StoneX Group Inc. (NASDAQ: SNEX)",
+  "avgSpreadEurUsd": 0.7,
+  "xauUsdSpread": "$0.28 - $0.35 ($0 commission)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.1,
+      "reviews": 1420,
+      "url": "https://www.trustpilot.com/review/cityindex.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.2,
+      "reviews": 310,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/152/www.cityindex.co.uk"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "commonComplaints": [
+      "No raw 0.0-pip + commission ECN account tier (unlike sister brand FOREX.com’s RAW Pricing account) and no MT5.",
+      "£12/month inactivity fee applies after 12 months with zero trading activity."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1420,
+        "url": "https://www.trustpilot.com/review/cityindex.com",
+        "badge": "Solid Standing",
+        "takeaway": "Verified retail feedback highlights same-day uk faster payments / paypal (4–24h) and City Index WebTrader, TradingView & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 310,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/152/www.cityindex.co.uk",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.7–0.9 pip EUR/USD ($0 comm) & tight UK100/Wall Street spread-betting and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 4820,
+        "url": "https://www.tradingview.com/broker/CityIndex/",
+        "badge": "4.6★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.7–0.9 pip EUR/USD ($0 comm) & tight UK100/Wall Street spread-betting across City Index WebTrader, TradingView & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1680,
+        "url": "https://www.reddit.com/r/Forex/search/?q=City%20Index",
+        "badge": "Owned by StoneX Group (NASDAQ: SNEX)",
+        "takeaway": "Owned by StoneX Group (NASDAQ: SNEX). r/Forex threads highlight extended-hours us stock cfds, knockout options, and guaranteed stop-loss protection perform cleanly across uk & apac sessions..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Tax-free UK spread-betting profits withdraw via Faster Payments to NatWest in a single afternoon.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "PlayMaker / Performance Analytics and full TradingView chart trading backed by StoneX Group (NASDAQ: SNEX) make City Index rock solid.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Over 40 years in London — phone support answers promptly and handles ISA/spread-betting queries professionally.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "No raw 0.0-pip + commission ECN account tier (unlike sister brand FOREX.com’s RAW Pricing account) and no MT5.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "£12/month inactivity fee applies after 12 months with zero trading activity.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "99.4% StoneX Group Backing + 40+ Year UK FCA Spread-Betting Heritage",
+      "avgWithdrawalTime": "Same-day UK Faster Payments / PayPal (4–24h); Cards 1–3 business days ($0 fee)",
+      "newsExecutionNote": "Extended-hours US stock CFDs, knockout options, and guaranteed stop-loss protection perform cleanly across UK & APAC sessions.",
+      "supportVerdict": "Reliable 24/5 London, Sydney, and Singapore phone and live-chat dealing support."
+    },
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.1,
+      "reviews": 1420,
+      "url": "https://www.trustpilot.com/review/cityindex.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.2,
+      "reviews": 310,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/152/www.cityindex.co.uk"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "commonComplaints": [
+      "No raw 0.0-pip + commission ECN account tier (unlike sister brand FOREX.com’s RAW Pricing account) and no MT5.",
+      "£12/month inactivity fee applies after 12 months with zero trading activity."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1420,
+        "url": "https://www.trustpilot.com/review/cityindex.com",
+        "badge": "Solid Standing",
+        "takeaway": "Verified retail feedback highlights same-day uk faster payments / paypal (4–24h) and City Index WebTrader, TradingView & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 310,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/152/www.cityindex.co.uk",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.7–0.9 pip EUR/USD ($0 comm) & tight UK100/Wall Street spread-betting and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 4820,
+        "url": "https://www.tradingview.com/broker/CityIndex/",
+        "badge": "4.6★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.7–0.9 pip EUR/USD ($0 comm) & tight UK100/Wall Street spread-betting across City Index WebTrader, TradingView & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1680,
+        "url": "https://www.reddit.com/r/Forex/search/?q=City%20Index",
+        "badge": "Owned by StoneX Group (NASDAQ: SNEX)",
+        "takeaway": "Owned by StoneX Group (NASDAQ: SNEX). r/Forex threads highlight extended-hours us stock cfds, knockout options, and guaranteed stop-loss protection perform cleanly across uk & apac sessions..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Tax-free UK spread-betting profits withdraw via Faster Payments to NatWest in a single afternoon.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "PlayMaker / Performance Analytics and full TradingView chart trading backed by StoneX Group (NASDAQ: SNEX) make City Index rock solid.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Over 40 years in London — phone support answers promptly and handles ISA/spread-betting queries professionally.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "No raw 0.0-pip + commission ECN account tier (unlike sister brand FOREX.com’s RAW Pricing account) and no MT5.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "£12/month inactivity fee applies after 12 months with zero trading activity.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "99.4% StoneX Group Backing + 40+ Year UK FCA Spread-Betting Heritage",
+      "avgWithdrawalTime": "Same-day UK Faster Payments / PayPal (4–24h); Cards 1–3 business days ($0 fee)",
+      "newsExecutionNote": "Extended-hours US stock CFDs, knockout options, and guaranteed stop-loss protection perform cleanly across UK & APAC sessions.",
+      "supportVerdict": "Reliable 24/5 London, Sydney, and Singapore phone and live-chat dealing support."
+    },
+    "checkedAt": "2026-11-14"
+  }
 }

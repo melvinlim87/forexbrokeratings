@@ -121,7 +121,7 @@ export default function ComparePage() {
             <button
               key={broker.slug}
               onClick={() => toggleBroker(broker.slug)}
-              className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium transition-colors ${
+              className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-[13px] font-medium transition-colors ${
                 selected.includes(broker.slug)
                   ? 'bg-blue-600 text-white'
                   : 'bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700 hover:border-blue-400'
@@ -144,7 +144,7 @@ export default function ComparePage() {
                 <table className="w-full text-sm">
                   <thead>
                     <tr className="bg-gray-100 dark:bg-gray-800">
-                      <th className="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase w-40">Feature</th>
+                      <th className="px-4 py-3 text-left text-[13px] font-medium text-gray-500 uppercase w-40">Feature</th>
                       {selectedBrokers.map(broker => (
                         <th key={broker.slug} className="px-4 py-3 text-center">
                           <div className="flex flex-col items-center">
@@ -154,10 +154,10 @@ export default function ComparePage() {
                             <span className="font-semibold text-gray-900 dark:text-white text-sm">{broker.name}</span>
                             <div className="flex items-center mt-0.5">
                               <Star className="w-3 h-3 text-amber-500 fill-amber-500 mr-0.5" />
-                              <span className="text-xs font-bold text-amber-600">{broker.rating}/10</span>
+                              <span className="text-[13px] font-bold text-amber-600">{broker.rating}/10</span>
                             </div>
                             {broker.slug === overallWinnerSlug && (
-                              <Badge className="mt-1 text-xs bg-amber-500 text-white border-0 px-1.5 py-0">
+                              <Badge className="mt-1 text-[13px] bg-amber-500 text-white border-0 px-1.5 py-0">
                                 <Award className="h-2.5 w-2.5 mr-0.5" /> Best Overall
                               </Badge>
                             )}
@@ -170,7 +170,7 @@ export default function ComparePage() {
                     {/* Best For */}
                     <tr>
                       <td className="px-4 py-2.5 font-medium text-gray-900 dark:text-white">Best For</td>
-                      {selectedBrokers.map(b => <td key={b.slug} className="px-4 py-2.5 text-center text-xs">{b.bestFor}</td>)}
+                      {selectedBrokers.map(b => <td key={b.slug} className="px-4 py-2.5 text-center text-[13px]">{b.bestFor}</td>)}
                     </tr>
 
                     {/* Rating */}
@@ -220,7 +220,7 @@ export default function ComparePage() {
                     {/* Platforms */}
                     <tr className="bg-gray-50 dark:bg-gray-900/50">
                       <td className="px-4 py-2.5 font-medium text-gray-900 dark:text-white">Platforms</td>
-                      {selectedBrokers.map(b => <td key={b.slug} className="px-4 py-2.5 text-center text-xs">{b.platforms.join(', ')}</td>)}
+                      {selectedBrokers.map(b => <td key={b.slug} className="px-4 py-2.5 text-center text-[13px]">{b.platforms.join(', ')}</td>)}
                     </tr>
 
                     {/* Instruments */}
@@ -241,7 +241,7 @@ export default function ComparePage() {
                         <td key={b.slug} className={`px-4 py-2.5 text-center ${b.slug === winners.regulation ? 'bg-green-50 dark:bg-green-900/20' : ''}`}>
                           <div className="flex flex-wrap justify-center gap-1">
                             {b.regulations.map(r => (
-                              <span key={r} className={`text-xs font-medium px-1 py-0.5 rounded ${b.slug === winners.regulation ? 'text-green-700 dark:text-green-400 bg-green-100 dark:bg-green-900/30' : 'text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20'}`}>{r}</span>
+                              <span key={r} className={`text-[13px] font-medium px-1 py-0.5 rounded ${b.slug === winners.regulation ? 'text-green-700 dark:text-green-400 bg-green-100 dark:bg-green-900/30' : 'text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20'}`}>{r}</span>
                             ))}
                           </div>
                           {b.slug === winners.regulation && <Award className="inline h-3 w-3 mt-1 text-green-500" />}
@@ -261,10 +261,10 @@ export default function ComparePage() {
                       {selectedBrokers.map(b => (
                         <td key={b.slug} className="px-4 py-3 text-center">
                           <div className="flex flex-col gap-1.5">
-                            <Button size="sm" variant="outline" className="text-xs h-7" asChild>
+                            <Button size="sm" variant="outline" className="text-[13px] h-7" asChild>
                               <Link href={`/broker/${b.slug}`}>Full Review</Link>
                             </Button>
-                            <Button size="sm" className="text-xs h-7 bg-blue-600 hover:bg-blue-700 text-white" asChild>
+                            <Button size="sm" className="text-[13px] h-7 bg-blue-600 hover:bg-blue-700 text-white" asChild>
                               <a href={b.affiliateUrl} target="_blank" rel="noopener noreferrer">Visit Broker</a>
                             </Button>
                           </div>
@@ -295,7 +295,7 @@ export default function ComparePage() {
                   </div>
                   <div>
                     <span className="text-sm font-semibold text-gray-900 dark:text-white">{b.name}</span>
-                    <span className="text-xs text-gray-500 dark:text-gray-400 ml-2">{winCounts[b.slug] || 0} wins</span>
+                    <span className="text-[13px] text-gray-500 dark:text-gray-400 ml-2">{winCounts[b.slug] || 0} wins</span>
                   </div>
                 </div>
               ))}

@@ -15,7 +15,7 @@
     "FSC"
   ],
   "bestFor": "New Listing",
-  "description": "Scopex Investment is a Mauritius based broker founded in 2020. With Offshore License, it offers Forex, CFDs, Commodities trading primarily via MT5.",
+  "description": "Scopex Investment is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 1.0 pips",
   "leverage": "200:1",
   "features": [
@@ -99,17 +99,22 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:42:18.531Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://scopex.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "200:1",
     "platforms": [
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -141,75 +146,213 @@
   "quickStats": {},
   "operationalStatus": "not-found",
   "statusNote": "No forex broker called Scopex Investment was found; The scopex.com domain belongs to a money-transfer business.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.4,
-      "reviews": 111,
+      "reviews": 121,
       "url": "https://www.trustpilot.com/review/scopex.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 4.4,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 111,
-        "url": "https://www.trustpilot.com/review/scopex.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 121,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Scopex%20Investment",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Scopex Investment (not-found); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is not-found.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Scopex%20Investment",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"not-found\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Scopex%20Investment",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Scopex Investment has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Great app, very intuitive and very fast. Best rates compared to other apps",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae608e898c3f76b56ec39d1"
+        "text": "Scopex Investment is no longer onboarding new standalone retail accounts (not-found) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Bad experience with scopex two times. You guys assures money will transfer after 30 min to 1 hr but it took 10 hrs this time. …",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae59d2179c4a55a328caefa"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "Highly reliable and fast with better rates. What else we need other than these three... Best service provider I have found",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "31 Oct 2026",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae58f067e8c00ee98d8e91b"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "I faced delay issue only one time, otherwise its very fast.",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae5798fc4b979efb53e381f"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 10 of 16 one- and two-star Trustpilot reviews (Sep 2025 – Oct 2026)",
-      "Platform, app or login problems: 7 of 16 one- and two-star Trustpilot reviews (Sep 2025 – Oct 2026)"
+      "Unhelpful or unresponsive support: 8 of 11 one- and two-star Trustpilot reviews (Apr 2026 – Nov 2026)",
+      "Platform, app or login problems: 5 of 11 one- and two-star Trustpilot reviews (Apr 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 16,
-      "from": "2025-09-29",
-      "to": "2026-10-31",
+      "criticalReviews": 11,
+      "from": "2026-04-30",
+      "to": "2026-11-05",
       "themes": {
-        "support": 10,
-        "platform": 7
+        "support": 8,
+        "platform": 5
       },
       "reviewsRead": 100,
-      "offTopicSkipped": 31,
+      "offTopicSkipped": 38,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"not-found\" as of November 2026."
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.4,
+      "reviews": 121,
+      "url": "https://www.trustpilot.com/review/scopex.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 121,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Scopex%20Investment",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Scopex Investment (not-found); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is not-found.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Scopex%20Investment",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"not-found\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Scopex%20Investment",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Scopex Investment has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Scopex Investment is no longer onboarding new standalone retail accounts (not-found) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"not-found\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"not-found\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

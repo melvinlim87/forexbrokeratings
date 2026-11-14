@@ -3,7 +3,8 @@
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { buildMetadata } from '@/lib/seo';
+import { buildMetadata, itemListLd, webPageLd } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/json-ld';
 import { allGuides } from '@/content/learn';
 import type { LearnGuide } from '@/content/learn/types';
 
@@ -25,6 +26,7 @@ export default function LearnHubPage() {
   return (
     <div className="atlas-root font-atlas">
       <div className="atl-backdrop" aria-hidden="true" />
+      <JsonLd data={[webPageLd('CollectionPage', 'Learn forex trading', '/learn/', 'Plain-English guides on checking a broker licence, how brokers work, leverage and staying safe.'), itemListLd('Learn guides', '/learn/', guides.map((x) => ({ name: x.title, path: `/learn/${x.slug}/` })))]} />
       <div className="relative z-10 mx-auto max-w-[1100px] px-4 pb-24 pt-8 md:px-8 md:pt-12">
         <header className="max-w-3xl">
           <h1 className="font-display text-[40px] font-semibold leading-[1.05] text-atl-ice md:text-[52px]">Learn</h1>
@@ -35,6 +37,12 @@ export default function LearnHubPage() {
           <div className="mt-5 flex flex-wrap gap-3">
             <Link href="/check/" className="atl-btn">Check a broker’s website</Link>
             <Link href="/safety/" className="atl-btn">Safety verdicts</Link>
+            <Link
+              href="/rebates/"
+              className="inline-flex min-h-[42px] items-center justify-center rounded-[10px] border border-[rgba(0,224,164,0.42)] bg-[rgba(0,224,164,0.12)] px-4 py-2 text-[14px] font-semibold text-atl-mint transition-colors hover:bg-[rgba(0,224,164,0.2)]"
+            >
+              FX Rebate Cashback Portal →
+            </Link>
           </div>
         </header>
 

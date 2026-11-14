@@ -7,6 +7,7 @@
  * diagram draws each leg of the loop and the matching step lights up. Reduced motion shows it complete.
  */
 
+import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useTransform, type MotionValue } from 'framer-motion';
 
@@ -131,18 +132,18 @@ function Diagram({ progress, topRate }: { progress: MotionValue<number>; topRate
             <text x={n.c.x} y={n.c.y - 6} textAnchor="middle" className="font-display text-[19px] font-bold" style={{ fill: '#EAF4FF' }}>
               {n.label}
             </text>
-            <text x={n.c.x} y={n.c.y + 17} textAnchor="middle" className="text-[12px]" style={{ fill: '#8193A8' }}>
+            <text x={n.c.x} y={n.c.y + 18} textAnchor="middle" className="text-[13.5px]" style={{ fill: '#9FB1C6' }}>
               {n.sub}
             </text>
           </g>
         );
       })}
       <g>
-        <circle cx={300} cy={230} r={74} fill="#050B14" stroke={done ? '#43D9A3' : 'rgba(120,190,255,0.22)'} strokeWidth={done ? 2 : 1} style={{ transition: 'stroke .5s ease' }} />
-        <text x={300} y={202} textAnchor="middle" className="text-[12px]" style={{ fill: '#8193A8' }}>every 1 lot, up to</text>
-        <text x={300} y={238} textAnchor="middle" className="tnum font-display text-[36px] font-bold" style={{ fill: '#43D9A3' }}>${topRate.toFixed(2)}</text>
-        <text x={300} y={262} textAnchor="middle" className="text-[12px]" style={{ fill: '#B3C3D6' }}>back to you*</text>
-        <text x={300} y={282} textAnchor="middle" className="text-[10px]" style={{ fill: '#5F7186' }}>indicative</text>
+        <circle cx={300} cy={230} r={82} fill="#050B14" stroke={done ? '#43D9A3' : 'rgba(120,190,255,0.22)'} strokeWidth={done ? 2 : 1} style={{ transition: 'stroke .5s ease' }} />
+        <text x={300} y={198} textAnchor="middle" className="text-[13.5px]" style={{ fill: '#9FB1C6' }}>every 1 lot, up to</text>
+        <text x={300} y={236} textAnchor="middle" className="tnum font-display text-[36px] font-bold" style={{ fill: '#43D9A3' }}>${topRate.toFixed(2)}</text>
+        <text x={300} y={261} textAnchor="middle" className="text-[13.5px]" style={{ fill: '#C8D6E6' }}>back to you*</text>
+        <text x={300} y={283} textAnchor="middle" className="text-[13px]" style={{ fill: '#8193A8' }}>indicative</text>
       </g>
     </svg>
   );
@@ -176,12 +177,23 @@ export default function AtlasHowItWorks({ topRate }: { topRate: number }) {
       <div ref={ref} className="relative mt-8 grid gap-6 lg:grid-cols-2 lg:gap-10">
         <div className="self-start lg:sticky lg:top-[88px] lg:order-2">
           <div className="atl-panel relative overflow-hidden p-3 sm:p-5 max-lg:h-[min(42vh,340px)] lg:aspect-[600/480] lg:max-h-[62vh]">
-            <span className="absolute left-3 top-3 z-[2] rounded-full border border-atl-line px-2 py-0.5 text-[12px] text-atl-steel">Illustration</span>
+            <span className="absolute left-3 top-3 z-[2] rounded-full border border-atl-line px-2.5 py-0.5 text-[13px] text-atl-steel">Illustration</span>
             <Diagram key={reduced ? 'static' : 'live'} progress={reduced ? staticDone : scrollYProgress} topRate={topRate} />
           </div>
-          <p className="mt-2 text-[12px] text-atl-steel">
+          <p className="mt-2 text-[13px] text-atl-steel">
             *The figure is the highest indicative rate in our data among brokers we don&apos;t flag as risky. It is not a promise or an average.
           </p>
+          <div className="mt-4 flex flex-wrap gap-2.5">
+            <Link
+              href="/rebates/"
+              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-sky-400 px-4 py-2.5 text-[14px] font-bold text-[#030A14]"
+            >
+              Open FX Cashback Portal →
+            </Link>
+            <Link href="/ib-programmes/" className="atl-btn">
+              Compare IB Rates
+            </Link>
+          </div>
         </div>
 
         <ol className="grid content-start gap-4 sm:grid-cols-2 lg:order-1">

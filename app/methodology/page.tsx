@@ -450,7 +450,7 @@ export default function MethodologyPage() {
                       {tier.note && <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">{tier.note}</p>}
                       <div className="flex flex-wrap gap-1.5">
                         {tier.regulators.map((reg) => (
-                          <span key={reg} className="text-xs bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 px-2 py-0.5 rounded">
+                          <span key={reg} className="text-[13px] bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 px-2 py-0.5 rounded">
                             {reg}
                           </span>
                         ))}

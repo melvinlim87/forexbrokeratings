@@ -79,12 +79,12 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
             {/* Filter Pills */}
             <div className="flex flex-wrap items-center gap-2">
               <div className="flex items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800">
-                <span className="text-xs font-semibold text-slate-400 px-2">Model:</span>
+                <span className="text-[13px] font-semibold text-slate-400 px-2">Model:</span>
                 {evalOptions.map((opt) => (
                   <button
                     key={opt}
                     onClick={() => setSelectedEval(opt)}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-medium transition ${
+                    className={`px-3 py-1.5 rounded-lg text-[13px] font-medium transition ${
                       selectedEval === opt
                         ? 'bg-amber-500 text-slate-950 font-bold shadow'
                         : 'text-slate-300 hover:text-white hover:bg-slate-800'
@@ -96,12 +96,12 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
               </div>
 
               <div className="flex items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800">
-                <span className="text-xs font-semibold text-slate-400 px-2">Split:</span>
+                <span className="text-[13px] font-semibold text-slate-400 px-2">Split:</span>
                 {splitOptions.map((opt) => (
                   <button
                     key={opt}
                     onClick={() => setSelectedSplit(opt)}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-medium transition ${
+                    className={`px-3 py-1.5 rounded-lg text-[13px] font-medium transition ${
                       selectedSplit === opt
                         ? 'bg-amber-500 text-slate-950 font-bold shadow'
                         : 'text-slate-300 hover:text-white hover:bg-slate-800'
@@ -113,7 +113,7 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
               </div>
 
               {/* Sort Selector */}
-              <div className="flex items-center gap-1 bg-slate-950 px-3 py-2 rounded-xl border border-slate-800 text-xs">
+              <div className="flex items-center gap-1 bg-slate-950 px-3 py-2 rounded-xl border border-slate-800 text-[13px]">
                 <SlidersHorizontal className="h-3.5 w-3.5 text-slate-400 mr-1" />
                 <span className="text-slate-400">Sort:</span>
                 <select
@@ -129,7 +129,7 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
             </div>
           </div>
 
-          <div className="mt-4 pt-3 border-t border-slate-800 flex justify-between items-center text-xs text-slate-400">
+          <div className="mt-4 pt-3 border-t border-slate-800 flex justify-between items-center text-[13px] text-slate-400">
             <div>
               Showing <span className="font-bold text-amber-400">{filteredFirms.length}</span> of {propFirms.length} Prop Trading Firms
             </div>
@@ -172,7 +172,7 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
                         <h3 className="font-bold text-lg text-white group-hover:text-amber-300 transition-colors">
                           {firm.name}
                         </h3>
-                        <div className="text-xs text-slate-400 mt-0.5">
+                        <div className="text-[13px] text-slate-400 mt-0.5">
                           Est. {firm.founded}{firm.headquarters ? `, ${firm.headquarters}` : ''}
                         </div>
                       </div>
@@ -180,41 +180,41 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
 
                     <div className="flex flex-col items-end">
                       <div className="flex items-center gap-1 bg-amber-500/15 border border-amber-500/30 px-2.5 py-1 rounded-xl">
-                        <span className="text-amber-400 text-xs">★</span>
+                        <span className="text-amber-400 text-[13px]">★</span>
                         <span className="text-sm font-bold text-amber-400">{firm.rating}</span>
                       </div>
-                      <span className="text-xs text-slate-400 mt-1">({firm.reviews} reviews)</span>
+                      <span className="text-[13px] text-slate-400 mt-1">({firm.reviews} reviews)</span>
                     </div>
                   </div>
 
                   {/* Best For Tagline */}
-                  <div className="text-xs font-semibold text-amber-400/90 bg-amber-500/10 border border-amber-500/20 rounded-lg px-3 py-1.5 mb-4">
+                  <div className="text-[13px] font-semibold text-amber-400/90 bg-amber-500/10 border border-amber-500/20 rounded-lg px-3 py-1.5 mb-4">
                     {firm.bestFor}
                   </div>
 
                   {/* Key Metrics Grid */}
-                  <div className="grid grid-cols-2 gap-2 mb-4 bg-slate-950/80 p-3 rounded-xl border border-slate-800/80 text-xs">
+                  <div className="grid grid-cols-2 gap-2 mb-4 bg-slate-950/80 p-3 rounded-xl border border-slate-800/80 text-[13px]">
                     <div>
-                      <div className="text-slate-400 text-xs">Profit Split</div>
+                      <div className="text-slate-400 text-[13px]">Profit Split</div>
                       <div className="font-bold text-emerald-400 text-sm mt-0.5">{checkedSet.has(firm.slug) ? firm.profitSplit : <span className="font-normal text-slate-500">Not checked yet</span>}</div>
                     </div>
                     <div>
-                      <div className="text-slate-400 text-xs">Challenge From</div>
+                      <div className="text-slate-400 text-[13px]">Challenge From</div>
                       <div className="font-bold text-white text-sm mt-0.5">{checkedSet.has(firm.slug) ? `$${firm.challengeFeeFrom}` : <span className="font-normal text-slate-500">Not checked yet</span>}</div>
                     </div>
                     <div>
-                      <div className="text-slate-400 text-xs">Evaluation Model</div>
+                      <div className="text-slate-400 text-[13px]">Evaluation Model</div>
                       <div className="font-semibold text-slate-200 truncate mt-0.5">{firm.evaluationModel}</div>
                     </div>
                     <div>
-                      <div className="text-slate-400 text-xs">Max Capital</div>
+                      <div className="text-slate-400 text-[13px]">Max Capital</div>
                       <div className="font-semibold text-slate-200 mt-0.5">{checkedSet.has(firm.slug) ? firm.maxFunding : <span className="font-normal text-slate-500">Not checked yet</span>}</div>
                     </div>
                   </div>
 
                   {!checkedSet.has(firm.slug) && (
                     <p
-                      className="-mt-2 mb-4 text-[11px] text-slate-500"
+                      className="-mt-2 mb-4 text-[13px] text-slate-500"
                       title="We have not checked this firm's price list on its own site, so its fee, capital and profit split are left blank."
                     >
                       Prices not checked
@@ -222,7 +222,7 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
                   )}
 
                   {/* Drawdown & Payout Details */}
-                  <div className="space-y-1.5 text-xs text-slate-300 mb-4">
+                  <div className="space-y-1.5 text-[13px] text-slate-300 mb-4">
                     <div className="flex items-center justify-between">
                       <span className="text-slate-400">Drawdown Rules:</span>
                       <span className="font-medium text-slate-200">{firm.drawdownRule}</span>
@@ -238,7 +238,7 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
                     {firm.platforms.slice(0, 4).map((p) => (
                       <span
                         key={p}
-                        className="text-xs font-medium px-2 py-0.5 bg-slate-800 text-slate-300 rounded-md border border-slate-700"
+                        className="text-[13px] font-medium px-2 py-0.5 bg-slate-800 text-slate-300 rounded-md border border-slate-700"
                       >
                         {p}
                       </span>
@@ -251,7 +251,7 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
                   <Link href={`/prop-firm/${firm.slug}`}>
                     <Button
                       variant="outline"
-                      className="w-full text-xs font-semibold border-slate-700 bg-slate-800/80 hover:bg-slate-700 text-slate-200 h-10"
+                      className="w-full text-[13px] font-semibold border-slate-700 bg-slate-800/80 hover:bg-slate-700 text-slate-200 h-10"
                     >
                       Read Review
                     </Button>
@@ -261,7 +261,7 @@ export default function PropFirmsExplorer({ checked = [] }: { checked?: string[]
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Button className="w-full text-xs font-bold bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-slate-950 h-10 shadow-md shadow-amber-500/20">
+                    <Button className="w-full text-[13px] font-bold bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-slate-950 h-10 shadow-md shadow-amber-500/20">
                       Get Funded <ArrowUpRight className="h-3.5 w-3.5 ml-1" />
                     </Button>
                   </a>

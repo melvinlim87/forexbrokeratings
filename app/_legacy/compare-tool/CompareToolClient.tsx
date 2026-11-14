@@ -131,7 +131,7 @@ function CompareToolInner() {
                         <p className="font-semibold text-gray-900 dark:text-white text-sm truncate">{broker.name}</p>
                         <div className="flex items-center gap-1">
                           <Star className="w-3 h-3 text-amber-500 fill-amber-500" />
-                          <span className="text-xs font-bold text-amber-600">{broker.rating}/10</span>
+                          <span className="text-[13px] font-bold text-amber-600">{broker.rating}/10</span>
                         </div>
                       </div>
                       <button
@@ -166,7 +166,7 @@ function CompareToolInner() {
                           </div>
                           <div className="flex-1 min-w-0">
                             <p className="text-sm font-medium text-gray-900 dark:text-white truncate">{b.name}</p>
-                            <div className="flex items-center gap-2 text-xs text-gray-500">
+                            <div className="flex items-center gap-2 text-[13px] text-gray-500">
                               <Star className="w-3 h-3 text-amber-500 fill-amber-500" />
                               <span>{b.rating}</span>
                               <span>·</span>
@@ -203,7 +203,7 @@ function CompareToolInner() {
                   <table className="w-full text-sm">
                     <thead>
                       <tr className="bg-gray-100 dark:bg-gray-800">
-                        <th className="px-5 py-4 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider w-44">Feature</th>
+                        <th className="px-5 py-4 text-left text-[13px] font-semibold text-gray-500 uppercase tracking-wider w-44">Feature</th>
                         {selectedBrokers.map(broker => (
                           <th key={broker.slug} className="px-5 py-4 text-center">
                             <div className="flex flex-col items-center">
@@ -225,7 +225,7 @@ function CompareToolInner() {
                       <tr>
                         <td className="px-5 py-3.5 font-medium text-gray-900 dark:text-white">Best For</td>
                         {selectedBrokers.map(b => (
-                          <td key={b.slug} className="px-5 py-3.5 text-center text-xs text-gray-600 dark:text-gray-400">{b.bestFor}</td>
+                          <td key={b.slug} className="px-5 py-3.5 text-center text-[13px] text-gray-600 dark:text-gray-400">{b.bestFor}</td>
                         ))}
                       </tr>
 
@@ -255,7 +255,7 @@ function CompareToolInner() {
                       <tr className="bg-gray-50 dark:bg-gray-900/50">
                         <td className="px-5 py-3.5 font-medium text-gray-900 dark:text-white">Spreads</td>
                         {selectedBrokers.map(b => (
-                          <td key={b.slug} className="px-5 py-3.5 text-center text-xs">{b.spreads}</td>
+                          <td key={b.slug} className="px-5 py-3.5 text-center text-[13px]">{b.spreads}</td>
                         ))}
                       </tr>
 
@@ -271,7 +271,7 @@ function CompareToolInner() {
                       <tr className="bg-gray-50 dark:bg-gray-900/50">
                         <td className="px-5 py-3.5 font-medium text-gray-900 dark:text-white">Platforms</td>
                         {selectedBrokers.map(b => (
-                          <td key={b.slug} className="px-5 py-3.5 text-center text-xs">{b.platforms.join(', ')}</td>
+                          <td key={b.slug} className="px-5 py-3.5 text-center text-[13px]">{b.platforms.join(', ')}</td>
                         ))}
                       </tr>
 
@@ -287,7 +287,7 @@ function CompareToolInner() {
                       <tr className="bg-blue-50 dark:bg-blue-900/20">
                         <td className="px-5 py-3.5 font-medium text-gray-900 dark:text-white">
                           Est. Monthly Cost
-                          <div className="text-xs text-gray-400 font-normal">25 lots EUR/USD</div>
+                          <div className="text-[13px] text-gray-400 font-normal">25 lots EUR/USD</div>
                         </td>
                         {selectedBrokers.map(b => {
                           const cost = getCost(b);
@@ -295,7 +295,7 @@ function CompareToolInner() {
                             return (
                               <td key={b.slug} className="px-5 py-3.5 text-center text-sm text-gray-500 dark:text-gray-400">
                                 Not recorded
-                                <div className="text-xs text-gray-400 font-normal mt-0.5">{cost.note}</div>
+                                <div className="text-[13px] text-gray-400 font-normal mt-0.5">{cost.note}</div>
                               </td>
                             );
                           }
@@ -303,7 +303,7 @@ function CompareToolInner() {
                             <td key={b.slug} className={`px-5 py-3.5 text-center font-bold ${b.slug === costWinner ? 'text-emerald-600 dark:text-emerald-400' : 'text-gray-900 dark:text-white'}`}>
                               ${cost.monthly.toLocaleString()}
                               {b.slug === costWinner && <Award className="inline h-3.5 w-3.5 ml-1 text-emerald-500" />}
-                              <div className="text-xs text-gray-400 font-normal mt-0.5">
+                              <div className="text-[13px] text-gray-400 font-normal mt-0.5">
                                 ${cost.perLot!.toFixed(2)}/lot
                               </div>
                             </td>
@@ -318,7 +318,7 @@ function CompareToolInner() {
                           <td key={b.slug} className={`px-5 py-3.5 text-center ${b.slug === regulationWinner ? 'bg-green-50 dark:bg-green-900/20' : ''}`}>
                             <div className="flex flex-wrap justify-center gap-1">
                               {b.regulations.map(r => (
-                                <Badge key={r} variant="outline" className={`text-xs font-medium ${b.slug === regulationWinner ? 'text-green-700 dark:text-green-400 border-green-300' : 'text-green-700 dark:text-green-400'}`}>
+                                <Badge key={r} variant="outline" className={`text-[13px] font-medium ${b.slug === regulationWinner ? 'text-green-700 dark:text-green-400 border-green-300' : 'text-green-700 dark:text-green-400'}`}>
                                   <Shield className="h-2 w-2 mr-0.5" />{r}
                                 </Badge>
                               ))}
@@ -340,7 +340,7 @@ function CompareToolInner() {
                       <tr className="bg-gray-50 dark:bg-gray-900/50">
                         <td className="px-5 py-3.5 font-medium text-gray-900 dark:text-white align-top">Pros</td>
                         {selectedBrokers.map(b => (
-                          <td key={b.slug} className="px-5 py-3.5 text-xs">
+                          <td key={b.slug} className="px-5 py-3.5 text-[13px]">
                             <ul className="space-y-1">
                               {b.pros.slice(0, 4).map((p, i) => (
                                 <li key={i} className="flex items-start gap-1">
@@ -357,7 +357,7 @@ function CompareToolInner() {
                       <tr>
                         <td className="px-5 py-3.5 font-medium text-gray-900 dark:text-white align-top">Cons</td>
                         {selectedBrokers.map(b => (
-                          <td key={b.slug} className="px-5 py-3.5 text-xs">
+                          <td key={b.slug} className="px-5 py-3.5 text-[13px]">
                             <ul className="space-y-1">
                               {b.cons.slice(0, 4).map((c, i) => (
                                 <li key={i} className="flex items-start gap-1">
@@ -376,10 +376,10 @@ function CompareToolInner() {
                         {selectedBrokers.map(b => (
                           <td key={b.slug} className="px-5 py-4 text-center">
                             <div className="flex flex-col gap-2">
-                              <Button size="sm" variant="outline" className="text-xs h-8" asChild>
+                              <Button size="sm" variant="outline" className="text-[13px] h-8" asChild>
                                 <Link href={`/broker/${b.slug}`}>Full Review</Link>
                               </Button>
-                              <Button size="sm" className="text-xs h-8 bg-blue-600 hover:bg-blue-700 text-white" asChild>
+                              <Button size="sm" className="text-[13px] h-8 bg-blue-600 hover:bg-blue-700 text-white" asChild>
                                 <a href={b.affiliateUrl} target="_blank" rel="noopener noreferrer">
                                   Visit {b.name} <ArrowRight className="h-3 w-3 ml-1" />
                                 </a>
@@ -401,7 +401,7 @@ function CompareToolInner() {
                   <BarChart3 className="h-5 w-5 text-blue-500" />
                   Score Comparison
                 </h3>
-                <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Visual breakdown across 6 key categories (out of 10)</p>
+                <p className="text-[13px] text-gray-500 dark:text-gray-400 mb-4">Visual breakdown across 6 key categories (out of 10)</p>
                 {/* Only brokers with stored category scores are drawn; none are filled in with a default. */}
                 {selectedBrokers.some(b => b.scores) && (
                   <div className="flex justify-center">
@@ -426,7 +426,7 @@ function CompareToolInner() {
                   </div>
                 )}
                 {selectedBrokers.some(b => !b.scores) && (
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-3 text-center">
+                  <p className="text-[13px] text-gray-500 dark:text-gray-400 mt-3 text-center">
                     No category scores on file for {selectedBrokers.filter(b => !b.scores).map(b => b.name).join(', ')}, so {selectedBrokers.filter(b => !b.scores).length === 1 ? 'it is' : 'they are'} not drawn.
                   </p>
                 )}

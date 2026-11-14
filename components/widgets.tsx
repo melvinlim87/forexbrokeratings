@@ -24,12 +24,12 @@ export function TopRatedWidget() {
         <div className="space-y-2">
           {topBrokers.map((b, i) => (
             <Link key={b.slug} href={`/broker/${b.slug}`} className="flex items-center gap-2 p-1.5 rounded hover:bg-gray-50 dark:hover:bg-gray-800 transition group">
-              <span className="text-xs font-bold text-gray-400 w-4">#{i + 1}</span>
+              <span className="text-[13px] font-bold text-gray-400 w-4">#{i + 1}</span>
               <div className="flex-1 min-w-0">
                 <div className="text-sm font-medium text-gray-900 dark:text-white truncate group-hover:text-blue-600">{b.name}</div>
-                <div className="text-xs text-gray-500">{b.tag}</div>
+                <div className="text-[13px] text-gray-500">{b.tag}</div>
               </div>
-              <span className="text-xs font-bold text-amber-600 bg-amber-50 dark:bg-amber-900/20 px-1.5 py-0.5 rounded">{b.rating}</span>
+              <span className="text-[13px] font-bold text-amber-600 bg-amber-50 dark:bg-amber-900/20 px-1.5 py-0.5 rounded">{b.rating}</span>
             </Link>
           ))}
         </div>
@@ -60,9 +60,9 @@ export function BestSpreadsWidget() {
             <Link key={b.slug} href={`/broker/${b.slug}`} className="flex items-center gap-2 p-1.5 rounded hover:bg-gray-50 dark:hover:bg-gray-800 transition group">
               <div className="flex-1 min-w-0">
                 <div className="text-sm font-medium text-gray-900 dark:text-white truncate group-hover:text-blue-600">{b.name}</div>
-                <div className="text-xs text-gray-500">Commission: {b.commission}</div>
+                <div className="text-[13px] text-gray-500">Commission: {b.commission}</div>
               </div>
-              <span className="text-xs font-bold text-green-600 bg-green-50 dark:bg-green-900/20 px-1.5 py-0.5 rounded whitespace-nowrap">{b.spreads}</span>
+              <span className="text-[13px] font-bold text-green-600 bg-green-50 dark:bg-green-900/20 px-1.5 py-0.5 rounded whitespace-nowrap">{b.spreads}</span>
             </Link>
           ))}
         </div>
@@ -95,11 +95,11 @@ export function RegulationLeadersWidget() {
                 <div className="text-sm font-medium text-gray-900 dark:text-white truncate group-hover:text-blue-600">{b.name}</div>
                 <div className="flex gap-1 mt-0.5 flex-wrap">
                   {b.regs.map(r => (
-                    <span key={r} className="text-xs font-medium text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20 px-1 py-0.5 rounded">{r}</span>
+                    <span key={r} className="text-[13px] font-medium text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20 px-1 py-0.5 rounded">{r}</span>
                   ))}
                 </div>
               </div>
-              <span className="text-xs font-bold text-blue-600">{b.regs.length} regs</span>
+              <span className="text-[13px] font-bold text-blue-600">{b.regs.length} regs</span>
             </Link>
           ))}
         </div>

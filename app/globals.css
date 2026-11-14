@@ -717,6 +717,11 @@ html { scroll-behavior: smooth; }
   }
 }
 
+/* Older dark-shell pages (best, rankings, top-10, blog, guides, methodology) get the Atlas headline face too. */
+#main-content h1, #main-content h2 { font-family: var(--font-atlas-display), var(--font-atlas), system-ui, sans-serif; letter-spacing: 0; }
+#main-content { font-family: var(--font-atlas), system-ui, sans-serif; }
+#main-content .uppercase { text-transform: none; letter-spacing: 0.01em; }
+
 /* Flagship dark pages share the Atlas instrument type and drop tracked ALL-CAPS labels. */
 .preview-hero-root, .preview-hero-shell { font-family: var(--font-atlas), system-ui, sans-serif; }
 .preview-hero-root h1, .preview-hero-root h2, .preview-hero-root h3 { font-family: var(--font-atlas-display), var(--font-atlas), system-ui, sans-serif; letter-spacing: 0; }

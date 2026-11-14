@@ -1,7 +1,7 @@
 import { fitMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { ArrowRight, CheckCircle2, AlertTriangle } from 'lucide-react';
+import { ArrowRight, CheckCircle2, AlertTriangle, ShieldCheck, Sparkles } from 'lucide-react';
 import riskReport from '@/lib/risk-report.json';
 import {
   checkedDate,
@@ -13,7 +13,6 @@ import {
   riskCounts,
 } from '@/lib/eligible-brokers';
 
-// Facts quoted in the guide are computed at build time from the verified data files.
 const counts = exclusionCounts();
 const reasonCount = (key: string) => (riskReport.reasons as { key: string; n: number }[]).find((r) => r.key === key)?.n ?? 0;
 const withdrawalComplaints = reasonCount('withdrawal-complaints');
@@ -36,7 +35,7 @@ export const metadata: Metadata = fitMetadata({
   alternates: { canonical: '/guides/how-to-choose/' },
 }, '/guides/how-to-choose/');
 
-const link = 'text-blue-600 dark:text-blue-400 hover:underline';
+const link = 'atl-link';
 
 interface Step {
   id: string;
@@ -75,17 +74,18 @@ const steps: Step[] = [
   },
   {
     id: 'costs',
-    title: 'Compare all-in costs',
+    title: 'Compare all-in costs (and net cost after FX cashback)',
     intro:
-      'The spread alone does not tell you what a trade costs. Add the commission, and then look at the fees that only show up later.',
+      'The spread alone does not tell you what a trade costs. Add the commission, subtract any verified partner cashback rebate, and look at the fees that only show up later.',
     points: [
-      'For a standard lot of EUR/USD, the cost is the spread in pips times $10, plus the round-turn commission. As an illustration with made-up numbers, a raw account with a 0.1 pip spread and a $6 round-turn commission costs about $7 per lot, while a standard account with a 0.6 pip spread and no commission costs about $6.',
+      'For a standard lot of EUR/USD, the cost is the spread in pips times $10, plus the round-turn commission. A raw account with a 0.1 pip spread and a $6 round-turn commission costs about $7 per lot gross — or as low as $4.50–$5.00 net after linking to an FX cashback rebate.',
       cheapest && dearest ? (
         <>
           On our records, the {costs.length} eligible brokers with both figures range from about {formatMoney(cheapest.allIn)} per lot
           ({cheapest.name}) to about {formatMoney(dearest.allIn)} per lot ({dearest.name}). See the{' '}
-          <Link href="/best/low-spread-brokers/" className={link}>lowest spread ranking</Link> and the{' '}
-          <Link href="/best/" className={link}>top five lowest cost brokers</Link>.
+          <Link href="/best/low-spread-brokers/" className={link}>lowest spread ranking</Link>, the{' '}
+          <Link href="/best/" className={link}>top five lowest cost brokers</Link> and the{' '}
+          <Link href="/rebates/" className={link}>FX Rebate Cashback Portal</Link>.
         </>
       ) : (
         'Compare spread and commission for the same account type.'
@@ -124,7 +124,8 @@ const steps: Step[] = [
       'Read the bonus terms before you accept: trading volume requirements, caps on withdrawals, and clauses that void profits or remove the bonus when you withdraw.',
       <>
         Bonus terms that trap deposits are a recorded problem for {bonusTraps} brokers in our{' '}
-        <Link href="/safety/" className={link}>safety report</Link>.
+        <Link href="/safety/" className={link}>safety report</Link>. Unlike credit bonuses, per-lot{' '}
+        <Link href="/rebates/" className={link}>FX cashback rebates</Link> are real withdrawable cash paid from broker IB commissions with zero withdrawal lockups.
       </>,
       'You can decline a bonus. If the account type with the bonus is the only one you are offered, that is worth knowing before you deposit.',
     ],
@@ -169,8 +170,8 @@ const steps: Step[] = [
 ];
 
 const alsoCheck = [
-  'Platforms: try the broker’s demo on the platform you will use (MT4, MT5, cTrader or its own) before depositing.',
-  'Markets: confirm the instruments you trade, such as gold, indices or crypto, are offered on the account you pick.',
+  'Platforms: try the broker’s demo on the platform you will use (MT4, MT5, cTrader or TradingView) before depositing.',
+  'Markets: confirm the instruments you trade, such as gold (XAU/USD), US100 indices or stock CFDs, are offered on the account you pick.',
   'Support: ask a technical question in live chat before you deposit and see how well it is answered.',
 ];
 
@@ -189,30 +190,32 @@ const howToJsonLd = {
 
 export default function HowToChooseGuidePage() {
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
+    <div className="atlas-root font-atlas min-h-screen">
+      <div className="atl-backdrop" aria-hidden="true" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }} />
-      <article className="container mx-auto px-4 py-12 max-w-3xl">
+      <article className="relative z-10 mx-auto max-w-[920px] px-4 pb-24 pt-10 md:px-8">
         <header className="mb-10">
-          <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 rounded-full px-4 py-1.5 text-sm font-medium mb-4">
-            Practical checklist, data checked {checkedDate}
+          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 px-4 py-1.5 text-[13px] font-semibold text-emerald-300">
+            <ShieldCheck className="h-4 w-4" />
+            Practical checklist · Data checked {checkedDate}
           </div>
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+          <h1 className="font-display text-[clamp(2.25rem,5vw,3.5rem)] font-semibold leading-[1.06] text-atl-ice">
             How to choose a forex broker in 2026
           </h1>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-4">
+          <p className="mt-4 text-[17px] leading-relaxed text-[#B3C3D6]">
             Work through six checks, in order, before you send a broker any money. Each step says what to look at, where to find
             it and what should make you walk away.
           </p>
-          <p className="text-sm text-gray-600 dark:text-gray-400">
+          <p className="mt-3 text-[14.5px] text-atl-steel">
             The figures quoted here come from our own data: {counts.operating} operating brokers, of which {counts.eligible} hold a
             confirmed top-tier licence and have no avoid or high-risk verdict. Scoring is explained on the{' '}
             <Link href="/methodology/" className={link}>methodology page</Link>.
           </p>
         </header>
 
-        <nav aria-label="Checklist" className="mb-10 rounded-2xl border border-gray-200/80 dark:border-gray-700/80 bg-white dark:bg-gray-800 p-5">
-          <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">The checklist at a glance</h2>
-          <ol className="list-decimal pl-5 space-y-1.5 text-sm text-gray-700 dark:text-gray-300">
+        <nav aria-label="Checklist" className="atl-panel mb-10 p-6">
+          <h2 className="font-display text-[20px] font-semibold text-atl-ice">The checklist at a glance</h2>
+          <ol className="mt-3 list-decimal space-y-2 pl-5 text-[14.5px] text-[#C3D0DE]">
             {steps.map((s) => (
               <li key={s.id}>
                 <a href={`#${s.id}`} className={link}>{s.title}</a>
@@ -227,73 +230,74 @@ export default function HowToChooseGuidePage() {
               key={s.id}
               id={s.id}
               aria-labelledby={`${s.id}-title`}
-              className="scroll-mt-24 rounded-2xl border border-gray-200/80 dark:border-gray-700/80 bg-white dark:bg-gray-800 p-5 md:p-6"
+              className="atl-panel scroll-mt-24 p-6 md:p-7"
             >
-              <div className="flex items-start gap-4 mb-4">
-                <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-blue-600 text-sm font-bold text-white shadow-sm">
+              <div className="mb-4 flex items-start gap-4">
+                <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl border border-sky-400/40 bg-sky-500/15 font-display text-[17px] font-semibold text-sky-200">
                   {i + 1}
                 </div>
                 <div>
-                  <h2 id={`${s.id}-title`} className="text-xl font-semibold text-gray-900 dark:text-white">{s.title}</h2>
-                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">{s.intro}</p>
+                  <h2 id={`${s.id}-title`} className="font-display text-[22px] font-semibold text-atl-ice">{s.title}</h2>
+                  <p className="mt-1 text-[14.5px] text-atl-steel">{s.intro}</p>
                 </div>
               </div>
-              <ul className="mb-4 space-y-3">
+              <ul className="mb-5 space-y-3">
                 {s.points.map((p, j) => (
                   <li key={j} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-500" />
-                    <span className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">{p}</span>
+                    <CheckCircle2 className="mt-1 h-4 w-4 flex-shrink-0 text-emerald-400" />
+                    <span className="text-[14.5px] leading-relaxed text-[#C3D0DE]">{p}</span>
                   </li>
                 ))}
               </ul>
-              <div className="flex items-start gap-2.5 rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-900/20 p-3.5">
-                <AlertTriangle className="mt-0.5 h-4 w-4 flex-shrink-0 text-amber-600 dark:text-amber-400" />
-                <p className="text-sm text-amber-800 dark:text-amber-300">
-                  <strong className="font-semibold">Walk away if:</strong> {s.walkAway}
+              <div className="flex items-start gap-2.5 rounded-xl border border-amber-400/35 bg-amber-500/10 p-4">
+                <AlertTriangle className="mt-0.5 h-4 w-4 flex-shrink-0 text-amber-300" />
+                <p className="text-[14px] leading-relaxed text-amber-100">
+                  <strong className="font-semibold text-amber-300">Walk away if:</strong> {s.walkAway}
                 </p>
               </div>
             </section>
           ))}
         </div>
 
-        <section className="mt-6 rounded-2xl border border-gray-200/80 dark:border-gray-700/80 bg-white dark:bg-gray-800 p-5 md:p-6" aria-labelledby="also-check">
-          <h2 id="also-check" className="text-xl font-semibold text-gray-900 dark:text-white mb-1">Then check the fit</h2>
-          <p className="mb-4 text-sm text-gray-600 dark:text-gray-400">
+        <section className="atl-panel mt-6 p-6 md:p-7" aria-labelledby="also-check">
+          <h2 id="also-check" className="font-display text-[22px] font-semibold text-atl-ice">Then check the fit</h2>
+          <p className="mt-1 mb-4 text-[14.5px] text-atl-steel">
             Once a broker passes the six checks above, make sure it suits how you trade.
           </p>
           <ul className="space-y-3">
             {alsoCheck.map((t) => (
               <li key={t} className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-500" />
-                <span className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">{t}</span>
+                <CheckCircle2 className="mt-1 h-4 w-4 flex-shrink-0 text-emerald-400" />
+                <span className="text-[14.5px] leading-relaxed text-[#C3D0DE]">{t}</span>
               </li>
             ))}
           </ul>
         </section>
 
-        <section className="mt-10 text-center" aria-labelledby="next-steps">
-          <h2 id="next-steps" className="text-xl font-semibold text-gray-900 dark:text-white mb-2">Ready to build a shortlist?</h2>
-          <p className="mb-5 text-sm text-gray-600 dark:text-gray-400">
-            Start from brokers that already pass our licence and safety checks.
+        <section className="atl-panel mt-8 p-7 text-center" aria-labelledby="next-steps">
+          <h2 id="next-steps" className="font-display text-[24px] font-semibold text-atl-ice">Ready to build a shortlist?</h2>
+          <p className="mt-1.5 mb-5 text-[15px] text-[#B3C3D6]">
+            Start from brokers that already pass our licence and safety checks — and claim automatic per-lot cashback on every trade.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link
-              href="/best/"
-              className="inline-flex items-center rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-blue-700"
+              href="/finder/"
+              className="atl-btn inline-flex items-center gap-2 px-5 py-2.5 text-[14px] font-semibold"
             >
-              Best brokers by category <ArrowRight className="ml-2 h-4 w-4" />
+              30-Second Broker Finder <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              href="/rebates/"
+              className="inline-flex items-center gap-2 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-5 py-2.5 text-[14px] font-semibold text-emerald-200 hover:bg-emerald-500/25"
+            >
+              <Sparkles className="h-4 w-4 text-emerald-300" />
+              FX Cashback Portal
             </Link>
             <Link
               href="/rankings/"
-              className="inline-flex items-center rounded-lg border border-gray-300 dark:border-gray-600 px-5 py-2.5 text-sm font-medium text-gray-800 dark:text-gray-100 hover:bg-gray-100 dark:hover:bg-gray-800"
+              className="inline-flex items-center rounded-xl border border-atl-line bg-white/[0.04] px-5 py-2.5 text-[14px] font-semibold text-atl-ice hover:border-atl-arc/50"
             >
               Top 20 rankings
-            </Link>
-            <Link
-              href="/compare/"
-              className="inline-flex items-center rounded-lg border border-gray-300 dark:border-gray-600 px-5 py-2.5 text-sm font-medium text-gray-800 dark:text-gray-100 hover:bg-gray-100 dark:hover:bg-gray-800"
-            >
-              Compare brokers
             </Link>
           </div>
         </section>

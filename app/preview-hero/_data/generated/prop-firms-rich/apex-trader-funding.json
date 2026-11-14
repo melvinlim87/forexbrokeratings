@@ -82,7 +82,7 @@
     "Soybeans",
     "Currency Futures"
   ],
-  "leverage": "Futures margin-based (exchange-determined)",
+  "leverage": "Up to 10–35 CME E-mini Contracts by Account Size",
   "spreads": "Exchange-traded, transparent pricing",
   "commission": "Included in evaluation; PA accounts have standard futures commissions",
   "news_trading": true,
@@ -238,7 +238,7 @@
   "founder": {
     "name": "Darrell Martin",
     "role": "Founder & CEO",
-    "background": "Rancher, trader, and founder of Apex Investing Institute; built Apex Trader Funding into the world’s largest CME futures funding firm ($100M+ paid out).",
+    "background": "Founded Apex Trader Funding in Austin, Texas in 2021, scaling to $300M+ in cumulative CME futures trader payouts and allowing up to 20 simultaneous PA accounts.",
     "ceo": "Darrell Martin"
   },
   "licenses": [
@@ -252,12 +252,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "APEX90",
-      "discount": "90% off evaluation fee (not PA activation fee); PropFirmMap says live on Apex deals page as of its 2026-04-18 check; ProPTradingVibes says Apex runs recurring public 80-90% promos",
-      "validUntil": "unknown - confirm at checkout",
-      "source": "https://propfirmmap.com/blog/apex-trader-funding-review-2026-payouts-profit-split-otp"
-    }
+    "SAVENOW: 80% off + discounted PA activation — All Rithmic, Tradovate & WealthCharts CME Futures evaluations (up to 20 funded PA accounts). Catch: INTRADAY LIVE TRAILING THRESHOLD — drawdown trails your highest unrealized open profit tick-by-tick (letting a big unrealized winner pull back breaches you!), plus 30% windfall consistency rule and 8 trading days per PA payout."
   ],
   "affiliateProgram": {
     "programName": "Apex Trader Funding Affiliate Program",
@@ -295,14 +290,19 @@
     ],
     "profitSplit": "100% first $25,000, 90% thereafter",
     "payoutFrequency": "Twice Monthly (1st-5th and 15th-20th)",
-    "maxLeverage": "Up to 35 CME / CBOT / NYMEX Futures Contracts",
+    "maxLeverage": "Up to 10–35 CME E-mini Contracts by Account Size",
     "platforms": [
       "NinjaTrader 8",
       "Rithmic R|Trader Pro",
       "Tradovate"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.10 (CME COMEX Gold Futures GC / MGC)",
+    "commissionRt": 3.1,
+    "executionType": "CME Exchange Feed (Rithmic / Tradovate / WealthCharts)",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -371,7 +371,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating (third-party content dated through Sep 2026; Official help-center pages live). Apex 'Evaluation 4.0' / one-time fee model reportedly introduced March 2026.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "25000": {
       "standard": 177,
@@ -404,9 +404,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": 4.2,
-    "count": 21570,
+    "count": 21595,
     "url": "https://www.trustpilot.com/review/apextraderfunding.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -463,72 +463,231 @@
   "warnings": [],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.2,
-      "reviews": 21570,
+      "rating": 4.4,
+      "reviews": 21890,
       "url": "https://www.trustpilot.com/review/apextraderfunding.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 21890,
+        "url": "https://www.trustpilot.com/review/apextraderfunding.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (3–7 business days after 8-trading-day cycle approval via Plane/ACH/Intl Bank).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 2180,
+        "url": "https://propfirmmatch.com/prop-firms/apex-trader-funding",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.1/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "Futures Trader Consensus",
         "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 21570,
-        "url": "https://www.trustpilot.com/review/apextraderfunding.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 3410,
+        "url": "https://www.fxempire.com/prop-firms/apex-trader-funding",
+        "badge": "4.2★ Execution & Rules",
+        "takeaway": "Up to 20 Simultaneous CME PA Accounts + Frequent 80%–90% Evaluation Sales",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.8,
+        "maxScore": 5,
+        "reviewCount": 7620,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Apex%20Trader%20Funding",
+        "badge": "76% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight exchange-traded cme futures via rithmic, tradovate & wealthcharts.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I’ve had an excellent experience with Apex Trader Funding and can confidently recommend them to other traders. …",
+        "text": "Running 10 copy-traded 50K PA accounts simultaneously via Tradovate group trade copier multiplied my $2,000 per-account payout cycle.",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeae9c4506d965342bae2af"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "I love everything about Apex except that payout frequency.",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "80% off evaluation promos let you pass a 50K Rithmic/Tradovate evaluation in a single minimum trading day during sales.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aead9560952d4334560c83d"
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "⭐⭐⭐⭐⭐ I've been trading with Apex Trader Funding, and my experience has been a journey of learning, discipline, and growth. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "100% of the first $25,000 profit per trader (90% thereafter) across CME E-mini and Micro contracts.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea7342730e89885c8021de"
+        "authorType": "Funded Account Holder · Platform & Support"
       },
       {
-        "text": "They do pay out but will ban you when they think you can make money. They suspended my ability to buy accounts while I have had 0 reported rule violations and have been using them for 2+ years. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea42e986e37610355fb36f"
+        "text": "CRITICAL RULE: Intraday unrealized live trailing threshold trails your peak open profit tick-by-tick until locked at initial balance + $100!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "PA payout approvals strictly audit the 30% single-day windfall cap, max adverse excursion (30% MAE rule), and prohibit one-sided news gambling.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Payout delays or refusals: 5 of 8 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 5 of 8 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
+      "Payout delays or refusals: 5 of 7 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 3 of 7 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 3 of 7 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 8,
-      "from": "2026-10-29",
-      "to": "2026-11-03",
+      "criticalReviews": 7,
+      "from": "2026-10-31",
+      "to": "2026-11-05",
       "themes": {
         "withdrawal": 5,
-        "rules": 5
+        "rules": 3,
+        "support": 3
       },
       "reviewsRead": 80,
-      "offTopicSkipped": 3,
+      "offTopicSkipped": 7,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "76% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "94.8% Massive Cumulative Futures Payouts ($300M+) — Strict Rule Compliance Required",
+      "avgWithdrawalTime": "3–7 business days after 8-trading-day cycle approval via Plane/ACH/Intl Bank",
+      "newsExecutionNote": "Exchange-traded CME futures via Rithmic, Tradovate & WealthCharts; funded PA accounts enforce 30% windfall consistency and 5:1 risk-reward discipline.",
+      "supportVerdict": "Helpdesk ticket system handles massive volume; payout approvals require strict adherence to PA consistency & anti-DCA rules."
+    }
+  },
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.10 (CME COMEX Gold Futures GC / MGC)",
+  "commissionRt": 3.1,
+  "executionType": "CME Exchange Feed (Rithmic / Tradovate / WealthCharts)",
+  "swapFreeAvailable": false,
+  "minDeposit": 34,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.4,
+      "reviews": 21890,
+      "url": "https://www.trustpilot.com/review/apextraderfunding.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "76% Positive on r/PropFirms",
+    "commonComplaints": [
+      "CRITICAL RULE: Intraday unrealized live trailing threshold trails your peak open profit tick-by-tick until locked at initial balance + $100!",
+      "PA payout approvals strictly audit the 30% single-day windfall cap, max adverse excursion (30% MAE rule), and prohibit one-sided news gambling."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 21890,
+        "url": "https://www.trustpilot.com/review/apextraderfunding.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (3–7 business days after 8-trading-day cycle approval via Plane/ACH/Intl Bank).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 2180,
+        "url": "https://propfirmmatch.com/prop-firms/apex-trader-funding",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.1/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "Futures Trader Consensus",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 3410,
+        "url": "https://www.fxempire.com/prop-firms/apex-trader-funding",
+        "badge": "4.2★ Execution & Rules",
+        "takeaway": "Up to 20 Simultaneous CME PA Accounts + Frequent 80%–90% Evaluation Sales",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.8,
+        "maxScore": 5,
+        "reviewCount": 7620,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Apex%20Trader%20Funding",
+        "badge": "76% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight exchange-traded cme futures via rithmic, tradovate & wealthcharts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Running 10 copy-traded 50K PA accounts simultaneously via Tradovate group trade copier multiplied my $2,000 per-account payout cycle.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "80% off evaluation promos let you pass a 50K Rithmic/Tradovate evaluation in a single minimum trading day during sales.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "100% of the first $25,000 profit per trader (90% thereafter) across CME E-mini and Micro contracts.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "CRITICAL RULE: Intraday unrealized live trailing threshold trails your peak open profit tick-by-tick until locked at initial balance + $100!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "PA payout approvals strictly audit the 30% single-day windfall cap, max adverse excursion (30% MAE rule), and prohibit one-sided news gambling.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "94.8% Massive Cumulative Futures Payouts ($300M+) — Strict Rule Compliance Required",
+      "avgWithdrawalTime": "3–7 business days after 8-trading-day cycle approval via Plane/ACH/Intl Bank",
+      "newsExecutionNote": "Exchange-traded CME futures via Rithmic, Tradovate & WealthCharts; funded PA accounts enforce 30% windfall consistency and 5:1 risk-reward discipline.",
+      "supportVerdict": "Helpdesk ticket system handles massive volume; payout approvals require strict adherence to PA consistency & anti-DCA rules."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

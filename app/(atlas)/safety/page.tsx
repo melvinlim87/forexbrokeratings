@@ -58,14 +58,14 @@ const longDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateStrin
 function Evidence({ e }: { e: Ev }) {
   return (
     <li className="grid gap-1 py-2.5 sm:grid-cols-[120px_minmax(0,1fr)] sm:gap-4">
-      <span className="text-[12.5px] text-atl-steel">
+      <span className="text-[13px] text-atl-steel">
         <span className="tnum">{when(e.date)}</span>
         <span className="block text-[#B3C3D6]">{EV_LABEL[e.type] ?? 'Evidence'}</span>
       </span>
       <span className="text-[14px] leading-relaxed text-[#C3D0DE]">
         {e.summary}{' '}
         {e.source && <a href={e.source} target="_blank" rel="noopener noreferrer nofollow" className="atl-link whitespace-nowrap text-[13px]">{host(e.source)}</a>}
-        {e.relayed && <span className="ml-2 text-[12px] text-atl-steel">reported, page not opened</span>}
+        {e.relayed && <span className="ml-2 text-[13px] text-atl-steel">reported, page not opened</span>}
       </span>
     </li>
   );
@@ -97,7 +97,14 @@ export default function SafetyPage() {
           <SiteChecker compact />
         </section>
 
-        <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-[10px] border border-atl-line bg-atl-line md:grid-cols-4">
+        {/* Share of each verdict among the brokers we investigated, as one stacked bar. */}
+        <div className="mt-10 flex h-2.5 overflow-hidden rounded-full bg-white/[0.06]" role="img"
+          aria-label={`${c.avoid} avoid, ${c.highRisk} high risk, ${c.caution} caution, ${c.weak} fine but weak, out of ${c.avoid + c.highRisk + c.caution + c.weak}`}>
+          {([['avoid', c.avoid], ['high-risk', c.highRisk], ['caution', c.caution], ['ok-but-weak', c.weak]] as [Sev, number][]).map(([k, n]) => (
+            n > 0 ? <span key={k} className={SEV[k].dot} style={{ width: `${(n / Math.max(1, c.avoid + c.highRisk + c.caution + c.weak)) * 100}%`, opacity: k === 'caution' ? 0.55 : 1 }} /> : null
+          ))}
+        </div>
+        <dl className="mt-3 grid grid-cols-2 gap-px overflow-hidden rounded-[10px] border border-atl-line bg-atl-line md:grid-cols-4">
           {([['avoid', c.avoid, 'Evidence of fake licences, regulator action, closure or lost client money.'],
             ['high-risk', c.highRisk, 'Offshore-only or unverifiable licences with a pattern of withdrawal complaints.'],
             ['caution', c.caution, 'Licensed, but with recurring complaints or terms you should read first.'],
@@ -155,7 +162,7 @@ export default function SafetyPage() {
                   <p className="text-[16px] leading-relaxed text-atl-ice">{b.one}</p>
                   <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Reasons">
                     {b.why.filter((w) => w !== 'other').map((w) => (
-                      <li key={w} className="rounded-md border border-atl-line px-2 py-0.5 text-[12.5px] text-[#B3C3D6]">{data.labels[w] ?? w}</li>
+                      <li key={w} className="rounded-md border border-atl-line px-2 py-0.5 text-[13px] text-[#B3C3D6]">{data.labels[w] ?? w}</li>
                     ))}
                   </ul>
                   {loud.length > 0 && (

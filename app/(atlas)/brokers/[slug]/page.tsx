@@ -23,6 +23,7 @@ import { isThinBroker } from '@/lib/seo-index.mjs';
 import RelatedLinks, { type RelatedGroup } from '@/components/seo/RelatedLinks';
 import { landingData, slugify, comparePairs } from '@/lib/landing.mjs';
 import { comparePath } from '@/lib/routes';
+import { licenceGuideFor } from '@/lib/seo-links';
 
 const YEAR       = new Date().getFullYear();
 
@@ -225,6 +226,66 @@ function pickAlternatives(self: HeroBroker): AltCard[] {
     slug: a.slug, name: a.name, logo: a.logo, logoColor: a.logoColor, rating: a.rating,
     sharedPlatforms: shared, regulators: a.regulators, allIn: a.allIn,
   }));
+}
+
+/* ------------------------------------------------------------------ */
+/* Benchmark: where this broker sits against every listed broker        */
+/* ------------------------------------------------------------------ */
+
+// Each metric uses only the brokers that have that figure, so "better than 80%" never counts a missing value.
+type BenchPool = { ratings: number[]; costs: number[]; licences: number[]; deposits: number[] };
+let BENCH: BenchPool | null = null;
+const BENCH_HIDDEN = new Set(['defunct', 'flagged_scam', 'suspended', 'duplicate', 'unverified-status', 'ceased', 'not-found']);
+function benchPool(): BenchPool {
+  if (BENCH) return BENCH;
+  const pool: BenchPool = { ratings: [], costs: [], licences: [], deposits: [] };
+  for (const b of ALL_BROKERS as unknown as Obj[]) {
+    if (!b.slug || b.duplicateOf || b.notForex || BENCH_HIDDEN.has(String(b.operationalStatus ?? ''))) continue;
+    const rich = prepareRich(loadRichBroker(b.slug), b.slug);
+    const r = ratingOrNull(b.rating) ?? ratingOrNull(rich?.rating);
+    if (r !== null) pool.ratings.push(r);
+    const c = rich ? costOf(rich)?.allIn : null;
+    if (typeof c === 'number') pool.costs.push(c);
+    if (rich) pool.licences.push(deriveRegs(rich).filter((x) => CONFIRMED.has(String(x.status || '').toLowerCase())).length);
+    if (typeof b.minDeposit === 'number') pool.deposits.push(b.minDeposit);
+  }
+  BENCH = pool;
+  return pool;
+}
+
+export type Benchmark = { key: string; label: string; value: string; share: number; n: number; better: 'higher' | 'lower' }[];
+/** Share of the other brokers this one beats (ties count half), for each metric this broker has a value for. */
+function benchmarkFor(self: HeroBroker, rich: Obj | null): Benchmark {
+  const pool = benchPool();
+  // The pool includes this broker itself: leave one copy of its own value out so it is only compared with others.
+  const share = (all: number[], v: number, higherIsBetter: boolean) => {
+    const i = all.indexOf(v);
+    const xs = i >= 0 ? [...all.slice(0, i), ...all.slice(i + 1)] : all;
+    if (xs.length < 10) return null;
+    let beat = 0;
+    for (const x of xs) beat += x === v ? 0.5 : (higherIsBetter ? v > x : v < x) ? 1 : 0;
+    return { s: Math.min(99, Math.round((beat / xs.length) * 100)), n: xs.length };
+  };
+  const out: Benchmark = [];
+  if (self.rating !== null) {
+    const s = share(pool.ratings, self.rating, true);
+    if (s !== null) out.push({ key: 'rating', label: 'Our rating', value: `${self.rating.toFixed(1)}/10`, share: s.s, n: s.n, better: 'higher' });
+  }
+  const c = rich ? costOf(rich)?.allIn : null;
+  if (typeof c === 'number') {
+    const s = share(pool.costs, c, false);
+    if (s !== null) out.push({ key: 'cost', label: 'All-in EUR/USD cost', value: `$${c.toFixed(2)} a lot`, share: s.s, n: s.n, better: 'lower' });
+  }
+  if (rich) {
+    const lic = deriveRegs(rich).filter((x) => CONFIRMED.has(String(x.status || '').toLowerCase())).length;
+    const s = share(pool.licences, lic, true);
+    if (s !== null) out.push({ key: 'licences', label: 'Confirmed licences', value: String(lic), share: s.s, n: s.n, better: 'higher' });
+  }
+  if (typeof self.minDeposit === 'number' && (self as unknown as Obj).minDeposit !== null) {
+    const s = share(pool.deposits, self.minDeposit, false);
+    if (s !== null) out.push({ key: 'deposit', label: 'Minimum deposit', value: self.minDeposit === 0 ? 'None' : `$${self.minDeposit.toLocaleString('en-US')}`, share: s.s, n: s.n, better: 'lower' });
+  }
+  return out;
 }
 
 /* ------------------------------------------------------------------ */
@@ -435,7 +496,9 @@ function relatedGroups(self: HeroBroker, rich: Record<string, unknown> | null, a
     { heading: 'Explore', links: [
       { name: 'All brokers', href: '/brokers/' }, { name: 'Brokers by regulator', href: '/brokers/regulator/' },
       { name: 'Brokers to avoid', href: '/safety/' }, { name: 'Broker Watch', href: '/watch/' }, { name: 'How we rate', href: '/methodology/' },
+      { name: 'Find a broker', href: '/finder/' }, { name: 'IB programmes', href: '/ib-programmes/' }, { name: 'Data report', href: '/report/' }, { name: 'Learn', href: '/learn/' },
     ] },
+    { heading: 'How to check these licences', links: Array.from(new Set(regs.map((r) => slugify(String(r.regulator || ''))))).map((s) => licenceGuideFor(s)).filter((x): x is { name: string; href: string } => !!x) },
   ];
 }
 
@@ -480,6 +543,7 @@ export default function BrokerReviewPage({ params }: { params: { slug: string } 
     checkedAt: CHECKED_AT,
     cost: prepared ? costOf(prepared) : null,
     alternatives: pickAlternatives(summary!),
+    benchmark: benchmarkFor(summary!, prepared),
   };
 
   return (

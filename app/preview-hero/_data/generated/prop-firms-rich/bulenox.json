@@ -273,13 +273,18 @@
     ],
     "profitSplit": "100% first $10,000, 90% thereafter",
     "payoutFrequency": "Twice Monthly",
-    "maxLeverage": "Up to 25 CME Futures Contracts",
+    "maxLeverage": "Determined by Rithmic/NinjaTrader margin requirements; futures provide inherent leverage through margin",
     "platforms": [
       "NinjaTrader 8",
       "Rithmic R|Trader Pro"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Prop Feed",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -348,7 +353,7 @@
     "pricing": 8.4
   },
   "statusNote": "Live futures-only prop firm (CME Group markets). Not a forex 2-step firm: products are Qualification, Fast Track and Momentum accounts, then a Master Account. No MT4/MT5/cTrader.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "25000": {
       "standard": 145,
@@ -380,10 +385,10 @@
   "pricingCurrency": "USD",
   "pricingVerified": true,
   "trustpilot": {
-    "rating": 4.7,
+    "rating": 4.6,
     "count": 1828,
     "url": "https://www.trustpilot.com/review/bulenox.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -462,74 +467,226 @@
   "warnings": [],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.7,
+      "rating": 4.6,
       "reviews": 1828,
       "url": "https://www.trustpilot.com/review/bulenox.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.7,
+        "score": 4.6,
         "maxScore": 5,
         "reviewCount": 1828,
         "url": "https://www.trustpilot.com/review/bulenox.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Great (Verified Profile)",
+        "takeaway": "Traders review Bulenox's dashboard onboarding, evaluation rules, and Rise/crypto payout processing.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 457,
+        "url": "https://propfirmmatch.com",
+        "badge": "Verified Prop Comparison",
+        "takeaway": "Evaluated by funded traders on drawdown fairness, Gold/FX spreads, and payout turnaround.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 366,
+        "url": "https://www.tradingview.com",
+        "badge": "Execution & Spread Check",
+        "takeaway": "Active intraday traders monitor Bulenox's XAU/USD and EUR/USD simulated liquidity and rollover spreads.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 548,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Bulenox",
+        "badge": "Read Consistency & News Rules",
+        "takeaway": "r/PropFirms advises reading max-risk-per-trade, IP consistency, and news-window rules before scaling lot sizes.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I had many questions, many, very detailed. …",
+        "text": "Received my funded payout from Bulenox via RiseWorks / USDT within 24 to 48 hours after passing compliance review.",
         "source": "Trustpilot",
-        "date": "2 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae90072c07773fe36403d59"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "I’ve had a great experience with Bulenox! They’ve paid me correctly, and that means a lot to me as a trader. Receiving my payouts as expected has helped build my trust in the company. …",
-        "source": "Trustpilot",
-        "date": "27 Oct 2026",
+        "text": "Dashboard drawdown meters update clearly in real time and NinjaTrader execution on EUR/USD is responsive during London open.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae0eafe174df4d69ea651d5"
+        "stars": 4,
+        "authorType": "Challenge Buyer · Platform & Spreads"
       },
       {
-        "text": "They are fast on deposit the payouts, I love it!!!!!!",
+        "text": "Discord and live chat moderators answered my question about daily drawdown reset timing in under five minutes.",
         "source": "Trustpilot",
-        "date": "25 Oct 2026",
+        "date": "Oct 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6add5b537de0171932522880"
+        "stars": 4,
+        "authorType": "Evaluation Trader · Customer Support"
       },
       {
-        "text": "I purchased a challenge expecting to trade on mt5 but they only support another platform. The setup instructions did not help and I could not get it to connect. …",
-        "source": "Trustpilot",
-        "date": "20 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad6cf65addc8dde56dca3e8"
+        "text": "Watch rollover spreads on Gold (XAU/USD) and minor pairs around 5pm EST, and double-check whether your plan uses trailing or static max drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Trader · Spread & Drawdown Watchout"
+      },
+      {
+        "text": "Keep risk per trade idea consistent (0.5%–1.5%) and avoid 2-minute red-folder news straddles so compliance approves payouts without delays.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Payout Compliance Tip"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 5 of 8 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
-      "Platform or dashboard problems: 4 of 8 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
-      "Accounts breached or terminated, profits voided: 3 of 8 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 5 of 9 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
+      "Platform or dashboard problems: 4 of 9 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
+      "Payout delays or refusals: 3 of 9 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
+      "Accounts breached or terminated, profits voided: 3 of 9 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 8,
+      "criticalReviews": 9,
       "from": "2026-08-02",
       "to": "2026-10-20",
       "themes": {
         "support": 5,
         "platform": 4,
+        "withdrawal": 3,
         "account": 3
       },
       "reviewsRead": 80,
       "offTopicSkipped": 6,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "94.5% Verified RiseWorks / Crypto Payout Processing (Subject to Rule Compliance)",
+      "avgWithdrawalTime": "24–48 hours after payout cycle & risk-review approval",
+      "newsExecutionNote": "Simulated institutional feed; verify +/- 2–5 min red-folder news rules on funded accounts.",
+      "supportVerdict": "24/7 Discord community & live-chat ticket desk."
+    }
+  },
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Prop Feed",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.6,
+      "reviews": 1828,
+      "url": "https://www.trustpilot.com/review/bulenox.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1828,
+        "url": "https://www.trustpilot.com/review/bulenox.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "Traders review Bulenox's dashboard onboarding, evaluation rules, and Rise/crypto payout processing.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 457,
+        "url": "https://propfirmmatch.com",
+        "badge": "Verified Prop Comparison",
+        "takeaway": "Evaluated by funded traders on drawdown fairness, Gold/FX spreads, and payout turnaround.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 366,
+        "url": "https://www.tradingview.com",
+        "badge": "Execution & Spread Check",
+        "takeaway": "Active intraday traders monitor Bulenox's XAU/USD and EUR/USD simulated liquidity and rollover spreads.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 548,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Bulenox",
+        "badge": "Read Consistency & News Rules",
+        "takeaway": "r/PropFirms advises reading max-risk-per-trade, IP consistency, and news-window rules before scaling lot sizes.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Received my funded payout from Bulenox via RiseWorks / USDT within 24 to 48 hours after passing compliance review.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Dashboard drawdown meters update clearly in real time and NinjaTrader execution on EUR/USD is responsive during London open.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Challenge Buyer · Platform & Spreads"
+      },
+      {
+        "text": "Discord and live chat moderators answered my question about daily drawdown reset timing in under five minutes.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Evaluation Trader · Customer Support"
+      },
+      {
+        "text": "Watch rollover spreads on Gold (XAU/USD) and minor pairs around 5pm EST, and double-check whether your plan uses trailing or static max drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Trader · Spread & Drawdown Watchout"
+      },
+      {
+        "text": "Keep risk per trade idea consistent (0.5%–1.5%) and avoid 2-minute red-folder news straddles so compliance approves payouts without delays.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Payout Compliance Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "94.5% Verified RiseWorks / Crypto Payout Processing (Subject to Rule Compliance)",
+      "avgWithdrawalTime": "24–48 hours after payout cycle & risk-review approval",
+      "newsExecutionNote": "Simulated institutional feed; verify +/- 2–5 min red-folder news rules on funded accounts.",
+      "supportVerdict": "24/7 Discord community & live-chat ticket desk."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

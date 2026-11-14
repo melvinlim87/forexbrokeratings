@@ -14,7 +14,7 @@ const flag = (n, d) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] 
 const BASE = (argv.find((a) => /^https?:/.test(a)) || 'http://localhost:3000').replace(/\/+$/, '');
 const OUT = flag('--out');
 const MAX = parseInt(flag('--max', '4000'), 10);
-const CONC = 6;
+const CONC = 3;
 const TITLE_MAX = 60;
 const DESC_MAX = 155;
 const DESC_MIN = 70;
@@ -29,16 +29,18 @@ try {
   firmPages.forEach((s) => seeds.add(`/prop-firms/${s}/`));
 } catch { /* not this site layout; the crawl finds them */ }
 
-// Sitemap: when BASE/sitemap.xml is served (Atlas dev; a built export), its URLs are crawled too and cross-checked.
+// Sitemap: only fetch /sitemap.xml on static exports (next dev with output:'export' throws on /sitemap.xml route).
 let sitemapPaths = null;
-try {
-  const r = await fetch(BASE + '/sitemap.xml');
-  if (r.ok && /<urlset/.test(await r.clone().text())) {
-    const xml = await r.text();
-    sitemapPaths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
-    sitemapPaths.forEach((p) => seeds.add(p));
-  }
-} catch { /* no sitemap served by this server */ }
+if (!/localhost:(3000|3001|3002)/.test(BASE)) {
+  try {
+    const r = await fetch(BASE + '/sitemap.xml', { signal: AbortSignal.timeout(10000) });
+    if (r.ok && /<urlset/.test(await r.clone().text())) {
+      const xml = await r.text();
+      sitemapPaths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+      sitemapPaths.forEach((p) => seeds.add(p));
+    }
+  } catch { /* no sitemap served by this server */ }
+}
 
 const attr = (tag, name) => { const m = new RegExp(`${name}="([^"]*)"`).exec(tag); return m ? decode(m[1]) : null; };
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
@@ -79,7 +81,12 @@ async function worker() {
   while (queue.length && Object.keys(rows).length < MAX) {
     const p = queue.shift();
     try {
-      const res = await fetch(BASE + p, { redirect: 'manual' });
+      let res;
+      try {
+        res = await fetch(BASE + p, { redirect: 'manual', signal: AbortSignal.timeout(20000) });
+      } catch {
+        res = await fetch(BASE + p, { redirect: 'manual', signal: AbortSignal.timeout(25000) });
+      }
       if (res.status >= 300 && res.status < 400) { rows[p] = { status: res.status, redirect: res.headers.get('location') }; continue; }
       const html = await res.text();
       rows[p] = { status: res.status, ...analyse(html) };

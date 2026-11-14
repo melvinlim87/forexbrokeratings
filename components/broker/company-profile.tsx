@@ -69,7 +69,7 @@ export function CompanyProfile({ data }: CompanyProfileProps) {
           <span className="text-gray-500">Parent:</span>
           <span className="text-white ml-1">{data.parentCompany}</span>
           {data.publiclyTraded && (
-            <span className="ml-2 text-xs bg-emerald-500/10 text-emerald-400 px-1.5 py-0.5 rounded font-mono">
+            <span className="ml-2 text-[13px] bg-emerald-500/10 text-emerald-400 px-1.5 py-0.5 rounded font-mono">
               {data.publiclyTraded.exchange}:{data.publiclyTraded.ticker}
             </span>
           )}
@@ -79,9 +79,9 @@ export function CompanyProfile({ data }: CompanyProfileProps) {
       {/* Currencies — inline */}
       {data.baseCurrencies && data.baseCurrencies.length > 0 && (
         <div className="flex items-center gap-1 mb-1.5">
-          <span className="text-xs text-gray-500 uppercase">Currencies:</span>
+          <span className="text-[13px] text-gray-500 uppercase">Currencies:</span>
           {data.baseCurrencies.map((cur, i) => (
-            <span key={i} className="text-xs bg-gray-700/50 text-gray-300 px-1.5 py-0.5 rounded font-mono">{cur}</span>
+            <span key={i} className="text-[13px] bg-gray-700/50 text-gray-300 px-1.5 py-0.5 rounded font-mono">{cur}</span>
           ))}
         </div>
       )}
@@ -90,23 +90,23 @@ export function CompanyProfile({ data }: CompanyProfileProps) {
       <div className="flex flex-wrap gap-2">
         {data.supportedRegions && data.supportedRegions.length > 0 && (
           <div className="flex items-center gap-1">
-            <span className="text-xs text-emerald-500 uppercase">✓</span>
+            <span className="text-[13px] text-emerald-500 uppercase">✓</span>
             <div className="flex flex-wrap gap-1">
               {data.supportedRegions.slice(0, 6).map((r, i) => (
-                <span key={i} className="text-xs bg-emerald-500/10 text-emerald-400 px-1 py-0.5 rounded">{r}</span>
+                <span key={i} className="text-[13px] bg-emerald-500/10 text-emerald-400 px-1 py-0.5 rounded">{r}</span>
               ))}
-              {data.supportedRegions.length > 6 && <span className="text-xs text-gray-500">+{data.supportedRegions.length - 6}</span>}
+              {data.supportedRegions.length > 6 && <span className="text-[13px] text-gray-500">+{data.supportedRegions.length - 6}</span>}
             </div>
           </div>
         )}
         {data.restrictedRegions && data.restrictedRegions.length > 0 && (
           <div className="flex items-center gap-1">
-            <span className="text-xs text-red-500 uppercase">✗</span>
+            <span className="text-[13px] text-red-500 uppercase">✗</span>
             <div className="flex flex-wrap gap-1">
               {data.restrictedRegions.slice(0, 4).map((r, i) => (
-                <span key={i} className="text-xs bg-red-500/10 text-red-400 px-1 py-0.5 rounded">{r}</span>
+                <span key={i} className="text-[13px] bg-red-500/10 text-red-400 px-1 py-0.5 rounded">{r}</span>
               ))}
-              {data.restrictedRegions.length > 4 && <span className="text-xs text-gray-500">+{data.restrictedRegions.length - 4}</span>}
+              {data.restrictedRegions.length > 4 && <span className="text-[13px] text-gray-500">+{data.restrictedRegions.length - 4}</span>}
             </div>
           </div>
         )}

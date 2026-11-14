@@ -58,7 +58,7 @@ export default function CompanyDetails({ records, brokerName }: { records: Compa
               : [];
           return (
             <article key={`${r.name}-${r.role}-${i}`} className="rounded-2xl p-4 ph-glass">
-              <p className="text-[12px]" style={{ color: 'var(--ph-text-3)' }}>
+              <p className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                 {r.role === 'parent-company' ? 'Parent company' : `Licensed entity${r.regulator ? `, ${r.regulator}` : ''}`}
               </p>
               <h3 className="mt-0.5 text-[15px] font-semibold" style={{ color: 'var(--ph-text-1)' }}>
@@ -84,7 +84,7 @@ export default function CompanyDetails({ records, brokerName }: { records: Compa
                   Mismatch: {f.text}
                 </p>
               ))}
-              <p className="mt-3 text-[12px]" style={{ color: 'var(--ph-text-3)' }}>
+              <p className="mt-3 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
                 Checked {fmt(r.checkedAt) || r.checkedAt}
                 {r.sources?.map((s) => (
                   <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="ml-2 inline-flex items-center gap-1 underline underline-offset-2">

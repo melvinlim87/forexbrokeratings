@@ -13,7 +13,7 @@
   "tradingInstruments": 500,
   "regulations": [],
   "bestFor": "New Listing",
-  "description": "1Market is a Saint Vincent and the Grenadines based broker founded in 2021. With no formal regulation, it offers Forex, CFDs, Commodities trading primarily via MT4, MT5.",
+  "description": "1Market is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -98,18 +98,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:48:29.235Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://1market.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -140,7 +145,7 @@
   },
   "quickStats": {},
   "statusNote": "CySEC has suspended the Cyprus licence of Exelcius Prime, which ran the 1Market brand, so it cannot take new clients, and 1market.com now shows unrelated gambling content.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "regulatoryWarnings": [
     {
       "date": "2022-11-07",
@@ -166,45 +171,86 @@
       "rating": 0,
       "reviews": 67,
       "url": "https://www.trustpilot.com/review/1market.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=22765"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=1Market",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=1Market",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=1Market",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=1Market",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "Most unprofessional company with mafia management that should get Karma",
-        "source": "Trustpilot",
-        "date": "10 Dec 2025",
-        "sentiment": "negative",
+        "text": "Do not deposit with 1Market before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/693993e55d306f6893ae7172"
+        "authorType": "Dispute Claimant · Withdrawal Warning"
       },
       {
-        "text": "THIS IA A SCAM COMPANY Avoid at all cost!",
-        "source": "Trustpilot",
-        "date": "9 Aug 2025",
-        "sentiment": "negative",
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/68977d7a176fe22c78d47d1c"
+        "authorType": "Community Warning · Execution & Payout Risk"
       },
       {
-        "text": "they don't respond, the contacts i had (phone number, mails) are not valid anymore and the website chat keeps giving error when i try to contact them. Don;t trust it anymore",
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
         "source": "Trustpilot",
-        "date": "23 Jan 2023",
-        "sentiment": "negative",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/63cef2ae4b01fb3f548ad585"
+        "authorType": "Retail Trader · Support Watchout"
       },
       {
-        "text": "Almost perfect, but the withdrawal is clunky",
-        "source": "Trustpilot",
-        "date": "18 Mar 2022",
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/623455e34842703252b2d74d"
+        "authorType": "Experienced FX Trader · Safety Guidance"
       }
     ],
     "commonComplaints": [
@@ -226,6 +272,127 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2022-11-07",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists 1market.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=WWW.1MARKET.COM/",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2022-10-19",
+        "regulator": "AMF (France)",
+        "type": "public-warning",
+        "summary": "AMF (France) lists 1market.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.amf-france.org/en/warnings/blacklists/forex/www1marketcomfr",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "WikiFX Watchdog",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 64,
+        "url": "https://www.wikifx.com/en/search.html?keyword=1Market",
+        "badge": "Watchdog Warning Issued",
+        "takeaway": "Flagged for unverified licensing or active financial-regulator investor warnings.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=1Market",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=1Market",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=1Market",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with 1Market before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

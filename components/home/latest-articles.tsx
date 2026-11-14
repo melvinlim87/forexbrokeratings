@@ -36,11 +36,11 @@ export default function LatestArticles() {
             <Card key={article.slug} className="h-full bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:shadow-lg transition-shadow duration-300">
               <CardContent className="p-5 flex flex-col h-full">
                 <div className="flex items-center gap-2 mb-3">
-                  <Badge variant="secondary" className="text-xs">
+                  <Badge variant="secondary" className="text-[13px]">
                     <FolderOpen className="h-3 w-3 mr-1" />
                     {article.category}
                   </Badge>
-                  <div className="flex items-center text-xs text-gray-500 dark:text-gray-400">
+                  <div className="flex items-center text-[13px] text-gray-500 dark:text-gray-400">
                     <Calendar className="h-3 w-3 mr-1" />
                     {article.date}
                   </div>

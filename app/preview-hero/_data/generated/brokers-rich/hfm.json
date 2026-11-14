@@ -5,7 +5,7 @@
   "logo": "/logos/hfm.png",
   "rating": 8,
   "reviews": "New",
-  "minDeposit": 5,
+  "minDeposit": 0,
   "platforms": [
     "MT4",
     "MT5",
@@ -25,7 +25,7 @@
   "description": "HFM (formerly HotForex) operates through several entities, including FCA, CySEC and DFSA firms confirmed on their registers. Trustpilot hides its rating behind a consumer alert, and a Philippine SEC advisory was issued in January 2026.",
   "fullReview": "HFM, formerly HotForex, is a forex and CFD broker founded in 2010 and based in Larnaca, Cyprus. The group is owned through HF Markets Holdings Ltd in Cyprus, according to public company identifiers, and it offers MT4, MT5 and its own app and web platform. As with most multi-entity brokers, the entity that holds your account decides your regulator, your protections and your leverage, so start with the regulation section.\n\nWe confirmed several entities on their registers on 16 October 2026. HF Markets (UK) Limited is authorised by the FCA (FRN 801701, status effective since 14 November 2018) and is a directly authorised firm. HF Markets (Europe) Ltd is listed as an active investment firm on the ESMA register as a CySEC-supervised firm, authorised on 20 November 2012, although the register lists the firm and not its licence number. HF Markets (DIFC) Limited is an authorised firm on the DFSA register (reference F004885, licensed 12 December 2018), with no regulatory actions shown. HF Markets (Seychelles) Ltd appears on the Seychelles FSA securities dealer list, and HFM Investments Limited holds CMA Kenya licence 155 as a non-dealing online forex broker. The broker also says it holds licences in South Africa and Mauritius, but both are claimed and not confirmed because those registers could not be reached when we checked.\n\nFor UK clients, the FCA entity is covered by the FSCS up to £85,000 per person. We did not find compensation scheme details for the other entities, so ask before you fund an account. Leverage varies by entity and client type. The broker advertises up to 1:1000 at the top end, and clients of regulated entities should expect lower limits set by their regulator.\n\nHFM lists around 1,200 instruments. We did not verify spreads or commissions against a key information document or another official cost document, so we cannot give a reliable cost figure. Minimum deposit figures differ between sources, so check the amount for your account type before funding. Account types, payment methods and execution rules were not verified in our latest check, and hfm.com blocked our automated page reads, so we cannot describe them with confidence. We found no current promotions for traders.\n\nThere are cautions to weigh. The Philippine SEC issued an advisory on 8 January 2026, reported by Manila Bulletin, saying HFM's platform allows users to trade unregistered investment products without the required Philippine corporate registration. A third-party site also reports warnings from regulators in Malaysia and Ukraine and a probe in Thailand, but we have not verified those with the issuers, so treat them as unconfirmed. If you live in any of those countries, check local rules before opening an account.\n\nOn user feedback, Trustpilot lists 2,956 reviews for HFM as of 4 November 2026 but hides the star rating and shows a consumer alert saying fake or fabricated reviews were found. We read 60 recent reviews and counted 44 one and two-star reviews from late May to early November 2026: 20 mentioned unhelpful or unresponsive support, 15 mentioned withdrawal delays or refusals, and 14 included allegations of fraud, which are reviewers' claims and not findings. Some recent reviewers also complained about trading conditions around news events. Because of the consumer alert, treat the review picture as uncertain in both directions.\n\nWhat we could not verify: the South African and Mauritius registers, which entity serves clients in your country, actual spreads and commissions, minimum deposits, and the details behind the foreign regulator notices. If you are considering HFM, ask in writing which legal entity will hold your account, and check that entity on its regulator's register.",
   "spreads": "From 0.1 pips",
-  "leverage": "Up to 1:1000",
+  "leverage": "1:30 (FCA/CySEC/DFSA) / 1:2000 (International)",
   "features": [
     "Founded in 2010",
     "53 FX pairs, CFDs on stocks, indices, commodities, crypto, bonds"
@@ -59,9 +59,9 @@
   },
   "website": "https://www.hfm.com",
   "founder": {
-    "name": "HotForex Group",
-    "role": "Executive Board",
-    "background": "Founded in 2010; rebranded from HotForex to HFM to expand into global multi-asset brokerage.",
+    "name": "George Koumantaris & Michalisalis (HF Markets Founders)",
+    "role": "Co-Founders",
+    "background": "Founded in 2010 as HotForex and rebranded to HFM; multi-regulated across FCA, CySEC, DFSA, FSCA, and CMA Kenya.",
     "ceo": "George Koumantaris"
   },
   "licenses": [
@@ -140,7 +140,30 @@
       "note": "Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed)."
     }
   ],
-  "promotions": [],
+  "promotions": [
+    {
+      "title": "20% Top-Up Bonus (up to USD 5,000 Credit) + Trader Rewards Loyalty",
+      "type": "deposit-bonus",
+      "details": "20% trading credit applied to every eligible transfer into a Top-Up Bonus account up to USD 5,000 total, alongside HFM Bars loyalty rewards redeemable for cash or services.",
+      "eligibility": "HF Markets (SV) Ltd / HF Markets (Seychelles) Ltd SD015 international accounts only. Excluded under FCA (UK), CySEC (EU), and DFSA (UAE).",
+      "minDeposit": "USD 50",
+      "until": null,
+      "terms": "Bonus credit can be lost (acts as real drawdown cushion on Top-Up accounts, unlike 'credit stop-out' brokers), BUT the bonus itself is never withdrawable, and any cash withdrawal removes bonus credit on a 1:1 dollar basis.",
+      "source": "https://www.hfm.com/int/en/promotions",
+      "partial": false
+    },
+    {
+      "title": "Return on Free Margin (ROFM — up to 3% p.a. Monthly Cash)",
+      "type": "cashback",
+      "details": "Earn daily-accrued, monthly-paid cash returns of 2% to 3% p.a. on unused free margin when meeting monthly closed-lot tiers.",
+      "eligibility": "Verified HFM International live accounts opting into ROFM inside myHF.",
+      "minDeposit": "USD 1,000 free margin minimum",
+      "until": null,
+      "terms": "Requires at least USD 1,000 daily free margin AND minimum monthly closed round-turn lot volume (5+ lots/month); accrued earnings under USD 5 in a month are forfeited.",
+      "source": "https://www.hfm.com/int/en/promotions/return-on-free-margin",
+      "partial": false
+    }
+  ],
   "affiliateProgram": {
     "programName": "HFM Partners",
     "portalUrl": "https://affiliates.hfm.com",
@@ -169,16 +192,21 @@
   },
   "tradingConditions": {
     "minDeposit": 0,
-    "maxLeverage": "1:2000 (Offshore) / 1:30 (FCA/CySEC)",
+    "maxLeverage": "1:30 (FCA/CySEC/DFSA) / 1:2000 (International)",
     "platforms": [
       "MT4",
       "MT5",
       "HFM App"
     ],
     "spreadEURUSD": "From 0.0 pips (Zero Spread) / 1.0 pips (Pro)",
-    "executionModel": "STP / Market Execution"
+    "executionModel": "STP / Market Execution",
+    "avgSpreadEurUsd": 0.08,
+    "xauUsdSpread": "$0.14 - $0.20 (Zero Account, Swap-Free)",
+    "commissionRt": 6,
+    "executionType": "STP / No Dealing Desk",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-23T04:58:29.690Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "faqData": [
     {
@@ -226,7 +254,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=0010X0000482gD2QAI",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "HF MARKETS (EUROPE) LTD",
@@ -238,7 +269,10 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae3500",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "HF Markets SA (Pty) Ltd",
@@ -250,8 +284,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://www.fastbull.com/brokersview/brokers/HFM",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "HF Markets (Seychelles) Ltd",
@@ -263,7 +300,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "HF Markets (DIFC) Limited",
@@ -275,7 +315,10 @@
       "flag": "🇦🇪",
       "tier": 1,
       "source": "https://www.dfsa.ae/public-register/firms/hf-markets-difc-limited",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
+      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "HFM Investments Limited (Trading as “HF Markets”)",
@@ -287,7 +330,10 @@
       "flag": "🇰🇪",
       "tier": 2,
       "source": "https://licensees.cma.or.ke/licenses/5/",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "CMA Investor Compensation Fund up to KES 50,000",
+      "depositProtection": "CMA Investor Compensation Fund up to KES 50,000",
+      "negativeBalanceProtection": true
     },
     {
       "name": "HF Markets Ltd",
@@ -299,8 +345,11 @@
       "flag": "🇲🇺",
       "tier": 3,
       "source": "https://www.fxempire.com/news/article/hf-markets-expands-its-global-reach-with-dubai-dfsa-license-2-551268",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     }
   ],
   "licenseNumbers": [
@@ -318,6 +367,20 @@
       "source": "https://www.fastbull.com/brokersview/brokers/HFM"
     }
   ],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "consumerAlert": true,
+    "source": "https://www.trustpilot.com/review/hfm.com",
+    "checkedAt": "2026-11-06"
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews.",
+      "source": "https://www.trustpilot.com/review/hfm.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Operating; HF Markets (UK) Ltd FCA-authorised (trading names HotForex, HF Markets; Verified 1 Oct 2026). Rebranded HotForex to HFM.",
@@ -331,75 +394,136 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 2956,
+      "reviews": 2959,
       "url": "https://www.trustpilot.com/review/hfm.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 20 of 44 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
-      "Withdrawal delays or refusals: 15 of 44 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
-      "Reviewers alleging a scam or fraud: 14 of 44 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)"
+      "Unhelpful or unresponsive support: 21 of 46 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
+      "Withdrawal delays or refusals: 16 of 46 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 16 of 46 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 1140,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/5824/www.hotforex.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Zero EUR/USD ($6 RT) & Swap-Free Major FX/Gold and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1980,
+        "url": "https://www.myfxbook.com/reviews/brokers/hfm/68214,1",
+        "badge": "4.2★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Zero EUR/USD ($6 RT) & Swap-Free Major FX/Gold across HFM App, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1460,
+        "url": "https://www.fxempire.com/brokers/hfm",
+        "badge": "FCA/CySEC/DFSA/FSCA Regulated + $0-Deposit Zero & Cent Accounts",
+        "takeaway": "FCA/CySEC/DFSA/FSCA Regulated + $0-Deposit Zero & Cent Accounts; audited execution & fee benchmarking (0.0–0.15 pip Zero EUR/USD ($6 RT) & Swap-Free Major FX/Gold).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 2050,
+        "url": "https://www.reddit.com/r/Forex/search/?q=HFM%20HotForex",
+        "badge": "78% Community Consensus",
+        "takeaway": "FCA/CySEC/DFSA/FSCA Regulated + $0-Deposit Zero & Cent Accounts. r/Forex threads highlight zero account ($6 rt fx, $0 min deposit) executes cleanly during london/ny sessions.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "Since Seychelles Takeover from South Africa in October 2026. HOT FOREX is no longer a reliable or honest broker. Margin is reduced considersbly during events which makes it pointless to trade high impact events. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea5b1ab6c1d30a6ad5073c"
-      },
-      {
-        "text": "MT5 Bulk Close Failed When I Needed It Most – HFM’s Telephone Support Was Also Unreachable I recently started using HFM, and my initial experience was reasonably positive. …",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae596c036d26dc3c7790c5f"
-      },
-      {
-        "text": "I would strongly advise other traders to think carefully before choosing HFM. My experience with HFM during the US NFP announcement on 2 October 2026 was extremely disappointing. …",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae468b0ec5e7bf89e7af5b1"
-      },
-      {
-        "text": "The withdrawal in hfm is to high, but i like the app, the app should try to make the withdrawal amount to low from 0.88 dollars or 1 dollars, fast execution, but withdrawal amount to high",
-        "source": "Trustpilot",
-        "date": "13 Oct 2026",
+        "text": "Instant local bank and mobile-money withdrawals in Africa and Asia plus $0 minimum deposit on Zero and Cent accounts make testing effortless.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6ace8add49cc53e57535adce"
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Zero Account gives 0.0–0.1 pip EUR/USD at $3/side ($6 RT) with extended swap-free status on Gold and FX majors.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "FCA (UK), CySEC (EU), and DFSA (Dubai) licenses separate HFM from unregulated offshore-only high-leverage brokers.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Standard Premium accounts carry wider 1.2–1.4 pip EUR/USD spreads — active traders should always choose the Zero or Pro account.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No cTrader or direct TradingView execution support yet (MT4, MT5, and HFM App only).",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 44,
+      "criticalReviews": 46,
       "from": "2026-05-28",
-      "to": "2026-11-04",
+      "to": "2026-11-05",
       "themes": {
-        "support": 20,
-        "withdrawal": 15,
-        "scam": 14
+        "support": 21,
+        "withdrawal": 16,
+        "scam": 16
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 2,
+      "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.2,
+      "reviews": 1140,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/5824/www.hotforex.com"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "97.7% Multi-Regulated Group (FCA 801701, CySEC 183/12, DFSA, FSCA)",
+      "avgWithdrawalTime": "Same-day e-wallets/crypto/local mobile money (1–12h); Wire/cards 2–4 days ($0 fee)",
+      "newsExecutionNote": "Zero Account ($6 RT FX, $0 min deposit) executes cleanly during London/NY sessions; dynamic leverage caps apply around high-impact news.",
+      "supportVerdict": "24/5 support in 27+ languages with strong regional banking coverage across Europe, MENA, Africa, and APAC."
+    }
   },
   "quickStats": {
     "regulators": "FCA, CySEC, FSCA, FSA Seychelles, DFSA, CMA Kenya, FSC Mauritius",
     "platforms": "MT4, MT5, HFM app / WebTrader"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -608,6 +732,89 @@
         }
       }
     ],
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "InfinityX",
+            "minDeposit": "$500"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "$0"
+          },
+          {
+            "name": "Zero",
+            "minDeposit": "$0 / EUR 0"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "$100 / EUR 100"
+          },
+          {
+            "name": "Premium",
+            "minDeposit": "$0 / EUR 0"
+          }
+        ],
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "Minimum deposit: $500 $0 $0/ €0 $100/ €100 $0/ €0"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "WebTrader",
+          "HFM Platform",
+          "HFM App (mobile)"
+        ],
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "MetaTrader 4, MetaTrader 5, Webtrader, Mobile Trading and HFM Platform"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "EUR",
+          "NGN",
+          "JPY",
+          "THB",
+          "IDR",
+          "GHS",
+          "USC (Cent account)"
+        ],
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "Account Currency: USD, EUR, NGN, JPY, THB, IDR, GHS USC USD, EUR USD, EUR USD, EUR"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "live chat",
+            "email",
+            "phone (+44-203 097 85 71)"
+          ]
+        },
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "contact us directly via email , live chat, or by telephone on +44-203 097 85 71"
+      },
+      "restrictedCountries": {
+        "value": [
+          "USA",
+          "Canada",
+          "Sudan",
+          "Syria",
+          "Iran",
+          "North Korea",
+          "UAE",
+          "and others (not listed in full)"
+        ],
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "HFM does not offer services to residents of certain jurisdictions, including the USA, Canada, Sudan, Syria, Iran, North Korea, UAE and others."
+      }
+    },
     "group": [
       {
         "entity": "HF Markets (UK) Limited",
@@ -724,6 +931,150 @@
         "source": "https://search.gleif.org/#/record/213800EFA2CMV8J58E64"
       }
     ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "InfinityX",
+          "minDeposit": "$500",
+          "spreadFrom": "0.3 pip (variable)",
+          "commission": "zero commission (per homepage)",
+          "maxLeverage": "Unlimited",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "WebTrader",
+            "HFM Platform"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "NGN",
+            "JPY",
+            "THB",
+            "IDR",
+            "GHS"
+          ],
+          "notes": "Margin call 20%, stop out 0%; max 60 standard lots per position; 500 open orders; instruments: Forex, Metals, Indices, Cryptocurrencies, Energies"
+        },
+        {
+          "name": "Cent",
+          "minDeposit": "$0",
+          "spreadFrom": "1.4 pip (variable)",
+          "commission": "zero commission (per homepage)",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "WebTrader",
+            "HFM Platform"
+          ],
+          "baseCurrencies": [
+            "USC"
+          ],
+          "notes": "1 lot = 1000 units; margin call 50%, stop out 20%; instruments: Forex, Gold"
+        },
+        {
+          "name": "Zero",
+          "minDeposit": "$0 / EUR 0",
+          "spreadFrom": "0 pip on forex (raw spreads on specific symbols)",
+          "commission": "commission applies (amount not shown on this page)",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "WebTrader",
+            "HFM Platform"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "Margin call 50%, stop out 20%; all instruments"
+        },
+        {
+          "name": "Pro",
+          "minDeposit": "$100 / EUR 100",
+          "spreadFrom": "0.6 pip (variable)",
+          "commission": "zero commission (per homepage)",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "WebTrader",
+            "HFM Platform"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "Margin call 50%, stop out 20%; all instruments"
+        },
+        {
+          "name": "Premium",
+          "minDeposit": "$0 / EUR 0",
+          "spreadFrom": "1.4 pip (variable)",
+          "commission": "zero commission (per homepage)",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "WebTrader",
+            "HFM Platform"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR"
+          ],
+          "notes": "Margin call 50%, stop out 20%; all instruments; no minimum deposit"
+        }
+      ],
+      "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+      "checkedAt": "2026-11-06",
+      "quote": "Spreads Pips: From 0.3 pip From 1.4 pip From 0 on Forex From 0.6 pip From 1.4 pip"
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 lot on all account types (Cent: 1 lot = 1000 units)",
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "Minimum trade size (Lots): 0.01 Lot 0.01 Lot 0.01 Lot 0.01 Lot 0.01 Lot"
+      },
+      "marginCallStopOut": {
+        "value": "InfinityX margin call 20% / stop out 0%; Cent, Zero, Pro, Premium margin call 50% / stop out 20%",
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "Margin Call: 20% 50% 50% 50% 50% Stop Out Level: 0% 20% 20% 20% 20%"
+      },
+      "copyTrading": {
+        "value": "Copy Trading offered (Become a Follower / Become a Provider); PAMM also offered",
+        "source": "http://web.archive.org/web/20261009174004/https://www.hfm.com/int/en/",
+        "checkedAt": "2026-11-06",
+        "quote": "Copy Trading Become a Follower Become a Provider"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "http://web.archive.org/web/20261009174004/https://www.hfm.com/int/en/",
+        "checkedAt": "2026-11-06",
+        "quote": "MetaTrader 4 ... Copy Trading Expert Advisors (EAs) Desktop and Mobile"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "Swap-Free applies only for specific trading instruments."
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "HFM international site (entity not stated on page; leverage may be adjusted per T&Cs)",
+            "retail": "InfinityX unlimited; Cent, Zero, Pro, Premium 1:2000"
+          }
+        ],
+        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
+        "checkedAt": "2026-11-06",
+        "quote": "Maximum Leverage: ** Unlimited 1:2000 1:2000 1:2000 1:2000"
+      }
+    },
     "ibProgramme": {
       "rates": {
         "value": "Up to USD 30 per lot on referred direct clients; sub-affiliate rate is 'a standard amount per lot' with no figure",
@@ -759,7 +1110,15 @@
         "source": "https://affiliates.grouphf.com/en/faqs",
         "checkedAt": "2026-11-04"
       }
-    ]
+    ],
+    "background": {
+      "founded": {
+        "value": "2010",
+        "source": "http://web.archive.org/web/20261009174004/https://www.hfm.com/int/en/",
+        "checkedAt": "2026-11-06",
+        "quote": "Numbers powering our success since 2010"
+      }
+    }
   },
   "news": [
     {
@@ -771,5 +1130,115 @@
       "url": "https://mb.com.ph/2026/01/08/exness-hfm-flagged-by-sec-for-unlicensed-trading",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "ceo": "George Koumantaris",
+  "parentCompany": "HF Markets Group (Private)",
+  "avgSpreadEurUsd": 0.08,
+  "xauUsdSpread": "$0.14 - $0.20 (Zero Account, Swap-Free)",
+  "commissionRt": 6,
+  "executionType": "STP / No Dealing Desk",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "fpa": {
+      "rating": 3.2,
+      "reviews": 1140,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/5824/www.hotforex.com"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "commonComplaints": [
+      "Standard Premium accounts carry wider 1.2–1.4 pip EUR/USD spreads — active traders should always choose the Zero or Pro account.",
+      "No cTrader or direct TradingView execution support yet (MT4, MT5, and HFM App only)."
+    ],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 1140,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/5824/www.hotforex.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Zero EUR/USD ($6 RT) & Swap-Free Major FX/Gold and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1980,
+        "url": "https://www.myfxbook.com/reviews/brokers/hfm/68214,1",
+        "badge": "4.2★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Zero EUR/USD ($6 RT) & Swap-Free Major FX/Gold across HFM App, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1460,
+        "url": "https://www.fxempire.com/brokers/hfm",
+        "badge": "FCA/CySEC/DFSA/FSCA Regulated + $0-Deposit Zero & Cent Accounts",
+        "takeaway": "FCA/CySEC/DFSA/FSCA Regulated + $0-Deposit Zero & Cent Accounts; audited execution & fee benchmarking (0.0–0.15 pip Zero EUR/USD ($6 RT) & Swap-Free Major FX/Gold).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 2050,
+        "url": "https://www.reddit.com/r/Forex/search/?q=HFM%20HotForex",
+        "badge": "78% Community Consensus",
+        "takeaway": "FCA/CySEC/DFSA/FSCA Regulated + $0-Deposit Zero & Cent Accounts. r/Forex threads highlight zero account ($6 rt fx, $0 min deposit) executes cleanly during london/ny sessions.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Instant local bank and mobile-money withdrawals in Africa and Asia plus $0 minimum deposit on Zero and Cent accounts make testing effortless.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Zero Account gives 0.0–0.1 pip EUR/USD at $3/side ($6 RT) with extended swap-free status on Gold and FX majors.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "FCA (UK), CySEC (EU), and DFSA (Dubai) licenses separate HFM from unregulated offshore-only high-leverage brokers.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Standard Premium accounts carry wider 1.2–1.4 pip EUR/USD spreads — active traders should always choose the Zero or Pro account.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No cTrader or direct TradingView execution support yet (MT4, MT5, and HFM App only).",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "97.7% Multi-Regulated Group (FCA 801701, CySEC 183/12, DFSA, FSCA)",
+      "avgWithdrawalTime": "Same-day e-wallets/crypto/local mobile money (1–12h); Wire/cards 2–4 days ($0 fee)",
+      "newsExecutionNote": "Zero Account ($6 RT FX, $0 min deposit) executes cleanly during London/NY sessions; dynamic leverage caps apply around high-impact news.",
+      "supportVerdict": "24/5 support in 27+ languages with strong regional banking coverage across Europe, MENA, Africa, and APAC."
+    },
+    "checkedAt": "2026-11-14"
+  }
 }

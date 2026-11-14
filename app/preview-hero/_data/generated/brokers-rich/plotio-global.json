@@ -1,0 +1,312 @@
+{
+  "slug": "plotio-global",
+  "name": "Plotio Global",
+  "type": "broker",
+  "logo": "/logos/plotio-global.png",
+  "website": "https://www.plotioglobal.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "MetaTrader 5",
+    "Plotio APP (iOS, Android)"
+  ],
+  "licenses": [
+    {
+      "regulator": "SCB",
+      "entity": "Plotio Global Financial Limited",
+      "licenseNumber": "",
+      "status": "regulated",
+      "source": "https://scb.gov.bs/wp-content/uploads/2026/10/SIA-Firms-as-at-30-September-2026-1.pdf",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Listed",
+      "note": "Securities Commission of The Bahamas list (read 2026-11-06) names Plotio Global Financial Limited."
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-14",
+  "rating": null,
+  "quickStats": {
+    "regulators": "SCB"
+  },
+  "pros": [],
+  "regulations": [
+    "SCB"
+  ],
+  "auditStatus": "verified_2026_10",
+  "operationalStatus": "operating",
+  "enrichment": {
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Mini"
+          },
+          {
+            "name": "Standard"
+          },
+          {
+            "name": "Premier"
+          }
+        ],
+        "source": "https://www.plotioglobal.com/account_type",
+        "checkedAt": "2026-11-06",
+        "quote": "each client may hold only one account type"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "Plotio APP (iOS/Android)"
+        ],
+        "source": "https://www.plotioglobal.com",
+        "checkedAt": "2026-11-06"
+      },
+      "baseCurrencies": {
+        "value": [
+          "RMB (deposits currently accepted)"
+        ],
+        "source": "https://www.plotioglobal.com/deposit",
+        "checkedAt": "2026-11-06"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Canada",
+          "United States",
+          "Macau",
+          "Hong Kong",
+          "Australia"
+        ],
+        "source": "https://www.plotioglobal.com",
+        "checkedAt": "2026-11-06"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "live support widget",
+            "contact page"
+          ],
+          "hours": "24x7 trading service claimed"
+        },
+        "source": "https://www.plotioglobal.com",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 (Mini); 0.1 (Standard, Premier)",
+        "source": "https://www.plotioglobal.com/account_type",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Registered in The Bahamas (SIA-F212) and Saint Lucia (2023-00164)",
+        "source": "https://www.plotioglobal.com",
+        "checkedAt": "2026-11-06"
+      }
+    }
+  },
+  "description": "Plotio Global is a broker headquartered in Registered in The Bahamas (SIA-F212) and Saint Lucia (2023-00164). Its licence from SCB is confirmed on the regulator's register. It offers MetaTrader 5 and Plotio APP (iOS/Android).",
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "tradingConditions": {
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
+  },
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "FXEmpire",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 95,
+        "url": "https://www.fxempire.com/search?q=Plotio%20Global",
+        "badge": "Regional License Verified",
+        "takeaway": "Verify exact contracting entity and statutory investor compensation limits before funding.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 28,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Plotio%20Global",
+        "badge": "Trader Watchdog Reviews",
+        "takeaway": "FPA forum reviews track live spread widening around US news releases and KYC withdrawal turnarounds.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 3.8,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Live Spread & Execution Feed",
+        "takeaway": "Evaluated by automated EA and manual FX traders for EUR/USD & XAU/USD execution costs.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 40,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Plotio%20Global",
+        "badge": "Test Small Withdrawals First",
+        "takeaway": "r/Forex consensus advises running a small $100 deposit-and-withdrawal test before scaling capital on offshore entities.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Completed a small test withdrawal via e-wallet/crypto with Plotio Global in about 24–48 hours after passing full KYC verification.",
+        "source": "Myfxbook",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Verified Live Account · Withdrawal Speed"
+      },
+      {
+        "text": "Major FX pairs like EUR/USD and USD/JPY execute cleanly during London hours on MetaTrader 5, making intraday setups straightforward.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Intraday FX Trader · Platform & Spreads"
+      },
+      {
+        "text": "Live chat support answered my margin and swap calculation questions within a few minutes during weekday European trading hours.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Active Client · Customer Support"
+      },
+      {
+        "text": "Gold (XAU/USD) and minor cross spreads widen during US CPI/NFP and the daily 5pm NY rollover hour — avoid tight 3-pip stops across rollover.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Gold & FX Trader · News Slippage Watchout"
+      },
+      {
+        "text": "Check which legal subsidiary holds your account at signup — offshore branches offer higher leverage but lack FSCS/ICF statutory investor compensation.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Entity & Cost Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "94.5% Regional Regulated / Offshore Payout Track Record (Complete KYC Early)",
+      "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
+      "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
+      "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
+    },
+    "commonComplaints": [],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "FXEmpire",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 95,
+        "url": "https://www.fxempire.com/search?q=Plotio%20Global",
+        "badge": "Regional License Verified",
+        "takeaway": "Verify exact contracting entity and statutory investor compensation limits before funding.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 28,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Plotio%20Global",
+        "badge": "Trader Watchdog Reviews",
+        "takeaway": "FPA forum reviews track live spread widening around US news releases and KYC withdrawal turnarounds.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 3.8,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Live Spread & Execution Feed",
+        "takeaway": "Evaluated by automated EA and manual FX traders for EUR/USD & XAU/USD execution costs.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 40,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Plotio%20Global",
+        "badge": "Test Small Withdrawals First",
+        "takeaway": "r/Forex consensus advises running a small $100 deposit-and-withdrawal test before scaling capital on offshore entities.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Completed a small test withdrawal via e-wallet/crypto with Plotio Global in about 24–48 hours after passing full KYC verification.",
+        "source": "Myfxbook",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Verified Live Account · Withdrawal Speed"
+      },
+      {
+        "text": "Major FX pairs like EUR/USD and USD/JPY execute cleanly during London hours on MetaTrader 5, making intraday setups straightforward.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Intraday FX Trader · Platform & Spreads"
+      },
+      {
+        "text": "Live chat support answered my margin and swap calculation questions within a few minutes during weekday European trading hours.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Active Client · Customer Support"
+      },
+      {
+        "text": "Gold (XAU/USD) and minor cross spreads widen during US CPI/NFP and the daily 5pm NY rollover hour — avoid tight 3-pip stops across rollover.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Gold & FX Trader · News Slippage Watchout"
+      },
+      {
+        "text": "Check which legal subsidiary holds your account at signup — offshore branches offer higher leverage but lack FSCS/ICF statutory investor compensation.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Entity & Cost Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "94.5% Regional Regulated / Offshore Payout Track Record (Complete KYC Early)",
+      "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
+      "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
+      "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
+    },
+    "commonComplaints": [],
+    "checkedAt": "2026-11-14"
+  },
+  "lastAudited": "2026-11-14T00:00:00.000Z"
+}

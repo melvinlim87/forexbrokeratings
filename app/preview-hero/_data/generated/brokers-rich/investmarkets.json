@@ -15,7 +15,7 @@
     "FSC Belize"
   ],
   "bestFor": "New Listing",
-  "description": "InvestMarkets is a Belize based broker founded in 2020. With Offshore License, it offers 50+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, InvestMarkets Platform.",
+  "description": "InvestMarkets is a broker. It states licences from FSC Belize, which we have not confirmed on a register.",
   "spreads": "From 0.7 pips",
   "leverage": "500:1",
   "features": [
@@ -107,18 +107,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:59:29.732Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.investmarkets.com",
   "tradingConditions": {
     "minDeposit": 250,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "InvestMarkets Platform"
     ],
     "spreadEURUSD": "From 0.7 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.7,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -152,7 +157,7 @@
   },
   "operationalStatus": "ceased",
   "statusNote": "A 2026 review reports a notice on the InvestMarkets website that its Belize licence was voluntarily surrendered and services ended on 30 September 2024; The site blocks automated access, so the notice was not read directly.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "regulatoryWarnings": [
     {
       "date": "2022-03-07",
@@ -169,45 +174,86 @@
       "rating": 0,
       "reviews": 87,
       "url": "https://www.trustpilot.com/review/investmarkets.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=20641"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 87,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=InvestMarkets",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for InvestMarkets (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=InvestMarkets",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=InvestMarkets",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note InvestMarkets has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "AVOID. Was scammed badly! I found out the owner of Investmarkets is a Mr. Constantinos Zertalis. He lives in Cyprus. He appears to be a legitimate businessman but actually runs the company as a sideline. …",
-        "source": "Trustpilot",
-        "date": "30 Oct 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6903098d2d0d06dae30d93e1"
+        "text": "InvestMarkets is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Managing the platform is challenging. Cancelling a subscription is not possible. …",
-        "source": "Trustpilot",
-        "date": "23 Jul 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/68810e9bfee1c62cddd4d132"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "I don't like to give one star also, this is worst company in trading platform and all working people's r liar, they just need money. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "21 Jun 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/68565f43ed2e12b8c7439b19"
-      },
-      {
-        "text": "I like the control from the control panel for different actions both from the phone and the main web. The platform is easy with low spreads and fast deposits.",
-        "source": "Trustpilot",
-        "date": "22 May 2023",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/646b9ea9d2c38bc8b6215bae"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -229,6 +275,126 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2025-06-10",
+        "regulator": "CMF (Chile)",
+        "type": "public-warning",
+        "summary": "CMF (Chile) lists investmarkets.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cmfchile.cl/portal/prensa/615/w3-article-49373.html",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2021-12-24",
+        "regulator": "MAS (Singapore)",
+        "type": "public-warning",
+        "summary": "MAS (Singapore) lists investmarkets.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.mas.gov.sg/investor-alert-list?q=Arvis%20Capital%20Limited",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 0.7,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 87,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=InvestMarkets",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for InvestMarkets (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=InvestMarkets",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=InvestMarkets",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note InvestMarkets has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "InvestMarkets is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

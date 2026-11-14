@@ -70,7 +70,7 @@ function AnimatedStat({ stat, inView, delay }: { stat: StatConfig; inView: boole
         <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white tabular-nums">
           {count}{stat.suffix}
         </div>
-        <div className="text-xs text-gray-500 dark:text-gray-400">{stat.label}</div>
+        <div className="text-[13px] text-gray-500 dark:text-gray-400">{stat.label}</div>
       </div>
     </motion.div>
   );
@@ -119,7 +119,7 @@ export default function TrustStatsBar() {
             </div>
             <Button
               size="sm"
-              className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white shadow-md text-xs px-4 flex-shrink-0"
+              className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white shadow-md text-[13px] px-4 flex-shrink-0"
               asChild
             >
               <Link href="/#quick-compare">

@@ -16,6 +16,7 @@ import AtlasChat from '@/components/atlas/AtlasChat';
 import { SITE_NAME, SITE_URL } from '@/lib/site.mjs';
 import { JsonLd } from '@/components/seo/json-ld';
 import AutoBreadcrumbs from '@/components/seo/auto-breadcrumbs';
+import { allGuides } from '@/content/learn';
 import { siteGraph } from '@/lib/seo';
 
 const inter = Inter({ subsets: ['latin'] });
@@ -83,10 +84,12 @@ export default function RootLayout({
       <body className={`${inter.className} ${atlasBody.variable} ${atlasDisplay.variable}`} style={{ backgroundColor: '#02050A' }}>
         {/* Organization + WebSite (with the /search/ SearchAction) on every page. */}
         <JsonLd data={siteGraph()} />
+        <AutoBreadcrumbs extra={Object.fromEntries(allGuides().map((g) => [`/learn/${g.slug}/`, [{ name: 'Learn', path: '/learn/' }, { name: g.title, path: `/learn/${g.slug}/` }]]))} />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
-          enableSystem
+          forcedTheme="dark"
+          enableSystem={false}
           disableTransitionOnChange
         >
           {/* One account state, one sign-up modal and one Atlas AI chat for every page. */}

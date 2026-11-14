@@ -203,7 +203,7 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
               <div>
                 <div className="flex items-center gap-2">
                   <h1 className="text-2xl md:text-3xl font-black text-white">{firm.name} Review</h1>
-                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400">
+                  <span className="text-[13px] font-bold px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400">
                     Prop Firm
                   </span>
                 </div>
@@ -221,9 +221,9 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
             {/* Score & CTA */}
             <div className="flex items-center gap-4 bg-slate-950/80 p-4 rounded-2xl border border-slate-800">
               <div className="text-right">
-                <div className="text-xs text-slate-400">Our rating</div>
+                <div className="text-[13px] text-slate-400">Our rating</div>
                 <div className="text-2xl font-black text-amber-400">★ {firm.rating} / 10</div>
-                <div className="text-xs text-slate-500">{firm.reviews} reviews</div>
+                <div className="text-[13px] text-slate-500">{firm.reviews} reviews</div>
               </div>
               <a
                 href={`https://www.google.com/search?q=${encodeURIComponent(firm.name + ' prop firm sign up official')}`}
@@ -255,21 +255,21 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
 
               <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
                 <div className="bg-slate-950 p-3 rounded-xl border border-slate-800 text-center">
-                  <div className="text-slate-400 text-xs">Profit Split</div>
+                  <div className="text-slate-400 text-[13px]">Profit Split</div>
                   <div className="text-lg font-bold text-emerald-400 mt-1">{splitText(firm)}</div>
                 </div>
                 <div className="bg-slate-950 p-3 rounded-xl border border-slate-800 text-center">
-                  <div className="text-slate-400 text-xs">Challenge Fee from</div>
+                  <div className="text-slate-400 text-[13px]">Challenge Fee from</div>
                   <div className="text-lg font-bold text-white mt-1">
                     {prices ? `${prices.symbol}${money(prices.lowest)}` : closed ? 'Closed' : 'Not checked yet'}
                   </div>
                 </div>
                 <div className="bg-slate-950 p-3 rounded-xl border border-slate-800 text-center">
-                  <div className="text-slate-400 text-xs">Model</div>
+                  <div className="text-slate-400 text-[13px]">Model</div>
                   <div className="text-sm font-semibold text-slate-200 mt-1 truncate">{firm.evaluationModel}</div>
                 </div>
                 <div className="bg-slate-950 p-3 rounded-xl border border-slate-800 text-center">
-                  <div className="text-slate-400 text-xs">Max Funding</div>
+                  <div className="text-slate-400 text-[13px]">Max Funding</div>
                   <div className="text-lg font-bold text-cyan-400 mt-1">{fundingText(firm)}</div>
                 </div>
               </div>
@@ -292,7 +292,7 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
                       <table className="w-full min-w-[420px] text-sm">
                         <caption className="sr-only">{firm.name} challenge prices by account size</caption>
                         <thead>
-                          <tr className="border-b border-slate-800 text-left text-xs text-slate-400">
+                          <tr className="border-b border-slate-800 text-left text-[13px] text-slate-400">
                             <th scope="col" className="py-2 pr-3 font-medium">Account size</th>
                             <th scope="col" className="py-2 pr-3 font-medium">Price{perPeriod}</th>
                             {prices.hasDiscount && <th scope="col" className="py-2 pr-3 font-medium">With listed discount</th>}
@@ -315,7 +315,7 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
                         </tbody>
                       </table>
                     </div>
-                    <p className="text-xs text-slate-500 mt-3">
+                    <p className="text-[13px] text-slate-500 mt-3">
                       Prices and discounts change. Confirm the current price on the firm&apos;s own site before you buy.
                     </p>
                   </>
@@ -357,7 +357,7 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
                 </p>
                 <ul className="flex flex-wrap gap-2">
                   {platforms.map((p) => (
-                    <li key={p} className="text-xs font-semibold px-3 py-1.5 rounded-full bg-slate-950 border border-slate-700 text-slate-200">
+                    <li key={p} className="text-[13px] font-semibold px-3 py-1.5 rounded-full bg-slate-950 border border-slate-700 text-slate-200">
                       {p}
                     </li>
                   ))}
@@ -373,7 +373,7 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
                     <h2 className="font-bold text-emerald-400 text-base mb-3 flex items-center gap-2">
                       <CheckCircle2 className="h-5 w-5" /> Key Strengths
                     </h2>
-                    <ul className="space-y-2 text-xs md:text-sm text-slate-300">
+                    <ul className="space-y-2 text-[13px] md:text-sm text-slate-300">
                       {firm.pros.map((p, i) => (
                         <li key={i} className="flex items-start gap-2">
                           <span className="text-emerald-400 mt-0.5">•</span>
@@ -389,7 +389,7 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
                     <h2 className="font-bold text-rose-400 text-base mb-3 flex items-center gap-2">
                       <XCircle className="h-5 w-5" /> Things to Consider
                     </h2>
-                    <ul className="space-y-2 text-xs md:text-sm text-slate-300">
+                    <ul className="space-y-2 text-[13px] md:text-sm text-slate-300">
                       {firm.cons.map((c, i) => (
                         <li key={i} className="flex items-start gap-2">
                           <span className="text-rose-400 mt-0.5">•</span>
@@ -444,11 +444,11 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
           <div className="space-y-6">
             <div className="bg-gradient-to-b from-slate-900 to-slate-950 border border-amber-500/40 rounded-2xl p-6 shadow-2xl sticky top-24">
               <h3 className="font-bold text-lg text-white mb-2">Ready to Trade with {firm.name}?</h3>
-              <p className="text-xs text-slate-400 mb-5">
+              <p className="text-[13px] text-slate-400 mb-5">
                 Challenge prices and rules change. Check the firm&apos;s own site for current sizes and fees before you buy.
               </p>
 
-              <div className="space-y-3 mb-6 text-xs text-slate-300">
+              <div className="space-y-3 mb-6 text-[13px] text-slate-300">
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="h-4 w-4 text-amber-400" />
                   <span>Profit split: {splitText(firm)}</span>
@@ -486,11 +486,11 @@ export default function PropFirmReviewPage({ params }: { params: { slug: string 
                   >
                     <div>
                       <div className="font-semibold text-sm text-white">{of.name}</div>
-                      <div className="text-xs text-slate-400">
+                      <div className="text-[13px] text-slate-400">
                         {termsKnown(of) ? `${of.profitSplit} split` : 'Split not checked yet'}{similarPrice(of.slug)}
                       </div>
                     </div>
-                    <div className="text-xs font-bold text-amber-400 bg-amber-500/10 px-2 py-1 rounded-md">
+                    <div className="text-[13px] font-bold text-amber-400 bg-amber-500/10 px-2 py-1 rounded-md">
                       ★ {of.rating}
                     </div>
                   </Link>

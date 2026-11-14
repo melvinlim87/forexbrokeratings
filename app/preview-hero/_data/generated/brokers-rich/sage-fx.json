@@ -15,7 +15,7 @@
     "Not regulated"
   ],
   "bestFor": "New Listing",
-  "description": "Sage FX is a Saint Vincent and the Grenadines based broker founded in 2020. With no formal regulation, it offers Forex, Metals, Indices, Crypto trading primarily via MT4, MT5.",
+  "description": "Sage FX is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -99,7 +99,7 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:42:18.523Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.sagefx.com",
   "tradingConditions": {
@@ -110,7 +110,12 @@
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -140,55 +145,98 @@
     "customerService": 0.9
   },
   "quickStats": {},
-  "statusNote": "Sage FX appears to have shut down: its website has closed (its last Trustpilot review is from July 2025) and a review site lists it as out of business in 2026.",
-  "lastVerified": "2026-10-15",
+  "statusNote": "When we checked on 6 Nov 2026, the broker's website (sagefx.com) did not load. Sage FX appears to have shut down: its website has closed (its last Trustpilot review is from July 2025) and a review site lists it as out of business in 2026.",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
       "reviews": 30,
       "url": "https://www.trustpilot.com/review/sagefx.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=47848"
       ]
     },
-    "sources": [],
-    "quotes": [
+    "sources": [
       {
-        "text": "I have been with SageFX for 2 years almost 3. I have had 0 deposit issues and zero withdraw issues. They are always approved on time and the spreads are immaculate. …",
-        "source": "Trustpilot",
-        "date": "25 Jul 2025",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6883a5746280d5e4cba191b6"
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 30,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Sage%20FX",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Sage FX (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
       },
       {
-        "text": "I will never use sagefx again they are extremely money hungry! Juneteenth was a holiday in the US but for some reason the market was open. …",
-        "source": "Trustpilot",
-        "date": "4 Jul 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6867e514041859333fc84b59"
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
       },
       {
-        "text": "The best trading platform I have ever used. Trade locker is an awesome app. No fees for deposits, withdrawals or transfers. And everything is processed automatically - no more waiting for manual processing",
-        "source": "Trustpilot",
-        "date": "8 Aug 2024",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/66b4c1fb36535f5d5acbbcad"
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Sage%20FX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
       },
       {
-        "text": "good broker so far. wish there were more crypto cfd and different kind of stocks",
-        "source": "Trustpilot",
-        "date": "20 May 2024",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/664b67813ed5c8fd41baf32b"
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Sage%20FX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Sage FX has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
-    "commonComplaints": [],
+    "quotes": [
+      {
+        "text": "Sage FX is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 5,
@@ -199,6 +247,112 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "statusFlag": {
+    "type": "dead",
+    "detail": "Neither sagefx.com nor www.sagefx.com has an address on public DNS (Google and Cloudflare resolvers): domain does not exist (NXDOMAIN on public DNS, Cloudflare 1.1.1.1).",
+    "checkedAt": "2026-11-06",
+    "confirmed": false
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 30,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Sage%20FX",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Sage FX (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Sage%20FX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Sage%20FX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Sage FX has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Sage FX is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

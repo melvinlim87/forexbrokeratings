@@ -11,22 +11,22 @@ export default function Footer() {
             <div className="flex flex-col items-center">
               <Shield className="h-6 w-6 text-blue-600 mb-2" />
               <div className="text-sm font-semibold text-gray-900 dark:text-white">100% Independent</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">No paid placements</div>
+              <div className="text-[13px] text-gray-500 dark:text-gray-400">No paid placements</div>
             </div>
             <div className="flex flex-col items-center">
               <Award className="h-6 w-6 text-amber-500 mb-2" />
               <div className="text-sm font-semibold text-gray-900 dark:text-white">50+ Brokers Reviewed</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">200+ data points each</div>
+              <div className="text-[13px] text-gray-500 dark:text-gray-400">200+ data points each</div>
             </div>
             <div className="flex flex-col items-center">
               <TrendingUp className="h-6 w-6 text-emerald-500 mb-2" />
               <div className="text-sm font-semibold text-gray-900 dark:text-white">Updated Quarterly</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">Always current data</div>
+              <div className="text-[13px] text-gray-500 dark:text-gray-400">Always current data</div>
             </div>
             <div className="flex flex-col items-center">
               <BookOpen className="h-6 w-6 text-violet-500 mb-2" />
               <div className="text-sm font-semibold text-gray-900 dark:text-white">Expert Methodology</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">
+              <div className="text-[13px] text-gray-500 dark:text-gray-400">
                 <Link href="/methodology" className="underline hover:text-primary">Read how we rate</Link>
               </div>
             </div>
@@ -46,7 +46,7 @@ export default function Footer() {
             </p>
             {/* Editorial Independence Statement */}
             <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-3 mb-4 max-w-md">
-              <p className="text-xs text-blue-800 dark:text-blue-300 leading-relaxed">
+              <p className="text-[13px] text-blue-800 dark:text-blue-300 leading-relaxed">
                 <strong>Editorial Independence:</strong> Our ratings are never influenced by affiliate partnerships. 
                 We may earn a commission when you click links to brokers, but this never affects our scores, 
                 rankings, or recommendations.
@@ -186,7 +186,7 @@ export default function Footer() {
         {/* Risk Disclaimer + Copyright */}
         <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800">
           <div className="bg-amber-50 dark:bg-amber-900/10 rounded-lg p-4 mb-6">
-            <p className="text-xs text-amber-800 dark:text-amber-300 leading-relaxed">
+            <p className="text-[13px] text-amber-800 dark:text-amber-300 leading-relaxed">
               <strong>Risk Warning:</strong> Trading foreign exchange on margin carries a high level of risk, and may not be suitable for all investors. 
               Past performance is not indicative of future results. The high degree of leverage can work against you as well as for you. 
               Before deciding to trade foreign exchange you should carefully consider your investment objectives, level of experience, and risk appetite. 

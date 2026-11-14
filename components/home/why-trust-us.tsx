@@ -98,7 +98,7 @@ export default function WhyTrustUs() {
                   <div className="text-2xl font-bold text-blue-600 dark:text-blue-400">
                     {step.stat}
                   </div>
-                  <div className="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-wider">
+                  <div className="text-[13px] text-gray-500 dark:text-gray-400 uppercase tracking-wider">
                     {step.statLabel}
                   </div>
                 </div>

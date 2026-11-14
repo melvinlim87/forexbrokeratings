@@ -118,14 +118,14 @@ export default function CategoryWinners() {
               <h2 className="text-lg font-bold text-gray-900 dark:text-white">
                 2026 Category Winners
               </h2>
-              <p className="text-xs text-gray-500 dark:text-gray-400">
+              <p className="text-[13px] text-gray-500 dark:text-gray-400">
                 Top pick in each category — based on 200+ data points
               </p>
             </div>
           </div>
           <Link
             href="/brokers"
-            className="hidden sm:inline-flex items-center text-xs font-medium text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors"
+            className="hidden sm:inline-flex items-center text-[13px] font-medium text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 transition-colors"
           >
             View all brokers
             <ChevronRight className="h-3 w-3 ml-0.5" />
@@ -163,7 +163,7 @@ export default function CategoryWinners() {
                   {/* Icon + Label */}
                   <div className="flex items-center gap-1.5 mb-2">
                     <Icon className={cn('h-3.5 w-3.5', cat.color)} />
-                    <span className={cn('text-xs font-bold uppercase tracking-wider', cat.color)}>
+                    <span className={cn('text-[13px] font-bold uppercase tracking-wider', cat.color)}>
                       {cat.label}
                     </span>
                   </div>
@@ -180,20 +180,20 @@ export default function CategoryWinners() {
                         unoptimized
                       />
                     </div>
-                    <span className="text-xs font-semibold text-gray-900 dark:text-white truncate">
+                    <span className="text-[13px] font-semibold text-gray-900 dark:text-white truncate">
                       {broker.name}
                     </span>
                   </div>
 
                   {/* Reason */}
                   <div className="flex items-center justify-between">
-                    <span className="text-xs text-gray-500 dark:text-gray-400 truncate">
+                    <span className="text-[13px] text-gray-500 dark:text-gray-400 truncate">
                       {cat.reason}
                     </span>
                     <Badge
                       variant="secondary"
                       className={cn(
-                        'text-xs px-1 py-0 h-4 font-bold flex-shrink-0 ml-1',
+                        'text-[13px] px-1 py-0 h-4 font-bold flex-shrink-0 ml-1',
                         broker.rating >= 9 ? 'bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400' :
                         broker.rating >= 8 ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' :
                         'bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400'
@@ -212,7 +212,7 @@ export default function CategoryWinners() {
         <div className="sm:hidden text-center mt-4">
           <Link
             href="/brokers"
-            className="inline-flex items-center text-xs font-medium text-blue-600 dark:text-blue-400"
+            className="inline-flex items-center text-[13px] font-medium text-blue-600 dark:text-blue-400"
           >
             View all brokers
             <ChevronRight className="h-3 w-3 ml-0.5" />

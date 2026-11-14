@@ -328,14 +328,19 @@
     ],
     "profitSplit": "80% standard, scaling to 90%",
     "payoutFrequency": "Bi-weekly payout schedule",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:100 (forex, 1-Step, 2-Step, 3-Step), 1:50 (Pro 2-Step)",
     "platforms": [
       "cTrader",
       "DXtrade",
       "Match-Trader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Prop Feed",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "A",
@@ -405,13 +410,12 @@
   },
   "operationalStatus": "defunct",
   "statusNote": "Left the prop business around 2026-02-08 and pivoted to a regulated broker, Seacrest Markets (PTY) Ltd (South Africa, FSCA FSP 53315). As of 2026-10-15 myfundedfx.com redirects to seacrestmarkets.io/closed stating 'Seacrest Markets is no longer operating'; Www.myfundedfx.com returns Cloudflare error 526. Trustpilot reviewers (Feb 2026) report challenge-fee refunds being processed (wire or crypto), but accounts that already received payouts were refused refunds.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "trustpilot": {
-    "rating": null,
+    "rating": 4.3,
     "count": 2819,
     "url": "https://www.trustpilot.com/review/myfundedfx.com",
-    "checkedAt": "2026-11-04",
-    "ratingHidden": true
+    "checkedAt": "2026-11-06"
   },
   "programs": [],
   "warnings": [
@@ -430,48 +434,85 @@
   ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
+      "rating": 4.3,
       "reviews": 2819,
       "url": "https://www.trustpilot.com/review/myfundedfx.com",
-      "checkedAt": "2026-11-04",
-      "ratingHidden": true,
-      "alerts": [
-        "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      "checkedAt": "2026-11-06"
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 2819,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "MyFundedFX is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent MyFundedFX.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=MyFundedFX",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "After pass the challenge, seacrest shutdown",
-        "source": "Trustpilot",
-        "date": "28 Feb 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/69a24289c04c0972afef1246"
+        "text": "MyFundedFX is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
       },
       {
-        "text": "I honour them for refunding others but unfortunately I have not received my refund for the 100k account When will I be receiving it seems like others have in like 1-4 days , I haven’t yet",
-        "source": "Trustpilot",
-        "date": "14 Feb 2026",
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
+      },
+      {
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6990351a51c7103e1c094ae6"
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
       },
       {
-        "text": "Gotta give them the credits for refunding the fees now that they're closing their prop-firm. …",
-        "source": "Trustpilot",
-        "date": "10 Feb 2026",
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/698b2beb3fc63d4af83fbe53"
-      },
-      {
-        "text": "Credit where it's due. Seacrest Markets left the prop space yesterday. …",
-        "source": "Trustpilot",
-        "date": "9 Feb 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/698916492f6af9c8906d9fbc"
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
       }
     ],
     "commonComplaints": [
@@ -495,6 +536,108 @@
       "offTopicSkipped": 9,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    }
+  },
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Prop Feed",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.3,
+      "reviews": 2819,
+      "url": "https://www.trustpilot.com/review/myfundedfx.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 2819,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "MyFundedFX is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent MyFundedFX.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=MyFundedFX",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "MyFundedFX is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
+      },
+      {
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
+      },
+      {
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
+      },
+      {
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

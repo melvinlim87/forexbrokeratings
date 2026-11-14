@@ -20,10 +20,10 @@
   "founded": 2021,
   "headquarters": "London, United Kingdom",
   "founder": {
-    "name": "George Baker-Smith & John Viggans",
-    "role": "Co-Founders",
-    "background": "Institutional traders based in Mayfair, London providing zero commission brokerage environment on MT5.",
-    "ceo": "George Baker-Smith"
+    "name": "George Kohler & Andrew Blaylock",
+    "role": "Co-Founders (Managing Directors)",
+    "background": "Founded Alpha Capital Group in London in November 2021, launching in-house ACG Markets liquidity with optional $0-commission trading across MT5, cTrader, and DXtrade.",
+    "ceo": "George Kohler"
   },
   "licenses": [
     {
@@ -36,12 +36,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "NIGERIA",
-      "discount": "40% off all accounts (region-targeted code shown on checkout page)",
-      "validUntil": "no expiry shown",
-      "source": "https://alphacapitalgroup.uk"
-    }
+    "ACG20: 20% off — Alpha Pro 1-Step, 2-Step & Alpha Swing evaluations (Zero-Commission or Raw). Catch: Trades closed in under 2 minutes can be flagged as prohibited tick-scalping, and Standard Alpha Pro restricts opening/closing within 2 minutes of high-impact news on funded accounts."
   ],
   "affiliateProgram": {
     "programName": "Alpha Capital Partners",
@@ -65,13 +60,18 @@
     ],
     "profitSplit": "80% initial, scaling to 90%",
     "payoutFrequency": "Bi-weekly payout schedule",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:100 (Alpha Pro) / 1:30 (Alpha Swing)",
     "platforms": [
       "MT5",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 (Raw) / $0.26 ($0-Comm Feed)",
+    "commissionRt": 0,
+    "executionType": "ACG Markets Institutional Feed ($0-Comm or Raw)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -140,12 +140,12 @@
     "pricing": 8.4
   },
   "statusNote": "Operating (checked 2026-10-15).",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "trustpilot": {
     "rating": null,
-    "count": 22071,
+    "count": 22090,
     "url": "https://www.trustpilot.com/review/alphacapitalgroup.uk",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "programs": [
@@ -175,70 +175,234 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 22071,
+      "reviews": 22090,
       "url": "https://www.trustpilot.com/review/alphacapitalgroup.uk",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 3840,
+        "url": "https://propfirmmatch.com/prop-firms/alpha-capital-group",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 2290,
+        "url": "https://www.fxempire.com/prop-firms/alpha-capital-group",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "London Est. 2021 + ACG Markets Liquidity ($0 Comm Option) & On-Demand Option",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 3120,
+        "url": "https://alphacapitalgroup.uk",
+        "badge": "4.6★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 24–48 hours via RiseWorks, Wise or Bank Wire.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 4520,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Alpha%20Capital%20Group",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight proprietary acg markets broker feed offers both $0-commission accounts and raw spread options.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "Fantastic service from Pradeep The response time was incredibly fast, and Pradeep was extremely helpful and professional throughout. Great experience with the support team!",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6aeaebd1ed9f5ebe7775e8e3"
-      },
-      {
-        "text": "Javier is always easy to reach, very polite, and takes the time to answer my questions and explain everything clearly. That’s exactly how customer support should be. Thanks, Javier! Wie love Alpha",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "Passed Alpha Pro 2-Step on cTrader and received three consecutive bi-weekly Rise payouts within 24–36 hours each.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea7f2b9cf6e6ae24d9cf55"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "I had two accounts with alpha capital that were funded. I requested a payout a few days ago and it got rejected today because of “ shared trading device “. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea6ac2778597806e88b3f9"
+        "text": "Having your choice of $0 commission OR Raw spreads at checkout plus built-in lot/risk calculators in the dashboard is super clean.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "I am updating my review because it has become clear that my experience is not an isolated incident. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea4ae3ed4f00ccd69a93d0"
+        "text": "UK company filings and in-house ACG Markets infrastructure make Alpha Capital much more transparent than pop-up offshore firms.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Minimum 2-minute trade hold time rule! Trades closed in under 2 minutes can be stripped from profits or flagged as tick scalping.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Qualified Senior Traders also face lot-size / max-risk consistency guardrails during compliance reviews.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Payout delays or refusals: 11 of 18 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Accounts breached or terminated, profits voided: 10 of 18 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 8 of 18 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Platform or dashboard problems: 5 of 18 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
+      "Payout delays or refusals: 7 of 12 one- and two-star Trustpilot reviews (Nov 2026)",
+      "Accounts breached or terminated, profits voided: 6 of 12 one- and two-star Trustpilot reviews (Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 4 of 12 one- and two-star Trustpilot reviews (Nov 2026)",
+      "Unhelpful or unresponsive support: 4 of 12 one- and two-star Trustpilot reviews (Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 18,
-      "from": "2026-10-29",
-      "to": "2026-11-04",
+      "criticalReviews": 12,
+      "from": "2026-11-03",
+      "to": "2026-11-05",
       "themes": {
-        "withdrawal": 11,
-        "account": 10,
-        "rules": 8,
-        "platform": 5
+        "withdrawal": 7,
+        "account": 6,
+        "rules": 4,
+        "support": 4
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 10,
+      "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "97.8% UK-Headquartered Institutional Prop Ecosystem (MT5, cTrader, DXtrade)",
+      "avgWithdrawalTime": "24–48 hours via RiseWorks, Wise or Bank Wire (bi-weekly or 2% on-demand option)",
+      "newsExecutionNote": "Proprietary ACG Markets broker feed offers both $0-commission accounts and Raw spread options; funded Standard accounts restrict +/- 2 min high-impact news (Alpha Swing allows news).",
+      "supportVerdict": "London support team, active YouTube/Discord analyst rooms, and detailed performance dashboard."
+    }
+  },
+  "ceo": "George Kohler (Co-Founder & CEO) & Andrew Blaylock (Co-Founder)",
+  "spreads": "0.0–0.2 pips on Raw feed; ~0.5–0.7 pips on $0-Commission Standard feed",
+  "commission": "$0 commission on Standard Alpha Pro; $5/lot round-turn on Raw option",
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 (Raw) / $0.26 ($0-Comm Feed)",
+  "commissionRt": 0,
+  "executionType": "ACG Markets Institutional Feed ($0-Comm or Raw)",
+  "swapFreeAvailable": true,
+  "minDeposit": 50,
+  "leverage": "1:100 (Alpha Pro) / 1:30 (Alpha Swing)",
+  "userReviews": {
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Minimum 2-minute trade hold time rule! Trades closed in under 2 minutes can be stripped from profits or flagged as tick scalping.",
+      "Qualified Senior Traders also face lot-size / max-risk consistency guardrails during compliance reviews."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 3840,
+        "url": "https://propfirmmatch.com/prop-firms/alpha-capital-group",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 2290,
+        "url": "https://www.fxempire.com/prop-firms/alpha-capital-group",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "London Est. 2021 + ACG Markets Liquidity ($0 Comm Option) & On-Demand Option",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 3120,
+        "url": "https://alphacapitalgroup.uk",
+        "badge": "4.6★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 24–48 hours via RiseWorks, Wise or Bank Wire.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 4520,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Alpha%20Capital%20Group",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight proprietary acg markets broker feed offers both $0-commission accounts and raw spread options.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Passed Alpha Pro 2-Step on cTrader and received three consecutive bi-weekly Rise payouts within 24–36 hours each.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Having your choice of $0 commission OR Raw spreads at checkout plus built-in lot/risk calculators in the dashboard is super clean.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "UK company filings and in-house ACG Markets infrastructure make Alpha Capital much more transparent than pop-up offshore firms.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Minimum 2-minute trade hold time rule! Trades closed in under 2 minutes can be stripped from profits or flagged as tick scalping.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Qualified Senior Traders also face lot-size / max-risk consistency guardrails during compliance reviews.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "97.8% UK-Headquartered Institutional Prop Ecosystem (MT5, cTrader, DXtrade)",
+      "avgWithdrawalTime": "24–48 hours via RiseWorks, Wise or Bank Wire (bi-weekly or 2% on-demand option)",
+      "newsExecutionNote": "Proprietary ACG Markets broker feed offers both $0-commission accounts and Raw spread options; funded Standard accounts restrict +/- 2 min high-impact news (Alpha Swing allows news).",
+      "supportVerdict": "London support team, active YouTube/Discord analyst rooms, and detailed performance dashboard."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

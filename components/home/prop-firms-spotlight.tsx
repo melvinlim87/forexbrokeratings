@@ -16,7 +16,7 @@ export default function PropFirmsSpotlight() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider mb-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-[13px] font-bold uppercase tracking-wider mb-2">
               <Flame className="h-3.5 w-3.5" /> Funded Trader Programs
             </div>
             <h2 className="text-3xl md:text-4xl font-extrabold text-white">
@@ -55,27 +55,27 @@ export default function PropFirmsSpotlight() {
                       <h3 className="font-bold text-base text-white group-hover:text-amber-300 transition-colors">
                         {firm.name}
                       </h3>
-                      <div className="text-xs text-slate-400">{firm.evaluationModel}</div>
+                      <div className="text-[13px] text-slate-400">{firm.evaluationModel}</div>
                     </div>
                   </div>
 
                   <div className="flex items-center gap-1 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded-lg">
-                    <span className="text-amber-400 text-xs">★</span>
-                    <span className="text-xs font-bold text-amber-400">{firm.rating}</span>
+                    <span className="text-amber-400 text-[13px]">★</span>
+                    <span className="text-[13px] font-bold text-amber-400">{firm.rating}</span>
                   </div>
                 </div>
 
-                <div className="text-xs text-amber-300 font-semibold bg-amber-500/10 rounded-lg px-2.5 py-1 mb-4">
+                <div className="text-[13px] text-amber-300 font-semibold bg-amber-500/10 rounded-lg px-2.5 py-1 mb-4">
                   {firm.bestFor}
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 bg-slate-900 p-2.5 rounded-xl border border-slate-800 text-xs mb-4">
+                <div className="grid grid-cols-2 gap-2 bg-slate-900 p-2.5 rounded-xl border border-slate-800 text-[13px] mb-4">
                   <div>
-                    <span className="text-slate-400 text-xs">Profit Split:</span>
+                    <span className="text-slate-400 text-[13px]">Profit Split:</span>
                     <div className="font-bold text-emerald-400">{firm.profitSplit}</div>
                   </div>
                   <div>
-                    <span className="text-slate-400 text-xs">Fee From:</span>
+                    <span className="text-slate-400 text-[13px]">Fee From:</span>
                     <div className="font-bold text-white">${firm.challengeFeeFrom}</div>
                   </div>
                 </div>
@@ -83,12 +83,12 @@ export default function PropFirmsSpotlight() {
 
               <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-800">
                 <Link href={`/prop-firm/${firm.slug}`}>
-                  <Button variant="ghost" className="w-full text-xs text-slate-300 hover:text-white hover:bg-slate-800 h-9">
+                  <Button variant="ghost" className="w-full text-[13px] text-slate-300 hover:text-white hover:bg-slate-800 h-9">
                     Review
                   </Button>
                 </Link>
                 <Link href={`/prop-firm/${firm.slug}`}>
-                  <Button className="w-full text-xs font-bold bg-amber-500 hover:bg-amber-600 text-slate-950 h-9">
+                  <Button className="w-full text-[13px] font-bold bg-amber-500 hover:bg-amber-600 text-slate-950 h-9">
                     View Challenge
                   </Button>
                 </Link>

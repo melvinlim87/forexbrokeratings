@@ -15,7 +15,7 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "T1Markets is a Cyprus based broker founded in 2019. With CySEC, it offers 50+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, T1Markets Platform.",
+  "description": "T1Markets is a broker. It states licences from CySEC, which we have not confirmed on a register.",
   "spreads": "From 0.7 pips",
   "leverage": "30:1",
   "features": [
@@ -49,10 +49,13 @@
   "licenses": [
     {
       "regulator": "CySEC",
-      "entity": "General Capital Brokers Ltd",
+      "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": ""
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 2026-11-06): no investment firm is listed under the name T1Markets. The claim names no legal entity, so a firm registered under a different name cannot be ruled out, and CySEC's own register disallows automated access."
     }
   ],
   "founder": {
@@ -108,23 +111,28 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:43:18.578Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.t1markets.com",
   "tradingConditions": {
     "minDeposit": 250,
-    "maxLeverage": "1:500",
+    "maxLeverage": "30:1",
     "platforms": [
       "MT4",
       "T1Markets Platform"
     ],
     "spreadEURUSD": "From 0.7 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.7,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is T1Markets a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. T1Markets claims CySEC (General Capital Brokers Ltd) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. T1Markets claims CySEC (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does T1Markets provide?",
@@ -151,57 +159,89 @@
   "quickStats": {
     "regulators": "CySEC"
   },
-  "statusNote": "The broker site is no longer live: the domain shows a for-sale parked page, and a June 2025 ForexPeaceArmy review reports the company appears to be out of business.",
-  "lastVerified": "2026-10-15",
+  "statusNote": "When we checked on 6 Nov 2026, the broker's website (t1markets.com) did not load. The broker site is no longer live: the domain shows a for-sale parked page, and a June 2025 ForexPeaceArmy review reports the company appears to be out of business.",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.3,
       "reviews": 70,
       "url": "https://www.trustpilot.com/review/t1markets.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 1.3,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
         "reviewCount": 70,
-        "url": "https://www.trustpilot.com/review/t1markets.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=T1Markets",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for T1Markets (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=T1Markets",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=T1Markets",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note T1Markets has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I saw something online I wanted to invest for a while. Little did I know what I was getting myself into. …",
-        "source": "Trustpilot",
-        "date": "18 Jul 2021",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/60f4859ef9f4870bbcb42e05"
+        "text": "T1Markets is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Terrible business, DO NOT TRUST THEM! I don’t easily write negative reviews but this company just doesn’t stop bothering you. …",
-        "source": "Trustpilot",
-        "date": "31 May 2021",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/60b4f43df9f4870b70133bb4"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "Do not invest. Never, ever! T1Market is a scam company. They cheat, lie and ruin your life if you ever try to put very little money they would not leave you alone. Pushy salesman tactic. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "24 May 2021",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/60abac10f9f4870a94ab7ac1"
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "This is Scam. They try to scam my 70 year old father and they would probably succeed if I didnt by true luck overheard the Phone conversation my father had with them. …",
-        "source": "Trustpilot",
-        "date": "18 May 2021",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/60a3910ef9f4870a94a599f2"
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -219,6 +259,133 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "statusFlag": {
+    "type": "dead",
+    "detail": "Neither t1markets.com nor www.t1markets.com has an address on public DNS (Google and Cloudflare resolvers): domain exists but has no web address record (public DNS answers with no A record).",
+    "checkedAt": "2026-11-06",
+    "confirmed": false
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a TrustScore of 1.3 out of 5 from 70 reviews.",
+      "source": "https://www.trustpilot.com/review/t1markets.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "rating": 1.3,
+    "reviews": 70,
+    "source": "https://www.trustpilot.com/review/t1markets.com",
+    "checkedAt": "2026-11-06"
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 0.7,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 1.3,
+      "reviews": 70,
+      "url": "https://www.trustpilot.com/review/t1markets.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 70,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=T1Markets",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for T1Markets (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=T1Markets",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=T1Markets",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note T1Markets has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "T1Markets is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

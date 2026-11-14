@@ -22,6 +22,10 @@ import AtlasHowItWorks from './AtlasHowItWorks';
 import ScamRadar from './ScamRadar';
 import LatestNewsStrip from './LatestNewsStrip';
 import AtlasSectionNav from './AtlasSectionNav';
+import AtlasStartHere from './AtlasStartHere';
+import NewTraderMatchmaker from './NewTraderMatchmaker';
+import { BrokerLogo } from '@/app/preview-hero/_components/BrokerLogo';
+import { articlesMeta } from '@/lib/articles-meta';
 import { getRadarSummary } from '@/lib/radar-feed';
 
 
@@ -97,16 +101,31 @@ const topRate = Math.max(
 
 // The sticky "On this page" row: heading id and label, in page order.
 const SECTIONS: [string, string][] = [
+  ['start-title', 'Start here'],
+  ['matchmaker-title', 'Matchmaker'],
   ['calc-title', 'Calculators'],
   ['how-title', 'How cashback works'],
   ['best-title', 'Best brokers'],
   ['regs-title', 'Licences'],
   ['offers-title', 'Offers'],
+  ['insights-title', 'Market insights'],
   ['avoid-title', 'Brokers to avoid'],
   ['radar-title', 'Scam radar'],
   ['watch-title', 'Broker Watch'],
   ['faq-title', 'Questions'],
 ];
+
+const FEATURED_SLUGS = [
+  'nvidia-governance-shockwaves-ai-stocks-nasdaq-cfd-traders-2026',
+  'why-gold-crashes-xauusd-dxy-real-yields-correlations-2026',
+  'ib-commission-share-vs-spread-rebate-ecn-standard-forex-brokers-2026',
+  'boj-yen-intervention-usdjpy-gbpjpy-carry-trade-unwind-2026',
+  'forex-deposit-bonus-credit-vs-per-lot-cashback-rebates-2026',
+  'negative-balance-protection-stop-out-levels-weekend-gaps-2026',
+];
+const featuredArticles = FEATURED_SLUGS
+  .map((s) => articlesMeta.find((a) => a.slug === s))
+  .filter((a): a is (typeof articlesMeta)[number] => Boolean(a));
 
 export default function AtlasHome() {
   return (
@@ -126,6 +145,10 @@ export default function AtlasHome() {
 
         {/* ---- Below the fold: quiet, exact, readable ---- */}
         <div className="mx-auto max-w-[1100px] space-y-20 px-4 pb-24 pt-8 md:px-8">
+          <AtlasStartHere brokerCount={siteStats.directoryBrokerCount} warnedDomains={getRadarSummary().warnedDomains} />
+
+          <NewTraderMatchmaker />
+
           <AtlasCalculators />
 
           <AtlasHowItWorks topRate={topRate} />
@@ -135,6 +158,50 @@ export default function AtlasHome() {
           <AtlasRegulators />
 
           <LiveOffers />
+
+          {featuredArticles.length > 0 && (
+            <section aria-labelledby="insights-title">
+              <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <h2 id="insights-title" className="font-display text-[30px] font-semibold leading-tight text-atl-ice">
+                    Market intelligence &amp; trader research
+                  </h2>
+                  <p className="mt-1 max-w-2xl text-[15px] text-atl-steel">
+                    Macro correlation deep dives, equity shockwaves, gold crash mechanics, and step-by-step broker verification guides.
+                  </p>
+                </div>
+                <Link href="/blog/" className="atl-link text-[14px]">All insights &amp; research →</Link>
+              </div>
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+                {featuredArticles.map((art) => (
+                  <article key={art.slug} className="atl-panel flex flex-col justify-between p-5 transition-colors hover:border-sky-400/45">
+                    <div>
+                      <div className="flex items-center justify-between gap-2 text-[13px]">
+                        <span className="rounded-md border border-sky-400/35 bg-sky-500/10 px-2.5 py-0.5 font-semibold text-sky-300">
+                          {art.category}
+                        </span>
+                        <span className="tnum text-atl-steel">{art.readTime}</span>
+                      </div>
+                      <h3 className="mt-3 font-display text-[19px] font-bold leading-snug text-atl-ice">
+                        <Link href={`/blog/${art.slug}/`} className="hover:text-sky-300 hover:underline">
+                          {art.title}
+                        </Link>
+                      </h3>
+                      <p className="mt-2 line-clamp-3 text-[14px] leading-relaxed text-atl-steel">
+                        {art.excerpt}
+                      </p>
+                    </div>
+                    <div className="mt-4 flex items-center justify-between border-t border-atl-line pt-3 text-[13px]">
+                      <time dateTime={art.date} className="tnum text-atl-steel">{art.date}</time>
+                      <Link href={`/blog/${art.slug}/`} className="font-semibold text-emerald-300 hover:underline">
+                        Read analysis →
+                      </Link>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
 
           <AvoidShelf />
 
@@ -180,7 +247,7 @@ export default function AtlasHome() {
               </div>
               <div className="atl-panel overflow-x-auto">
                 <table className="w-full min-w-[440px] text-left text-[14px]">
-                  <thead className="text-[12px] text-atl-steel">
+                  <thead className="text-[13px] text-atl-steel">
                     <tr className="border-b border-atl-line">
                       <th className="px-4 py-3 font-medium">Firm</th>
                       <th className="px-2 py-3 font-medium">Account</th>
@@ -192,20 +259,25 @@ export default function AtlasHome() {
                     {pricedProps.map((p) => (
                       <tr key={p.slug} className="border-b border-atl-line last:border-0">
                         <td className="px-4 py-3">
-                          <Link href={(firmPath(p.slug) ?? '/prop-firms/')} className="font-semibold text-atl-ice hover:underline">{p.name}</Link>
-                          <span className="block text-[12px] text-atl-steel">{p.evaluationModel}</span>
+                          <Link href={(firmPath(p.slug) ?? '/prop-firms/')} className="inline-flex items-center gap-2.5 font-semibold text-atl-ice hover:underline">
+                            <BrokerLogo logo={`/logos/${p.slug}.png`} name={p.name} logoColor="#10B981" size={32} lazy />
+                            <span>
+                              {p.name}
+                              <span className="block text-[13px] font-normal text-atl-steel">{p.evaluationModel}</span>
+                            </span>
+                          </Link>
                         </td>
                         <td className="tnum px-2 py-3">{p.size / 1000}K</td>
                         <td className="tnum px-2 py-3 text-atl-ice">
                           {money(p.price.discounted, p.pricingCurrency)}{p.pricingPeriod === 'month' ? '/mo' : ''}
-                          {p.price.discounted < p.price.standard && <span className="ml-1.5 text-[12px] text-atl-steel line-through">{money(p.price.standard, p.pricingCurrency)}</span>}
+                          {p.price.discounted < p.price.standard && <span className="ml-1.5 text-[13px] text-atl-steel line-through">{money(p.price.standard, p.pricingCurrency)}</span>}
                         </td>
                         <td className="px-4 py-3 text-atl-arc">{p.promoCode?.code ?? <span className="text-atl-steel">None</span>}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
-                <p className="border-t border-atl-line px-4 py-2 text-[12px] text-atl-steel">Prices from each firm&apos;s own site on {longDate(siteStats.checkedAt)}; codes applied only where valid for that program.</p>
+                <p className="border-t border-atl-line px-4 py-2 text-[13px] text-atl-steel">Prices from each firm&apos;s own site on {longDate(siteStats.checkedAt)}; codes applied only where valid for that program.</p>
               </div>
             </section>
           </div>

@@ -1,9 +1,10 @@
 import { fitMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
+import siteStats from '@/lib/site-stats.json';
 
 export const metadata: Metadata = fitMetadata({
-  title: 'Best Forex Brokers in Singapore 2026 | MAS Regulated | Forex Broker Ratings',
-  description: 'Find the best forex brokers for Singapore traders. MAS-regulated options, low spreads, and Singapore-specific trading guides.',
+  title: 'Best Forex Brokers in Singapore (2026): MAS Licensed & Tier-1 Spreads',
+  description: `Compare verified MAS-regulated and Tier-1 international forex brokers for Singapore traders, with SGD accounts, EUR/USD costs, and FX cashback. Verified ${siteStats.checkedLabel}.`,
   alternates: {
     canonical: '/singapore/',
   },

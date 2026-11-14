@@ -51,7 +51,7 @@ export default function TrendingStrip() {
       <div className="container mx-auto px-4">
         <div className="flex items-center gap-3 py-2.5 overflow-x-auto scrollbar-hide">
           {/* Label */}
-          <div className="flex items-center gap-1.5 text-xs font-semibold text-amber-400 whitespace-nowrap flex-shrink-0">
+          <div className="flex items-center gap-1.5 text-[13px] font-semibold text-amber-400 whitespace-nowrap flex-shrink-0">
             <Flame className="h-3.5 w-3.5 animate-pulse" />
             Trending Now
           </div>
@@ -64,12 +64,12 @@ export default function TrendingStrip() {
               <Link
                 key={item.id}
                 href={item.href}
-                className="flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors group flex-shrink-0"
+                className="flex items-center gap-2 text-[13px] text-slate-300 hover:text-white transition-colors group flex-shrink-0"
               >
                 <span className="font-medium group-hover:text-amber-400 transition-colors">{item.label}</span>
                 <span className="text-slate-500">·</span>
                 <span className="text-slate-400">{item.metric}</span>
-                <span className="text-emerald-400 font-medium text-xs bg-emerald-500/10 px-1.5 py-0.5 rounded-full">
+                <span className="text-emerald-400 font-medium text-[13px] bg-emerald-500/10 px-1.5 py-0.5 rounded-full">
                   {item.change}
                 </span>
               </Link>
@@ -80,7 +80,7 @@ export default function TrendingStrip() {
           <div className="ml-auto flex-shrink-0">
             <Link
               href="/rankings"
-              className="flex items-center gap-1 text-xs text-blue-400 hover:text-blue-300 font-medium transition-colors"
+              className="flex items-center gap-1 text-[13px] text-blue-400 hover:text-blue-300 font-medium transition-colors"
             >
               Full Rankings
               <ChevronRight className="h-3 w-3" />

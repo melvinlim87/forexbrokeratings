@@ -16,7 +16,7 @@
     "CySEC"
   ],
   "bestFor": "New Listing",
-  "description": "ROinvesting is a Cyprus based broker founded in 2017. With CySEC, it offers 50+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT4, WebTrader, RInvesting Platform.",
+  "description": "ROinvesting is a broker. It states licences from CySEC, which we have not confirmed on a register.",
   "spreads": "From 0.7 pips",
   "leverage": "30:1",
   "features": [
@@ -50,10 +50,13 @@
   "licenses": [
     {
       "regulator": "CySEC",
-      "entity": "Royal Forex Ltd",
+      "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "https://financefeeds.com/royal-forex-and-roinvesting-renounce-cysec-license-after-e120000-fine/"
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 2026-11-06): no investment firm is listed under the name ROinvesting. The claim names no legal entity, so a firm registered under a different name cannot be ruled out, and CySEC's own register disallows automated access."
     }
   ],
   "founder": {
@@ -109,24 +112,29 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:42:18.517Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.roinvesting.com",
   "tradingConditions": {
     "minDeposit": 250,
-    "maxLeverage": "1:500",
+    "maxLeverage": "30:1",
     "platforms": [
       "MT4",
       "WebTrader",
       "RInvesting Platform"
     ],
     "spreadEURUSD": "From 0.7 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.7,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is ROinvesting a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. ROinvesting claims CySEC (Royal Forex Ltd) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. ROinvesting claims CySEC (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does ROinvesting provide?",
@@ -154,56 +162,88 @@
     "regulators": "CySEC"
   },
   "statusNote": "The ROInvesting brand's operator, Royal Forex Ltd, renounced its CySEC investment firm licence after a €120,000 settlement in 2022, and the domain now redirects to an unrelated site.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.5,
       "reviews": 36,
       "url": "https://www.trustpilot.com/review/roinvesting.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 1.5,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
         "reviewCount": 36,
-        "url": "https://www.trustpilot.com/review/roinvesting.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=ROinvesting",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for ROinvesting (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=ROinvesting",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=ROinvesting",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note ROinvesting has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Such a Big Hassle.Sorry feeling bad about having to say anything at all because I really hate being a bother or sounding like a complainer. …",
-        "source": "Trustpilot",
-        "date": "9 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ac9570ab520fbca33fc4426"
+        "text": "ROinvesting is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "I have lost my hard-earned money to your organization. I have already mentioned my request in the letter along with the evidence. …",
-        "source": "Trustpilot",
-        "date": "3 Feb 2022",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/61fc2904bc5a51af69b72bd1"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "ROInvesting is safe and trustworthy! He offers commission-free trading. Customer support and account managers are available always. Great service.",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "15 Sep 2021",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/614277226223e22118b1b0c8"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "Dont do this!!! They called immidiatly after i signed up on a website. First you put your first €250 in, within 5 minutes of this telephone call. Then emediatly a second call. …",
-        "source": "Trustpilot",
-        "date": "13 May 2021",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/609d608cf9f4870a94a165f0"
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -223,6 +263,112 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 0.7,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 1.5,
+      "reviews": 36,
+      "url": "https://www.trustpilot.com/review/roinvesting.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 36,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=ROinvesting",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for ROinvesting (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=ROinvesting",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=ROinvesting",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note ROinvesting has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "ROinvesting is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

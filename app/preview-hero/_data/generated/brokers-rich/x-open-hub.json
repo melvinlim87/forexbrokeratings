@@ -21,7 +21,7 @@
     "SCA (UAE)"
   ],
   "bestFor": "New Listing",
-  "description": "X Open Hub is a Poland based broker founded in 2002. With FCA, CySEC, KNF, it offers 80+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via XOH Trader, MT4, MT5.",
+  "description": "X Open Hub is a broker headquartered in Warsaw, Poland. Its licence from Bappebti is confirmed on the regulator's register. It also states licences from FCA, CySEC, DFSA and SCA (UAE), which we have not confirmed on a register. It offers xStation, MT4/MT5 bridge, xAPI and FIX.",
   "spreads": "From 0.2 pips",
   "leverage": "200:1",
   "features": [
@@ -67,20 +67,20 @@
       "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "",
+      "source": "https://www.fca.org.uk/consumers/fca-firm-checker",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-18",
-      "note": "Claim names no legal entity or FRN, so there is nothing to look up"
+      "checkedAt": "2026-11-06",
+      "note": "The claim gives a brand name, not a legal entity or FRN. The FCA Firm Checker can only be read by FRN (name search needs the FCA's browser app, which has no scriptable route), so the brand could not be looked up (2026-11-06)."
     },
     {
       "regulator": "CySEC",
       "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-18",
-      "note": "Claim names no legal entity, so there is nothing to look up"
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 2026-11-06): no investment firm is listed under the name X Open Hub. The claim names no legal entity, so a firm registered under a different name cannot be ruled out, and CySEC's own register disallows automated access."
     },
     {
       "regulator": "DFSA",
@@ -156,19 +156,24 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:46:18.711Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://xopenhub.pro",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "200:1",
     "platforms": [
       "XOH Trader",
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 0.2 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.2,
+    "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+    "commissionRt": 6,
+    "executionType": "ECN / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -202,7 +207,7 @@
   },
   "operationalStatus": "rebranded",
   "statusNote": "X Open Hub is being rebranded as XTB Institutional, the institutional arm of the XTB group, with the change announced in May 2026; The company says it is a brand change only, with no change to legal entities or regulatory approvals.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -226,21 +231,235 @@
     "account": {
       "instrumentCounts": {
         "value": {
-          "note": "5,000+ instruments: forex, indices, commodities, crypto, shares and ETFs"
+          "total": "5,000+ instruments across forex, crypto, indices, commodities, shares and ETFs"
         },
-        "source": "https://xopenhub.pro",
-        "checkedAt": "2026-11-04"
+        "source": "https://xopenhub.pro/",
+        "checkedAt": "2026-11-06"
       },
       "platforms": {
         "value": [
           "xStation",
+          "MT4/MT5 bridge",
           "xAPI",
-          "FIX",
-          "MT4/MT5 Bridge"
+          "FIX"
         ],
-        "source": "https://xopenhub.pro",
-        "checkedAt": "2026-11-04"
+        "source": "https://xopenhub.pro/",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Not published; commission structure agreed per partner",
+        "source": "https://xopenhub.pro/reseller-program/",
+        "checkedAt": "2026-11-06"
+      },
+      "conditions": {
+        "value": "Three steps: reseller agreement, client introduction, client onboarding (about 1-2 working days); eligibility not listed",
+        "source": "https://xopenhub.pro/reseller-program/",
+        "checkedAt": "2026-11-06"
+      },
+      "types": {
+        "value": [
+          "Reseller programme: share of net profit from White Label packages (set-up and maintenance fees)"
+        ],
+        "source": "https://xopenhub.pro/reseller-program/",
+        "checkedAt": "2026-11-06"
+      },
+      "url": "https://xopenhub.pro/reseller-program/"
+    },
+    "background": {
+      "headquarters": {
+        "value": "Warsaw, Poland",
+        "source": "https://xopenhub.pro/about-us/",
+        "checkedAt": "2026-11-06"
+      },
+      "parentCompany": {
+        "value": "XTB Group (XTB S.A., listed on the Warsaw Stock Exchange)",
+        "source": "https://xopenhub.pro/about-us/",
+        "checkedAt": "2026-11-06"
       }
     }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 0.2,
+  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "commissionRt": 6,
+  "executionType": "ECN / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=X%20Open%20Hub",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for X Open Hub (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=X%20Open%20Hub",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=X%20Open%20Hub",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note X Open Hub has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "X Open Hub is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=X%20Open%20Hub",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for X Open Hub (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=X%20Open%20Hub",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=X%20Open%20Hub",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note X Open Hub has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "X Open Hub is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

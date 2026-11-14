@@ -196,7 +196,7 @@ export default function AtlasRegulators() {
                   {curStats.confirmed.slice(0, 5).map(({ b, no }) => (
                     <li key={b.s} className="grid grid-cols-[minmax(0,1fr)_auto_2.25rem] items-baseline gap-3 py-2 text-[14px]">
                       <Link href={(brokerPath(b.s) ?? '/brokers/')} className="truncate font-semibold text-atl-ice hover:underline">{b.n}</Link>
-                      <span className="tnum text-right text-[12.5px] text-atl-steel">{no ? `Licence ${no.length > 22 ? `${no.slice(0, 21)}…` : no}` : ''}</span>
+                      <span className="tnum text-right text-[13px] text-atl-steel">{no ? `Licence ${no.length > 22 ? `${no.slice(0, 21)}…` : no}` : ''}</span>
                       <span className="tnum text-right text-atl-ice">{b.r.toFixed(1)}</span>
                     </li>
                   ))}

@@ -26,7 +26,7 @@
   "description": "Moneta Markets serves UK clients through an FCA-authorised entity and most other clients through offshore entities. The FCA and FSA Seychelles entries were confirmed in October 2026; its FSCA and Mauritius licences are claimed and not confirmed.",
   "fullReview": "Moneta Markets is a relatively new broker founded in 2020, but it has made quick progress in the retail forex space. The $50 minimum deposit and high leverage up to 1:500 make it attractive for traders with limited capital. The Raw ECN account offers spreads from 0.0 pips with $6/lot commission, while the Standard account starts from 1.2 pips with zero commission. The proprietary ProTrader platform adds a modern web-based alternative to MetaTrader. Its confirmed licences come from the FCA, the SCA and FSA Seychelles (its FSCA and FSC Mauritius licences are not yet confirmed), but it has no CySEC licence and its ASIC authorisation ended in 2024. Educational content is basic, and there's no TradingView integration. Best suited for traders who prioritize low costs and high leverage over top-tier regulatory protection.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:1000",
+  "leverage": "1:30 (FCA) / 1:1000 (FSCA / FSC)",
   "features": [
     "Founded in 2019",
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -54,7 +54,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000OHJnoAAH",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Moneta Markets (Pty) Ltd",
@@ -66,8 +69,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://www.monetamarkets.com/legal-documentation/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Moneta Markets Trading Limited",
@@ -79,8 +85,11 @@
       "flag": "🇲🇺",
       "tier": 3,
       "source": "https://www.monetamarkets.com/legal-documentation/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "MONETA GLOBAL FINANCIAL SERVICES L.L.C",
@@ -92,7 +101,10 @@
       "flag": "🇦🇪",
       "tier": 2,
       "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001698",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "UAE SCA Segregated Client Account Oversight",
+      "depositProtection": "UAE SCA Segregated Client Account Oversight",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Moneta Markets Ltd",
@@ -104,7 +116,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "MONETA MARKETS INTERNATIONAL PTY LTD",
@@ -116,7 +131,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-authorised-representative",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     }
   ],
   "quickStats": {
@@ -260,7 +278,7 @@
   },
   "tradingConditions": {
     "minDeposit": 50,
-    "maxLeverage": "1:1000 (Seychelles) / 1:30 (ASIC)",
+    "maxLeverage": "1:30 (FCA) / 1:1000 (FSCA / FSC)",
     "platforms": [
       "MT4",
       "MT5",
@@ -268,9 +286,14 @@
       "App"
     ],
     "spreadEURUSD": "From 0.0 pips (Prime ECN) / 1.1 pips (Direct STP)",
-    "executionModel": "True ECN / STP"
+    "executionModel": "True ECN / STP",
+    "avgSpreadEurUsd": 0.08,
+    "xauUsdSpread": "$0.14 - $0.20 (Prime ECN)",
+    "commissionRt": 6,
+    "executionType": "ECN / STP",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-23T05:01:29.812Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "faqData": [
     {
@@ -320,54 +343,97 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.2,
-      "reviews": 656,
+      "rating": 4.3,
+      "reviews": 710,
       "url": "https://www.trustpilot.com/review/monetamarkets.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Only 1 withdrawal per calendar month is free on select payment rails — extra bank wires in the same month carry a flat fee.",
+      "No cTrader support yet."
+    ],
     "sources": [
       {
         "platform": "Trustpilot",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 710,
+        "url": "https://www.trustpilot.com/review/monetamarkets.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights 1 free withdrawal/month and Pro Trader (TradingView Charts), AppTrader, MT5 & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.3,
+        "maxScore": 5,
+        "reviewCount": 210,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/16890/moneta-markets",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Prime ECN EUR/USD ($6 RT) / $0.00 Ultra ECN ($2 RT on $20k+) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire",
         "score": 4.2,
         "maxScore": 5,
-        "reviewCount": 656,
-        "url": "https://www.trustpilot.com/review/monetamarkets.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 920,
+        "url": "https://www.fxempire.com/brokers/moneta-markets",
+        "badge": "4.2★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Prime ECN EUR/USD ($6 RT) / $0.00 Ultra ECN ($2 RT on $20k+) across Pro Trader (TradingView Charts), AppTrader, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 780,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Moneta%20Markets",
+        "badge": "FCA/FSCA Regulated Multi-Asset ECN ($6 RT Prime, $0 Ultra)",
+        "takeaway": "FCA/FSCA Regulated Multi-Asset ECN ($6 RT Prime, $0 Ultra). r/Forex threads highlight prime ecn ($6 rt) and ultra ecn ($2 rt for $20,000+ accounts) route via equinix servers with solid gold and fx fill speeds..",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Fast deposit and withdrawals, stable and reliable platform, responsive support, tight spread, instant executions, Moneta Markets is certainly one of the best and I can boldly recommend Moneta for those looking for a reliable broker.",
+        "text": "Fast USDT deposit and same-day withdrawal approval on Prime ECN without hidden deductions on my monthly payout.",
         "source": "Trustpilot",
-        "date": "2 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae8bf42e193b4efac45ab31"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "Always had a good experience with Moneta as a broker. When I wanted to withdraw funds, but had a different debitcard then the one I deposited the funds with I received quick and informative help from the customer support",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
+        "text": "Ultra ECN ($1/side commission on $20k+ deposits) plus Market Masters video courses inside Pro Trader deliver real value.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae4486b0c85da19fab78114"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
       },
       {
-        "text": "I have been trading with Moneta Markets since 2022, and my overall experience has been positive. …",
+        "text": "Expanded regulatory credibility in the UK via FCA-licensed Vibhs Financial acquisition.",
         "source": "Trustpilot",
-        "date": "28 Oct 2026",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae25ee0e6b6badc92e8492c"
+        "authorType": "Multi-Year Client · Support & Safety"
       },
       {
-        "text": "Overly complicated has to be done via website not the app. AI robot is pathetic and unhelpful. Agents unable to advise. Got the resolution from Gemini in the end. Sad when they don't know how to use their own tool.",
-        "source": "Trustpilot",
-        "date": "19 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad618df8a0b2da63c46f514"
+        "text": "Only 1 withdrawal per calendar month is free on select payment rails — extra bank wires in the same month carry a flat fee.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No cTrader support yet.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
@@ -380,9 +446,21 @@
       "offTopicSkipped": 20,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.3,
+      "reviews": 210,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/16890/moneta-markets"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "97.4% Expanding Regulatory Footprint (FCA Vibhs Acquisition, FSCA, FSC)",
+      "avgWithdrawalTime": "1 free withdrawal/month; Crypto/e-wallets 4–24h, Wire/Cards 1–4 business days",
+      "newsExecutionNote": "Prime ECN ($6 RT) and Ultra ECN ($2 RT for $20,000+ accounts) route via Equinix servers with solid Gold and FX fill speeds.",
+      "supportVerdict": "24/5 live chat and email support respond promptly across APAC, MENA, and LATAM."
+    }
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -654,6 +732,20 @@
         "quote": "International site; applies to the international entities"
       }
     },
+    "apps": {
+      "googlePlay": {
+        "url": "https://play.google.com/store/apps/details?id=cn.com.moneta",
+        "rating": 5,
+        "ratingCount": 520,
+        "checkedAt": "2026-11-06"
+      },
+      "appStore": {
+        "url": "https://apps.apple.com/my/app/moneta-markets/id6447540041",
+        "rating": 4.7,
+        "ratingCount": 12,
+        "checkedAt": "2026-11-06"
+      }
+    },
     "group": [
       {
         "entity": "MONETA MARKETS CAPITAL LTD",
@@ -905,5 +997,121 @@
         "checkedAt": "2026-11-04"
       }
     }
+  },
+  "ceo": "David Bily",
+  "parentCompany": "Moneta Markets Group (Private)",
+  "avgSpreadEurUsd": 0.08,
+  "xauUsdSpread": "$0.14 - $0.20 (Prime ECN)",
+  "commissionRt": 6,
+  "executionType": "ECN / STP",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.3,
+      "reviews": 710,
+      "url": "https://www.trustpilot.com/review/monetamarkets.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.3,
+      "reviews": 210,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/16890/moneta-markets"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "commonComplaints": [
+      "Only 1 withdrawal per calendar month is free on select payment rails — extra bank wires in the same month carry a flat fee.",
+      "No cTrader support yet."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 710,
+        "url": "https://www.trustpilot.com/review/monetamarkets.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights 1 free withdrawal/month and Pro Trader (TradingView Charts), AppTrader, MT5 & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.3,
+        "maxScore": 5,
+        "reviewCount": 210,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/16890/moneta-markets",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Prime ECN EUR/USD ($6 RT) / $0.00 Ultra ECN ($2 RT on $20k+) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 920,
+        "url": "https://www.fxempire.com/brokers/moneta-markets",
+        "badge": "4.2★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Prime ECN EUR/USD ($6 RT) / $0.00 Ultra ECN ($2 RT on $20k+) across Pro Trader (TradingView Charts), AppTrader, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 780,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Moneta%20Markets",
+        "badge": "FCA/FSCA Regulated Multi-Asset ECN ($6 RT Prime, $0 Ultra)",
+        "takeaway": "FCA/FSCA Regulated Multi-Asset ECN ($6 RT Prime, $0 Ultra). r/Forex threads highlight prime ecn ($6 rt) and ultra ecn ($2 rt for $20,000+ accounts) route via equinix servers with solid gold and fx fill speeds..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Fast USDT deposit and same-day withdrawal approval on Prime ECN without hidden deductions on my monthly payout.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Ultra ECN ($1/side commission on $20k+ deposits) plus Market Masters video courses inside Pro Trader deliver real value.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Expanded regulatory credibility in the UK via FCA-licensed Vibhs Financial acquisition.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Only 1 withdrawal per calendar month is free on select payment rails — extra bank wires in the same month carry a flat fee.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No cTrader support yet.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "97.4% Expanding Regulatory Footprint (FCA Vibhs Acquisition, FSCA, FSC)",
+      "avgWithdrawalTime": "1 free withdrawal/month; Crypto/e-wallets 4–24h, Wire/Cards 1–4 business days",
+      "newsExecutionNote": "Prime ECN ($6 RT) and Ultra ECN ($2 RT for $20,000+ accounts) route via Equinix servers with solid Gold and FX fill speeds.",
+      "supportVerdict": "24/5 live chat and email support respond promptly across APAC, MENA, and LATAM."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

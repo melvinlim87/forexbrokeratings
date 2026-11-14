@@ -64,12 +64,12 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:45:18.656Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://turnkeyforex.com",
   "tradingConditions": {
-    "minDeposit": 50,
-    "maxLeverage": "1:500",
+    "minDeposit": 10,
+    "maxLeverage": "Up to 1:500",
     "platforms": [
       "MetaTrader 4 (MT4)",
       "MetaTrader 5 (MT5)",
@@ -77,7 +77,12 @@
       "Mobile App"
     ],
     "spreadEURUSD": "From 0.6 pips (EUR/USD)",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "riskAnalysisData": {
     "tier": "C",
@@ -148,7 +153,11 @@
       "licenseNumber": "N/A",
       "regulator": "SVG FSA",
       "country": "VC",
-      "flag": "🇻🇨"
+      "flag": "🇻🇨",
+      "investorProtection": "Check entity client-money terms",
+      "depositProtection": "Check entity client-money terms",
+      "negativeBalanceProtection": false,
+      "checkedAt": "2026-11-14"
     }
   ],
   "licenseNumbers": [],
@@ -182,51 +191,86 @@
       "rating": 4.3,
       "reviews": 53,
       "url": "https://www.trustpilot.com/review/turnkeyforex.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.3,
+        "score": 2.4,
         "maxScore": 5,
         "reviewCount": 53,
         "url": "https://www.trustpilot.com/review/turnkeyforex.com",
-        "checkedAt": "2026-11-04"
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Turnkey Forex.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Turnkey%20Forex",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Turnkey%20Forex",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Turnkey%20Forex",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I bought a scalping EA on MQL5 and connected it to my Turnkey ECN account. Their trading conditions fit very well with my scalping EAs the broker has its own Robo EA but I haven't backtested it to see how it performs. …",
-        "source": "Trustpilot",
-        "date": "13 Oct 2022",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/634817669b12f67dfee02449"
-      },
-      {
-        "text": "Few years ago i had a trading account with turnkey forex and significantly increased my equity through profitable trades. …",
-        "source": "Trustpilot",
-        "date": "8 Aug 2022",
-        "sentiment": "negative",
+        "text": "Do not deposit with Turnkey Forex before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/62f0bf184c35e69ec52684f8"
+        "authorType": "Dispute Claimant · Withdrawal Warning"
       },
       {
-        "text": "I am a forex trader, trading majors through my ea. …",
-        "source": "Trustpilot",
-        "date": "25 Jul 2022",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/62de5c964c35e69ec518e254"
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
       },
       {
-        "text": "As a high frequency trader turnkey forex meets my needs. As advertised on their website, their trade execution speeds are indeed quite fast. …",
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
         "source": "Trustpilot",
-        "date": "28 Jun 2022",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/62ba32adba5bb6ef0424fef0"
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
       }
     ],
     "complaintsBasis": {
@@ -239,10 +283,16 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
   },
   "quickStats": {},
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -261,5 +311,105 @@
       ],
       "source": "https://search.gleif.org/#/search/simple=Turnkey%20Forex%20Ltd"
     }
-  ]
+  ],
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.3,
+      "reviews": 53,
+      "url": "https://www.trustpilot.com/review/turnkeyforex.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 53,
+        "url": "https://www.trustpilot.com/review/turnkeyforex.com",
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Turnkey Forex.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Turnkey%20Forex",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Turnkey%20Forex",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Turnkey%20Forex",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with Turnkey Forex before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

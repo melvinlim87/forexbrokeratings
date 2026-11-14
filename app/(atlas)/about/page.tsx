@@ -20,7 +20,7 @@ const riskCounts = (risk as unknown as { counts: { total: number } }).counts;
 const DOES: [string, string, string, string][] = [
   ['Broker reviews', 'Ratings, costs, platforms and the licence table for each broker, with every licence marked confirmed or claimed.', '/brokers/', 'Browse brokers'],
   ['Safety checks', 'Closures, take-overs, regulator warnings and safety verdicts, each with dated evidence and a source link.', '/safety/', 'Why some brokers rate low'],
-  ['Cashback', 'Indicative cashback per lot through partner links. Rates are estimates until they are confirmed in your account.', '/promotions/', 'Live offers'],
+  ['Cashback & IB calculators', 'Account-specific IB commission-share and spread-rebate calculators on every operating broker review, plus automated USDT, Wise and wire payouts.', '/rebates/', 'Open FX Cashback Portal'],
   ['Prop firms', 'Challenge prices taken from each firm’s own pricing page, in its own currency, with codes applied only where they genuinely apply.', '/prop-firms/', 'Prop firms'],
   ['Tools', 'Side-by-side comparison, a website checker for clone and warned domains, and Atlas, which answers only from this dataset.', '/compare/', 'Compare brokers'],
 ];

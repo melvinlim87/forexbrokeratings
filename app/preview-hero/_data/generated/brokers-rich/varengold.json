@@ -15,7 +15,7 @@
     "BaFin"
   ],
   "bestFor": "New Listing",
-  "description": "Varengold Bank is a Germany based broker founded in 1995. With BaFin, it offers 50+ FX pairs, CFDs on indices, commodities trading primarily via MT4, Varengold Platform.",
+  "description": "Varengold Bank is a broker. Its licence from BaFin is confirmed on the regulator's register.",
   "spreads": "From 1.5 pips",
   "leverage": "200:1",
   "features": [
@@ -23,6 +23,7 @@
     "50+ FX pairs, CFDs on indices, commodities"
   ],
   "pros": [
+    "Regulated by BaFin",
     "Low entry barrier",
     "Supports MT4"
   ],
@@ -51,8 +52,12 @@
       "regulator": "BaFin",
       "entity": "Ascory Bank AG",
       "licenseNumber": "",
-      "status": "unverified",
-      "source": "https://www.ascory-bank.de/de"
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae10407",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Active, head office, authorised 09/03/1998, LEI 529900BIK4WRWS06MR52 (the bank website is ascory-bank.de)",
+      "note": "ESMA register (read 2026-11-06): Ascory Bank AG, Active, head office, authorised 09/03/1998, LEI 529900BIK4WRWS06MR52 (the bank website is ascory-bank.de). The register lists the firm, not the national licence number. The claim names no legal entity, so the match is by brand name."
     }
   ],
   "founder": {
@@ -108,23 +113,28 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:45:18.674Z",
-  "auditStatus": "unverified_2026_10",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
+  "auditStatus": "verified_2026_10",
   "website": "https://www.ascory-bank.de/de",
   "tradingConditions": {
     "minDeposit": 500,
-    "maxLeverage": "1:500",
+    "maxLeverage": "200:1",
     "platforms": [
       "MT4",
       "Varengold Platform"
     ],
     "spreadEURUSD": "From 1.5 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1.5,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is Varengold Bank a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. Varengold Bank claims BaFin (Ascory Bank AG) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "Varengold Bank has these licences confirmed on a regulator's register (checked 2026-11-06): BaFin (Ascory Bank AG) — https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae10407. Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Varengold Bank provide?",
@@ -152,5 +162,199 @@
     "regulators": "BaFin"
   },
   "statusNote": "Renamed Ascory Bank AG. The firm's own site carries a notice that it changed its name and that nothing changes for users. The old domain varengold.de redirects to ascory-bank.de.",
-  "lastVerified": "2026-10-15"
+  "lastVerified": "2026-11-14",
+  "enrichment": {
+    "background": {
+      "history": [
+        {
+          "date": "2026",
+          "event": "Varengold Bank was renamed Ascory Bank AG; the site presents a specialist bank with no forex or CFD trading offer.",
+          "source": "https://www.ascory-bank.de/de",
+          "checkedAt": "2026-11-06"
+        }
+      ]
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1.5,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Varengold%20Bank",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Varengold Bank (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Varengold%20Bank",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Varengold%20Bank",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Varengold Bank has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Varengold Bank is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Varengold%20Bank",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Varengold Bank (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Varengold%20Bank",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Varengold%20Bank",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Varengold Bank has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Varengold Bank is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

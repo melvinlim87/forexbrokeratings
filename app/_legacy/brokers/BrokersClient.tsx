@@ -82,7 +82,7 @@ function BrokersPageInner() {
         {/* The page heading and intro are rendered by the server page (page.tsx) so they are in the exported HTML. */}
 
         {/* Data banner: every figure here comes from lib/site-stats.json */}
-        <div className="bg-gradient-to-r from-emerald-50 to-blue-50 dark:from-emerald-950/20 dark:to-blue-950/20 border border-emerald-200 dark:border-emerald-800/50 rounded-xl px-4 py-3 mb-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">
+        <div className="bg-gradient-to-r from-emerald-50 to-blue-50 dark:from-emerald-950/20 dark:to-blue-950/20 border border-emerald-200 dark:border-emerald-800/50 rounded-xl px-4 py-3 mb-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px]">
           <div className="flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400 font-medium">
             <Shield className="h-3.5 w-3.5" />
             <span>Data last verified {checkedDate}</span>
@@ -199,7 +199,7 @@ function BrokersPageInner() {
               );
             })}
           </div>
-          <div className="text-xs text-gray-500 dark:text-gray-400 mt-2">
+          <div className="text-[13px] text-gray-500 dark:text-gray-400 mt-2">
             Showing {filteredBrokers.length} of {allBrokers.length} brokers
             {activeCategory !== 'all' && (
               <button onClick={() => setActiveCategory('all')} className="ml-2 text-blue-500 hover:underline">
@@ -236,12 +236,12 @@ function BrokersPageInner() {
                     <CardContent className="p-3">
                       {/* "Best For" Badge — top of card */}
                       <div className="flex items-center justify-between mb-2">
-                        <span className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20 px-2 py-0.5 rounded-full">
+                        <span className="text-[13px] font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20 px-2 py-0.5 rounded-full">
                           {broker.bestFor}
                         </span>
                         <div className="flex items-center gap-1.5">
                           {index === 0 && sortBy === 'rating' && (
-                            <span className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/20 px-2 py-0.5 rounded-full flex items-center gap-0.5">
+                            <span className="text-[13px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/20 px-2 py-0.5 rounded-full flex items-center gap-0.5">
                               <Award className="h-3 w-3" /> #1 Rated
                             </span>
                           )}
@@ -271,24 +271,24 @@ function BrokersPageInner() {
                             <h3 className="text-sm font-semibold text-gray-900 dark:text-white truncate">{broker.name}</h3>
                             <div className="flex items-center bg-amber-50 dark:bg-amber-900/20 rounded px-1.5 py-0.5">
                               <Star className="w-3 h-3 text-amber-500 fill-amber-500 mr-0.5" />
-                              <span className="text-xs font-bold text-amber-700 dark:text-amber-400">{broker.rating}</span>
+                              <span className="text-[13px] font-bold text-amber-700 dark:text-amber-400">{broker.rating}</span>
                             </div>
                           </div>
-                          <div className="flex items-center gap-2 mt-1.5 text-xs text-gray-500">
+                          <div className="flex items-center gap-2 mt-1.5 text-[13px] text-gray-500">
                             <span>Min: <strong className="text-gray-700 dark:text-gray-300">${broker.minDeposit}</strong></span>
                             <span>Spreads: <strong className="text-gray-700 dark:text-gray-300">{broker.spreads}</strong></span>
                           </div>
                           <div className="flex flex-wrap gap-1 mt-1.5">
                             {broker.regulations.slice(0, 3).map(r => (
-                              <span key={r} className="text-xs font-medium text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20 px-1 py-0.5 rounded">{r}</span>
+                              <span key={r} className="text-[13px] font-medium text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20 px-1 py-0.5 rounded">{r}</span>
                             ))}
                           </div>
-                          <p className="text-xs text-gray-500 dark:text-gray-400 mt-1.5 line-clamp-2">{broker.description.slice(0, 100)}...</p>
+                          <p className="text-[13px] text-gray-500 dark:text-gray-400 mt-1.5 line-clamp-2">{broker.description.slice(0, 100)}...</p>
                           <div className="flex gap-2 mt-2">
-                            <Button size="sm" variant="outline" className="h-6 text-xs px-2" asChild>
+                            <Button size="sm" variant="outline" className="h-6 text-[13px] px-2" asChild>
                               <Link href={`/broker/${broker.slug}`}>Review</Link>
                             </Button>
-                            <Button size="sm" className="h-6 text-xs px-2 bg-blue-600 hover:bg-blue-700 text-white" asChild>
+                            <Button size="sm" className="h-6 text-[13px] px-2 bg-blue-600 hover:bg-blue-700 text-white" asChild>
                               <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer">Visit</a>
                             </Button>
                           </div>
@@ -316,7 +316,7 @@ function BrokersPageInner() {
               <div className="flex items-center justify-between gap-4">
                 {/* Selected broker logos */}
                 <div className="flex items-center gap-3 flex-1 min-w-0">
-                  <span className="text-xs font-medium text-gray-500 dark:text-gray-400 whitespace-nowrap">
+                  <span className="text-[13px] font-medium text-gray-500 dark:text-gray-400 whitespace-nowrap">
                     {selectedForCompare.length} selected:
                   </span>
                   <div className="flex items-center gap-2 overflow-x-auto">
@@ -328,7 +328,7 @@ function BrokersPageInner() {
                           <div className="h-6 w-10 relative">
                             <Image src={b.logo} alt={b.name} fill className="object-contain" unoptimized />
                           </div>
-                          <span className="text-xs font-medium text-gray-700 dark:text-gray-300">{b.name}</span>
+                          <span className="text-[13px] font-medium text-gray-700 dark:text-gray-300">{b.name}</span>
                           <button
                             onClick={() => toggleCompare(slug)}
                             className="text-gray-400 hover:text-red-500 transition-colors ml-0.5"
@@ -346,7 +346,7 @@ function BrokersPageInner() {
                 <div className="flex items-center gap-2 flex-shrink-0">
                   <button
                     onClick={() => setSelectedForCompare([])}
-                    className="text-xs text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors px-2"
+                    className="text-[13px] text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors px-2"
                   >
                     Clear
                   </button>

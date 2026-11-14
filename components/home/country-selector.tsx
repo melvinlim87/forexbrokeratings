@@ -66,7 +66,7 @@ export default function CountrySelector() {
     <section className="py-8 bg-gradient-to-br from-blue-50 via-white to-indigo-50 dark:from-gray-950 dark:via-gray-900 dark:to-blue-950">
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-xs font-medium mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-[13px] font-medium mb-3">
             <Globe className="h-3.5 w-3.5" />
             Regional Broker Guides
           </div>
@@ -107,15 +107,15 @@ export default function CountrySelector() {
               }`}
             >
               <span className="text-2xl">{country.flag}</span>
-              <span className="text-xs font-semibold text-gray-900 dark:text-white text-center leading-tight">
+              <span className="text-[13px] font-semibold text-gray-900 dark:text-white text-center leading-tight">
                 {country.country}
               </span>
               <div className="flex items-center gap-1">
                 <Shield className="h-2.5 w-2.5 text-blue-500" />
-                <span className="text-xs text-gray-500 dark:text-gray-400">{country.regulator}</span>
+                <span className="text-[13px] text-gray-500 dark:text-gray-400">{country.regulator}</span>
               </div>
               {confirmedCount(country.regulator) !== null && (
-                <span className="text-xs text-gray-400">{confirmedCount(country.regulator)} licensed {confirmedCount(country.regulator) === 1 ? 'broker' : 'brokers'}</span>
+                <span className="text-[13px] text-gray-400">{confirmedCount(country.regulator)} licensed {confirmedCount(country.regulator) === 1 ? 'broker' : 'brokers'}</span>
               )}
             </motion.button>
           ))}
@@ -140,12 +140,12 @@ export default function CountrySelector() {
                         Best Forex Brokers in {selectedCountry.country}
                       </h3>
                       <div className="flex items-center gap-2 mt-1">
-                        <Badge variant="secondary" className="bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-xs">
+                        <Badge variant="secondary" className="bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-[13px]">
                           <Shield className="h-2.5 w-2.5 mr-0.5" />
                           {selectedCountry.regulator} Regulated
                         </Badge>
                         {confirmedCount(selectedCountry.regulator) !== null && (
-                          <span className="text-xs text-gray-500">
+                          <span className="text-[13px] text-gray-500">
                             {confirmedCount(selectedCountry.regulator)} {confirmedCount(selectedCountry.regulator) === 1 ? 'broker' : 'brokers'} with a confirmed {selectedCountry.regulator} licence
                           </span>
                         )}
@@ -160,15 +160,15 @@ export default function CountrySelector() {
                             <div className="text-sm font-semibold text-gray-900 dark:text-white">
                               #{1} Recommended: {topBroker.name}
                             </div>
-                            <div className="text-xs text-gray-500 dark:text-gray-400">
+                            <div className="text-[13px] text-gray-500 dark:text-gray-400">
                               {topBroker.bestFor} • Rating: {topBroker.rating}/10
                             </div>
                           </div>
                           <div className="flex gap-2">
-                            <Button size="sm" variant="outline" className="text-xs h-7" asChild>
+                            <Button size="sm" variant="outline" className="text-[13px] h-7" asChild>
                               <Link href={(brokerPath(topBroker.slug) ?? '/brokers/')}>Review</Link>
                             </Button>
-                            <Button size="sm" className="text-xs h-7 bg-blue-600 hover:bg-blue-700" asChild>
+                            <Button size="sm" className="text-[13px] h-7 bg-blue-600 hover:bg-blue-700" asChild>
                               <a href={topBroker.affiliateUrl} target="_blank" rel="noopener noreferrer">Visit</a>
                             </Button>
                           </div>

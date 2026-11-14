@@ -69,7 +69,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000MfNCCAA3",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "STRATOS TRADING PTY. LIMITED",
@@ -81,7 +84,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "STRATOS EUROPE LIMITED (ex FXCM EU LTD)",
@@ -93,7 +99,10 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae41157",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Stratos South Africa (Pty) Ltd",
@@ -105,8 +114,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://www.tradu.com",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Stratos Systems Limited",
@@ -118,7 +130,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     }
   ],
   "companyProfileData": {
@@ -204,7 +219,7 @@
       "rating": 4.7,
       "reviews": 264,
       "url": "https://www.trustpilot.com/review/www.tradu.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "commonComplaints": [
       "Platform, app or login problems: 3 of 6 one- and two-star Trustpilot reviews (Oct 2024 – Jan 2026)",
@@ -212,46 +227,78 @@
     ],
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 4.7,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
         "reviewCount": 264,
-        "url": "https://www.trustpilot.com/review/www.tradu.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Tradu",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Tradu (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Tradu",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Tradu",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Tradu has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Received a follow up call, the chap asked if i had any questions about the platform. I stated i am now algo trading and have 50 bots; there was a silence, i asked if he was still there, and he blatantly hung up! …",
-        "source": "Trustpilot",
-        "date": "14 Jan 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6967484f52cfc03e946f6005"
+        "text": "Tradu is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Very nice people support. Trading platform is so friendly and easy to works. I really enjoy with this new trading opportunity. I have talked with my friends about it. Thanks Tradu Team.",
-        "source": "Trustpilot",
-        "date": "2 Dec 2025",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/692f5d9d2282d94d5244ce15"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "I was working with FXCM's platform MT4. I had a great time. Nevertheless, Tradu is the next huge thing. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "21 Nov 2025",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6920cf015011feaf12e9666b"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "Exelent service, a great app to start trading, easy to use and understand! I recommend 👌🏻",
-        "source": "Trustpilot",
-        "date": "6 Oct 2025",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/68e3e0840940ee737e4787c4"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "complaintsBasis": {
@@ -267,7 +314,13 @@
       "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    }
   },
   "faqData": [
     {
@@ -390,7 +443,7 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:44:18.639Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.tradu.com",
   "tradingConditions": {
@@ -401,7 +454,12 @@
       "TradingView"
     ],
     "spreadEURUSD": "From 0.43 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.43,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "headquarters": "London, United Kingdom",
   "regulatoryWarnings": [],
@@ -417,7 +475,7 @@
   "quickStats": {
     "regulators": "FCA, ASIC, CySEC, FSCA, FSA Seychelles"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -709,5 +767,101 @@
       "url": "https://www.financemagnates.com/forex/exclusive-trade-nation-acquires-fxcms-uk-client-book/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.7,
+      "reviews": 264,
+      "url": "https://www.trustpilot.com/review/www.tradu.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 264,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Tradu",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Tradu (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Tradu",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Tradu",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Tradu has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Tradu is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

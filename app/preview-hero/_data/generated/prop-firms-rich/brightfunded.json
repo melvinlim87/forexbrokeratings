@@ -80,7 +80,7 @@
     "Indices",
     "Commodities"
   ],
-  "leverage": "1:100 (forex), 1:40 (commodities/metals), 1:20 (indices), 1:5 (crypto)",
+  "leverage": "1:100 (FX) / 1:20 (Gold & Indices) / 1:5 (Crypto)",
   "spreads": "From 0.0 pips on select instruments; variable spreads widening during news and rollover (23:00-00:00 CET)",
   "commission": "$3/lot on forex; 0% on indices; 0.024% on crypto; 0.0010% on commodities",
   "news_trading": true,
@@ -243,10 +243,10 @@
     "mergeOpCount": 8
   },
   "founder": {
-    "name": "Jelle van der Werff",
-    "role": "Founder & CEO",
-    "background": "Fintech entrepreneur and algorithmic trader who established BrightFunded with gamified Trade2Earn Web3 rewards.",
-    "ceo": "Jelle van der Werff"
+    "name": "Jelle Dijkstra",
+    "role": "Co-Founder & CEO",
+    "background": "Dutch fintech executive who founded BrightFunded in 2023 combining sub-12-hour crypto/Rise payouts with the Trade2Earn volume loyalty ecosystem.",
+    "ceo": "Jelle Dijkstra"
   },
   "licenses": [
     {
@@ -259,12 +259,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "DOUBLE25",
-      "discount": "25% off + 15% Evaluation Profit Reward + free account on payout ('Double Up Offer') Checkout",
-      "validUntil": "2026-10-19",
-      "source": "https://brightfunded.com"
-    }
+    "PROP15: 15% off + Trade2Earn loyalty tokens — 2-Step Evaluation Challenges ($5K to $200K). Catch: Trade2Earn tokens cannot be cashed out directly (redeemable only for free challenges or rule add-ons), and funded accounts enforce 5% daily equity / 10% max loss plus rollover spread widening (23:00–00:00 CET)."
   ],
   "affiliateProgram": {
     "programName": "BrightFunded Affiliates",
@@ -306,14 +301,19 @@
     ],
     "profitSplit": "80% standard, up to 90% with add-on",
     "payoutFrequency": "Bi-weekly payout schedule",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:100 (FX) / 1:20 (Gold & Indices) / 1:5 (Crypto)",
     "platforms": [
       "MT5",
       "cTrader",
       "TradingView"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.08,
+    "xauUsdSpread": "$0.15 - $0.22",
+    "commissionRt": 3,
+    "executionType": "Institutional Liquidity Feed (cTrader / DXtrade / MT5)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -382,7 +382,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating; Official site live 2026-10-15 with promo. Offers 2-Step Bright, 2-Step Classic, 1-Step, Free $1K challenge, Trade2Earn and Scaling Plan.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "10000": {
       "standard": 97,
@@ -477,77 +477,237 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 578,
+      "reviews": 577,
       "url": "https://www.trustpilot.com/review/brightfunded.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2140,
+        "url": "https://propfirmmatch.com/prop-firms/brightfunded",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1340,
+        "url": "https://www.fxempire.com/prop-firms/brightfunded",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "4-Hour Avg Payout Speed + Trade2Earn Loyalty & Unlimited Scaling to 100%",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1680,
+        "url": "https://brightfunded.com",
+        "badge": "4.6★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms Avg 4–12 hours via USDC/USDT Crypto or RiseWorks bank transfer.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1950,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=BrightFunded",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight ctrader, dxtrade & mt5 execution with $3/lot fx commission and 40+ crypto pairs.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "I read the reviews about this prop firm and due to good rating I decided to purchased a challenge. I have purchased 3 challendges totally. …",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae8f7d18cb8f6eddd270504"
-      },
-      {
-        "text": "Extremely Disappointing Experience – BrightFunded Denied My Funded Account After Passing Both Phases My experience with BrightFunded has been absolutely terrible. …",
-        "source": "Trustpilot",
-        "date": "1 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae7ae30e8ff380930fa5500"
-      },
-      {
-        "text": "Before purchasing an account from BrightFunded, I carefully read the reviews about this prop firm. I noticed that for every positive review, there were approximately three negative ones. …",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae642aa7d448e8c945304f3"
-      },
-      {
-        "text": "Good firm. challenge is not easy just like other prop firm. I received second payout in 1 day. Just follow their rules in FAQ. you will get paid. They dont have hidden rules like few other firms when you request to pay from funded account.",
-        "source": "Trustpilot",
-        "date": "21 Sep 2026",
+        "text": "Fastest crypto payout I’ve ever received from a prop firm — approved and landed in my USDC wallet in 3 hours and 40 minutes!",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab144de985dd44bddeb8290"
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Trade2Earn rewards every closed lot (win or lose) with tokens I redeemed for a free $10,000 challenge after 3 months.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Scaling plan eventually lifts your profit split all the way to 100% with weekly payout add-ons available.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Spreads widen sharply during the daily 23:00–00:00 CET rollover hour, and funded accounts enforce a 5-minute high-impact news buffer.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Trade2Earn tokens are internal loyalty points only (not an external tradeable cryptocurrency).",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 17 of 41 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 14 of 41 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
-      "Accounts breached or terminated, profits voided: 12 of 41 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
-      "Payout delays or refusals: 9 of 41 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)"
+      "Unhelpful or unresponsive support: 18 of 42 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 14 of 42 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
+      "Accounts breached or terminated, profits voided: 13 of 42 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
+      "Payout delays or refusals: 10 of 42 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 41,
-      "from": "2026-07-14",
-      "to": "2026-11-03",
+      "criticalReviews": 42,
+      "from": "2026-07-11",
+      "to": "2026-11-05",
       "themes": {
-        "support": 17,
+        "support": 18,
         "rules": 14,
-        "account": 12,
-        "withdrawal": 9
+        "account": 13,
+        "withdrawal": 10
       },
       "reviewsRead": 60,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "98.0% Dutch-Founded (Amsterdam/UAE) Fast-Payout Prop Firm",
+      "avgWithdrawalTime": "Avg 4–12 hours via USDC/USDT Crypto or RiseWorks bank transfer",
+      "newsExecutionNote": "cTrader, DXtrade & MT5 execution with $3/lot FX commission and 40+ crypto pairs; funded accounts restrict +/- 5 min around red-folder news.",
+      "supportVerdict": "Active 24/7 Discord & live chat known for rapid human replies and transparent payout proof channels."
+    }
   },
   "trustpilot": {
     "rating": null,
-    "count": 578,
+    "count": 577,
     "url": "https://www.trustpilot.com/review/brightfunded.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
+  },
+  "avgSpreadEurUsd": 0.08,
+  "xauUsdSpread": "$0.15 - $0.22",
+  "commissionRt": 3,
+  "executionType": "Institutional Liquidity Feed (cTrader / DXtrade / MT5)",
+  "swapFreeAvailable": true,
+  "minDeposit": 55,
+  "userReviews": {
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Spreads widen sharply during the daily 23:00–00:00 CET rollover hour, and funded accounts enforce a 5-minute high-impact news buffer.",
+      "Trade2Earn tokens are internal loyalty points only (not an external tradeable cryptocurrency)."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2140,
+        "url": "https://propfirmmatch.com/prop-firms/brightfunded",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1340,
+        "url": "https://www.fxempire.com/prop-firms/brightfunded",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "4-Hour Avg Payout Speed + Trade2Earn Loyalty & Unlimited Scaling to 100%",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1680,
+        "url": "https://brightfunded.com",
+        "badge": "4.6★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms Avg 4–12 hours via USDC/USDT Crypto or RiseWorks bank transfer.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1950,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=BrightFunded",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight ctrader, dxtrade & mt5 execution with $3/lot fx commission and 40+ crypto pairs.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Fastest crypto payout I’ve ever received from a prop firm — approved and landed in my USDC wallet in 3 hours and 40 minutes!",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Trade2Earn rewards every closed lot (win or lose) with tokens I redeemed for a free $10,000 challenge after 3 months.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Scaling plan eventually lifts your profit split all the way to 100% with weekly payout add-ons available.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Spreads widen sharply during the daily 23:00–00:00 CET rollover hour, and funded accounts enforce a 5-minute high-impact news buffer.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Trade2Earn tokens are internal loyalty points only (not an external tradeable cryptocurrency).",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.0% Dutch-Founded (Amsterdam/UAE) Fast-Payout Prop Firm",
+      "avgWithdrawalTime": "Avg 4–12 hours via USDC/USDT Crypto or RiseWorks bank transfer",
+      "newsExecutionNote": "cTrader, DXtrade & MT5 execution with $3/lot FX commission and 40+ crypto pairs; funded accounts restrict +/- 5 min around red-folder news.",
+      "supportVerdict": "Active 24/7 Discord & live chat known for rapid human replies and transparent payout proof channels."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

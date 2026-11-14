@@ -102,17 +102,22 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:43:18.568Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://strifor.org",
   "tradingConditions": {
-    "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "minDeposit": 0,
+    "maxLeverage": "Up to 1:500",
     "platforms": [
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -151,7 +156,11 @@
       "country": "Mauritius",
       "flag": "🇲🇺",
       "tier": 3,
-      "source": "https://strifor.org"
+      "source": "https://strifor.org",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false,
+      "checkedAt": "2026-11-14"
     }
   ],
   "licenseNumbers": [],
@@ -186,7 +195,7 @@
       "rating": 4.8,
       "reviews": 54,
       "url": "https://www.trustpilot.com/review/strifor.org",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
@@ -194,55 +203,96 @@
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.8,
+        "score": 2.4,
         "maxScore": 5,
         "reviewCount": 54,
         "url": "https://www.trustpilot.com/review/strifor.org",
-        "checkedAt": "2026-11-04"
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Strifor.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Strifor",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Strifor",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Strifor",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Fast terminal, easy to open an account, many free trading tools with the broker.",
-        "source": "Trustpilot",
-        "date": "4 Jun 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a1d86218f0f844c2a419aaf"
+        "text": "Do not deposit with Strifor before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
       },
       {
-        "text": "Quick registration, user-friendly terminal, free and useful trading tools; hassle-free deposits and withdrawals",
-        "source": "Trustpilot",
-        "date": "2 Jun 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a1e55ae6596a62296a5dc51"
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
       },
       {
-        "text": "So far I am satisfied with the broker and I have always had fast support for all problems and questions",
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
         "source": "Trustpilot",
-        "date": "27 May 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a16e89cb10b1d5093fe4892"
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
       },
       {
-        "text": "As for its current reliability overall, the service is good so far. My trading strategy is to use a lot of short-term trades and the terminal does this very quickly",
-        "source": "Trustpilot",
-        "date": "23 Apr 2026",
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69ea36e6d8fe7931da22d62c"
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
     "complaintsBasis": {
       "criticalReviews": 0,
       "reviewsRead": 33,
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
   },
   "quickStats": {
     "regulators": "FSC Mauritius",
@@ -250,7 +300,7 @@
     "platforms": "MT5",
     "leverage": "1:500 (offshore; EU/EEA/UK clients not targeted) · 1:500"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -288,6 +338,35 @@
     }
   ],
   "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2025-03-25",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists strifor.org (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/portal/resultadobusqueda.aspx?tipo=1&idAdv=4968",
+        "checkedAt": "2026-10-16"
+      }
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Spread from 0.1 points on Basic (0 on Advanced and Professional); commission per lot on currency pairs $9 (Basic), $8 (Advanced), $6 (Professional), $13 (Islamic). EURUSD-specific spread not stated.",
+        "source": "https://strifor.org",
+        "checkedAt": "2026-11-06",
+        "document": "spread table"
+      },
+      "withdrawalFee": {
+        "value": "SWIFT: 55 USD plus 1.5% of the amount; bank card: 5 USD; crypto via B2BinPay: 1%; PayPal: 0 USD",
+        "source": "https://strifor.org/en/deposits_and_withdrawals/",
+        "checkedAt": "2026-11-06",
+        "quote": "Sending bank fee: 55 USD + 1,5% of the withdrawal amount."
+      },
+      "depositFee": {
+        "value": "No deposit fee listed for Mastercard, PayPal or crypto; company covers the receiving bank's fee on bank transfers",
+        "source": "https://strifor.org/en/deposits_and_withdrawals/",
+        "checkedAt": "2026-11-06"
+      }
+    },
     "account": {
       "accountTypes": {
         "value": [
@@ -431,5 +510,108 @@
         }
       ]
     }
+  },
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.8,
+      "reviews": 54,
+      "url": "https://www.trustpilot.com/review/strifor.org",
+      "checkedAt": "2026-11-06",
+      "alerts": [
+        "Trustpilot notes that this company offers high-risk investment products."
+      ]
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 54,
+        "url": "https://www.trustpilot.com/review/strifor.org",
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Strifor.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Strifor",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Strifor",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Strifor",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with Strifor before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

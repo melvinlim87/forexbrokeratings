@@ -37,7 +37,7 @@ function MiniBar({ score, color }: { score: number; color?: string }) {
           style={{ width: `${pct}%`, backgroundColor: barColor }}
         />
       </div>
-      <span className="text-xs font-semibold w-7 text-right" style={{ color: barColor }}>
+      <span className="text-[13px] font-semibold w-7 text-right" style={{ color: barColor }}>
         {score.toFixed(1)}
       </span>
     </div>
@@ -87,7 +87,7 @@ export default function HomeRatingMatrix() {
               <button
                 key={key}
                 onClick={() => setSortBy(key)}
-                className={`px-3 py-1.5 text-xs font-medium rounded-full transition-all ${
+                className={`px-3 py-1.5 text-[13px] font-medium rounded-full transition-all ${
                   sortBy === key
                     ? 'bg-blue-600 text-white shadow-md'
                     : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700'
@@ -102,7 +102,7 @@ export default function HomeRatingMatrix() {
         {/* Rating Matrix Table */}
         <div className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm">
           {/* Table Header */}
-          <div className="hidden md:grid grid-cols-12 gap-4 px-6 py-3 bg-gray-50 dark:bg-gray-800/50 border-b border-gray-200 dark:border-gray-700 text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
+          <div className="hidden md:grid grid-cols-12 gap-4 px-6 py-3 bg-gray-50 dark:bg-gray-800/50 border-b border-gray-200 dark:border-gray-700 text-[13px] font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
             <div className="col-span-1">#</div>
             <div className="col-span-3">Broker</div>
             <div className="col-span-2">Regulation</div>
@@ -157,12 +157,12 @@ export default function HomeRatingMatrix() {
                       <div className="flex items-center gap-2">
                         <span className="font-semibold text-gray-900 dark:text-white text-sm truncate">{broker.name}</span>
                         {index === 0 && (
-                          <span className="flex-shrink-0 text-xs font-bold bg-gradient-to-r from-amber-500 to-amber-600 text-white px-1.5 py-0.5 rounded-full uppercase tracking-wide shadow-sm">
+                          <span className="flex-shrink-0 text-[13px] font-bold bg-gradient-to-r from-amber-500 to-amber-600 text-white px-1.5 py-0.5 rounded-full uppercase tracking-wide shadow-sm">
                             🏆 Top Pick
                           </span>
                         )}
                       </div>
-                      <div className="text-xs text-gray-500 dark:text-gray-400 truncate">{broker.bestFor}</div>
+                      <div className="text-[13px] text-gray-500 dark:text-gray-400 truncate">{broker.bestFor}</div>
                     </div>
                   </div>
 
@@ -209,7 +209,7 @@ export default function HomeRatingMatrix() {
                   <div className="md:hidden col-span-1 grid grid-cols-2 gap-2 mt-1">
                     {broker.ratings.categories.slice(0, 4).map(cat => (
                       <div key={cat.label} className="flex items-center gap-1">
-                        <span className="text-xs text-gray-500 w-14 truncate">{cat.label}</span>
+                        <span className="text-[13px] text-gray-500 w-14 truncate">{cat.label}</span>
                         <MiniBar score={cat.score} color={cat.color} />
                       </div>
                     ))}
@@ -223,7 +223,7 @@ export default function HomeRatingMatrix() {
                       {/* All 7 category scores */}
                       {broker.ratings.categories.map(cat => (
                         <div key={cat.label} className="flex flex-col gap-1">
-                          <span className="text-xs text-gray-500 dark:text-gray-400 font-medium">{cat.label}</span>
+                          <span className="text-[13px] text-gray-500 dark:text-gray-400 font-medium">{cat.label}</span>
                           <MiniBar score={cat.score} color={cat.color} />
                         </div>
                       ))}
@@ -231,18 +231,18 @@ export default function HomeRatingMatrix() {
                     <div className="flex flex-wrap items-center gap-3 mt-4 pt-4 border-t border-gray-200 dark:border-gray-700">
                       <div className="flex flex-wrap gap-1.5">
                         {broker.regulations.slice(0, 4).map(reg => (
-                          <span key={reg} className="text-xs bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-2 py-0.5 rounded-full font-medium">
+                          <span key={reg} className="text-[13px] bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-2 py-0.5 rounded-full font-medium">
                             <Shield className="h-3 w-3 inline mr-0.5" />{reg}
                           </span>
                         ))}
                       </div>
-                      <div className="text-xs text-gray-500 dark:text-gray-400">
+                      <div className="text-[13px] text-gray-500 dark:text-gray-400">
                         <Star className="h-3 w-3 inline text-amber-500 mr-0.5" />
                         {broker.avgSpreadEurUsd} pips EUR/USD · ${broker.minDeposit} min deposit
                       </div>
                       <Link
                         href={`/broker/${broker.slug}`}
-                        className="ml-auto text-xs font-medium text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 flex items-center gap-1"
+                        className="ml-auto text-[13px] font-medium text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 flex items-center gap-1"
                         onClick={(e) => e.stopPropagation()}
                       >
                         Full Review <ArrowRight className="h-3 w-3" />

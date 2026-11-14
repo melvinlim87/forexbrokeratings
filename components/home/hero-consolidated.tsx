@@ -186,15 +186,15 @@ export default function HeroConsolidated() {
                             <div className="truncate">
                               <div className="flex items-center gap-2">
                                 <span className="font-semibold text-white text-base">{item.name}</span>
-                                <span className={`text-xs px-2 py-0.5 rounded-full border ${item.badgeColor}`}>
+                                <span className={`text-[13px] px-2 py-0.5 rounded-full border ${item.badgeColor}`}>
                                   {item.badge}
                                 </span>
                               </div>
-                              <div className="text-xs text-slate-400 truncate">{item.highlight}</div>
+                              <div className="text-[13px] text-slate-400 truncate">{item.highlight}</div>
                             </div>
                           </div>
                           <div className="flex items-center gap-2 flex-shrink-0">
-                            <span className="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-1 rounded-md border border-amber-400/20">
+                            <span className="text-[13px] font-bold text-amber-400 bg-amber-400/10 px-2 py-1 rounded-md border border-amber-400/20">
                               ★ {item.rating}
                             </span>
                             <ArrowRight className="h-4 w-4 text-slate-500" />
@@ -202,7 +202,7 @@ export default function HeroConsolidated() {
                         </Link>
                       ))}
                     </div>
-                    <div className="px-4 py-2.5 bg-slate-950 text-xs text-slate-400 flex justify-between items-center border-t border-slate-800">
+                    <div className="px-4 py-2.5 bg-slate-950 text-[13px] text-slate-400 flex justify-between items-center border-t border-slate-800">
                       <span>{searchResults.length} matches found</span>
                       <span className="text-slate-500">Press ESC or click outside to dismiss</span>
                     </div>
@@ -217,7 +217,7 @@ export default function HeroConsolidated() {
             </div>
 
             {/* Quick Filter Links */}
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs">
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-[13px]">
               <span className="text-slate-400 font-medium">Quick explore:</span>
               <Link href="/prop-firms" className="px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 hover:bg-amber-500/25 transition">
                 ⚡ Prop Firms Hub (160+)
@@ -238,19 +238,19 @@ export default function HeroConsolidated() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto pt-4 border-t border-slate-800">
             <div className="p-3 rounded-xl bg-slate-800/40 border border-slate-800/80">
               <div className="text-xl md:text-2xl font-black text-blue-400">280+</div>
-              <div className="text-xs text-slate-400 font-medium mt-0.5">Regulated Brokers</div>
+              <div className="text-[13px] text-slate-400 font-medium mt-0.5">Regulated Brokers</div>
             </div>
             <div className="p-3 rounded-xl bg-slate-800/40 border border-slate-800/80">
               <div className="text-xl md:text-2xl font-black text-amber-400">160+</div>
-              <div className="text-xs text-slate-400 font-medium mt-0.5">Prop Trading Firms</div>
+              <div className="text-[13px] text-slate-400 font-medium mt-0.5">Prop Trading Firms</div>
             </div>
             <div className="p-3 rounded-xl bg-slate-800/40 border border-slate-800/80">
               <div className="text-xl md:text-2xl font-black text-emerald-400">0.0 pips</div>
-              <div className="text-xs text-slate-400 font-medium mt-0.5">Lowest Raw Spread</div>
+              <div className="text-[13px] text-slate-400 font-medium mt-0.5">Lowest Raw Spread</div>
             </div>
             <div className="p-3 rounded-xl bg-slate-800/40 border border-slate-800/80">
               <div className="text-xl md:text-2xl font-black text-purple-400">100%</div>
-              <div className="text-xs text-slate-400 font-medium mt-0.5">Verified Data</div>
+              <div className="text-[13px] text-slate-400 font-medium mt-0.5">Verified Data</div>
             </div>
           </div>
         </div>

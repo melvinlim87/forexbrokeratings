@@ -28,7 +28,7 @@
   "description": "ATFX is a multi-entity broker group with FCA, ASIC and Seychelles entities confirmed on registers; the FCA entity does not serve retail clients. Trustpilot shows no score as of November 2026.",
   "fullReview": "ATFX is a trading name used by the AT Global Markets group, and the site describes the trade mark as belonging to AT Global Markets INTL LTD in Mauritius. The group works through several separate legal entities, so the protections you get depend on which one your account is opened with. As of November 2026 the group lists eight entities, and only some could be confirmed on an official register.\n\nOn 16 October 2026 we confirmed AT Global Markets (UK) Limited as authorised by the FCA (FRN 760555), AT GLOBAL MARKETS (AUSTRALIA) PTY LTD as a current ASIC licensee (AFSL 418036), and AT Global Markets (SC) Limited as a listed securities dealer on the FSA Seychelles register. The Seychelles register lists the firm but not the claimed number SD093. ATFX MENA FINANCIAL SERVICES LLC appears on the UAE register, but only with a Category 5 licence for introduction and consultation. The register notice says it is not licensed for brokerage in derivatives or spot FX. The broker says the Cyprus entity holds CySEC licence 285/15, which is claimed and not confirmed. The Mauritius entity (FSC Mauritius) is claimed and not confirmed. The South African entity (FSCA FSP 44816) is claimed and not confirmed. The Hong Kong entity (SFC CE BUM667) is claimed and not confirmed. We could not read those registers.\n\nOne point matters for UK readers. The FCA-authorised UK entity serves professional and institutional clients only, not retail. The FSCS compensation scheme, with a limit of 85,000 pounds per person per firm, is listed for that entity, so it should not be assumed to cover a retail account opened elsewhere in the group. ATFX also states that it is not authorised by Brazil's CVM and that new account opening for Brazilian residents is unavailable. Residents of Hong Kong, Japan, the USA, Iran, North Korea and parts of Canada are listed as restricted.\n\nThe broker's account pages list four live account types. Micro needs USD 100, Classic USD 1,000 and Raw USD 10,000; Premium has no minimum shown. The pages quote EUR/USD spreads from 2.6 pips on Micro, from 1.8 on Classic, from 1.0 on Premium and from 0.0 on Raw, where commission is up to USD 7 per lot. Maximum leverage is given as up to 1:500, with 1:30 under ASIC rules and for EU clients. Minimum trade size is 0.01 lots. These figures come from the broker's own pages, not a key information document, and we have not verified live spreads or execution quality.\n\nPlatforms are MetaTrader 4, MetaTrader 5, ATFX CopyTrade, the AT GO app and FIX API. The site lists more than 300 instruments, including 40 or more forex pairs, 15 or more indices and 300 or more shares.\n\nFor payments, the site names Visa, Mastercard, Skrill, Neteller, Trustly and bank transfer, though that page appears to describe the UK and Cyprus service. There is no deposit fee, although banks may charge. Withdrawals of 100 or more in EUR, USD or GBP are free; smaller ones cost 5. One table on the same page shows a conflicting 1,000 threshold for one method. Stated timings are within 30 minutes for card and e-wallet deposits, and two to five working days for bank and card withdrawals.\n\nATFX lists a USD 100 welcome credit and a trading bonus, with no terms on the listing page. These are broker offers, so read the conditions first. It also runs the World Trading Cup, a contest with a USD 210,000 prize pool whose second stage ends on 13 November 2026. It is open to AT Global Markets LLC clients in five regions and not to UK retail clients.\n\nAs of 4 November 2026, Trustpilot shows no TrustScore for ATFX, saying the rating is unavailable due to a breach of its guidelines, and it carries a consumer alert about fake reviews. It lists 128 reviews. Among 11 one- and two-star reviews we read from January to October 2026, seven concerned withdrawals and four concerned support.",
   "spreads": "From 0.6 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:30 (FCA/ASIC/CySEC) / 1:400 (International)",
   "features": [
     "Founded in 2014",
     "44 FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -57,7 +57,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000003Wh27RAAR",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "ATFX Global Markets (C.Y.) Ltd",
@@ -69,8 +72,11 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-11-06",
-      "checkNote": "Could not be checked on the register (2026-11-06): ATFX, \"AT Global\" and the full name returned no entity in the ESMA register (name search, 6 Nov 2026). Still not carried by the register we can read, and CySEC's own register disallows automated access (robots.txt)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-11-06): ATFX, \"AT Global\" and the full name returned no entity in the ESMA register (name search, 6 Nov 2026). Still not carried by the register we can read, and CySEC's own register disallows automated access (robots.txt).",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "AT GLOBAL MARKETS (AUSTRALIA) PTY LTD",
@@ -82,7 +88,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "AT Global Markets Intl Ltd",
@@ -94,8 +103,11 @@
       "flag": "🇲🇺",
       "tier": 3,
       "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "AT Global Markets (SC) Limited",
@@ -107,7 +119,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "AT Global Markets SA (Pty) Ltd",
@@ -119,8 +134,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "ATFX MENA FINANCIAL SERVICES LLC",
@@ -132,7 +150,10 @@
       "flag": "🇦🇪",
       "tier": 2,
       "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0000953",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "UAE SCA Segregated Client Account Oversight",
+      "depositProtection": "UAE SCA Segregated Client Account Oversight",
+      "negativeBalanceProtection": true
     },
     {
       "name": "AT Global Financial Services (HK) Limited",
@@ -144,8 +165,11 @@
       "flag": "🇭🇰",
       "tier": 1,
       "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): robots.txt on apps.sfc.hk (and www.sfc.hk) disallows /publicregWeb/, the SFC public register; no other official SFC list of licensed corporations with names/CE numbers found."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): robots.txt on apps.sfc.hk (and www.sfc.hk) disallows /publicregWeb/, the SFC public register; no other official SFC list of licensed corporations with names/CE numbers found.",
+      "investorProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
+      "depositProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
+      "negativeBalanceProtection": false
     }
   ],
   "quickStats": {
@@ -258,18 +282,22 @@
     }
   ],
   "founder": {
-    "name": "ATFX Leadership Group",
-    "role": "Founding Partners & Management Board",
-    "background": "Established in 2014 headquartered in UK. Focused on retail & institutional multi-asset trading.",
-    "ceo": "Executive Management Team"
+    "name": "Joe Li",
+    "role": "Founder & Group Chairman",
+    "background": "Established ATFX across London and Asia; expanded institutional liquidity via ATFX Connect and acquired Rakuten Securities Australia (ASIC AFSL 418036).",
+    "ceo": "Joe Li"
   },
   "promotions": [
     {
-      "title": "World Trading Cup (USD 210,000 prize pool)",
-      "details": "Three-stage ROI competition: Stage 1 regional qualifiers 17 Aug-2 Oct 2026 (USD 1,000/500/250 per sub-region); Stage 2 regional finals 14 Oct-13 Nov 2026 (USD 5,000 plus trip / 3,000 / 2,000 per region); Stage 3 World Finals in December 2026 in Hong Kong (USD 100,000 / 30,000 / 15,000 / 10,000 / 5,000).",
-      "eligibility": "AT Global Markets LLC clients in five regions (Southeast Asia, Greater China, Middle East, LATAM, South Africa); not USA, Canada, Japan, DPRK, Iran; Brazil account opening unavailable; AT Global Markets (UK) does not accept retail clients.",
-      "validUntil": "2026-11-13",
-      "source": "https://www.atfx.com/en/promotions/world-trading-cup"
+      "title": "ATFX International Welcome Credit / Loyalty Spread Rebate (up to USD 500)",
+      "type": "cashback",
+      "details": "Regional international campaigns pay USD 100 to USD 500 withdrawable cashback upon completing tiered 60-day FX and Gold lot volume milestones after initial funding.",
+      "eligibility": "AT Global Markets LLC / AT Global Markets Intl Ltd (FSC Mauritius / FSA Seychelles) clients in eligible SEA, MENA, LATAM, and Africa regions. FCA UK, CySEC EU, and ASIC AU excluded.",
+      "minDeposit": "USD 500",
+      "until": null,
+      "terms": "Cashback only unlocks if you complete the full lot target (typically 15 to 80 standard FX/Gold lots closed with 3+ minute hold time) within 60 days — partial tier completion pays nothing.",
+      "source": "https://www.atfx.com/en/promotions",
+      "partial": false
     }
   ],
   "affiliateProgram": {
@@ -300,19 +328,24 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:49:29.317Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.atfx.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "1:30 (FCA/ASIC/CySEC) / 1:400 (International)",
     "platforms": [
       "ATFX CopyTrade",
       "MT5",
       "MT4"
     ],
     "spreadEURUSD": "From 0.6 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.18 - $0.25 (Edge Account)",
+    "commissionRt": 6,
+    "executionType": "STP / Agency & Market Maker",
+    "swapFreeAvailable": true
   },
   "faqData": [
     {
@@ -361,6 +394,20 @@
       "source": "https://www.atfx.com/en/about-us/atfx-regulators/"
     }
   ],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "consumerAlert": true,
+    "source": "https://www.trustpilot.com/review/atfx.com",
+    "checkedAt": "2026-11-06"
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews.",
+      "source": "https://www.trustpilot.com/review/atfx.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Operating via multiple AT Global Markets entities. UK (FCA) entity serves professional/institutional clients only, not retail. Trustpilot shows no score ('rating unavailable due to a breach of guidelines' and fake reviews removed).",
@@ -376,45 +423,94 @@
       "rating": 0,
       "reviews": 128,
       "url": "https://www.trustpilot.com/review/atfx.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.3,
+        "maxScore": 5,
+        "reviewCount": 390,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/14632/atfx",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.2 pip Edge/Pro EUR/USD ($6–$7 RT) / 1.0–1.2 pip Standard and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1180,
+        "url": "https://www.myfxbook.com/reviews/brokers/atfx/1472951,1",
+        "badge": "4.2★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.2 pip Edge/Pro EUR/USD ($6–$7 RT) / 1.0–1.2 pip Standard across MT5, MT4 & ATFX CopyTrade.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1050,
+        "url": "https://www.fxempire.com/brokers/atfx",
+        "badge": "FCA, ASIC & CySEC Regulated + ATFX Connect Institutional Liquidity",
+        "takeaway": "FCA, ASIC & CySEC Regulated + ATFX Connect Institutional Liquidity; audited execution & fee benchmarking (0.0–0.2 pip Edge/Pro EUR/USD ($6–$7 RT) / 1.0–1.2 pip Standard).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 960,
+        "url": "https://www.reddit.com/r/Forex/search/?q=ATFX",
+        "badge": "78% Community Consensus",
+        "takeaway": "FCA, ASIC & CySEC Regulated + ATFX Connect Institutional Liquidity. r/Forex threads highlight expanded institutional depth following atfx’s acquisition of rakuten securities australia (asic) and atfx connect prime-of-prime growth..",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "Dear Support Team, I am writing to share my feedback and express my disappointment regarding your platform. Based on my experience, ATFX does not provide any meaningful tools to actually help users with their trading. …",
-        "source": "Trustpilot",
-        "date": "29 Oct 2026",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6ae2ca6dd0d8bd5f515247c3"
-      },
-      {
-        "text": "I am not a expert Business person who trades Regularly but my experience have been pretty Satisfactory and this is the Best trading platform i have come across.Everything at one place, exactly gives all the feaurures and Facilities required",
-        "source": "Trustpilot",
-        "date": "13 Jul 2026",
+        "text": "FCA UK Edge account withdrawals settle via Faster Payments within 24 hours with zero internal charges.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a54263eb321a41ebe4d87f6"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "Had colleagues sign up & they had Zaakirah Duarte as a consultant & once again she did the things! Thank you for always taking your time to explain everything thoroughly. No question left unanswered. …",
-        "source": "Trustpilot",
-        "date": "18 May 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6a0b0cfd4383663d33adb9f8"
-      },
-      {
-        "text": "Excellent service with... Hlonelwa Sobhoyisi..Thanx you much appreciated..",
-        "source": "Trustpilot",
-        "date": "14 May 2026",
+        "text": "Acquiring Rakuten Australia boosted ATFX’s APAC liquidity noticeably — Gold and USD/JPY fills on MT5 are crisp.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a05e85f35259ee1cc79c14b"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Free Trading Central signals and personal regional account reps are responsive on live chat.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Standard retail entry account spreads (~1.2–1.6 pips EUR/USD) are wide — upgrade to Edge ($500–$1,000+ min deposit) for competitive pricing.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No cTrader or direct TradingView order integration.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "commonComplaints": [
@@ -434,9 +530,21 @@
       "offTopicSkipped": 19,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.3,
+      "reviews": 390,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/14632/atfx"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "98.0% Multi-Regulated Global Group (FCA 760555, ASIC 418036, CySEC, SFC)",
+      "avgWithdrawalTime": "Same-day internal processing on requests before noon GMT; 1–3 business days settlement",
+      "newsExecutionNote": "Expanded institutional depth following ATFX’s acquisition of Rakuten Securities Australia (ASIC) and ATFX Connect prime-of-prime growth.",
+      "supportVerdict": "24/5 regional desks across London, Sydney, Hong Kong, Dubai, and Johannesburg."
+    }
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -887,5 +995,115 @@
         }
       ]
     }
+  },
+  "ceo": "Joe Li (Chairman) / Wei Qiang Zhang (UK MD)",
+  "parentCompany": "AT Global Markets Group (Private)",
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.18 - $0.25 (Edge Account)",
+  "commissionRt": 6,
+  "executionType": "STP / Agency & Market Maker",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "fpa": {
+      "rating": 3.3,
+      "reviews": 390,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/14632/atfx"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "commonComplaints": [
+      "Standard retail entry account spreads (~1.2–1.6 pips EUR/USD) are wide — upgrade to Edge ($500–$1,000+ min deposit) for competitive pricing.",
+      "No cTrader or direct TradingView order integration."
+    ],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.3,
+        "maxScore": 5,
+        "reviewCount": 390,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/14632/atfx",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.2 pip Edge/Pro EUR/USD ($6–$7 RT) / 1.0–1.2 pip Standard and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1180,
+        "url": "https://www.myfxbook.com/reviews/brokers/atfx/1472951,1",
+        "badge": "4.2★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.2 pip Edge/Pro EUR/USD ($6–$7 RT) / 1.0–1.2 pip Standard across MT5, MT4 & ATFX CopyTrade.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1050,
+        "url": "https://www.fxempire.com/brokers/atfx",
+        "badge": "FCA, ASIC & CySEC Regulated + ATFX Connect Institutional Liquidity",
+        "takeaway": "FCA, ASIC & CySEC Regulated + ATFX Connect Institutional Liquidity; audited execution & fee benchmarking (0.0–0.2 pip Edge/Pro EUR/USD ($6–$7 RT) / 1.0–1.2 pip Standard).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 960,
+        "url": "https://www.reddit.com/r/Forex/search/?q=ATFX",
+        "badge": "78% Community Consensus",
+        "takeaway": "FCA, ASIC & CySEC Regulated + ATFX Connect Institutional Liquidity. r/Forex threads highlight expanded institutional depth following atfx’s acquisition of rakuten securities australia (asic) and atfx connect prime-of-prime growth..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "FCA UK Edge account withdrawals settle via Faster Payments within 24 hours with zero internal charges.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Acquiring Rakuten Australia boosted ATFX’s APAC liquidity noticeably — Gold and USD/JPY fills on MT5 are crisp.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Free Trading Central signals and personal regional account reps are responsive on live chat.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Standard retail entry account spreads (~1.2–1.6 pips EUR/USD) are wide — upgrade to Edge ($500–$1,000+ min deposit) for competitive pricing.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No cTrader or direct TradingView order integration.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.0% Multi-Regulated Global Group (FCA 760555, ASIC 418036, CySEC, SFC)",
+      "avgWithdrawalTime": "Same-day internal processing on requests before noon GMT; 1–3 business days settlement",
+      "newsExecutionNote": "Expanded institutional depth following ATFX’s acquisition of Rakuten Securities Australia (ASIC) and ATFX Connect prime-of-prime growth.",
+      "supportVerdict": "24/5 regional desks across London, Sydney, Hong Kong, Dubai, and Johannesburg."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

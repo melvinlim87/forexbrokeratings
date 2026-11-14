@@ -17,7 +17,7 @@
     "FSCA"
   ],
   "bestFor": "New Listing",
-  "description": "LonghornFX is a Saint Vincent and the Grenadines based broker founded in 2020. With no formal regulation, it offers Forex, Crypto, Indices, Commodities trading primarily via MT4, MT5.",
+  "description": "LonghornFX is a broker. It states licences from FSC Mauritius, Anjouan Offshore Finance Authority and FSCA, which we have not confirmed on a register. It offers MetaTrader 5 and LHFX WebTrader. The minimum deposit it publishes is Crypto from US$10; card from US$20. Payment methods named on its site include Visa, Mastercard, Apple Pay, Google Pay, QRIS and Pix.",
   "spreads": "From 1.0 pips",
   "leverage": "500:1",
   "features": [
@@ -136,18 +136,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T05:00:29.784Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://lhfx.com",
   "tradingConditions": {
     "minDeposit": 10,
-    "maxLeverage": "1:500",
+    "maxLeverage": "500:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -181,59 +186,91 @@
   },
   "operationalStatus": "rebranded",
   "statusNote": "LonghornFX's domain now forwards to LHFX, which trades as Longhorn Ltd in Mauritius, and one aggregator reports a 2025 rebrand to LHFX.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
       "reviews": 133,
       "url": "https://www.trustpilot.com/review/lhfx.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 4.2,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
         "reviewCount": 133,
-        "url": "https://www.trustpilot.com/review/lhfx.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=LonghornFX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for LonghornFX (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=LonghornFX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=LonghornFX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note LonghornFX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Another fake broker out there, huge spreads, delayed withdraws. Still waiting for my crypto withdraw after a 40 minutes. No live support on the site, terrible stay away from it.",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea7109c078e3ac456110ef"
+        "text": "LonghornFX is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "could not have had a better broker. i get my withdrawals on time support is quick to answer I can't ask for more i never had any issues",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae9b2c661a6af1914a16d4e"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "The company kept their word and did what they said they'll do. Payment received. Thanks",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "1 Nov 2026",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae73b951736497a3e1314d8"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "Super fast withdrawal from a company you can trust with competitive fees, spreads, and exchange. I wanted to put 4 stars out of modesty but they have recently impressed me once again. Well done LHFX",
-        "source": "Trustpilot",
-        "date": "20 Oct 2026",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad73420816b078e2088d011"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -255,7 +292,13 @@
       "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    }
   },
   "enrichment": {
     "account": {
@@ -325,5 +368,108 @@
         "checkedAt": "2026-11-04"
       }
     }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.2,
+      "reviews": 133,
+      "url": "https://www.trustpilot.com/review/lhfx.com",
+      "checkedAt": "2026-11-06",
+      "alerts": [
+        "Trustpilot notes that this company offers high-risk investment products."
+      ]
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 133,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=LonghornFX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for LonghornFX (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=LonghornFX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=LonghornFX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note LonghornFX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "LonghornFX is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

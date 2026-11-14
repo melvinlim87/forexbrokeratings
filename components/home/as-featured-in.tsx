@@ -30,7 +30,7 @@ export default function AsFeaturedIn() {
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
         >
-          <p className="text-center text-xs font-semibold uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-6">
+          <p className="text-center text-[13px] font-semibold uppercase tracking-widest text-gray-400 dark:text-gray-500 mb-6">
             As Featured In
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 md:gap-x-12">

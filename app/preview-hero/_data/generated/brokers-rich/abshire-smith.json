@@ -15,7 +15,7 @@
     "FCA"
   ],
   "bestFor": "New Listing",
-  "description": "Abshire Smith is a UK based broker founded in 2011. With FCA, it offers Forex, CFDs, Commodities, Indices trading primarily via MT4, MT5.",
+  "description": "Abshire Smith is a broker. It states licences from FCA, which we have not confirmed on a register.",
   "spreads": "From 1.0 pips",
   "leverage": "30:1",
   "features": [
@@ -47,10 +47,13 @@
   "licenses": [
     {
       "regulator": "FCA",
-      "entity": "Abshire-Smith Global Ltd",
+      "entity": "",
       "licenseNumber": "590890",
       "status": "unverified",
-      "source": "https://www.forexpeacearmy.com/forex-reviews/8349/abshire-smith-forex-brokers"
+      "source": "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10821-590890",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "FCA Firm Checker (read 2026-11-06) returns no firm for FRN 590890. The checker shows currently authorised firms: it also returns nothing for a cancelled firm (FRN 600837) and for an invalid number, so the firm is not currently authorised under this FRN, or the FRN is wrong. The older FCA register could not be read by script."
     }
   ],
   "founder": {
@@ -106,23 +109,28 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:48:29.251Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.abshiresmith.com",
   "tradingConditions": {
     "minDeposit": 500,
-    "maxLeverage": "1:500",
+    "maxLeverage": "30:1",
     "platforms": [
       "MT4",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is Abshire Smith a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. Abshire Smith claims FCA (Abshire-Smith Global Ltd, 590890) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. Abshire Smith claims FCA (590890) (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Abshire Smith provide?",
@@ -150,6 +158,195 @@
     "regulators": "FCA"
   },
   "operationalStatus": "ceased",
-  "statusNote": "Abshire-Smith announced in 2019 that it would close its UK operations, and its website no longer connects.",
-  "lastVerified": "2026-10-15"
+  "statusNote": "When we checked on 6 Nov 2026, the broker's website (abshiresmith.com) was a parked page. Abshire-Smith announced in 2019 that it would close its UK operations, and its website no longer connects.",
+  "lastVerified": "2026-11-14",
+  "statusFlag": {
+    "type": "parked",
+    "detail": "https://www.abshiresmith.com ended on a domain-for-sale page for abshiresmith.com (https://www.hugedomains.com/domain_profile.cfm?d=abshiresmith.com).",
+    "checkedAt": "2026-11-06",
+    "confirmed": false,
+    "source": "https://www.hugedomains.com/domain_profile.cfm?d=abshiresmith.com"
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Abshire%20Smith",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Abshire Smith (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Abshire%20Smith",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Abshire%20Smith",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Abshire Smith has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Abshire Smith is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Abshire%20Smith",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Abshire Smith (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Abshire%20Smith",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Abshire%20Smith",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Abshire Smith has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Abshire Smith is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

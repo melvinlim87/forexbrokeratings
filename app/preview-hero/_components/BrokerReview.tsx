@@ -25,6 +25,7 @@ import EnrichmentSections, { type Enrichment } from './Enrichment';
 import ResearchSections, { type NewsItem, type ResearchEnrichment } from '@/components/atlas/review/ResearchSections';
 import ScoreCard from '@/components/atlas/review/ScoreCard';
 import LicenceList, { type LicenceRow } from '@/components/atlas/review/LicenceList';
+import Benchmark, { type BenchRow } from '@/components/atlas/review/Benchmark';
 import ReviewSectionNav from '@/components/atlas/review/ReviewSectionNav';
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import CountUp from 'react-countup';
@@ -50,7 +51,10 @@ import {
   AlertTriangle,
 } from 'lucide-react';
 import { MarkdownProse, ReviewsPanel } from './ReviewShared';
+import { AggregatedReviewsSection, type AggregatedReviewsData } from './AggregatedReviewsSection';
 import { BrokerLogo } from './BrokerLogo';
+import { ReviewActionBar } from './ReviewActionBar';
+import BrokerIbCashbackCalculator from './BrokerIbCashbackCalculator';
 import { PlatformBadges } from './PlatformBadges';
 import { extractPaymentMethods, PaymentBadges } from './PaymentBadges';
 import { AuthProvider, useBrokerAuth } from '@/lib/auth-context';
@@ -136,7 +140,7 @@ type AltCard = {
   slug: string; name: string; logo: string | null; logoColor: string; rating: number;
   sharedPlatforms: string[]; regulators: string[]; allIn: number | null;
 };
-type ReviewExtras = { checkedAt?: string | null; cost?: Cost | null; alternatives?: AltCard[] };
+type ReviewExtras = { checkedAt?: string | null; cost?: Cost | null; alternatives?: AltCard[]; benchmark?: BenchRow[] };
 
 /* ------------------------------------------------------------------ */
 /*  Helpers                                                             */
@@ -688,21 +692,20 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
   if (summary.headquarters) keyFacts.push({ label: 'Headquarters', value: summary.headquarters });
   if (parentCompany) keyFacts.push({ label: 'Parent company', value: parentCompany });
   if (regRows.length > 0) {
+    // A one-line summary: the full licence table is its own section further down.
+    const n = (t: Tone) => entityRegs.filter((r) => regState(r.status).tone === t).length;
+    const conf = regRows.filter(({ st }) => st.tone === 'ok').map(({ r }) => r.regulator || r.name).filter((x, i, a) => x && a.indexOf(x) === i);
     keyFacts.push({
-      label: 'Regulators',
+      label: 'Licences',
       value: (
-        <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
-          {regRows.map(({ r, st }, i) => {
-            const lic = licenceOnly(r);
-            return (
-              <li key={i} className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                <span className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[13px] font-semibold ${TONE_CLASS[st.tone]}`}>{st.label}</span>
-                <span className="font-semibold text-atl-ice">{r.regulator || r.name}</span>
-                {lic && <span className="ph-money text-[13px] text-atl-steel">{lic}</span>}
-              </li>
-            );
-          })}
-        </ul>
+        <span className="leading-relaxed">
+          {n('ok') > 0 && <span className="font-semibold text-atl-mint">{n('ok')} confirmed</span>}
+          {n('ok') > 0 && conf.length > 0 && <span className="text-atl-ice"> ({conf.slice(0, 5).join(', ')}{conf.length > 5 ? ' and more' : ''})</span>}
+          {n('warn') > 0 && <span className="text-atl-amber">{n('ok') > 0 ? ', ' : ''}{n('warn')} claimed only</span>}
+          {n('bad') > 0 && <span className="text-atl-red">{n('ok') + n('warn') > 0 ? ', ' : ''}{n('bad')} lost or unregulated</span>}
+          {'. '}
+          <a href="#regulation" className="text-atl-arc underline-offset-2 hover:underline">See every licence</a>
+        </span>
       ),
     });
   }
@@ -732,8 +735,9 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
     { id: 'overview',             label: 'Overview' },
     { id: 'verdict',              label: 'Verdict' },
     { id: 'key-facts',            label: 'Key facts' },
+    { id: 'benchmark',            label: 'How it compares' },
     { id: 'fees',                 label: 'Costs' },
-    { id: 'cashback',             label: 'Cashback' },
+    { id: 'cashback',             label: 'IB Cashback' },
     { id: 'scores',               label: 'Scores' },
     { id: 'regulation',           label: 'Licences' },
     { id: 'regulator-warnings',   label: 'Warnings' },
@@ -863,7 +867,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
               {/* LEFT: logo, name, meta, regulator pills */}
               <div className="flex-1">
                 <div className="flex items-start gap-4 md:gap-5">
-                  <BrokerLogo logo={summary.logo} name={summary.name} logoColor={summary.logoColor} size={74} className="md:!h-20 md:!w-20" />
+                  <BrokerLogo logo={summary.logo} name={summary.name} logoColor={summary.logoColor} size={74} wide className="md:!h-20 md:!w-[120px]" />
 
                   <div className="flex-1">
                     <div className="mb-1.5 flex flex-wrap items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-text-3)' }}>
@@ -921,7 +925,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                           <Shield className="h-4 w-4" style={{ color: 'var(--ph-emerald)' }} />
                         )}
                         {pill.name}
-                        <span className={`text-[12px] font-medium ${pill.confirmed ? 'text-atl-mint' : 'text-atl-amber'}`}>{pill.confirmed ? 'Confirmed' : 'Claimed'}</span>
+                        <span className={`text-[13px] font-medium ${pill.confirmed ? 'text-atl-mint' : 'text-atl-amber'}`}>{pill.confirmed ? 'Confirmed' : 'Claimed'}</span>
                       </span>
                     ))}
                     {summary.jurisdictions.length > 8 && (
@@ -987,13 +991,17 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </a>
                   {bestMonthly > 0 && (
-                    <div className="text-center text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
+                    <a
+                      href="#cashback"
+                      className="ph-focus-ring block text-center text-[13px] transition-opacity hover:opacity-90"
+                      style={{ color: 'var(--ph-text-2)' }}
+                    >
                       Earn{' '}
                       <span className="ph-money font-semibold" style={{ color: '#43D9A3' }}>
                         ${bestMonthly.toFixed(0)}/mo
                       </span>{' '}
-                      indicative cashback
-                    </div>
+                      IB cashback · <span className="underline underline-offset-2" style={{ color: '#64C8FF' }}>Calculate</span>
+                    </a>
                   )}
                   </>)}
                 </div>
@@ -1016,6 +1024,13 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
               hasFeeTable={feeRows.length > 0}
               cautionCount={((rich?.cautions as { text?: string; source?: string }[] | undefined) ?? []).filter((c) => c.text && c.source).length}
               platforms={summary.platforms}
+            />
+            <ReviewActionBar
+              slug={summary.slug}
+              name={summary.name}
+              kind="broker"
+              showCashback={showCashback}
+              rateLabel={highestRate > 0 ? `up to $${highestRate.toFixed(2)}/lot` : null}
             />
           </div>
         </motion.header>
@@ -1139,6 +1154,9 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
           </motion.section>
         )}
 
+        {/* ── How it compares: position among every broker we list ── */}
+        <Benchmark rows={extras?.benchmark} brokerName={summary.name} />
+
         {/* ── Fees and costs ───────────────────────────────────────── */}
         {showFees && (
           <Panel id="fees" title="Fees and costs" subtitle="EUR/USD, on a standard lot of 100,000 units">
@@ -1200,146 +1218,21 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
 
         {/* Cashback is hidden for brokers we do not recommend */}
         {showCashback && (
-          <>
-        {/* ── Cashback strip + bar chart ─────────────────────────── */}
-        <motion.section
-          id="cashback"
-          className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-7"
-          style={{ background: 'radial-gradient(ellipse at 0% 50%,rgba(100, 200, 255,0.15) 0%,transparent 55%),rgba(5,3,20,0.90)' }}
-        >
-          <div
-            className="pointer-events-none absolute inset-0"
-            style={{ background: 'linear-gradient(90deg,rgba(100, 200, 255,0.06) 0%,transparent 60%)' }}
+          <BrokerIbCashbackCalculator
+            slug={summary.slug}
+            name={summary.name}
+            logo={summary.logo}
+            platforms={summary.platforms}
+            accountTypes={summary.accountTypes}
+            defaultAccountType={summary.defaultAccountType}
+            rebateRates={summary.rebateRates}
+            executionType={rich?.executionType}
+            commissionRt={typeof (rich as { commissionRt?: unknown } | null)?.commissionRt === 'number'
+              ? (rich as { commissionRt: number }).commissionRt
+              : cost?.commission ?? null}
+            allInCostPerLot={cost?.allIn ?? null}
+            affiliateUrl={summary.affiliateUrl}
           />
-          <div className="relative">
-            <div className="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
-              <div className="flex-1">
-                <div className="mb-2 flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: '#64C8FF' }}>
-                  <Zap className="h-3.5 w-3.5" />
-                  Your cashback on this broker
-                </div>
-                <div className="flex items-baseline gap-3">
-                  <span
-                    className="ph-money text-[clamp(2.5rem,6vw,3.75rem)] font-bold leading-none"
-                    style={{
-                      background: 'linear-gradient(180deg,#fff 0%,#cbd5e1 100%)',
-                      WebkitBackgroundClip: 'text',
-                      backgroundClip: 'text',
-                      WebkitTextFillColor: 'transparent',
-                    }}
-                  >
-                    <CountUp end={bestMonthly} duration={1.4} separator="," prefix="$" />
-                  </span>
-                  <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-                    /month<br />at {MONTHLY_LOTS} lots
-                  </span>
-                </div>
-                <div className="mt-2.5 flex flex-wrap gap-3 text-[13px]">
-                  <span style={{ color: 'var(--ph-text-2)' }}>
-                    Best rate:{' '}
-                    <span className="ph-money font-semibold" style={{ color: 'var(--ph-emerald)' }}>
-                      ${highestRate.toFixed(2)}/lot
-                    </span>{' '}
-                    on the <span style={{ color: 'var(--ph-text-1)' }}>{bestRateRow?.accountType ?? summary.defaultAccountType}</span> account
-                    {bestRateRow && bestRateRow.instrumentClass !== 'forex' ? ` (${bestRateRow.instrumentClass})` : ''}
-                  </span>
-                  <span style={{ color: 'var(--ph-text-2)' }}>
-                    <span className="ph-money font-semibold" style={{ color: 'var(--ph-text-1)' }}>
-                      ${bestAnnual.toLocaleString()}
-                    </span>{' '}
-                    per year
-                  </span>
-                </div>
-
-                {/* Bar chart */}
-                {highestRate > 0 && <CashbackBars ratePerLot={highestRate} />}
-              </div>
-
-              <div className="shrink-0 inline-flex items-center gap-2 self-start rounded-2xl px-4 py-3 text-[13px] font-semibold"
-                style={{ background: 'rgba(100, 200, 255,0.10)', border: '1px solid rgba(100, 200, 255,0.30)', color: '#64C8FF', boxShadow: '0 0 12px rgba(100, 200, 255,0.15)' }}>
-                <TrendingUp className="h-4 w-4" />
-                Up to 85% of commission rebated
-              </div>
-            </div>
-          </div>
-        </motion.section>
-
-        {/* ── Rebate rates table with bar visualisers ─────────────── */}
-        <motion.section
-          className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
-        >
-          <div className="mb-4 flex items-center justify-between">
-            <div>
-              <h2 className="text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>
-                Rebate rates by account
-              </h2>
-              <p className="mt-0.5 text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
-                Based on {MONTHLY_LOTS} forex lots/month
-              </p>
-            </div>
-            <div className="rounded-full px-3 py-1 text-[13px] uppercase tracking-[0.1em]" style={{ background: 'rgba(255,255,255,0.05)', color: 'var(--ph-text-3)', border: '1px solid var(--ph-border-subtle)' }}>
-              {ratesByAccount.length} tiers
-            </div>
-          </div>
-
-          <div className="overflow-x-auto">
-            <table className="w-full min-w-[520px] text-[14px]">
-              <thead>
-                <tr className="border-b text-left text-[13px] uppercase tracking-[0.1em]" style={{ borderColor: 'var(--ph-border-subtle)', color: 'var(--ph-text-3)' }}>
-                  <th className="pb-3 w-[140px]">Account Type</th>
-                  <th className="pb-3 w-[100px]">Rate</th>
-                  <th className="pb-3">Visual</th>
-                  <th className="pb-3 text-right">@ {MONTHLY_LOTS} lots/mo</th>
-                  <th className="pb-3 text-right">Annually</th>
-                </tr>
-              </thead>
-              <tbody>
-                {ratesByAccount.map((row, ridx) => {
-                  const monthly = row.forexRate * MONTHLY_LOTS;
-                  const yearly  = monthly * 12;
-                  const isBest  = row.forexRate === highestRate;
-                  const barPct  = highestRate > 0 ? (row.forexRate / highestRate) * 100 : 0;
-                  return (
-                    <tr key={row.accountType} className="border-b transition-colors hover:bg-white/[0.025]" style={{ borderColor: 'var(--ph-border-subtle)' }}>
-                      <td className="py-3 pr-4">
-                        <div className="flex items-center gap-2">
-                          <span className="font-semibold" style={{ color: 'var(--ph-text-1)' }}>{row.accountType}</span>
-                          {isBest && (
-                            <span className="rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider" style={{ background: 'rgba(100, 160, 255,0.16)', color: 'var(--ph-emerald)', border: '1px solid rgba(100, 160, 255,0.35)' }}>
-                              Best
-                            </span>
-                          )}
-                        </div>
-                      </td>
-                      <td className="py-3 pr-4 ph-money font-bold" style={{ color: 'var(--ph-text-1)' }}>
-                        ${row.forexRate.toFixed(2)}/lot
-                      </td>
-                      <td className="py-3 pr-6">
-                        <div className="relative h-2 w-full overflow-hidden rounded-full" style={{ background: 'rgba(255,255,255,0.06)' }}>
-                          <motion.div
-                            className="absolute inset-y-0 left-0 rounded-full"
-                            initial={{ width: 0 }}
-                            whileInView={{ width: `${barPct}%` }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 0.55, ease: [0.16,1,0.3,1], delay: ridx * 0.06 }}
-                            style={{ background: isBest ? 'linear-gradient(90deg,#64C8FF,#43D9A3)' : 'rgba(100, 200, 255,0.22)', boxShadow: isBest ? '0 0 10px rgba(100, 200, 255,0.5)' : 'none' }}
-                          />
-                        </div>
-                      </td>
-                      <td className="py-3 text-right ph-money font-bold" style={{ color: '#64C8FF' }}>
-                        ${monthly.toFixed(0)}
-                      </td>
-                      <td className="py-3 text-right ph-money font-semibold" style={{ color: 'var(--ph-text-1)' }}>
-                        ${yearly.toLocaleString()}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </motion.section>
-          </>
         )}
 
         {/* ── Scores breakdown ───────────────────────────────────── */}
@@ -1557,6 +1450,16 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
           className="mb-6"
         >
           <ResearchSections part="news" news={rich?.news} reviews={userReviews} brokerName={summary.name} />
+          {!notRecommended && userReviews?.sources?.length > 0 && (
+            <AggregatedReviewsSection
+              brokerName={summary.name}
+              brokerLogo={summary.logo}
+              brokerColor={summary.logoColor}
+              overallRating={rating !== null ? Math.round((rating / 2) * 10) / 10 : 4.2}
+              userReviews={(userReviews as AggregatedReviewsData) ?? null}
+              entityKind="broker"
+            />
+          )}
           <ReviewsPanel reviews={userReviews} entityName={summary.name} isPropFirm={false} />
         </motion.div>
 

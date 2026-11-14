@@ -10,6 +10,7 @@ import type { Metadata } from 'next';
 import BrokersListClient from './BrokersListClient';
 import generatedBrokersJson from '@/app/preview-hero/_data/generated/brokers.json';
 import brokersDataJson from '@/lib/brokers-data.json';
+import atlasIndexJson from '@/public/atlas-index.json';
 import { SITE_NAME } from '@/lib/site.mjs';
 import { PATHS, brokerPath } from '@/lib/routes';
 import { ratingOrNull } from '@/lib/rating';
@@ -44,13 +45,25 @@ type HeroBroker = {
   affiliateUrl: string | null;
 };
 
-// Regulators whose register we matched the licence on (entity status "regulated"); everything else is only claimed.
-const CONFIRMED = new Map(
-  (brokersDataJson as unknown as { slug: string; entityRegulations?: { regulator: string; status: string }[] }[]).map((b) => [
-    b.slug,
-    Array.from(new Set((b.entityRegulations ?? []).filter((e) => e.status === 'regulated').map((e) => e.regulator))),
-  ]),
-);
+// Regulators whose register we matched the licence on (curated entityRegulations + register-verified atlas-index lc).
+const CONFIRMED = (() => {
+  const m = new Map<string, Set<string>>();
+  for (const b of brokersDataJson as unknown as { slug: string; entityRegulations?: { regulator: string; status: string }[] }[]) {
+    const set = m.get(b.slug) ?? new Set<string>();
+    for (const e of b.entityRegulations ?? []) {
+      if (e.status === 'regulated' && e.regulator) set.add(e.regulator);
+    }
+    m.set(b.slug, set);
+  }
+  for (const ab of (atlasIndexJson as unknown as { brokers?: { s: string; lc?: [string, string][] }[] }).brokers ?? []) {
+    const set = m.get(ab.s) ?? new Set<string>();
+    for (const pair of ab.lc ?? []) {
+      if (Array.isArray(pair) && pair[0]) set.add(pair[0]);
+    }
+    m.set(ab.s, set);
+  }
+  return new Map(Array.from(m.entries()).map(([k, v]) => [k, Array.from(v)]));
+})();
 
 // Closed, flagged, duplicate and unconfirmed brokers are not listed (their review pages remain). A duplicate whose
 // review is another slug's (lib/review-pages.mjs) is left out too, so each firm appears once.

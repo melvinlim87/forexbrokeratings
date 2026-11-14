@@ -27,7 +27,7 @@ function show(v: unknown): string {
   return Object.entries(v as Record<string, unknown>).map(([k, x]) => `${k}: ${show(x)}`).join('; ');
 }
 const Src = ({ url, at }: { url: string; at: string }) => (
-  <span className="ml-2 whitespace-nowrap text-[12px]" style={{ color: 'var(--ph-text-3)' }}>
+  <span className="ml-2 whitespace-nowrap text-[13px]" style={{ color: 'var(--ph-text-3)' }}>
     {fmt(at)}
     <a href={url} target="_blank" rel="noopener noreferrer nofollow" className="ml-1.5 inline-flex items-center gap-0.5 underline underline-offset-2">
       Source <ExternalLink className="h-3 w-3" aria-hidden />
@@ -67,7 +67,7 @@ export default function EnrichmentSections({ data, brokerName }: { data?: Enrich
           <div className="grid gap-3 md:grid-cols-2">
             {prot.map((p, i) => (
               <article key={i} className="rounded-2xl p-4 ph-glass">
-                <p className="text-[12px]" style={{ color: 'var(--ph-text-3)' }}>{p.regulator || 'Licensed entity'}</p>
+                <p className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>{p.regulator || 'Licensed entity'}</p>
                 <h3 className="mt-0.5 text-[15px] font-semibold" style={{ color: 'var(--ph-text-1)' }}>{p.entity}</h3>
                 <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1.5 text-[13px]">
                   {p.scheme && <Row k="Compensation"><span className="rounded px-1.5 py-0.5" style={{ background: GOOD }}>{p.scheme.limit}</span> {p.scheme.name}<Src url={p.scheme.source} at={p.scheme.checkedAt} /></Row>}

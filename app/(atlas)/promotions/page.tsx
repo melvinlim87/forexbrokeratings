@@ -7,6 +7,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import offers from '@/lib/live-offers.json';
 import CopyCode from './CopyCode';
+import { BrokerLogo } from '@/app/preview-hero/_components/BrokerLogo';
 import { brokerPath, firmPath } from '@/lib/routes';
 
 type BP = { title: string; type: string; details: string; eligibility: string; minDeposit: string | null; until: string | null; terms: string; source: string | null; partial: boolean };
@@ -97,9 +98,17 @@ export default function PromotionsPage() {
           <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
             {data.props.filter((f) => f.codes.length).map((f) => (
               <li key={f.slug} className="atl-panel p-5">
-                <div className="flex items-baseline justify-between gap-3">
-                  <Link href={(firmPath(f.slug) ?? '/prop-firms/')} className="text-[17px] font-semibold text-atl-ice hover:underline">{f.name}</Link>
-                  {f.rating !== null && <span className="tnum text-[13px] text-atl-steel">Rated {f.rating.toFixed(1)}</span>}
+                <div className="flex items-center justify-between gap-3">
+                  <Link href={(firmPath(f.slug) ?? '/prop-firms/')} className="inline-flex items-center gap-2.5 text-[17px] font-semibold text-atl-ice hover:underline">
+                    <BrokerLogo logo={`/logos/${f.slug}.png`} name={f.name} logoColor="#10B981" size={36} lazy />
+                    <span>{f.name}</span>
+                  </Link>
+                  <div className="flex items-center gap-2.5">
+                    {f.rating !== null && <span className="tnum text-[13px] text-atl-steel">Rated {f.rating.toFixed(1)}</span>}
+                    <Link href={`/rebates/?firm=${encodeURIComponent(f.slug)}`} className="rounded-lg border border-emerald-400/35 bg-emerald-500/10 px-2.5 py-1 text-[13px] font-semibold text-emerald-300 hover:bg-emerald-500/20">
+                      +Rebate
+                    </Link>
+                  </div>
                 </div>
                 <ul className="mt-3 space-y-3">
                   {f.codes.map((c) => (
@@ -108,7 +117,7 @@ export default function PromotionsPage() {
                       <div className="min-w-0 text-[14px]">
                         <p className="font-semibold text-atl-ice">{c.discount}</p>
                         <p className="text-atl-steel">{c.appliesTo}</p>
-                        <p className="mt-1 flex flex-wrap gap-x-3 text-[12.5px] text-atl-steel">
+                        <p className="mt-1 flex flex-wrap gap-x-3 text-[13px] text-atl-steel">
                           {c.until ? <span className={daysLeft(c.until) <= 3 ? 'text-atl-amber' : ''}>Ends {short(c.until)}</span> : <span>No end date stated</span>}
                           {c.source && <a href={c.source} target="_blank" rel="noopener noreferrer nofollow" className="atl-link">{host(c.source)}</a>}
                         </p>
@@ -146,17 +155,23 @@ export default function PromotionsPage() {
           <ul className="mt-6 space-y-3">
             {data.brokers.map((b) => (
               <li key={b.slug} id={`b-${b.slug}`} className="atl-panel scroll-mt-6 p-5 md:p-6">
-                <div className="flex items-baseline justify-between gap-3">
-                  <h3 className="text-[18px] font-semibold text-atl-ice">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <h3 className="inline-flex items-center gap-3 text-[18px] font-semibold text-atl-ice">
+                    <BrokerLogo logo={`/logos/${b.slug}.png`} name={b.name} logoColor="#38BDF8" size={38} lazy />
                     {b.page ? <Link href={(brokerPath(b.slug) ?? '/brokers/')} className="hover:underline">{b.name}</Link> : b.name}
                   </h3>
-                  {b.rating !== null && <span className="tnum text-[13px] text-atl-steel">Rated {b.rating.toFixed(1)}</span>}
+                  <div className="flex items-center gap-3">
+                    {b.rating !== null && <span className="tnum text-[13px] text-atl-steel">Rated {b.rating.toFixed(1)}</span>}
+                    <Link href={`/rebates/?broker=${encodeURIComponent(b.slug)}`} className="rounded-lg border border-emerald-400/35 bg-emerald-500/10 px-3 py-1 text-[13px] font-semibold text-emerald-300 hover:bg-emerald-500/20">
+                      Stack Per-Lot Cashback →
+                    </Link>
+                  </div>
                 </div>
                 <ul className="mt-3 divide-y divide-atl-line border-t border-atl-line">
                   {b.promos.map((p) => (
                     <li key={p.title} className="grid gap-2 py-4 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:gap-6">
                       <div className="min-w-0">
-                        <span className={`inline-flex rounded-md border px-2 py-0.5 text-[12.5px] ${BONUS.has(p.type) ? 'border-atl-amber/50 text-atl-amber' : 'border-atl-line text-[#B3C3D6]'}`}>{TYPE[p.type] ?? 'Offer'}</span>
+                        <span className={`inline-flex rounded-md border px-2 py-0.5 text-[13px] ${BONUS.has(p.type) ? 'border-atl-amber/50 text-atl-amber' : 'border-atl-line text-[#B3C3D6]'}`}>{TYPE[p.type] ?? 'Offer'}</span>
                         <p className="mt-2 text-[15.5px] font-semibold text-atl-ice">{p.title}</p>
                         <p className="mt-1 text-[14px] leading-relaxed text-[#C3D0DE]">{p.details}</p>
                       </div>

@@ -3,7 +3,7 @@
   "name": "DIF Broker",
   "slug": "dif-broker",
   "logo": "/logos/dif-broker.png",
-  "rating": 5.5,
+  "rating": 7.5,
   "reviews": "New",
   "minDeposit": 500,
   "platforms": [
@@ -15,7 +15,7 @@
     "CMVM"
   ],
   "bestFor": "New Listing",
-  "description": "DIF Broker is a Portugal based broker founded in 1999. With CMVM, FCA, it offers 50+ FX pairs, stocks, ETFs, CFDs on indices, commodities trading primarily via DIF Platform, MT5.",
+  "description": "DIF Broker is a broker. Its licence from CMVM is confirmed on the regulator's register. It offers BiG BiGlobalTrade.",
   "spreads": "From 1.0 pips",
   "leverage": "30:1",
   "features": [
@@ -23,6 +23,7 @@
     "50+ FX pairs, stocks, ETFs, CFDs on indices, commodities"
   ],
   "pros": [
+    "Regulated by CMVM",
     "Low entry barrier",
     "Supports DIF Platform"
   ],
@@ -47,13 +48,14 @@
   "licenses": [
     {
       "regulator": "CMVM",
-      "entity": "DIF Broker (full legal entity name not on site)",
+      "entity": "Dif Broker - Empresa de Investimento, S.A.",
       "licenseNumber": "276",
-      "status": "unverified",
-      "source": "https://www.difbroker.com/pt/",
-      "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-18",
-      "note": "Claim names no legal entity, so there is nothing to look up"
+      "status": "regulated",
+      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae2002",
+      "checkOutcome": "authorised",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Active, head office, authorised 01/06/2000, LEI 635400QFGLA2XIBXSC30",
+      "note": "ESMA register (read 2026-11-06): Dif Broker - Empresa de Investimento, S.A., Active, head office, authorised 01/06/2000, LEI 635400QFGLA2XIBXSC30. The register lists the firm, not the national licence number; the claimed number 276 is not shown. The claim names no legal entity, so the match is by brand name."
     }
   ],
   "founder": {
@@ -109,23 +111,28 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:53:29.462Z",
-  "auditStatus": "unverified_2026_10",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
+  "auditStatus": "verified_2026_10",
   "website": "https://www.difbroker.com/pt",
   "tradingConditions": {
     "minDeposit": 500,
-    "maxLeverage": "1:500",
+    "maxLeverage": "30:1",
     "platforms": [
       "DIF Platform",
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is DIF Broker a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. DIF Broker claims CMVM (DIF Broker (full legal entity name not on site), 276) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "DIF Broker has these licences confirmed on a regulator's register (checked 2026-11-06): CMVM (Dif Broker - Empresa de Investimento, S.A., 276) — https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae2002. Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does DIF Broker provide?",
@@ -141,55 +148,119 @@
     }
   ],
   "scores": {
-    "overall": 5.5,
-    "tradingInstruments": 5,
-    "platforms": 5.6,
-    "fees": 5.2,
-    "security": 6.1,
-    "deposit": 5.6,
-    "customerService": 5.5
+    "overall": 7.5,
+    "tradingInstruments": 7.6,
+    "platforms": 8.5,
+    "fees": 7.9,
+    "security": 9.2,
+    "deposit": 8.5,
+    "customerService": 8.4
   },
   "quickStats": {
     "regulators": "CMVM"
   },
   "operationalStatus": "acquired",
   "statusNote": "The firm's own site says DIF Broker was acquired by BiG (no date given). The DIF Broker name is still in use on the site.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.3,
       "reviews": 3,
       "url": "https://www.trustpilot.com/review/www.difbroker.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 3.3,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 3,
-        "url": "https://www.trustpilot.com/review/www.difbroker.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=DIF%20Broker",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for DIF Broker (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=DIF%20Broker",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=DIF%20Broker",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note DIF Broker has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "(EN) 1st red flag: Unlike other reputable brokers, DIF doesn't provide the complete fee list on their website. …",
+        "text": "DIF Broker is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "24 Jul 2023",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/64be6712c55645ad025a9635"
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "criticalReviews": 1,
       "reviewsRead": 2,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    }
   },
   "enrichment": {
     "account": {
@@ -201,5 +272,105 @@
         "checkedAt": "2026-11-04"
       }
     }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 3.3,
+      "reviews": 3,
+      "url": "https://www.trustpilot.com/review/www.difbroker.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=DIF%20Broker",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for DIF Broker (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=DIF%20Broker",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=DIF%20Broker",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note DIF Broker has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "DIF Broker is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

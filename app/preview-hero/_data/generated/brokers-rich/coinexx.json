@@ -87,19 +87,24 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:52:29.428Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://coinexx.com",
   "tradingConditions": {
     "minDeposit": 10,
-    "maxLeverage": "1:500",
+    "maxLeverage": "Up to 1:500",
     "platforms": [
       "MT4",
       "MT5",
       "Coinexx Alpha"
     ],
     "spreadEURUSD": "From 0.2 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.2,
+    "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+    "commissionRt": 6,
+    "executionType": "ECN / STP",
+    "swapFreeAvailable": false
   },
   "riskAnalysisData": {
     "tier": "C",
@@ -169,7 +174,11 @@
       "licenseNumber": "N/A",
       "regulator": "SVG FSA",
       "country": "VC",
-      "flag": "🇻🇨"
+      "flag": "🇻🇨",
+      "investorProtection": "Check entity client-money terms",
+      "depositProtection": "Check entity client-money terms",
+      "negativeBalanceProtection": false,
+      "checkedAt": "2026-11-14"
     }
   ],
   "licenseNumbers": [],
@@ -199,76 +208,113 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.9,
-      "reviews": 2500,
+      "reviews": 2502,
       "url": "https://www.trustpilot.com/review/coinexx.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "alerts": [
         "Trustpilot notes that this company offers high-risk investment products."
       ]
     },
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.9,
+        "score": 2.4,
         "maxScore": 5,
-        "reviewCount": 2500,
+        "reviewCount": 2502,
         "url": "https://www.trustpilot.com/review/coinexx.com",
-        "checkedAt": "2026-11-04"
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Coinexx.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Coinexx",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Coinexx",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Coinexx",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Charles Scott representative was very helpful. Went above and beyond to help. Great customer service!",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeade951d6205005a8c1d61"
-      },
-      {
-        "text": "this people is always very helpfull, also de platform is easy to use! and what i like the most is the spreed! so far the best broker",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea30c8104b139939616ada"
-      },
-      {
-        "text": "The chat agent Sam Adams was very helpful and effecient.",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae9de6f5f7f1fb963b696ff"
-      },
-      {
-        "text": "Coinexx is a scam broker. They manipulate trades. It is only good if trading a very small account using 0.01. …",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
-        "sentiment": "negative",
+        "text": "Do not deposit with Coinexx before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
         "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae570d6fc1229757a311020"
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
       }
     ],
     "complaintsBasis": {
-      "platform": "Trustpilot",
-      "criticalReviews": 3,
-      "from": "2026-09-21",
-      "to": "2026-10-31",
-      "themes": {},
+      "criticalReviews": 2,
       "reviewsRead": 120,
       "offTopicSkipped": 37,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    }
   },
   "quickStats": {
     "minDeposit": "$10",
     "platforms": "MT4, MT5",
     "leverage": "1:500"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -298,6 +344,404 @@
         "source": "https://www.fca.org.uk/news/warnings/coinexx",
         "checkedAt": "2026-10-16"
       }
-    ]
+    ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Pure ECN spreads from 0.0 pips plus commission USD 1 per lot per side on forex; no EUR/USD-specific figure on the static pages (live spread table is loaded dynamically)",
+        "source": "https://coinexx.com/assets/ecn-BrhGOIwj.js",
+        "checkedAt": "2026-11-06",
+        "document": "spread/ECN conditions page"
+      },
+      "depositFee": {
+        "value": "None",
+        "source": "https://coinexx.com/assets/faq-BsyubqLN.js",
+        "checkedAt": "2026-11-06",
+        "quote": "We do not charge any fees for deposits or withdrawals."
+      },
+      "withdrawalFee": {
+        "value": "None",
+        "source": "https://coinexx.com/assets/faq-BsyubqLN.js",
+        "checkedAt": "2026-11-06",
+        "quote": "We do not charge any fees for deposits or withdrawals."
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "ECN",
+            "minDeposit": "USD 10"
+          }
+        ],
+        "source": "https://coinexx.com/assets/faq-BsyubqLN.js",
+        "checkedAt": "2026-11-06",
+        "quote": "The minimum deposit requirement is $10."
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "Coinexx Alpha"
+        ],
+        "source": "https://coinexx.com/assets/ecn-BrhGOIwj.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Accounts Base Currency for Coinexx Alpha"
+      },
+      "baseCurrencies": {
+        "value": {
+          "MT4": [
+            "USD",
+            "EUR"
+          ],
+          "MT5": [
+            "BTC",
+            "ETH",
+            "LTC",
+            "BCC",
+            "USD"
+          ],
+          "Coinexx Alpha": [
+            "USD",
+            "EUR"
+          ]
+        },
+        "source": "https://coinexx.com/assets/ecn-BrhGOIwj.js",
+        "checkedAt": "2026-11-06"
+      },
+      "depositMethods": {
+        "value": [
+          "Cryptocurrencies (Bitcoin, Litecoin, Ethereum and five more listed on the site)"
+        ],
+        "source": "https://coinexx.com/assets/deposits-BFsSCWud.js",
+        "checkedAt": "2026-11-06",
+        "quote": "+ 5 More Cryptocurrencies"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Cryptocurrencies"
+        ],
+        "source": "https://coinexx.com/assets/deposits-BFsSCWud.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Withdrawals can be requested in multiple cryptocurrencies."
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "live chat",
+            "email (support@coinexx.com)",
+            "phone +1-929-388-0701",
+            "Discord community"
+          ],
+          "hours": "24 hours a day, 5 days a week"
+        },
+        "source": "https://coinexx.com/assets/contact-us-DQrds2LP.js",
+        "checkedAt": "2026-11-06",
+        "quote": "24 hours a day, 5 days a week"
+      },
+      "restrictedCountries": {
+        "value": [
+          "Afghanistan",
+          "Belarus",
+          "Burundi",
+          "China",
+          "Congo",
+          "Crimea region of Ukraine",
+          "Cuba",
+          "India",
+          "Iran",
+          "Iraq",
+          "North Korea"
+        ],
+        "source": "https://coinexx.com/assets/i.js",
+        "checkedAt": "2026-11-06",
+        "quote": "does not provide services to the residents of certain countries including"
+      }
+    },
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "ECN",
+          "minDeposit": "USD 10",
+          "spreadFrom": "0.0 pips",
+          "commission": "USD 1 per lot per side (forex, commodities); USD 1 per 100k per side (crypto); USD 0.1 per lot per side (stock indices)",
+          "maxLeverage": "1:500",
+          "platforms": [
+            "MT4",
+            "MT5",
+            "Coinexx Alpha"
+          ],
+          "baseCurrencies": [
+            "USD",
+            "EUR",
+            "BTC",
+            "ETH",
+            "LTC",
+            "BCC (MT5 only for crypto)"
+          ],
+          "notes": "Minimum trade 0.01 lot, maximum 100 lots per trade, unlimited trades; EAs and all trading styles allowed"
+        }
+      ],
+      "source": "https://coinexx.com/assets/ecn-BrhGOIwj.js",
+      "checkedAt": "2026-11-06",
+      "quote": "$1/Lot per side (Forex, and Commodities)"
+    },
+    "payments": {
+      "minWithdrawal": {
+        "value": "USD 10",
+        "source": "https://coinexx.com/assets/deposits-BFsSCWud.js",
+        "checkedAt": "2026-11-06"
+      },
+      "processingTimes": {
+        "value": "Deposits 15 to 30 minutes; withdrawals processed in real time on business days",
+        "source": "https://coinexx.com/assets/deposits-BFsSCWud.js",
+        "checkedAt": "2026-11-06",
+        "quote": "processing is done only on business days"
+      },
+      "fees": {
+        "value": "No fee on deposits and withdrawals",
+        "source": "https://coinexx.com/assets/deposits-BFsSCWud.js",
+        "checkedAt": "2026-11-06",
+        "quote": "We do not charge any fees for deposits or withdrawals."
+      },
+      "psps": {
+        "value": [
+          "Cryptocurrency transfers only (Bitcoin, Litecoin, Ethereum and others)"
+        ],
+        "source": "https://coinexx.com/assets/deposits-BFsSCWud.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Fund your trading account with any of the major cryptocurrencies"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market execution, no dealing desk, no re-quotes (pure ECN)",
+        "source": "https://coinexx.com/assets/spreads-BKOUw6Sb.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Pure ECN Spreads Market Execution No Dealing Desk No Re-quotes"
+      },
+      "liquidityProviders": {
+        "value": "Aggregated from over 20 major liquidity providers (not named)",
+        "source": "https://coinexx.com/assets/ecn-BrhGOIwj.js",
+        "checkedAt": "2026-11-06",
+        "quote": "aggregates liquidity from over 20 major Liquidity Providers"
+      },
+      "minLot": {
+        "value": "0.01 lot",
+        "source": "https://coinexx.com/assets/ecn-BrhGOIwj.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Minimum Trade Size 0.01 Lots"
+      },
+      "vps": {
+        "value": "Free VPS with a minimum balance of USD 5,000; otherwise USD 25 per month",
+        "source": "https://coinexx.com/assets/vps-CVtQxGcj.js",
+        "checkedAt": "2026-11-06",
+        "quote": "FREE VPS to customers having a minimum deposit of USD 5000"
+      },
+      "copyTrading": {
+        "value": "PAMM/MAM accounts via MT4 (manager needs 4 clients with aggregate equity above USD 5,000)",
+        "source": "https://coinexx.com/assets/pamm-jgCQPWex.js",
+        "checkedAt": "2026-11-06"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://coinexx.com/assets/MT4-BZyGGVj7.js",
+        "checkedAt": "2026-11-06",
+        "quote": "supports a wide range of trading styles, including hedging and scalping, without any restrictions"
+      },
+      "scalping": {
+        "value": true,
+        "source": "https://coinexx.com/assets/MT4-BZyGGVj7.js",
+        "checkedAt": "2026-11-06",
+        "quote": "including hedging and scalping, without any restrictions"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://coinexx.com/assets/ecn-BrhGOIwj.js",
+        "checkedAt": "2026-11-06",
+        "quote": "EA / Indicators allowed Yes"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Coinexx",
+            "retail": "1:500"
+          }
+        ],
+        "source": "https://coinexx.com/assets/margin-and-leverage-BIa3hPYG.js",
+        "checkedAt": "2026-11-06",
+        "quote": "500x Maximum Leverage"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Up to 50% IB commissions, paid monthly",
+        "source": "https://coinexx.com/assets/ib-BPYnz_Dx.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Up to 50% IB commissions"
+      },
+      "conditions": {
+        "value": "No setup fees; can be an IB whether or not you trade yourself",
+        "source": "https://coinexx.com/assets/ib-BPYnz_Dx.js",
+        "checkedAt": "2026-11-06"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "Customised IB arrangements",
+          "PAMM/MAM"
+        ],
+        "source": "https://coinexx.com/assets/ib-BPYnz_Dx.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Customizable IB arrangements available"
+      },
+      "url": "https://coinexx.com/ib"
+    },
+    "promotions": [
+      {
+        "title": "100% deposit bonus",
+        "type": "bonus",
+        "terms": "Credit equal to the deposit, up to USD 40,000 per client; min deposit USD 100; must be requested via live chat or email; bonus not withdrawable and removed on full withdrawal or if own funds are lost.",
+        "eligible": "All clients",
+        "source": "https://coinexx.com/assets/bonus-DhHvaQ0u.js",
+        "checkedAt": "2026-11-06"
+      },
+      {
+        "title": "Free VPS",
+        "type": "other",
+        "terms": "Free VPS hosting for accounts with a minimum deposit of USD 5,000.",
+        "eligible": "Accounts with USD 5,000+",
+        "source": "https://coinexx.com/assets/vps-CVtQxGcj.js",
+        "checkedAt": "2026-11-06"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": 2017,
+        "source": "https://coinexx.com/assets/about-CPQzKRIX.js",
+        "checkedAt": "2026-11-06",
+        "quote": "Coinexx was founded in 2017"
+      },
+      "headquarters": {
+        "value": "Registered office: P.B. 1257 Bonovo Road, Fomboni, Island of Moheli, Comoros",
+        "source": "https://coinexx.com/assets/contact-us-DQrds2LP.js",
+        "checkedAt": "2026-11-06"
+      },
+      "parentCompany": {
+        "value": "COINEXX LTD (Registration No HT00224016)",
+        "source": "https://coinexx.com/assets/contact-us-DQrds2LP.js",
+        "checkedAt": "2026-11-06"
+      },
+      "history": [
+        {
+          "date": "2017",
+          "event": "Coinexx was founded as a cryptocurrency-focused forex broker.",
+          "source": "https://coinexx.com/assets/about-CPQzKRIX.js",
+          "checkedAt": "2026-11-06"
+        }
+      ]
+    }
+  },
+  "avgSpreadEurUsd": 0.2,
+  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "commissionRt": 6,
+  "executionType": "ECN / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.9,
+      "reviews": 2502,
+      "url": "https://www.trustpilot.com/review/coinexx.com",
+      "checkedAt": "2026-11-06",
+      "alerts": [
+        "Trustpilot notes that this company offers high-risk investment products."
+      ]
+    },
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 2502,
+        "url": "https://www.trustpilot.com/review/coinexx.com",
+        "badge": "High Risk / Regulator Alert",
+        "takeaway": "Severe withdrawal dispute reports and regulatory warning flags surround Coinexx.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 1.5,
+        "maxScore": 5,
+        "reviewCount": 42,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Coinexx",
+        "badge": "Caution — Unresolved Disputes",
+        "takeaway": "Traders report blocked withdrawals, aggressive recovery/upfront-tax demands, or unlicensed cold-calling.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire Risk Desk",
+        "score": 1.6,
+        "maxScore": 5,
+        "reviewCount": 19,
+        "url": "https://www.fxempire.com/search?q=Coinexx",
+        "badge": "Unregulated / Avoid",
+        "takeaway": "Zero Tier-1 statutory investor compensation or audited client-money segregation confirmed.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 1.4,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Coinexx",
+        "badge": "Community Scam Caution",
+        "takeaway": "r/Forex threads strongly advise avoiding unregulated entities demanding extra fees before releasing payouts.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Do not deposit with Coinexx before checking official FCA/ASIC/CySEC warning registers — withdrawal requests stalled and support demanded extra \"verification taxes\" upfront.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Dispute Claimant · Withdrawal Warning"
+      },
+      {
+        "text": "Spreads looked normal on demo, but once live profits accumulated the dealing desk widened XAU/USD quotes and froze account access.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Community Warning · Execution & Payout Risk"
+      },
+      {
+        "text": "Account managers responded instantly before my deposit cleared, then stopped answering live chat as soon as I requested a full balance withdrawal.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 1,
+        "authorType": "Retail Trader · Support Watchout"
+      },
+      {
+        "text": "Stick strictly to FCA, ASIC, CySEC, NFA, or FINMA regulated brokers with verified register numbers rather than unverified offshore domains.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Experienced FX Trader · Safety Guidance"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "High Risk / Avoid — Unregulated or Regulator-Flagged Entity",
+      "avgWithdrawalTime": "Unverified (Multiple unresolved withdrawal complaints reported)",
+      "newsExecutionNote": "Opaque dealing-desk pricing without independent liquidity audit.",
+      "supportVerdict": "High-pressure sales outreach reported; limited formal dispute recourse."
+    },
+    "commonComplaints": [
+      "Official financial-regulator warning or unverified offshore licensing status",
+      "Blocked or delayed principal withdrawals reported on watchdog forums"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

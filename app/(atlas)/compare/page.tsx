@@ -47,7 +47,7 @@ export default function ComparePage() {
         <div className="relative z-10 mx-auto max-w-[1100px] space-y-14 px-4 pb-24 md:px-8">
           <section aria-labelledby="pairs-title">
             <h2 id="pairs-title" className="font-display text-[30px] font-semibold leading-tight text-atl-ice">Popular head-to-heads</h2>
-            <p className="mt-1 text-[15px] text-atl-steel">Open a ready-made comparison, then swap any slot.</p>
+            <p className="mt-1 text-[15px] text-atl-steel">Open a ready-made interactive comparison, or jump straight to a register-checked 1-on-1 dossier.</p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {PAIRS.map(([a, an, b, bn]) => (
                 <li key={`${a}-${b}`}>
@@ -55,6 +55,25 @@ export default function ComparePage() {
                 </li>
               ))}
             </ul>
+            <div className="mt-6">
+              <p className="text-[13.5px] font-semibold uppercase tracking-wide text-atl-steel">Verified 1-on-1 Licence &amp; Fee Dossiers</p>
+              <ul className="mt-2.5 flex flex-wrap gap-2">
+                {[
+                  ['ig-vs-pepperstone', 'IG vs Pepperstone'],
+                  ['exness-vs-pepperstone', 'Exness vs Pepperstone'],
+                  ['fp-markets-vs-pepperstone', 'FP Markets vs Pepperstone'],
+                  ['ig-vs-interactive-brokers', 'IG vs Interactive Brokers'],
+                  ['etoro-vs-pepperstone', 'eToro vs Pepperstone'],
+                  ['etoro-vs-ig', 'eToro vs IG'],
+                  ['exness-vs-fp-markets', 'Exness vs FP Markets'],
+                  ['pepperstone-vs-tickmill', 'Pepperstone vs Tickmill'],
+                ].map(([slug, label]) => (
+                  <li key={slug}>
+                    <Link href={`/compare/${slug}/`} className="atl-chip">{label}</Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </section>
           <section aria-labelledby="rows-title" className="grid grid-cols-1 gap-8 border-t border-atl-line pt-10 md:grid-cols-[1fr_2fr]">
             <div>

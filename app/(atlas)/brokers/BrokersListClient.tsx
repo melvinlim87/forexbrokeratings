@@ -8,7 +8,8 @@
 import { LogoMark } from '@/components/logo-mark';
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
-import { Search, ChevronRight } from 'lucide-react';
+import { Search, Check, X } from 'lucide-react';
+import { comparePath } from '@/lib/routes';
 
 type HeroBroker = {
   slug: string;
@@ -62,6 +63,11 @@ export default function BrokersListClient({ brokers }: { brokers: HeroBroker[] }
   const [sort, setSort] = useState<SortKey>('rating');
   const [filter, setFilter] = useState('all');
   const [page, setPage] = useState(1);
+  // Compare tray: tick up to three brokers, then open them side by side on /compare/.
+  const [picked, setPicked] = useState<string[]>([]);
+  const togglePick = (slug: string) =>
+    setPicked((p) => (p.includes(slug) ? p.filter((x) => x !== slug) : p.length >= 3 ? p : [...p, slug]));
+  const nameOf = (slug: string) => brokers.find((b) => b.slug === slug)?.name ?? slug;
 
   const confirmedCount = useMemo(() => brokers.filter((b) => (b.confirmed ?? []).length > 0).length, [brokers]);
 
@@ -118,6 +124,15 @@ export default function BrokersListClient({ brokers }: { brokers: HeroBroker[] }
               <dd className="tnum font-display text-[28px] font-semibold text-atl-mint">{confirmedCount}</dd>
             </div>
           </dl>
+          {/* Share of listed brokers with at least one register-confirmed licence. */}
+          <div className="mt-3 max-w-md">
+            <div className="flex h-2 overflow-hidden rounded-full bg-white/[0.06]" role="img" aria-label={`${confirmedCount} of ${brokers.length} brokers have a register-confirmed licence`}>
+              <span className="bg-atl-mint" style={{ width: `${brokers.length ? (confirmedCount / brokers.length) * 100 : 0}%` }} />
+            </div>
+            <p className="mt-1.5 text-[13px] text-atl-steel">
+              <span className="tnum text-atl-ice">{brokers.length ? Math.round((confirmedCount / brokers.length) * 100) : 0}%</span> of listed brokers. The others have licences that are only claimed, or none on file.
+            </p>
+          </div>
         </header>
 
         {/* Search + sort */}
@@ -166,8 +181,22 @@ export default function BrokersListClient({ brokers }: { brokers: HeroBroker[] }
 
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {pagedList.map((broker) => (
-            <li key={broker.slug} className="h-full">
+            <li key={broker.slug} className="relative h-full">
               <BrokerCard broker={broker} />
+              {/* Outside the card link (a button can't sit inside a link), placed over the card's bottom-right corner. */}
+              <button
+                type="button"
+                onClick={() => togglePick(broker.slug)}
+                aria-pressed={picked.includes(broker.slug)}
+                disabled={!picked.includes(broker.slug) && picked.length >= 3}
+                title={!picked.includes(broker.slug) && picked.length >= 3 ? 'You can compare three at a time' : undefined}
+                className={`absolute bottom-3 right-3 z-10 inline-flex min-h-[32px] items-center gap-1.5 rounded-md border px-2 text-[13px] transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${picked.includes(broker.slug) ? 'border-atl-arc bg-atl-arc/10 text-atl-ice' : 'border-atl-line bg-[#060C16] text-atl-steel hover:border-atl-strong hover:text-atl-ice'}`}
+              >
+                <span aria-hidden="true" className={`flex h-3.5 w-3.5 items-center justify-center rounded-sm border ${picked.includes(broker.slug) ? 'border-atl-arc bg-atl-arc text-atl-void' : 'border-atl-steel'}`}>
+                  {picked.includes(broker.slug) && <Check className="h-3 w-3" strokeWidth={3} />}
+                </span>
+                Compare<span className="sr-only"> {broker.name}</span>
+              </button>
             </li>
           ))}
         </ul>
@@ -181,9 +210,37 @@ export default function BrokersListClient({ brokers }: { brokers: HeroBroker[] }
         )}
 
         {filtered.length === 0 && (
-          <div className="py-20 text-center text-atl-steel">No brokers match. Try a shorter search or clear the filter.</div>
+          <div className="py-20 text-center text-atl-steel">
+            <p>No brokers match.</p>
+            <button type="button" onClick={() => { setSearch(''); setFilter('all'); setPage(1); }} className="atl-btn mt-4">Clear search and filter</button>
+          </div>
         )}
+        {picked.length > 0 && <div aria-hidden="true" className="h-24" />}
       </div>
+
+      {picked.length > 0 && (
+        <div role="region" aria-label="Compare tray" className="fixed inset-x-3 bottom-3 z-40 mx-auto max-w-[760px] pr-14 sm:pr-0">
+          <div className="atl-panel flex flex-wrap items-center gap-2 bg-[#060C16]/95 p-2.5 shadow-[0_20px_60px_-20px_rgba(0,0,0,0.9)] backdrop-blur sm:flex-nowrap">
+            <ul className="flex min-w-0 flex-1 flex-wrap gap-1.5">
+              {picked.map((slug) => (
+                <li key={slug} className="inline-flex items-center gap-1 rounded-md border border-atl-line py-1 pl-2 pr-1 text-[13px] text-atl-ice">
+                  {nameOf(slug)}
+                  <button type="button" onClick={() => togglePick(slug)} className="inline-flex h-7 w-7 items-center justify-center rounded text-atl-steel hover:text-atl-ice" aria-label={`Remove ${nameOf(slug)} from compare`}>
+                    <X className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                </li>
+              ))}
+              {picked.length < 3 && <li className="self-center px-1 text-[13px] text-atl-steel">Pick up to {3 - picked.length} more</li>}
+            </ul>
+            <div className="flex shrink-0 items-center gap-2">
+              <button type="button" onClick={() => setPicked([])} className="min-h-[40px] px-2 text-[13px] text-atl-steel hover:text-atl-ice">Clear</button>
+              <Link href={comparePath(...picked)} className={`atl-btn ${picked.length < 2 ? 'pointer-events-none opacity-50' : ''}`} aria-disabled={picked.length < 2}>
+                Compare {picked.length}
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -225,8 +282,10 @@ function BrokerCard({ broker }: { broker: HeroBroker }) {
           <dd className={`tnum mt-0.5 font-semibold ${broker.minDeposit === null ? 'text-atl-steel' : 'text-atl-ice'}`}>{broker.minDeposit === null ? 'Not listed' : broker.minDeposit === 0 ? 'None' : `$${broker.minDeposit.toLocaleString('en-US')}`}</dd>
         </div>
         <div className="bg-[#060C16] px-3 py-2">
-          <dt className="text-atl-steel">Cashback</dt>
-          <dd className="tnum mt-0.5 font-semibold text-atl-ice">{bestRebate > 0 ? `$${bestRebate.toFixed(2)} a lot` : 'None'}</dd>
+          <dt className="text-atl-steel">IB Cashback</dt>
+          <dd className={`tnum mt-0.5 font-semibold ${bestRebate > 0 ? 'text-atl-mint' : 'text-atl-ice'}`}>
+            {bestRebate > 0 ? `Up to $${bestRebate.toFixed(2)}/lot` : 'None'}
+          </dd>
         </div>
       </dl>
 
@@ -234,8 +293,8 @@ function BrokerCard({ broker }: { broker: HeroBroker }) {
         <p className="line-clamp-1 text-[13px] text-[#B3C3D6]">{broker.platforms.slice(0, 3).join(', ')}</p>
       )}
 
-      <div className="mt-auto flex items-end justify-between gap-2 border-t border-atl-line pt-3">
-        <div className="flex min-w-0 flex-wrap gap-1.5 text-[12.5px]">
+      <div className="mt-auto flex items-end justify-between gap-2 border-t border-atl-line pb-1 pr-24 pt-3">
+        <div className="flex min-w-0 flex-wrap gap-1.5 text-[13px]">
           {confirmed.slice(0, 3).map((r) => (
             <span key={r} className="inline-flex items-center gap-1 rounded border border-[rgba(67,217,163,0.35)] px-1.5 py-0.5 text-atl-mint">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-atl-mint" />
@@ -251,7 +310,6 @@ function BrokerCard({ broker }: { broker: HeroBroker }) {
           )}
           {confirmed.length === 0 && claimed.length === 0 && <span className="text-atl-steel">No licence on file</span>}
         </div>
-        <ChevronRight aria-hidden="true" className="h-4 w-4 shrink-0 text-atl-steel transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none" />
       </div>
     </Link>
   );

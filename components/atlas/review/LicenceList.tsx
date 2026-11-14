@@ -81,7 +81,7 @@ export default function LicenceList({ rows, brokerName }: { rows: LicenceRow[]; 
                   <span className="text-[15px] font-semibold text-atl-ice">{reg}</span>
                   {r.country && <span className="text-[13px] text-atl-steel">{r.country}</span>}
                 </div>
-                {tier && <div className="text-[12.5px] text-atl-steel">{tier}</div>}
+                {tier && <div className="text-[13px] text-atl-steel">{tier}</div>}
               </div>
               <div className="min-w-0 text-[13.5px] leading-snug">
                 {r.name && r.name !== reg && <div className="break-words text-[#C3D0DE]">{r.name}</div>}
@@ -90,13 +90,13 @@ export default function LicenceList({ rows, brokerName }: { rows: LicenceRow[]; 
                 {r.depositProtection && <div className="mt-0.5 break-words text-[#C3D0DE]">{r.depositProtection}</div>}
               </div>
               <div className="flex flex-wrap items-center gap-2 sm:justify-end">
-                <span className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[12.5px] font-semibold ${CHIP[s.tone]}`}>{s.label}</span>
+                <span className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[13px] font-semibold ${CHIP[s.tone]}`}>{s.label}</span>
                 {r.source && (
                   <a href={r.source} target="_blank" rel="noopener noreferrer nofollow" className="text-[13px] text-atl-arc underline-offset-2 hover:underline">
                     {s.tone === 'ok' ? 'Register entry' : 'Source'}<span className="sr-only"> for {reg} ({brokerName})</span>
                   </a>
                 )}
-                {r.checkedAt && <span className="tnum text-[12.5px] text-atl-steel">{fmt(r.checkedAt)}</span>}
+                {r.checkedAt && <span className="tnum text-[13px] text-atl-steel">{fmt(r.checkedAt)}</span>}
               </div>
               {r.checkNote && (
                 <details className="atl-faq sm:col-span-3">

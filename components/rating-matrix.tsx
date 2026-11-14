@@ -40,14 +40,14 @@ function RatingBar({ label, score, color }: RatingCategory) {
 
   return (
     <div className="flex items-center gap-2">
-      <span className="text-xs font-medium text-gray-600 dark:text-gray-400 w-20 shrink-0 truncate">{label}</span>
+      <span className="text-[13px] font-medium text-gray-600 dark:text-gray-400 w-20 shrink-0 truncate">{label}</span>
       <div className="flex-1 h-2.5 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden" style={{ maxWidth: '400px' }}>
         <div
           className="h-full rounded-full transition-all duration-700"
           style={{ width: `${pct}%`, backgroundColor: barColor }}
         />
       </div>
-      <span className="text-xs font-bold text-gray-800 dark:text-gray-200 w-8 text-right">{score.toFixed(1)}</span>
+      <span className="text-[13px] font-bold text-gray-800 dark:text-gray-200 w-8 text-right">{score.toFixed(1)}</span>
     </div>
   );
 }
@@ -59,7 +59,7 @@ export function RatingMatrix({ broker }: { broker: BrokerRating }) {
     <div className="space-y-1.5">
       <div className="flex items-center justify-between mb-2">
         <h4 className="text-sm font-semibold text-gray-900 dark:text-white">{broker.name} Ratings</h4>
-        <span className="text-xs font-bold px-2 py-0.5 rounded-full text-white" style={{ backgroundColor: overallColor }}>
+        <span className="text-[13px] font-bold px-2 py-0.5 rounded-full text-white" style={{ backgroundColor: overallColor }}>
           {broker.overall.toFixed(1)}/10
         </span>
       </div>

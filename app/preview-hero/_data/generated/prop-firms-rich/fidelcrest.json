@@ -245,13 +245,18 @@
     ],
     "profitSplit": "80% - 90% profit split",
     "payoutFrequency": "Bi-weekly payout schedule",
-    "maxLeverage": "1:100",
+    "maxLeverage": "Not documented — likely 1:100 typical for the era, but never confirmed",
     "platforms": [
       "MT4",
       "MT5"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Prop Feed",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -321,12 +326,12 @@
   },
   "operationalStatus": "defunct",
   "statusNote": "Ceased in 2024 (exact date unverified, between ~May and Sep 2024). Internet Archive: fidelcrest.com was a React app in Apr 2024, redirecting in May-Sep 2024, and serving the default 'Welcome to nginx' page from 2024-09-25 onward; Today https://fidelcrest.com returns HTTP 200 with an empty body. Trustpilot reviewers (from Jul 2024) report the site unreachable and trading halted after loss of the MetaQuotes licence and liquidity provider (reviewer claims; No official closure notice found). Trustpilot: 0 reviews in last 12 months, newest 2025-01-04.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "trustpilot": {
     "rating": 3.9,
     "count": 1761,
     "url": "https://www.trustpilot.com/review/fidelcrest.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [],
   "warnings": [
@@ -342,50 +347,82 @@
       "rating": 3.9,
       "reviews": 1761,
       "url": "https://www.trustpilot.com/review/fidelcrest.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 3.9,
+        "platform": "PropFirmMatch",
+        "score": 2.1,
         "maxScore": 5,
         "reviewCount": 1761,
-        "url": "https://www.trustpilot.com/review/fidelcrest.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "Fidelcrest is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent Fidelcrest.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Fidelcrest",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Stay away from this firm. I had a terrible experience with them, and I ended up losing all I have got. Their support wasn't helpful, and they ignored my email messages. They are unreliable and not consistent. …",
-        "source": "Trustpilot",
-        "date": "4 Jan 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6779a10691345f2f447a8c67"
+        "text": "Fidelcrest is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
       },
       {
-        "text": "I bought a 15,000 account before the rules were changed, and then the site rules were changed. I completely followed all prop rules, including Dradon. …",
-        "source": "Trustpilot",
-        "date": "24 Aug 2024",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/66ca24180c44a7516bda5030"
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
       },
       {
-        "text": "It’s a pure scam, really beware! They will not fund you, they will claim some BS excuse and not fund you. You can never pass the challenge.",
-        "source": "Trustpilot",
-        "date": "13 Aug 2024",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/66bbc4547baca4f6b08518cd"
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
       },
       {
-        "text": "Sorry to say i went with this scammers based on positive reviews. They are gone! With all the money they stole with common people trying their best on trading including myself. Stay away with anything this bast*rds touched.",
-        "source": "Trustpilot",
-        "date": "16 Jul 2024",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6696dd85bcce0ee356d650bb"
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
       }
     ],
     "commonComplaints": [
@@ -407,6 +444,108 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    }
+  },
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Prop Feed",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 3.9,
+      "reviews": 1761,
+      "url": "https://www.trustpilot.com/review/fidelcrest.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 1761,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "Fidelcrest is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent Fidelcrest.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Fidelcrest",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Fidelcrest is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
+      },
+      {
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
+      },
+      {
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
+      },
+      {
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

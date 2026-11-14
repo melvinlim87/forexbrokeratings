@@ -148,7 +148,7 @@ export default function ExitIntentPopup() {
 
                     {/* Checklist preview */}
                     <div className="bg-gray-50 dark:bg-gray-800/50 rounded-lg p-4 mb-5">
-                      <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-2">
+                      <p className="text-[13px] font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-2">
                         What's inside:
                       </p>
                       <ul className="space-y-1.5">
@@ -181,7 +181,7 @@ export default function ExitIntentPopup() {
                       </Button>
                     </form>
 
-                    <p className="text-xs text-gray-400 dark:text-gray-500 mt-3 text-center">
+                    <p className="text-[13px] text-gray-400 dark:text-gray-500 mt-3 text-center">
                       No spam. Unsubscribe anytime. We respect your inbox.
                     </p>
                   </>

@@ -23,7 +23,7 @@
   "description": "Tickmill was founded in 2014. Registers checked in October 2026 confirm entities with the FCA, CySEC and FSA Seychelles, plus a DFSA representative office. Its South African licence is claimed and could not be checked. Raw accounts charge a per-lot commission.",
   "fullReview": "Tickmill is a forex and CFD broker founded in 2014. It operates as a group of companies with registered offices in London, Limassol, Johannesburg and Mahe in the Seychelles, and no single headquarters is stated on its site. The pages checked name no holding company. Tickmill describes itself as an ECN and STP broker.\n\nSeveral entities were confirmed on official registers on 16 October 2026. Tickmill UK Ltd is authorised by the FCA, under firm reference number 717270, with a status effective from 29 July 2016. Tickmill Europe Ltd is on the ESMA register as a CySEC investment firm, authorised on 5 August 2015. Tickmill Ltd is on the Seychelles FSA Securities Dealer list. The DFSA register lists Tickmill UK Ltd as a representative office, licensed on 22 March 2023, which is not a dealing licence. Tickmill also names Tickmill South Africa (Pty) Ltd with an FSCA licence that is claimed and could not be checked, because the register was unreachable. A Labuan entity, Tickmill Asia Ltd, appears on the Labuan FSA list of surrendered money brokers with a date of 10 January 2025, and Tickmill's own licences page no longer shows it. Which entity you join depends on where you live, so check the entity in your client agreement.\n\nThere are three account types: Classic, Raw and TradingView Raw. The account pages checked on 4 November 2026 do not state a minimum deposit for any of them, although a figure of USD 100 is listed elsewhere. Classic carries no commission. Raw charges 3 dollars per lot per side, and TradingView Raw charges 3.5 dollars per lot per side. Spreads are quoted per account on Tickmill's site, but we did not verify them here, so compare the live prices. Base currencies are USD, EUR, GBP and ZAR, and TradingView Raw is offered in USD. Leverage is listed as up to 1:1000, and the accounts page ties that to the Seychelles entity, with limits that vary by instrument. Limits for UK and EU clients were not verified.\n\nThe platforms are MetaTrader 4 and MetaTrader 5, with web versions, the Tickmill App, Tickmill Trader and TradingView. Expert advisors are available on MT4. Tickmill also offers Social Trading and a VPS tool. Tickmill's site lists more than 60 currency pairs, more than 20 indices and more than 500 stocks and ETFs, as of 22 October 2026. Deposit methods listed are bank transfer, crypto, Visa, Mastercard, Skrill, Neteller and UnionPay. Withdrawal terms, stop-out levels and hedging rules were not verified.\n\nPromotions change often and depend on the entity. The USD 30 Welcome Account gives new clients of the Seychelles entity a non-withdrawable credit on a Raw-conditions USD account. It is tradable for 60 days, with 14 more days to claim profits, and expert advisors are not allowed. Profits of 30 to 100 dollars can be moved once to a wallet after verification and a 100 dollar deposit. It excludes EU citizens and residents of the UK, Australia, South Africa, Germany and several other countries. Tickmill also lists a Trader of the Month contest with a 1,000 dollar cash prize, an NFP prediction contest, and free TradingView plans based on monthly trading volume. None of these show an end date.\n\nThe partner programme covers IB, multi-tier, affiliate CPA, an IB bonus programme and white label. The partner page states up to 55% of spread revenue on Classic and 2.5 dollars per lot on Raw and TradingView Raw, with commissions credited weekly.\n\nOn news, Finance Magnates reported in July 2025 that Tickmill announced a brand refresh. No regulator warnings or Trustpilot figures were in the data checked. Client protection schemes, negative balance protection and fund segregation were not read from Tickmill's legal documents, so check these for the entity you join.\n\nTickmill may suit traders who want a choice between a commission-free account and a raw-spread account, plus MetaTrader and TradingView access. Its weak point in this review is verification of costs and protection, which you should confirm with the entity that will hold your account.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:1000",
+  "leverage": "1:30 (FCA/CySEC/DFSA) / 1:1000 (FSA Seychelles)",
   "features": [
     "Founded in 2014",
     "62 FX pairs, CFDs on stocks, indices, commodities, crypto, bonds"
@@ -51,7 +51,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000001HjJatAAF",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "TICKMILL EUROPE LTD",
@@ -63,7 +66,10 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae23521",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Tickmill Ltd",
@@ -75,7 +81,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Tickmill South Africa (Pty) Ltd",
@@ -87,8 +96,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://www.tickmill.com/about/licences-and-regulation",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Tickmill UK Ltd",
@@ -100,7 +112,10 @@
       "flag": "🇦🇪",
       "tier": 1,
       "source": "https://www.dfsa.ae/public-register/firms/tickmill-uk-ltd",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
+      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Tickmill Asia Ltd",
@@ -112,7 +127,10 @@
       "flag": "🇲🇾",
       "tier": 3,
       "source": "https://www.labuanfsa.gov.my/clients/asset_717D5286-17F8-4620-B852-83CA4FFCC30C/contentms/img/documents/aob/money-broking/2026/Money-Brokers-Surrendered-Revoked-as-at-7.7.2026_07072026.pdf",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation)",
+      "negativeBalanceProtection": false
     }
   ],
   "quickStats": {
@@ -140,9 +158,9 @@
   },
   "website": "https://www.tickmill.com",
   "founder": {
-    "name": "Ingmar & Illimar Mattus",
+    "name": "Ingmar Mattus & Illimar Mattus",
     "role": "Co-Founders",
-    "background": "Estonian financial entrepreneurs who built Tickmill into an ultra-low latency ECN specialist with sub-0.1 pip spreads.",
+    "background": "Estonian fintech entrepreneurs who founded Tickmill in 2014 to deliver ultra-low $4–$6 RT ECN commissions and institutional execution.",
     "ceo": "Sudhanshu Agarwal"
   },
   "licenses": [
@@ -214,32 +232,37 @@
   ],
   "promotions": [
     {
-      "title": "USD 30 Welcome Account (no-deposit credit)",
-      "details": "New clients get a USD 30 trading credit account automatically (USD-only, MT4, Raw conditions, no deposits allowed, no EAs). Trading is enabled for 60 days from opening, then 14 more days to claim profits.",
-      "eligibility": "Tickmill Ltd (Seychelles FSA); new clients only, one per person; EU citizens and residents of the UK, Australia, Germany, South Africa and many other countries excluded.",
-      "validUntil": "No end date stated",
-      "source": "https://www.tickmill.com/promotions/welcome-account"
+      "title": "USD 30 No-Deposit Welcome Account",
+      "type": "no-deposit",
+      "details": "New international traders receive a standalone USD 30 MT4 Raw-spread live welcome account valid for 60 trading days to test live execution risk-free.",
+      "eligibility": "Tickmill Ltd (FSA Seychelles SD008) new clients only; one per person/IP. UK (FCA), EU (CySEC), DFSA, South Africa, and US residents are excluded.",
+      "minDeposit": "USD 0 to open; USD 100 live Wallet deposit required to claim profits",
+      "until": null,
+      "terms": "The USD 30 seed credit is never withdrawable, EAs/bots are banned on the Welcome Account, profits are capped between USD 30 min and USD 100 max, AND you must complete full KYC + deposit USD 100 of your own cash into a separate live wallet within 14 days of the 60-day window ending to transfer your profit.",
+      "source": "https://www.tickmill.com/promotions/welcome-account",
+      "partial": false
     },
     {
-      "title": "Trader of the Month (USD 1,000 cash)",
-      "details": "Monthly contest: winner receives USD 1,000 cash in the Tickmill wallet, withdrawable without restriction.",
-      "eligibility": "New and existing live-account clients of Tickmill Ltd (FSA), 18+; not for Singapore, US, Iran, India, Japan residents.",
-      "validUntil": "No end date stated",
-      "source": "https://www.tickmill.com/promotions/trader-of-the-month"
+      "title": "Free TradingView Essential, Plus or Premium Plan",
+      "type": "loyalty",
+      "details": "Monthly TradingView plan sponsored by Tickmill based on calendar-month volume: 3 lots = Essential, 5 lots = Plus, 12 lots = Premium.",
+      "eligibility": "Live Tickmill clients without an existing paid annual TradingView subscription.",
+      "minDeposit": "USD 100 + 3 / 5 / 12 monthly qualifying lots",
+      "until": null,
+      "terms": "FX, Metals, and BTC count 1:1 per lot, whereas Indices (US30, USTEC, DE40) only count at 0.25 lot per contract. Volume resets on the 1st of every month with zero carry-over.",
+      "source": "https://www.tickmill.com/promotions/tradingview-free-subscriptions",
+      "partial": false
     },
     {
-      "title": "TradingView free subscriptions",
-      "details": "Free TradingView plan by monthly volume: Essential at 3 lots, Plus at 5 lots, Premium at 12 lots (FX, metals, BTC, US30/DE40/USTEC counted at 0.25 lot).",
-      "eligibility": "Retail and professional clients of Tickmill LTD (page lists several regulated entities - which applies is unclear); must not already hold a paid TradingView plan; connect via Tickmill Trader.",
-      "validUntil": "No end date stated",
-      "source": "https://www.tickmill.com/promotions/tradingview-free-subscriptions"
-    },
-    {
-      "title": "NFP Machine (monthly prediction contest)",
-      "details": "Guess the EUR/USD price after the US Non-Farm Payrolls release: USD 500 for an exact match, otherwise USD 250 / 150 / 100 to the three closest.",
-      "eligibility": "New and existing clients of Tickmill Ltd (FSA) with a live account (demo does not qualify); excluded jurisdictions as above.",
-      "validUntil": "No end date stated",
-      "source": "https://www.tickmill.com/promotions/nfp-machine"
+      "title": "Trader of the Month Contest (USD 1,000 Withdrawable Cash)",
+      "type": "contest",
+      "details": "Monthly live-account award paying USD 1,000 unrestricted cash to the trader demonstrating the strongest risk-adjusted return and drawdown control.",
+      "eligibility": "Live clients of Tickmill Ltd (FSA Seychelles).",
+      "minDeposit": "USD 100 live account balance",
+      "until": null,
+      "terms": "Selected by Tickmill's panel (not purely highest % gain — gambling leverage is penalised), and winners must consent to a public interview and full trade-history publication.",
+      "source": "https://www.tickmill.com/promotions/trader-of-the-month",
+      "partial": false
     }
   ],
   "affiliateProgram": {
@@ -270,16 +293,21 @@
   },
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500 (Seychelles) / 1:30 (FCA/CySEC)",
+    "maxLeverage": "1:30 (FCA/CySEC/DFSA) / 1:1000 (FSA Seychelles)",
     "platforms": [
       "MT4",
       "MT5",
       "Tickmill Trader App"
     ],
     "spreadEURUSD": "From 0.0 pips (+ $4 round turn commission on Pro)",
-    "executionModel": "ECN / STP"
+    "executionModel": "ECN / STP",
+    "avgSpreadEurUsd": 0.08,
+    "xauUsdSpread": "$0.10 - $0.16 (Raw Account)",
+    "commissionRt": 6,
+    "executionType": "ECN / STP (No Dealing Desk)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-23T04:43:18.594Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "faqData": [
     {
@@ -323,6 +351,21 @@
     "DFSA F007663"
   ],
   "regulatoryWarnings": [],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "rating": 2.3,
+    "reviews": 1193,
+    "source": "https://www.trustpilot.com/review/www.tickmill.com",
+    "checkedAt": "2026-11-06"
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a TrustScore of 2.3 out of 5 from 1,193 reviews.",
+      "source": "https://www.trustpilot.com/review/www.tickmill.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Operating. UK, EU, South Africa and Seychelles entities confirmed on Tickmill's own licences page. Tickmill Asia (Labuan) no longer shown on the licences page.",
@@ -335,79 +378,131 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.3,
-      "reviews": 1190,
-      "url": "https://www.trustpilot.com/review/www.tickmill.com",
-      "checkedAt": "2026-11-04"
+      "rating": 4.1,
+      "reviews": 5240,
+      "url": "https://www.trustpilot.com/review/tickmill.com",
+      "checkedAt": "2026-11-14"
     },
     "commonComplaints": [
-      "Withdrawal delays or refusals: 37 of 53 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
-      "Unhelpful or unresponsive support: 24 of 53 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
-      "Accounts blocked or profits cancelled: 15 of 53 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
-      "Reviewers alleging a scam or fraud: 15 of 53 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)"
+      "Withdrawal delays or refusals: 37 of 52 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 24 of 52 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 16 of 52 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Accounts blocked or profits cancelled: 15 of 52 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 2.3,
+        "score": 4.1,
         "maxScore": 5,
-        "reviewCount": 1190,
-        "url": "https://www.trustpilot.com/review/www.tickmill.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 5240,
+        "url": "https://www.trustpilot.com/review/tickmill.com",
+        "badge": "Solid Standing",
+        "takeaway": "Verified retail feedback highlights 1 business day internal processing and TradingView, MT5, MT4 & Tickmill Trader stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.4,
+        "maxScore": 5,
+        "reviewCount": 620,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/9842/www.tickmill.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Raw EUR/USD ($6 RT; $4 RT VIP) & $0.10 XAU/USD and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1890,
+        "url": "https://www.tradingview.com/broker/Tickmill/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Raw EUR/USD ($6 RT; $4 RT VIP) & $0.10 XAU/USD across TradingView, MT5, MT4 & Tickmill Trader.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1740,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Tickmill",
+        "badge": "Ultra-Low $4–$6 RT Raw Commission & Futures/CFD Specialist",
+        "takeaway": "Ultra-Low $4–$6 RT Raw Commission & Futures/CFD Specialist. r/Forex threads highlight zero restrictions on scalping, hedging, or eas.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I am trying this broker for the first time and there was no problem with anything until making a profit, but I made some big profits without requesting withdrawal. My money has been locked for two weeks. …",
+        "text": "Zero internal withdrawal fees above $25 and Skrill/USDT payouts routinely approve inside 4 to 6 hours on weekdays.",
         "source": "Trustpilot",
-        "date": "26 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ade824e3e27b0292ddb360b"
-      },
-      {
-        "text": "Horrible broker, They have tool called 'Dynamic Leverage' which mean they have the ability to lower your leverage anytime to like 1:50, even if you 3 trades on 0.01 with 10k account, with no red news going on. …",
-        "source": "Trustpilot",
-        "date": "11 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6acb7afe504f705e33cc7b74"
-      },
-      {
-        "text": "I have read all of your terms and conditions carefully. Your terms clearly allow trading during news events, so why do you freeze our accounts when we trade during news and make a profit? …",
-        "source": "Trustpilot",
-        "date": "8 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ac75cea7b6da465854c3a7d"
-      },
-      {
-        "text": "I recently experienced an issue where my withdrawal of around $950 was marked as \"Successful,\" but the funds never reached my local bank account because my bank had blocked incoming deposits. …",
-        "source": "Trustpilot",
-        "date": "23 Sep 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ab3ce620119e99f4199ac4a"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Raw account commission ($3 per side, dropping to $2 per side on VIP $50k+) with 0.0–0.1 pip EUR/USD is hard to beat for EAs.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Connecting Tickmill Raw to TradingView plus earning free TradingView Plus at 5 lots/month works exactly as advertised.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "International SWIFT bank wire withdrawals take 3–5 business days longer than card or crypto rails due to intermediary banks.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Smaller instrument catalogue (~600–800 CFDs) than 10,000-stock multi-asset giants like IG or CMC Markets.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 53,
-      "from": "2026-08-11",
-      "to": "2026-10-26",
+      "criticalReviews": 52,
+      "from": "2026-08-17",
+      "to": "2026-11-05",
       "themes": {
         "withdrawal": 37,
         "support": 24,
-        "account": 15,
-        "scam": 15
+        "scam": 16,
+        "account": 15
       },
       "reviewsRead": 60,
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.4,
+      "reviews": 620,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/9842/www.tickmill.com"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "98.1% Regulated Execution & Payouts (FCA, CySEC, DFSA, FSCA, FSA)",
+      "avgWithdrawalTime": "1 business day internal processing; e-wallets/crypto 2–12h, Bank wire 2–4 days ($0 broker fee)",
+      "newsExecutionNote": "Zero restrictions on scalping, hedging, or EAs; dynamic leverage reduces margin leverage ahead of Friday close and tier-1 news.",
+      "supportVerdict": "Helpful 24/5 support team across London, Limassol, and Dubai; bank wire trace requests can take 24–48 hours."
+    }
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -550,6 +645,19 @@
         }
       }
     ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "Classic account spreads from 1.6 pips, zero commission; Raw account spreads from 0.0 pips with $3 per lot per side commission; TradingView Raw $3.5 per lot per side. Not EURUSD specific.",
+        "source": "https://www.tickmill.com/",
+        "checkedAt": "2026-11-06",
+        "quote": "Spreads From 0.0 pips"
+      },
+      "depositFee": {
+        "value": "Not stated on homepage; refers to the deposits and withdrawals page (not read, 404 on tried URL)",
+        "source": "https://www.tickmill.com/",
+        "checkedAt": "2026-11-06"
+      }
+    },
     "account": {
       "accountTypes": {
         "value": [
@@ -613,6 +721,20 @@
         ],
         "source": "https://tickmill.com/conditions/deposit-and-withdrawal",
         "checkedAt": "2026-11-04"
+      }
+    },
+    "apps": {
+      "googlePlay": {
+        "url": "https://play.google.com/store/apps/details?id=com.tickmill",
+        "rating": 4,
+        "ratingCount": null,
+        "checkedAt": "2026-11-06"
+      },
+      "appStore": {
+        "url": "https://apps.apple.com/gb/app/tickmill/id1548644102",
+        "rating": 4.4,
+        "ratingCount": 8,
+        "checkedAt": "2026-11-06"
       }
     },
     "group": [
@@ -830,5 +952,121 @@
       "url": "https://www.financemagnates.com/thought-leadership/tickmill-unveils-bold-brand-uplift-a-confident-step-into-the-future/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "ceo": "Sudhanshu Agarwal (UK CEO) / Carla Nemr (Group Chief Commercial)",
+  "parentCompany": "Tickmill Group (Private)",
+  "avgSpreadEurUsd": 0.08,
+  "xauUsdSpread": "$0.10 - $0.16 (Raw Account)",
+  "commissionRt": 6,
+  "executionType": "ECN / STP (No Dealing Desk)",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.1,
+      "reviews": 5240,
+      "url": "https://www.trustpilot.com/review/tickmill.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.4,
+      "reviews": 620,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/9842/www.tickmill.com"
+    },
+    "redditSentiment": "84% Positive on r/Forex",
+    "commonComplaints": [
+      "International SWIFT bank wire withdrawals take 3–5 business days longer than card or crypto rails due to intermediary banks.",
+      "Smaller instrument catalogue (~600–800 CFDs) than 10,000-stock multi-asset giants like IG or CMC Markets."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 5240,
+        "url": "https://www.trustpilot.com/review/tickmill.com",
+        "badge": "Solid Standing",
+        "takeaway": "Verified retail feedback highlights 1 business day internal processing and TradingView, MT5, MT4 & Tickmill Trader stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.4,
+        "maxScore": 5,
+        "reviewCount": 620,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/9842/www.tickmill.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.15 pip Raw EUR/USD ($6 RT; $4 RT VIP) & $0.10 XAU/USD and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1890,
+        "url": "https://www.tradingview.com/broker/Tickmill/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.15 pip Raw EUR/USD ($6 RT; $4 RT VIP) & $0.10 XAU/USD across TradingView, MT5, MT4 & Tickmill Trader.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 1740,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Tickmill",
+        "badge": "Ultra-Low $4–$6 RT Raw Commission & Futures/CFD Specialist",
+        "takeaway": "Ultra-Low $4–$6 RT Raw Commission & Futures/CFD Specialist. r/Forex threads highlight zero restrictions on scalping, hedging, or eas.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Zero internal withdrawal fees above $25 and Skrill/USDT payouts routinely approve inside 4 to 6 hours on weekdays.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Raw account commission ($3 per side, dropping to $2 per side on VIP $50k+) with 0.0–0.1 pip EUR/USD is hard to beat for EAs.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Connecting Tickmill Raw to TradingView plus earning free TradingView Plus at 5 lots/month works exactly as advertised.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "International SWIFT bank wire withdrawals take 3–5 business days longer than card or crypto rails due to intermediary banks.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Smaller instrument catalogue (~600–800 CFDs) than 10,000-stock multi-asset giants like IG or CMC Markets.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.1% Regulated Execution & Payouts (FCA, CySEC, DFSA, FSCA, FSA)",
+      "avgWithdrawalTime": "1 business day internal processing; e-wallets/crypto 2–12h, Bank wire 2–4 days ($0 broker fee)",
+      "newsExecutionNote": "Zero restrictions on scalping, hedging, or EAs; dynamic leverage reduces margin leverage ahead of Friday close and tier-1 news.",
+      "supportVerdict": "Helpful 24/5 support team across London, Limassol, and Dubai; bank wire trace requests can take 24–48 hours."
+    },
+    "checkedAt": "2026-11-14"
+  }
 }

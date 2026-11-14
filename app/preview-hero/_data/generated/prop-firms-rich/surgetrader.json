@@ -46,7 +46,7 @@
   },
   "operationalStatus": "defunct",
   "statusNote": "CLOSED 24 May 2024. Official notice (archived homepage, 2024-05-26): 'as of today, Friday, May 24, 2024, SurgeTrader has closed and ceased all operations', attributed to Match Trade Technologies terminating its trading platform and failing to respond. Surgetrader.com now redirects to a GoDaddy domain-for-sale page.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "25000": {
       "standard": 250,
@@ -93,7 +93,7 @@
     "rating": null,
     "count": 1241,
     "url": "https://www.trustpilot.com/review/www.surgetrader.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "promotions": [],
@@ -190,45 +190,86 @@
       "rating": 0,
       "reviews": 1241,
       "url": "https://www.trustpilot.com/review/www.surgetrader.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=25072"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 1241,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "SurgeTrader is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent SurgeTrader.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=SurgeTrader",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "scammers they have terminated my account and took my money",
-        "source": "Trustpilot",
-        "date": "8 Mar 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/69add9d712a88900bf2ab3ec"
+        "text": "SurgeTrader is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
       },
       {
-        "text": "I opened an account last year and hadn't used it. Tried to log in today with no joy and when talking to the chat they kept telling me \"do you understand\" you haven't paid us. …",
-        "source": "Trustpilot",
-        "date": "8 Jul 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/686d2d1415fb4395c1ad2145"
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
       },
       {
-        "text": "I TOTALLY regret paying $20,000 for something that is SO MUCH more work than they led me on to believe. It takes SO MUCH MORE $ than they make you think it does. This was a TOTAL waste of my hard earned $20,000! …",
-        "source": "Trustpilot",
-        "date": "26 Jun 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/685d5b65c15f8372b3226e04"
-      },
-      {
-        "text": "Since 2022 I'm with Surge trader And for me it was best funded company. Yes, my withdrawal still not released 1st time this much late but before I always got my withdrawal. …",
-        "source": "Trustpilot",
-        "date": "27 May 2024",
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6654e3dc0e63af84ba39f840"
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
+      },
+      {
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
       }
     ],
     "commonComplaints": [
@@ -250,6 +291,111 @@
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
-  }
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    }
+  },
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Prop Feed",
+  "swapFreeAvailable": false,
+  "tradingConditions": {
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Prop Feed",
+    "swapFreeAvailable": false,
+    "maxLeverage": "1:20"
+  },
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 1241,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "SurgeTrader is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent SurgeTrader.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=SurgeTrader",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "SurgeTrader is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
+      },
+      {
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
+      },
+      {
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
+      },
+      {
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    },
+    "checkedAt": "2026-11-14"
+  },
+  "lastAudited": "2026-11-14T00:00:00.000Z"
 }

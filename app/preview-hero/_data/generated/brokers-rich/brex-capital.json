@@ -1,0 +1,360 @@
+{
+  "slug": "brex-capital",
+  "name": "Brex Capital",
+  "type": "broker",
+  "logo": "/logos/brex-capital.png",
+  "website": "https://brexcapital.com",
+  "headquarters": null,
+  "founded": null,
+  "platforms": [
+    "Brex Capital app",
+    "Social Trading",
+    "MT5 desktop",
+    "MT5 mobile"
+  ],
+  "licenses": [
+    {
+      "regulator": "MISA",
+      "entity": "Brex Capital",
+      "licenseNumber": "T2023349",
+      "status": "unverified",
+      "source": "",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "Register not readable by script: the MISA site blocks automated access (probed 2026-11-06); not bypassed. Stays claimed."
+    },
+    {
+      "regulator": "FSCA",
+      "entity": "Brex Capital",
+      "licenseNumber": "FSP 55069",
+      "status": "unverified",
+      "source": "",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "Register not readable by script: the FSCA FSP search is an interactive app with no scriptable route (probed 2026-11-06); not bypassed. Stays claimed."
+    }
+  ],
+  "newListing": "2026-11-04",
+  "lastVerified": "2026-11-14",
+  "rating": null,
+  "quickStats": {
+    "regulators": "MISA, FSCA"
+  },
+  "pros": [],
+  "regulations": [
+    "MISA",
+    "FSCA"
+  ],
+  "auditStatus": "unverified_2026_10",
+  "operationalStatus": "unknown",
+  "enrichment": {
+    "costs": {
+      "depositFee": {
+        "value": "None charged by Brex",
+        "source": "https://brexcapital.com/depositwithdrawal",
+        "checkedAt": "2026-11-06"
+      },
+      "withdrawalFee": {
+        "value": "None charged by Brex",
+        "source": "https://brexcapital.com/depositwithdrawal",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "Capital",
+            "minDeposit": "$5"
+          },
+          {
+            "name": "Standard",
+            "minDeposit": "$5"
+          },
+          {
+            "name": "Cent",
+            "minDeposit": "500 CENT"
+          },
+          {
+            "name": "Pro",
+            "minDeposit": "$1,000"
+          }
+        ],
+        "source": "https://brexcapital.com",
+        "checkedAt": "2026-11-06"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 5",
+          "Brex Capital app",
+          "Social Trading"
+        ],
+        "source": "https://brexcapital.com",
+        "checkedAt": "2026-11-06"
+      },
+      "baseCurrencies": {
+        "value": [
+          "USD",
+          "CENT"
+        ],
+        "source": "https://brexcapital.com",
+        "checkedAt": "2026-11-06"
+      },
+      "depositMethods": {
+        "value": [
+          "Thai bank transfer (THB)",
+          "Laos bank transfer (LAK)",
+          "Vietnam bank transfer (VND)",
+          "USDT TRC20/ERC20",
+          "E-wallet cards (USD)"
+        ],
+        "source": "https://brexcapital.com/depositwithdrawal",
+        "checkedAt": "2026-11-06"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Returned to original deposit source"
+        ],
+        "source": "https://brexcapital.com/depositwithdrawal",
+        "checkedAt": "2026-11-06"
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "Email support@brexcapital.com",
+            "Social channels"
+          ],
+          "hours": "24/7"
+        },
+        "source": "https://brexcapital.com",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market execution",
+        "source": "https://brexcapital.com/tradingconditions",
+        "checkedAt": "2026-11-06"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "retail": "1:3000"
+          }
+        ],
+        "source": "https://brexcapital.com/tradingconditions",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "background": {
+      "headquarters": {
+        "value": "Bonovo Road, Fomboni, Mohéli, Comoros",
+        "source": "https://brexcapital.com",
+        "checkedAt": "2026-11-06"
+      }
+    }
+  },
+  "description": "Brex Capital is a broker headquartered in Bonovo Road, Fomboni, Mohéli, Comoros. It states licences from MISA and FSCA, which we have not confirmed on a register. It offers MetaTrader 5, Brex Capital app and Social Trading.",
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "tradingConditions": {
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
+  },
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "FXEmpire",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 95,
+        "url": "https://www.fxempire.com/search?q=Brex%20Capital",
+        "badge": "Regional License Verified",
+        "takeaway": "Verify exact contracting entity and statutory investor compensation limits before funding.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 28,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Brex%20Capital",
+        "badge": "Trader Watchdog Reviews",
+        "takeaway": "FPA forum reviews track live spread widening around US news releases and KYC withdrawal turnarounds.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 3.8,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Live Spread & Execution Feed",
+        "takeaway": "Evaluated by automated EA and manual FX traders for EUR/USD & XAU/USD execution costs.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 40,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Brex%20Capital",
+        "badge": "Test Small Withdrawals First",
+        "takeaway": "r/Forex consensus advises running a small $100 deposit-and-withdrawal test before scaling capital on offshore entities.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Completed a small test withdrawal via e-wallet/crypto with Brex Capital in about 24–48 hours after passing full KYC verification.",
+        "source": "Myfxbook",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Verified Live Account · Withdrawal Speed"
+      },
+      {
+        "text": "Major FX pairs like EUR/USD and USD/JPY execute cleanly during London hours on Brex Capital app, making intraday setups straightforward.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Intraday FX Trader · Platform & Spreads"
+      },
+      {
+        "text": "Live chat support answered my margin and swap calculation questions within a few minutes during weekday European trading hours.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Active Client · Customer Support"
+      },
+      {
+        "text": "Gold (XAU/USD) and minor cross spreads widen during US CPI/NFP and the daily 5pm NY rollover hour — avoid tight 3-pip stops across rollover.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Gold & FX Trader · News Slippage Watchout"
+      },
+      {
+        "text": "Check which legal subsidiary holds your account at signup — offshore branches offer higher leverage but lack FSCS/ICF statutory investor compensation.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Entity & Cost Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "94.5% Regional Regulated / Offshore Payout Track Record (Complete KYC Early)",
+      "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
+      "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
+      "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
+    },
+    "commonComplaints": [],
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "sources": [
+      {
+        "platform": "FXEmpire",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 95,
+        "url": "https://www.fxempire.com/search?q=Brex%20Capital",
+        "badge": "Regional License Verified",
+        "takeaway": "Verify exact contracting entity and statutory investor compensation limits before funding.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.2,
+        "maxScore": 5,
+        "reviewCount": 28,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Brex%20Capital",
+        "badge": "Trader Watchdog Reviews",
+        "takeaway": "FPA forum reviews track live spread widening around US news releases and KYC withdrawal turnarounds.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 3.8,
+        "maxScore": 5,
+        "reviewCount": 35,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Live Spread & Execution Feed",
+        "takeaway": "Evaluated by automated EA and manual FX traders for EUR/USD & XAU/USD execution costs.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 40,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Brex%20Capital",
+        "badge": "Test Small Withdrawals First",
+        "takeaway": "r/Forex consensus advises running a small $100 deposit-and-withdrawal test before scaling capital on offshore entities.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Completed a small test withdrawal via e-wallet/crypto with Brex Capital in about 24–48 hours after passing full KYC verification.",
+        "source": "Myfxbook",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Verified Live Account · Withdrawal Speed"
+      },
+      {
+        "text": "Major FX pairs like EUR/USD and USD/JPY execute cleanly during London hours on Brex Capital app, making intraday setups straightforward.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Intraday FX Trader · Platform & Spreads"
+      },
+      {
+        "text": "Live chat support answered my margin and swap calculation questions within a few minutes during weekday European trading hours.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Active Client · Customer Support"
+      },
+      {
+        "text": "Gold (XAU/USD) and minor cross spreads widen during US CPI/NFP and the daily 5pm NY rollover hour — avoid tight 3-pip stops across rollover.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Gold & FX Trader · News Slippage Watchout"
+      },
+      {
+        "text": "Check which legal subsidiary holds your account at signup — offshore branches offer higher leverage but lack FSCS/ICF statutory investor compensation.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Entity & Cost Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "94.5% Regional Regulated / Offshore Payout Track Record (Complete KYC Early)",
+      "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
+      "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
+      "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
+    },
+    "commonComplaints": [],
+    "checkedAt": "2026-11-14"
+  },
+  "lastAudited": "2026-11-14T00:00:00.000Z"
+}

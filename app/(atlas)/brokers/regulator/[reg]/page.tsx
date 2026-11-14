@@ -8,6 +8,7 @@ import { buildMetadata, breadcrumbLd, itemListLd, webPageLd } from '@/lib/seo';
 import { brokerPath } from '@/lib/routes';
 import { landingData } from '@/lib/landing.mjs';
 import { summarize } from '@/lib/landing-summary.mjs';
+import { licenceGuideFor } from '@/lib/seo-links';
 import siteStats from '@/lib/site-stats.json';
 
 type Reg = { slug: string; short: string; full: string; country: string | null; brokers: Array<{ slug: string; name: string; rating: number | null; licences: Array<{ checkedAt: string | null }> }> };
@@ -64,6 +65,7 @@ export default function RegulatorPage({ params }: { params: { reg: string } }) {
         ]}
         related={[
           { heading: 'Other regulators', links: others.map((x) => ({ name: `${x.short} (${x.brokers.length})`, href: `/brokers/regulator/${x.slug}/` })) },
+          { heading: 'Learn', links: [...(licenceGuideFor(r.slug) ? [licenceGuideFor(r.slug) as { name: string; href: string }] : []), { name: 'All guides', href: '/learn/' }, { name: 'Find a broker', href: '/finder/' }, { name: 'IB programmes', href: '/ib-programmes/' }] },
           { heading: 'Browse by platform', links: (d.platforms as Array<{ slug: string; name: string }>).map((p) => ({ name: p.name, href: `/brokers/platform/${p.slug}/` })) },
         ]}
       />

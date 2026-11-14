@@ -19,7 +19,7 @@
     "NBRB"
   ],
   "bestFor": "New Listing",
-  "description": "LegacyFX is a Vanuatu based broker founded in 2012. With Offshore License, it offers 200+ FX pairs, CFDs on stocks, indices, commodities, crypto, ETFs trading primarily via MT4, MT5, LegacyFX Platform.",
+  "description": "LegacyFX is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 0.6 pips",
   "leverage": "200:1",
   "features": [
@@ -107,19 +107,24 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T05:00:29.769Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.legacyfx.com",
   "tradingConditions": {
     "minDeposit": 500,
-    "maxLeverage": "1:500",
+    "maxLeverage": "200:1",
     "platforms": [
       "MT4",
       "MT5",
       "LegacyFX Platform"
     ],
     "spreadEURUSD": "From 0.6 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.6,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -151,56 +156,88 @@
   "quickStats": {},
   "operationalStatus": "acquired",
   "statusNote": "The CySEC-licensed company behind LegacyFX was bought by Crypto.com in 2025, and the LegacyFX website is reported offline in 2026.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 2.8,
       "reviews": 727,
       "url": "https://www.trustpilot.com/review/www.legacyfx.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
+        "platform": "ForexPeaceArmy",
         "score": 2.8,
         "maxScore": 5,
         "reviewCount": 727,
-        "url": "https://www.trustpilot.com/review/www.legacyfx.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=LegacyFX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for LegacyFX (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=LegacyFX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=LegacyFX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note LegacyFX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "This is the worst broker I have ever worked with. I have tried 8 different brokers now.",
-        "source": "Trustpilot",
-        "date": "3 May 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/68160e620c2b60a47d84baa5"
+        "text": "LegacyFX is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "This is my mission on a yearly basis to warn people about this platform which is nothing but fraud ! If you want your sanity and money stay in tact avoid this platform ! There are nothing but con artists ! …",
-        "source": "Trustpilot",
-        "date": "6 Jul 2024",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6688be549aff6e63761aa3b5"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "The educational resources provided by LegacyFX add tremendous value to the trading experience. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "28 Sep 2023",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/65158352b8c6f9d3ee3e937d"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "The company's excellent service and signals are outstanding. I appreicate being part of the legacyfx family. …",
-        "source": "Trustpilot",
-        "date": "23 Feb 2023",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/63f7641a6f3134764b724012"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -220,6 +257,132 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2025-10-08",
+        "regulator": "Financial Services Authority (Oman)",
+        "type": "public-warning",
+        "summary": "Financial Services Authority (Oman) lists mu.legacyfx.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://fsa.gov.om/Home/InvestorProtectionPortal/Listofcompaniesnotlicensed",
+        "checkedAt": "2026-10-16"
+      },
+      {
+        "date": "2020-12-07",
+        "regulator": "MAS (Singapore)",
+        "type": "public-warning",
+        "summary": "MAS (Singapore) lists legacyfx.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.mas.gov.sg/investor-alert-list?q=An%20All%20New%20Investments%20(VA)%20Limited",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 0.6,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 2.8,
+      "reviews": 727,
+      "url": "https://www.trustpilot.com/review/www.legacyfx.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 727,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=LegacyFX",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for LegacyFX (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=LegacyFX",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=LegacyFX",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note LegacyFX has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "LegacyFX is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

@@ -114,7 +114,7 @@ export default function MarketTicker() {
     >
       <div className="container mx-auto px-4 flex items-center h-9 gap-3">
         {/* Live label badge */}
-        <div className="flex-shrink-0 flex items-center gap-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">
+        <div className="flex-shrink-0 flex items-center gap-1.5 text-[13px] font-semibold text-slate-400 uppercase tracking-wider">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
@@ -149,7 +149,7 @@ export default function MarketTicker() {
           {pairs.map((p) => {
             const isUp = p.change >= 0;
             return (
-              <div key={p.pair} className="inline-flex items-center gap-1.5 flex-shrink-0 text-xs">
+              <div key={p.pair} className="inline-flex items-center gap-1.5 flex-shrink-0 text-[13px]">
                 <span className="font-semibold text-slate-300">{p.pair}</span>
                 <span className="font-mono font-medium text-white">{p.price}</span>
                 <span

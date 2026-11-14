@@ -99,8 +99,8 @@ export default function ScamRadar({ summary }: { summary: RadarSummary }) {
       bg.addColorStop(1, 'rgba(100,200,255,0.015)');
       ctx.fillStyle = bg;
       ctx.beginPath(); ctx.arc(c, c, R, 0, Math.PI * 2); ctx.fill();
-      // Age rings and their labels.
-      ctx.font = `${size < 420 ? 10 : 11}px Barlow, system-ui, sans-serif`;
+      // Age rings and their labels (min 13px per global typography gate).
+      ctx.font = '13px Barlow, system-ui, sans-serif';
       for (const [d, label] of RINGS) {
         const r = R * (0.07 + 0.93 * Math.sqrt(d / summary.windowDays));
         ctx.strokeStyle = d === summary.windowDays ? 'rgba(120,190,255,0.32)' : 'rgba(120,190,255,0.14)';

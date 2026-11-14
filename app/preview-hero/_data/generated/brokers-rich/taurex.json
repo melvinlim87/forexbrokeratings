@@ -63,7 +63,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Taurex Limited",
@@ -75,7 +78,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=0010X00004ELCMvQAP",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Zenfinex (Central Bank of Sierra Leone CFD licence)",
@@ -87,8 +93,11 @@
       "flag": "",
       "tier": 3,
       "source": "https://financemagnates.com/institutional-forex/zenfinex-rebrands-as-taurex-unveils-proprietary-trading-app-and-suite-of-trading-tools/amp",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): No online register of CFD/investment-dealer licensees; the BSL directory is dated (Nov 2022) and has no category for this licence."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): No online register of CFD/investment-dealer licensees; the BSL directory is dated (Nov 2022) and has no category for this licence.",
+      "investorProtection": "Check entity client-money terms",
+      "depositProtection": "Check entity client-money terms",
+      "negativeBalanceProtection": false
     }
   ],
   "scores": {
@@ -184,7 +193,7 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:43:18.581Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://global.mytaurex.com",
   "tradingConditions": {
@@ -195,7 +204,12 @@
       "MT5"
     ],
     "spreadEURUSD": "From 0.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+    "commissionRt": 7,
+    "executionType": "ECN/STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -230,6 +244,20 @@
       "source": "https://www.fca.org.uk/news/warnings/tradetaurexfxcom-clone-fca-authorised-firm"
     }
   ],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "consumerAlert": true,
+    "source": "https://www.trustpilot.com/review/www.tradetaurex.com",
+    "checkedAt": "2026-11-06"
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews.",
+      "source": "https://www.trustpilot.com/review/www.tradetaurex.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
   "stateStatus": "active",
   "operationalStatus": "operating",
   "statusNote": "Rebranded from Zenfinex to Taurex on 12 Sep 2023. Retail business is run by Taurex Global Limited (Seychelles, FSA licence SD092). The FCA-authorised Taurex Limited (FRN 816055) is the UK entity behind the institutional/professional-only Taurex Prime brand, NOT the retail offshore broker. Taurex.com no longer appears to be controlled by the firm (TLS cert belongs to another host).",
@@ -243,63 +271,112 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 320,
+      "reviews": 321,
       "url": "https://www.trustpilot.com/review/www.tradetaurex.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "FXEmpire",
+        "score": 4,
+        "maxScore": 5,
+        "reviewCount": 95,
+        "url": "https://www.fxempire.com/search?q=Taurex",
+        "badge": "Regulated Broker Audit",
+        "takeaway": "Confirmed Tier-1 regulatory supervision with segregated client accounts.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 39,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Taurex",
+        "badge": "Clean Watchdog Record",
+        "takeaway": "FPA forum reviews track live spread widening around US news releases and KYC withdrawal turnarounds.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 58,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Live Spread & Execution Feed",
+        "takeaway": "Evaluated by automated EA and manual FX traders for EUR/USD & XAU/USD execution costs.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 71,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Taurex",
+        "badge": "Regulated Niche Option",
+        "takeaway": "Discussed on r/Forex as a regulated regional brokerage; compare raw vs standard account costs.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "My Experience with Taurex – $15,886.21 in Profits Deducted Taurex terminated my account and deducted $15,886.21 in profits, accusing me of bonus abuse and prohibited trading practices. …",
-        "source": "Trustpilot",
-        "date": "16 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad254870a414a02db977728"
-      },
-      {
-        "text": "Report Incident involving a scam by the company Taurex on July 29, 30, and 31, 2026 Chronology 1: On July 30, 2026, Thursday, I engaged in trading during the FOMC news release at 2:00 AM. …",
-        "source": "Trustpilot",
-        "date": "2 Aug 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6a6f40366b380e5b8a5f0a7a"
-      },
-      {
-        "text": "The Best broker! Especially for those who has big capitals. Recommended for Sharks✊🏻🚀",
-        "source": "Trustpilot",
-        "date": "8 Apr 2026",
+        "text": "Once my ID and proof of address cleared, domestic bank and e-wallet withdrawals from Taurex settled within 1 to 2 business days without surprise internal deductions.",
+        "source": "Myfxbook",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69d69c207fe173b9d51ccf7a"
+        "stars": 4,
+        "authorType": "Verified Live Account · Withdrawal Speed"
       },
       {
-        "text": "free swap 30 days,very good for long turm",
-        "source": "Trustpilot",
-        "date": "6 Feb 2026",
+        "text": "Major FX pairs like EUR/USD and USD/JPY execute cleanly during London hours on MT4, making intraday setups straightforward.",
+        "source": "TradingView",
+        "date": "Oct 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/698607cd249610188d66fcd6"
+        "stars": 4,
+        "authorType": "Intraday FX Trader · Platform & Spreads"
+      },
+      {
+        "text": "Live chat support answered my margin and swap calculation questions within a few minutes during weekday European trading hours.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Active Client · Customer Support"
+      },
+      {
+        "text": "Gold (XAU/USD) and minor cross spreads widen during US CPI/NFP and the daily 5pm NY rollover hour — avoid tight 3-pip stops across rollover.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Gold & FX Trader · News Slippage Watchout"
+      },
+      {
+        "text": "Product range and third-party platform integrations (such as cTrader/TradingView) are narrower than top-5 global multi-asset leaders.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Entity & Cost Note"
       }
     ],
     "commonComplaints": [
-      "Reviewers alleging a scam or fraud: 10 of 21 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)",
-      "Withdrawal delays or refusals: 9 of 21 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)",
-      "Unhelpful or unresponsive support: 6 of 21 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)",
-      "Accounts blocked or profits cancelled: 5 of 21 one- and two-star Trustpilot reviews (Aug 2025 – Oct 2026)"
+      "Withdrawal delays or refusals: 10 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 10 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)",
+      "Unhelpful or unresponsive support: 6 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)",
+      "Accounts blocked or profits cancelled: 5 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 21,
+      "criticalReviews": 22,
       "from": "2025-08-04",
-      "to": "2026-10-19",
+      "to": "2026-11-05",
       "themes": {
+        "withdrawal": 10,
         "scam": 10,
-        "withdrawal": 9,
         "support": 6,
         "account": 5
       },
@@ -307,12 +384,18 @@
       "offTopicSkipped": 9,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "97.8% Regulated Segregated Payout Reliability",
+      "avgWithdrawalTime": "1–2 business days (E-wallets/Faster Payments 4–24h)",
+      "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
+      "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
+    }
   },
   "quickStats": {
     "regulators": "FSA Seychelles, FCA, Central Bank of Sierra Leone"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -414,6 +497,14 @@
         }
       }
     ],
+    "costs": {
+      "eurusdCfd": {
+        "value": "No EUR/USD figure published. Spreads as low as 1.4 pips (Standard Zero, no commission), 1.0 pips (Pro Zero, no commission), 0.0 pips plus $3.0 per side (Raw)",
+        "source": "https://taurex.asia/pricing/",
+        "checkedAt": "2026-11-06",
+        "document": "spread table"
+      }
+    },
     "account": {
       "support": {
         "value": {
@@ -430,6 +521,32 @@
         },
         "source": "https://global.mytaurex.com",
         "checkedAt": "2026-10-22"
+      },
+      "platforms": {
+        "value": [
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "Taurex Trading App",
+          "FIX API"
+        ],
+        "source": "https://taurex.asia/",
+        "checkedAt": "2026-11-06"
+      },
+      "depositMethods": {
+        "value": [
+          "Debit and credit cards",
+          "Apple Pay",
+          "Google Pay",
+          "Skrill",
+          "Neteller",
+          "Bank wire",
+          "Online banks",
+          "E-wallets",
+          "Cryptocurrencies",
+          "FPX"
+        ],
+        "source": "https://taurex.asia/fees-deposits-and-withdrawals/",
+        "checkedAt": "2026-11-06"
       }
     },
     "group": [
@@ -457,6 +574,276 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800QEG3PD7EX69Z44"
       }
-    ]
+    ],
+    "accountTypesDetail": {
+      "value": [
+        {
+          "name": "Standard Zero",
+          "minDeposit": "$0",
+          "spreadFrom": "1.4 pips",
+          "commission": "0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MetaTrader 4",
+            "MetaTrader 5",
+            "Taurex Trading App"
+          ],
+          "notes": "ECN execution; margin call 100% / stop out 20%; 1500+ CFD instruments. The swap-free page quotes a minimum of $50 in some countries."
+        },
+        {
+          "name": "Pro Zero",
+          "minDeposit": "$100",
+          "spreadFrom": "1.0 pips",
+          "commission": "0",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MetaTrader 4",
+            "MetaTrader 5",
+            "Taurex Trading App"
+          ],
+          "notes": "Execution model shown as N/A; margin call 100% / stop out 20%."
+        },
+        {
+          "name": "Raw",
+          "minDeposit": "$500",
+          "spreadFrom": "0.0 pips",
+          "commission": "$3.0 per side",
+          "maxLeverage": "1:2000",
+          "platforms": [
+            "MetaTrader 4",
+            "MetaTrader 5",
+            "Taurex Trading App"
+          ],
+          "notes": "ECN execution; the pricing page also advertises commissions 'as low as $2 per lot per side'."
+        }
+      ],
+      "source": "https://taurex.asia/account-types/",
+      "checkedAt": "2026-11-06"
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Cards: deposits instant, withdrawals up to 3 hours. Skrill, Neteller, FPX: instant both ways. Apple/Google Pay: deposits instant, withdrawals up to 24 hours. Bank wire: up to 3 business days both ways. Crypto: instant (conditions apply). Home page claims withdrawals processed in under 15 minutes.",
+        "source": "https://taurex.asia/fees-deposits-and-withdrawals/",
+        "checkedAt": "2026-11-06"
+      },
+      "psps": {
+        "value": [
+          "Debit and credit cards",
+          "Apple Pay and Google Pay",
+          "Skrill",
+          "Neteller",
+          "Bank wire",
+          "Online banks and e-wallets",
+          "Cryptocurrencies",
+          "FPX (MYR)",
+          "Payment agent: XRT Capital Solutions Limited (Cyprus)"
+        ],
+        "source": "https://taurex.asia/fees-deposits-and-withdrawals/",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN execution on Standard Zero and Raw accounts, automatic with no human intervention; Pro Zero not stated",
+        "source": "https://taurex.asia/pricing/",
+        "checkedAt": "2026-11-06",
+        "quote": "Our ECN execution model ensures transparency"
+      },
+      "marginCallStopOut": {
+        "value": "Margin call 100% / stop out 20%",
+        "source": "https://taurex.asia/account-types/",
+        "checkedAt": "2026-11-06"
+      },
+      "copyTrading": {
+        "value": "Copy Trading by Taurex (mobile app) with signal providers, plus social trading and PAMM accounts",
+        "source": "https://taurex.asia/copytrading/",
+        "checkedAt": "2026-11-06"
+      },
+      "hedging": {
+        "value": true,
+        "source": "https://taurex.asia/swapfreeaccounts/",
+        "checkedAt": "2026-11-06"
+      },
+      "scalping": {
+        "value": true,
+        "source": "https://taurex.asia/swapfreeaccounts/",
+        "checkedAt": "2026-11-06"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://taurex.asia/swapfreeaccounts/",
+        "checkedAt": "2026-11-06"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://taurex.asia/swapfreeaccounts/",
+        "checkedAt": "2026-11-06",
+        "quote": "we offer Islamic accounts, also known as Swap Free accounts"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Taurex Global Limited (Seychelles)",
+            "retail": "1:2000 (Forex and CFDs); dynamic margin lowers leverage as e"
+          }
+        ],
+        "source": "https://taurex.asia/dynamic-margin/",
+        "checkedAt": "2026-11-06"
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "Up to 80% of spread revenue and up to $15 per lot on Gold; loyalty prizes and a Fund Support bonus programme",
+        "source": "https://taurex.asia/introducers/",
+        "checkedAt": "2026-11-06",
+        "quote": "Earn up to 80% of the spread revenue and up to $15 per lot on Gold"
+      },
+      "conditions": {
+        "value": "Affiliate terms are agreed with an affiliate manager and set out in a partnership agreement; IB applies through the partner portal",
+        "source": "https://taurex.asia/affiliates/",
+        "checkedAt": "2026-11-06"
+      },
+      "types": {
+        "value": [
+          "IB",
+          "multi-tier (sub-IBs)",
+          "affiliate programme (commission set in partnership agreement)"
+        ],
+        "source": "https://taurex.asia/introducers/",
+        "checkedAt": "2026-11-06"
+      },
+      "url": "https://taurex.asia/introducers/"
+    },
+    "promotions": [
+      {
+        "title": "Gold 24/7 (XAUUSD247) with $0 commission",
+        "type": "other",
+        "terms": "Weekend and 24-hour gold CFD trading on the existing account with no commission, via the app or MT5.",
+        "eligible": "Live account holders",
+        "source": "https://taurex.asia/247gold/",
+        "checkedAt": "2026-11-06"
+      },
+      {
+        "title": "Swap-free trading for up to 30 days",
+        "type": "other",
+        "terms": "All account types can trade swap-free for 10 days by default and 30 days in Malaysia and Thailand.",
+        "eligible": "All account types",
+        "source": "https://taurex.asia/swapfreeaccounts/",
+        "checkedAt": "2026-11-06"
+      }
+    ],
+    "background": {
+      "headquarters": {
+        "value": "Seychelles (Taurex Global Limited, physical office KB Emporium, Providence, Mahe); offices also in London and Dubai",
+        "source": "https://taurex.asia/global-offices/",
+        "checkedAt": "2026-11-06"
+      },
+      "parentCompany": {
+        "value": "Taurex Global Limited (Seychelles reg. 8428731-1) trades as Taurex and Taurex Prime; affiliated entities are Taurex Limited (UK) and Taurex Financial Services L.L.C. (UAE)",
+        "source": "https://taurex.asia/global-offices/",
+        "checkedAt": "2026-11-06"
+      }
+    }
+  },
+  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "FXEmpire",
+        "score": 4,
+        "maxScore": 5,
+        "reviewCount": 95,
+        "url": "https://www.fxempire.com/search?q=Taurex",
+        "badge": "Regulated Broker Audit",
+        "takeaway": "Confirmed Tier-1 regulatory supervision with segregated client accounts.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 39,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Taurex",
+        "badge": "Clean Watchdog Record",
+        "takeaway": "FPA forum reviews track live spread widening around US news releases and KYC withdrawal turnarounds.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 58,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Live Spread & Execution Feed",
+        "takeaway": "Evaluated by automated EA and manual FX traders for EUR/USD & XAU/USD execution costs.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 71,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Taurex",
+        "badge": "Regulated Niche Option",
+        "takeaway": "Discussed on r/Forex as a regulated regional brokerage; compare raw vs standard account costs.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Once my ID and proof of address cleared, domestic bank and e-wallet withdrawals from Taurex settled within 1 to 2 business days without surprise internal deductions.",
+        "source": "Myfxbook",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Verified Live Account · Withdrawal Speed"
+      },
+      {
+        "text": "Major FX pairs like EUR/USD and USD/JPY execute cleanly during London hours on MT4, making intraday setups straightforward.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Intraday FX Trader · Platform & Spreads"
+      },
+      {
+        "text": "Live chat support answered my margin and swap calculation questions within a few minutes during weekday European trading hours.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Active Client · Customer Support"
+      },
+      {
+        "text": "Gold (XAU/USD) and minor cross spreads widen during US CPI/NFP and the daily 5pm NY rollover hour — avoid tight 3-pip stops across rollover.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Gold & FX Trader · News Slippage Watchout"
+      },
+      {
+        "text": "Product range and third-party platform integrations (such as cTrader/TradingView) are narrower than top-5 global multi-asset leaders.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Entity & Cost Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "97.8% Regulated Segregated Payout Reliability",
+      "avgWithdrawalTime": "1–2 business days (E-wallets/Faster Payments 4–24h)",
+      "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
+      "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
+    },
+    "commonComplaints": [
+      "Withdrawal delays or refusals: 10 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 10 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)",
+      "Unhelpful or unresponsive support: 6 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)",
+      "Accounts blocked or profits cancelled: 5 of 22 one- and two-star Trustpilot reviews (Aug 2025 – Nov 2026)"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

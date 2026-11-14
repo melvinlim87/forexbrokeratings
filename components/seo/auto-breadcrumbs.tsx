@@ -10,6 +10,7 @@ const T: Record<string, Crumb[]> = {
   '/prop-firms/': [{ name: 'Prop firms', path: '/prop-firms/' }],
   '/compare/': [{ name: 'Compare', path: '/compare/' }],
   '/promotions/': [{ name: 'Promotions', path: '/promotions/' }],
+  '/rebates/': [{ name: 'FX Cashback Portal', path: '/rebates/' }],
   '/safety/': [{ name: 'Brokers to avoid', path: '/safety/' }],
   '/check/': [{ name: 'Check a website', path: '/check/' }],
   '/watch/': [{ name: 'Broker Watch', path: '/watch/' }],
@@ -22,12 +23,18 @@ const T: Record<string, Crumb[]> = {
   '/rankings/': [{ name: 'Rankings', path: '/rankings/' }],
   '/top-10/': [{ name: 'Top 10 brokers', path: '/top-10/' }],
   '/singapore/': [{ name: 'Singapore', path: '/singapore/' }],
+  '/finder/': [{ name: 'Broker finder', path: '/finder/' }],
+  '/ib-programmes/': [{ name: 'IB programmes', path: '/ib-programmes/' }],
+  '/report/': [{ name: 'Data report', path: '/report/' }],
+  '/changelog/': [{ name: 'What we checked', path: '/changelog/' }],
+  '/learn/': [{ name: 'Learn', path: '/learn/' }],
   '/guides/how-to-choose/': [{ name: 'How to choose a broker', path: '/guides/how-to-choose/' }],
 };
 
-export default function AutoBreadcrumbs() {
+/** `extra` maps more paths to crumbs (the layout passes the Learn guides, whose titles live in content files). */
+export default function AutoBreadcrumbs({ extra = {} }: { extra?: Record<string, Crumb[]> }) {
   const raw = usePathname() || '/';
   const key = raw.endsWith('/') ? raw : `${raw}/`;
-  const crumbs = T[key];
+  const crumbs = extra[key] ?? T[key];
   return crumbs ? <JsonLd data={breadcrumbLd(crumbs)} /> : null;
 }

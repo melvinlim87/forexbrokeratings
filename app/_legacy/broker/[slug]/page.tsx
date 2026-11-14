@@ -633,7 +633,7 @@ export default function BrokerPage({ params }: { params: { slug: string } }) {
                   );
                 })}
               </div>
-              <div className="flex items-center gap-4 mt-4 pt-3 border-t border-gray-800 text-xs text-gray-500">
+              <div className="flex items-center gap-4 mt-4 pt-3 border-t border-gray-800 text-[13px] text-gray-500">
                 <span className="flex items-center gap-1"><span className="w-2 h-2 rounded-full bg-emerald-500" /> 9+ Excellent</span>
                 <span className="flex items-center gap-1"><span className="w-2 h-2 rounded-full bg-blue-500" /> 8+ Very Good</span>
                 <span className="flex items-center gap-1"><span className="w-2 h-2 rounded-full bg-yellow-500" /> 7+ Good</span>

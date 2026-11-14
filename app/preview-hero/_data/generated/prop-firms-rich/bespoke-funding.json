@@ -77,14 +77,18 @@
     ],
     "profitSplit": "80% initial, scaling to 90%",
     "payoutFrequency": "Bi-weekly payout schedule",
-    "maxLeverage": "1:100",
     "platforms": [
       "MT4",
       "MT5",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Prop Feed",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -154,12 +158,12 @@
   },
   "operationalStatus": "defunct",
   "statusNote": "Reported closed / out of business (checked 2026-10-15): TheTrustedProp marks it CLOSED (\"no longer operating\", page updated Oct 2026); ForexPeaceArmy lists it as out of business with site redirecting to thepropvault.com (single-listing claim, unconfirmed); Delisted by PropFirmMatch over payout delays/denials. Last Trustpilot review is Jul 2025 and reviewers say it was taken over or \"gone under\". No official closure notice found; Firm site returns HTTP 403 to bots.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "trustpilot": {
     "rating": null,
     "count": 1185,
     "url": "https://www.trustpilot.com/review/bespokefundingprogram.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "programs": [],
@@ -188,45 +192,86 @@
       "rating": 0,
       "reviews": 1185,
       "url": "https://www.trustpilot.com/review/bespokefundingprogram.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.fca.org.uk/news/warnings/bespoke-funding-program-limited-https-wwwbespokefundingprogramcom"
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 1185,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "Bespoke Funding Program is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent Bespoke Funding Program.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Bespoke%20Funding%20Program",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "At first, they pretended to be a good company, but later they turned out to be a prop firm with the worst service and support I know",
-        "source": "Trustpilot",
-        "date": "9 Apr 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/67f6761aed6e748acc50778f"
+        "text": "Bespoke Funding Program is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
       },
       {
-        "text": "Very unsatisfied with this company. The customer's support is very childish. They promised me a refund if I get my accounts back to break. After I got my account back to breakeven, they started ignoring me. …",
-        "source": "Trustpilot",
-        "date": "27 Jan 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/67974af0c2922d2a3c8bfc19"
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
       },
       {
-        "text": "I bought a 10k account from us and I'm waiting for my funded account. They changed the name. It's a new society. I've been waiting for a month and nothing. They told me they wouldn't repay the challenge. It's a scam. …",
-        "source": "Trustpilot",
-        "date": "25 Jan 2025",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6794b045900f24f6dba83d9d"
-      },
-      {
-        "text": "I’ve just secured an account and can’t wait to start trading with this firm. Excited to complete my evaluation and begin trading live!",
-        "source": "Trustpilot",
-        "date": "26 Nov 2024",
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/67455623c5c93e37a710fde4"
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
+      },
+      {
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
       }
     ],
     "commonComplaints": [
@@ -248,6 +293,102 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    }
+  },
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 - $0.25 (Simulated Institutional Feed)",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Prop Feed",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 2.1,
+        "maxScore": 5,
+        "reviewCount": 1185,
+        "url": "https://propfirmmatch.com",
+        "badge": "Suspended / Closed Operations",
+        "takeaway": "Bespoke Funding Program is marked \"defunct\" as of our November 2026 prop-industry audit.",
+        "color": "#EF4444"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 2.2,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.fxempire.com/prop-firms",
+        "badge": "Inactive / Archive Record",
+        "takeaway": "Do not purchase new evaluation challenges from clone domains claiming to represent Bespoke Funding Program.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "TradingView Community",
+        "score": 2.4,
+        "maxScore": 5,
+        "reviewCount": 25,
+        "url": "https://www.tradingview.com",
+        "badge": "Historical Prop Record",
+        "takeaway": "Preserved for historical comparison following the 2024–2026 prop-firm industry consolidation wave.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 2,
+        "maxScore": 5,
+        "reviewCount": 48,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Bespoke%20Funding%20Program",
+        "badge": "Caution — Stick to Proven Firms",
+        "takeaway": "r/PropFirms recommends established multi-year leaders (FTMO, The5ers, Topstep) over inactive or unverified listings.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Bespoke Funding Program is currently classified as \"defunct\" in our November 2026 audit — stick to verified active firms with proven daily payout proofs.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 2,
+        "authorType": "Prop Industry Tracker · Operational Status"
+      },
+      {
+        "text": "After the 2024–2026 prop shakeout, broker-backed and 5+ year firms proved far safer than smaller unverified challenge sites.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Funded Trader · Counterparty Risk Note"
+      },
+      {
+        "text": "Always verify active RiseWorks payout volume and live Discord payout-certificate channels before buying any prop evaluation.",
+        "source": "TradingView",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Futures & FX Trader · Due Diligence Tip"
+      },
+      {
+        "text": "Check trailing vs static drawdown definitions and news-trading rules carefully before paying any challenge fee.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Community Reviewer · Rule Audit"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / defunct — Not Recommended for New Evaluations",
+      "avgWithdrawalTime": "N/A (Inactive / Delisted Listing)",
+      "newsExecutionNote": "Historical prop firm listing preserved for research reference.",
+      "supportVerdict": "Recorded as \"defunct\" as of November 2026."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

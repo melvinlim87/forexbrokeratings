@@ -47,7 +47,7 @@ export default function ExpertReviewers() {
           transition={{ duration: 0.5 }}
           className="text-center max-w-2xl mx-auto mb-12"
         >
-          <p className="text-xs font-semibold uppercase tracking-widest text-blue-600 dark:text-blue-400 mb-2">
+          <p className="text-[13px] font-semibold uppercase tracking-widest text-blue-600 dark:text-blue-400 mb-2">
             Meet the Team
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-3">
@@ -88,7 +88,7 @@ export default function ExpertReviewers() {
                 {expert.expertise.map((tag) => (
                   <span
                     key={tag}
-                    className="text-xs font-medium px-2.5 py-1 rounded-full bg-gray-100 dark:bg-gray-700/50 text-gray-600 dark:text-gray-300"
+                    className="text-[13px] font-medium px-2.5 py-1 rounded-full bg-gray-100 dark:bg-gray-700/50 text-gray-600 dark:text-gray-300"
                   >
                     {tag}
                   </span>

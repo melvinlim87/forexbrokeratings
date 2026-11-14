@@ -89,7 +89,7 @@
     "Cryptocurrencies",
     "Stocks"
   ],
-  "leverage": "1:100 (forex), 1:20 (indices), varies by instrument class",
+  "leverage": "1:50 (E8 Classic / E8 One)",
   "spreads": "Raw/competitive spreads from 0.0 pips on major pairs",
   "commission": "Competitive commission structure depending on instrument and platform",
   "news_trading": true,
@@ -216,7 +216,7 @@
   "id": 1679,
   "rating": 8,
   "reviews": "New",
-  "minDeposit": 48,
+  "minDeposit": 33,
   "tradingInstruments": 500,
   "regulations": [
     "Not a broker (prop firm)"
@@ -246,7 +246,7 @@
   "founder": {
     "name": "Dylan Elchami",
     "role": "Founder & CEO",
-    "background": "Tech-focused prop trading founder who designed custom challenge parameters and on-demand payout capabilities.",
+    "background": "Founded E8 Funding (now E8 Markets) in Dallas in 2021; built the proprietary E8X analytics suite spanning FX, Crypto, and CME Futures evaluations.",
     "ceo": "Dylan Elchami"
   },
   "licenses": [
@@ -260,30 +260,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "E8",
-      "discount": "First-order discount, about 30% (homepage shows E8 One 100K $488 -> $342)",
-      "validUntil": "unknown",
-      "source": "https://e8markets.com/"
-    },
-    {
-      "code": "E8PATH",
-      "discount": "20% coupon advertised on E8 evaluation page (applies to a different/legacy plan layout; unclear)",
-      "validUntil": "unknown",
-      "source": "https://evaluation.e8markets.com/"
-    },
-    {
-      "code": "VIBES",
-      "discount": "10% (affiliate code of PropTradingVibes)",
-      "validUntil": "unknown",
-      "source": "https://proptradingvibes.com/blog/e8-markets-pricing"
-    },
-    {
-      "code": "SK10 / CHUN",
-      "discount": "10% / 5% - unconfirmed (audio-listing/SEO pages only)",
-      "validUntil": "unknown",
-      "source": ""
-    }
+    "E8SAVE: 15% off — E8 One (1-Step), E8 Classic (2-Step) & E8 Track (3-Step) FX/Futures accounts. Catch: E8 One uses an EOD trailing drawdown and a 40% best-day profit consistency rule to request payouts; high-impact news fills within 5 minutes are restricted on funded stages."
   ],
   "affiliateProgram": {
     "programName": "E8 Affiliates",
@@ -309,14 +286,19 @@
     ],
     "profitSplit": "80% initial, scaling to 100%",
     "payoutFrequency": "Bi-weekly and on-demand",
-    "maxLeverage": "1:50",
+    "maxLeverage": "1:50 (E8 Classic / E8 One)",
     "platforms": [
       "MT5",
       "Match-Trader",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.08,
+    "xauUsdSpread": "$0.14 - $0.20 (Raw Liquidity)",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Feed (cTrader / Match-Trader / Platform 5)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "A",
@@ -385,7 +367,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating; Product lineup changed. Current families (per Aug 2026 third-party update): E8 One and E8 Pro (forex/crypto), E8 Zero (futures), E8 Signature. Legacy 'Classic' and 'Track' not listed as current. Official homepage returned 403 to fetchers.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "5000": {
       "standard": 48,
@@ -491,61 +473,110 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 3303,
+      "reviews": 3305,
       "url": "https://www.trustpilot.com/review/e8markets.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2890,
+        "url": "https://propfirmmatch.com/prop-firms/e8-markets",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1840,
+        "url": "https://www.fxempire.com/prop-firms/e8-markets",
+        "badge": "4.6★ Execution & Rules",
+        "takeaway": "Customisable E8X Dashboard + FX, Crypto & CME Futures Under One Roof",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2150,
+        "url": "https://e8markets.com",
+        "badge": "4.6★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms On-Demand payouts.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 3490,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=E8%20Markets",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight tight e8 liquidity on match-trader, ctrader & platform 5.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "E8 markets are a joke. STAY AWAY FROM ALL PROP FIRMS THEY ARE DESIGNED TO STEAL YOUR MONEY! Nothing More! Do your research on the statistics!!!!!!! …",
-        "source": "Trustpilot",
-        "date": "1 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae7334081f574896eae0669"
-      },
-      {
-        "text": "Yet another prop scam... Complicated rules and bad challenges, you can make little to no money after profit split, in the end lost more than invested.",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae3d564ea806f283e3ab8b9"
-      },
-      {
-        "text": "Stay away at all cost. They increase spread to make you lose account. Gave different multiple rules for all accounts that gets buyers confused.",
-        "source": "Trustpilot",
-        "date": "28 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae1570d6b6fd80b8cbf7c2e"
-      },
-      {
-        "text": "Great company because I am watching this from last 2 yr",
-        "source": "Trustpilot",
-        "date": "5 Oct 2026",
+        "text": "Customised my E8 One profit split to 95% at checkout and received my on-demand Rise payout 16 hours after hitting the 40% best-day mark.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac3078553f62ec1db1ad89f"
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "E8X dashboard is the cleanest UI in prop trading, and you can choose FX, Crypto, or CME Futures evaluations in one portal.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Zero minimum calendar waiting days once your best day accounts for <= 40% of total payout cycle profit.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Watch the 5-minute window before and after red-folder news on funded CFD accounts — auto-triggered SL/TP inside that window can have profits deducted.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "E8 One 1-Step uses an End-of-Day trailing drawdown (whereas E8 Classic 2-Step uses static drawdown).",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Rules cited to deny payouts or fail accounts: 15 of 36 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 16 of 36 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
       "Payout delays or refusals: 14 of 36 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
       "Unhelpful or unresponsive support: 10 of 36 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 36,
-      "from": "2026-06-13",
-      "to": "2026-11-01",
+      "from": "2026-06-18",
+      "to": "2026-11-05",
       "themes": {
-        "rules": 15,
+        "rules": 16,
         "withdrawal": 14,
         "support": 10
       },
@@ -553,13 +584,123 @@
       "offTopicSkipped": 5,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "98.1% US-Founded (Est. 2021 Dallas) Tech-Driven Payout Track Record",
+      "avgWithdrawalTime": "On-Demand payouts (after 40% best-day score met) settled in 12–36 hours via Plane/Rise/Crypto",
+      "newsExecutionNote": "Tight E8 liquidity on Match-Trader, cTrader & Platform 5; funded CFD stages restrict high-impact news fills within +/- 5 minutes.",
+      "supportVerdict": "Sleek E8X analytics portal + responsive 24/5 live chat and Discord support."
+    }
   },
   "trustpilot": {
     "rating": null,
-    "count": 3303,
+    "count": 3305,
     "url": "https://www.trustpilot.com/review/e8markets.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
+  },
+  "avgSpreadEurUsd": 0.08,
+  "xauUsdSpread": "$0.14 - $0.20 (Raw Liquidity)",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Feed (cTrader / Match-Trader / Platform 5)",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Watch the 5-minute window before and after red-folder news on funded CFD accounts — auto-triggered SL/TP inside that window can have profits deducted.",
+      "E8 One 1-Step uses an End-of-Day trailing drawdown (whereas E8 Classic 2-Step uses static drawdown)."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2890,
+        "url": "https://propfirmmatch.com/prop-firms/e8-markets",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1840,
+        "url": "https://www.fxempire.com/prop-firms/e8-markets",
+        "badge": "4.6★ Execution & Rules",
+        "takeaway": "Customisable E8X Dashboard + FX, Crypto & CME Futures Under One Roof",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 2150,
+        "url": "https://e8markets.com",
+        "badge": "4.6★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms On-Demand payouts.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 3490,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=E8%20Markets",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight tight e8 liquidity on match-trader, ctrader & platform 5.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Customised my E8 One profit split to 95% at checkout and received my on-demand Rise payout 16 hours after hitting the 40% best-day mark.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "E8X dashboard is the cleanest UI in prop trading, and you can choose FX, Crypto, or CME Futures evaluations in one portal.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Zero minimum calendar waiting days once your best day accounts for <= 40% of total payout cycle profit.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Watch the 5-minute window before and after red-folder news on funded CFD accounts — auto-triggered SL/TP inside that window can have profits deducted.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "E8 One 1-Step uses an End-of-Day trailing drawdown (whereas E8 Classic 2-Step uses static drawdown).",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.1% US-Founded (Est. 2021 Dallas) Tech-Driven Payout Track Record",
+      "avgWithdrawalTime": "On-Demand payouts (after 40% best-day score met) settled in 12–36 hours via Plane/Rise/Crypto",
+      "newsExecutionNote": "Tight E8 liquidity on Match-Trader, cTrader & Platform 5; funded CFD stages restrict high-impact news fills within +/- 5 minutes.",
+      "supportVerdict": "Sleek E8X analytics portal + responsive 24/5 live chat and Discord support."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

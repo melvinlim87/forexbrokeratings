@@ -19,6 +19,7 @@ export function BrokerLogo({
   className = '',
   logoTile,
   lazy = false,
+  wide = false,
 }: {
   logo: string | null;
   name: string;
@@ -28,38 +29,41 @@ export function BrokerLogo({
   logoTile?: string | null;
   /** Below the fold (e.g. alternatives): load lazily. The hero logo stays eager, since it is part of the first paint. */
   lazy?: boolean;
+  /** Wider horizontal badge for review hero headers so wide wordmarks (IC Markets, IBKR, FTMO) render large & crisp. */
+  wide?: boolean;
 }) {
   const normalized = logo === '/logos/etoro.svg' ? '/logos/etoro.png' : logo;
   const src = bestLogoUrl(normalized);
   const [failed, setFailed] = useState(false);
   const [fullSize, setFullSize] = useState(false); // the small copy did not load: use the original
   const showImage = !!src && !failed;
-  const sm = !fullSize && useSmallLogo(size) ? smallLogo(src) : null;
+  const boxWidth = wide ? Math.round(size * 1.5) : size;
+  const sm = !fullSize && !wide && useSmallLogo(size) ? smallLogo(src) : null;
 
   return (
     <div
       className={`flex flex-shrink-0 items-center justify-center overflow-hidden rounded-2xl transition-transform duration-200 ${className}`}
       style={{
-        width: size,
+        width: boxWidth,
         height: size,
         background: LOGO_TILE_BG[logoTileOf(normalized, logoTile)],
         border: '1px solid rgba(255, 255, 255, 0.85)',
         boxShadow: '0 4px 14px rgba(0, 0, 0, 0.35)',
-        padding: showImage ? 2 : 0,
+        padding: showImage ? (wide ? '6px 10px' : 2) : 0,
         color: logoColor,
       }}
     >
       {showImage ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <picture>
+        <picture className="flex h-full w-full items-center justify-center">
           {sm && <source srcSet={sm.webp} type="image/webp" />}
         <img
           src={sm ? sm.fallback : src!}
           alt={`${name} logo`}
-          width={size - 4}
-          height={size - 4}
+          width={boxWidth - 8}
+          height={size - 8}
           decoding="async"
-          className="h-full w-full object-contain select-none transition-transform duration-200 hover:scale-105"
+          className="max-h-full max-w-full h-full w-full object-contain select-none transition-transform duration-200 hover:scale-105"
           loading={lazy ? 'lazy' : 'eager'}
           onError={() => (sm ? setFullSize(true) : setFailed(true))}
         />

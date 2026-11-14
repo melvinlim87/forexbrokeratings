@@ -115,7 +115,17 @@ function Verdict({ r }: { r: Result }) {
           {notices.length ? `A regulator has warned about this site in a country where ${f.name} isn't authorised:` : 'Make sure the address bar shows exactly this domain, not a variation of it.'}
         </p>
         {notices.length ? <WarningLines list={notices} /> : null}
-        <Link href={reviewHref(f)} className="atl-btn mt-4">{f.name} review</Link>
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <Link href={reviewHref(f)} className="atl-btn">{f.name} review</Link>
+          {!risky && (
+            <Link
+              href={`${reviewHref(f)}#cashback`}
+              className="inline-flex min-h-[42px] items-center justify-center rounded-[10px] border border-[rgba(0,224,164,0.42)] bg-[rgba(0,224,164,0.12)] px-4 py-2 text-[14px] font-semibold text-atl-mint transition-colors hover:bg-[rgba(0,224,164,0.2)]"
+            >
+              Calculate {f.name} {f.kind === 'prop' ? 'Challenge' : 'IB'} Cashback →
+            </Link>
+          )}
+        </div>
       </div>
     );
   }

@@ -11,6 +11,7 @@
 
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
+import { brokerPath, firmPath } from '@/lib/routes';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUp, Mic, MicOff, Volume2, VolumeX, X } from 'lucide-react';
 import { AtlasBlock } from './AtlasBlocks';
@@ -204,19 +205,21 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
         <aside aria-label="Live alerts" className="order-3 lg:order-1 lg:pt-16">
           <h2 className="mb-3 flex items-center justify-between text-[13px] font-semibold text-atl-ice">
             Live alerts
-            <Link href="/watch/" className="atl-link text-[12px] font-normal">All</Link>
+            <Link href="/watch/" className="atl-link text-[13px] font-normal">All</Link>
           </h2>
           <ol className="space-y-3">
             {alerts.slice(0, 6).map((a) => (
               <li key={a.slug}>
-                <button type="button" onClick={() => submit(`Tell me about ${a.name}`)} className="group w-full text-left">
+                {/* An alert opens the firm's review when we have one; otherwise Broker Watch, which lists the event with its
+                    source. (Asking Atlas dead-ended for firms outside its index, such as news-only names.) */}
+                <Link href={brokerPath(a.slug) ?? firmPath(a.slug) ?? '/watch/'} className="group block w-full rounded-md text-left">
                   <span className="flex items-center gap-2 text-[14px] font-semibold text-atl-ice group-hover:text-atl-arc">
                     <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${ALERT_TONE[a.status] ?? 'bg-atl-arc'}`} aria-hidden />
                     {a.name}
-                    <span className="tnum ml-auto text-[12px] font-normal text-atl-steel">{a.when}</span>
+                    <span className="tnum ml-auto text-[13px] font-normal text-atl-steel">{a.when}</span>
                   </span>
                   <span className="mt-0.5 block pl-3.5 text-[13px] leading-snug text-atl-steel">{a.headline}</span>
-                </button>
+                </Link>
               </li>
             ))}
           </ol>
@@ -281,7 +284,7 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
               {q && (
                 <button type="button" onClick={() => setQ('')} aria-label="Clear" className="atl-icon-btn"><X className="h-4 w-4" /></button>
               )}
-              <kbd className="hidden rounded border border-atl-line px-1.5 py-0.5 text-[12px] text-atl-steel md:inline">Ctrl K</kbd>
+              <kbd className="hidden rounded border border-atl-line px-1.5 py-0.5 text-[13px] text-atl-steel md:inline">Ctrl K</kbd>
               <button type="submit" aria-label="Ask" className="atl-send" disabled={!q.trim()}>
                 <ArrowUp className="h-5 w-5" />
               </button>
@@ -299,7 +302,7 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
         <aside aria-label="Registry status" className="order-2 lg:order-3 lg:pt-16">
           <h2 className="mb-3 flex items-center justify-between text-[13px] font-semibold text-atl-ice">
             Registry
-            <button type="button" onClick={toggleVoiceOut} aria-pressed={voiceOut} className="atl-link inline-flex items-center gap-1 text-[12px] font-normal">
+            <button type="button" onClick={toggleVoiceOut} aria-pressed={voiceOut} className="atl-link inline-flex items-center gap-1 text-[13px] font-normal">
               {voiceOut ? <Volume2 className="h-3.5 w-3.5" /> : <VolumeX className="h-3.5 w-3.5" />}
               {voiceOut ? 'Voice replies on' : 'Voice replies off'}
             </button>
@@ -313,12 +316,12 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
               ['Active regulator warnings', counts.warnings.toLocaleString()],
             ].map(([label, value]) => (
               <div key={label} className="border-l border-atl-line pl-3">
-                <dt className="text-[12px] text-atl-steel">{label}</dt>
+                <dt className="text-[13px] text-atl-steel">{label}</dt>
                 <dd className="tnum font-display text-[26px] font-semibold leading-tight text-atl-ice">{value}</dd>
               </div>
             ))}
           </dl>
-          <p className="mt-4 text-[12px] leading-relaxed text-atl-steel">
+          <p className="mt-4 text-[13px] leading-relaxed text-atl-steel">
             Atlas only answers from this registry. It doesn&apos;t browse the web or give financial advice.
           </p>
         </aside>

@@ -7,6 +7,8 @@ export interface Article {
   content: string;
   /** True for a draft (`draft: true` in the frontmatter): hidden from the production build until it is approved. */
   draft: boolean;
+  readTime?: string;
+  tags?: string[];
 }
 
 function slugify(filename: string): string {
@@ -30,24 +32,51 @@ function parseFrontmatter(content: string): { meta: Record<string, string>; body
   return { meta, body: content.slice(match[0].length) };
 }
 
+export function parseTags(raw?: string): string[] {
+  if (!raw) return [];
+  const trimmed = raw.trim();
+  if (!trimmed) return [];
+  if (trimmed.startsWith('[') && trimmed.endsWith(']')) {
+    try {
+      const parsed = JSON.parse(trimmed);
+      if (Array.isArray(parsed)) return parsed.map(x => String(x).trim()).filter(Boolean);
+    } catch {
+      return trimmed
+        .slice(1, -1)
+        .split(',')
+        .map(s => s.trim().replace(/^['"]|['"]$/g, ''))
+        .filter(Boolean);
+    }
+  }
+  return trimmed
+    .split(',')
+    .map(s => s.trim().replace(/^['"]|['"]$/g, ''))
+    .filter(Boolean);
+}
+
+export function calculateReadTime(markdownBody: string): string {
+  const plain = markdownBody
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/[#>*|`_\-\[\]()]/g, ' ')
+    .trim();
+  const words = plain ? plain.split(/\s+/).length : 0;
+  const minutes = Math.max(1, Math.round(words / 220));
+  return `${minutes} min read`;
+}
+
 function extractExcerpt(content: string): string {
+  const { meta, body } = parseFrontmatter(content);
   // 1. Try YAML frontmatter description field
-  const frontmatterMatch = content.match(/^---\s*\n([\s\S]*?)\n---/);
-  if (frontmatterMatch) {
-    const yaml = frontmatterMatch[1];
-    const descMatch = yaml.match(/^description:\s*["'](.+?)["']\s*$/m);
-    if (descMatch) return descMatch[1].replace(/\\"/g, '"').trim();
+  if (meta.description && meta.description.trim()) {
+    return meta.description.trim();
   }
 
   // 2. Try inline Meta Description bold pattern (old format)
-  const metaMatch = content.match(/\*\*Meta Description:\*\*\s*(.+?)(?:\n|$)/);
+  const metaMatch = content.match(/\*\*Meta Description:\*\*\s*(.+?)(?:\r?\n|$)/);
   if (metaMatch) return metaMatch[1].trim();
 
   // 3. Fallback: get the first paragraph after the title/frontmatter
-  const bodyContent = frontmatterMatch
-    ? content.slice(frontmatterMatch[0].length)
-    : content;
-  const lines = bodyContent.split('\n').filter(l => l.trim());
+  const lines = body.split(/\r?\n/).filter(l => l.trim());
   for (const line of lines) {
     if (line.startsWith('#')) continue;
     if (line.startsWith('---')) continue;
@@ -61,19 +90,40 @@ function extractExcerpt(content: string): string {
 function extractTitle(content: string, fallback: string): string {
   const { meta, body } = parseFrontmatter(content);
   if (meta.title) return meta.title;
-  const match = body.match(/^\s*#\s+(.+?)(?:\n|$)/);
+  const match = body.match(/^\s*#\s+(.+?)(?:\r?\n|$)/);
   if (match) return match[1].trim();
   return fallback.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
 }
 
-function categorize(slug: string): string {
+export function categorize(slug: string): string {
+  if (slug.includes('prop-firm')) return 'Prop Trading';
+  if (slug.includes('verify-forex-broker') || slug.includes('-licence') || slug.includes('-scam')) return 'Trader Safety';
+  if (slug.includes('cashback') || slug.includes('rebate')) return 'Trading Strategy';
+  if (
+    slug.includes('nvidia') ||
+    slug.includes('xauusd') ||
+    slug.includes('central-bank') ||
+    slug.includes('fomc') ||
+    slug.includes('cpi-inflation')
+  ) {
+    return 'Market Intelligence';
+  }
   if (slug.includes('-vs-') || slug.includes('-comparison')) return 'Comparison';
-  if (slug.includes('best-forex-brokers')) return 'Rankings';
+  if (slug.includes('best-forex-brokers') || (slug.startsWith('best-') && slug.includes('brokers'))) return 'Rankings';
   return 'Broker Reviews';
 }
 
 // Frontmatter categories that are taken as written; every other article keeps the category derived from its slug.
-const FRONTMATTER_CATEGORIES = new Set(['Market news']);
+export const FRONTMATTER_CATEGORIES = new Set([
+  'Market Intelligence',
+  'Trading Strategy',
+  'Trader Safety',
+  'Prop Trading',
+  'Market news',
+  'Broker Reviews',
+  'Comparison',
+  'Rankings',
+]);
 const DEFAULT_DATE = '2026-03-28';
 
 import fs from 'fs';
@@ -99,7 +149,7 @@ export function getArticleSlugs(): string[] {
     const files = fs.readdirSync(ARTICLES_DIR);
     return files
       .filter(f => f.endsWith('.md'))
-      .map(f => f.replace(/\.md$/, ''))
+      .map(f => slugify(f))
       .filter(slug => INCLUDE_DRAFTS || !isDraft(readArticleFile(slug)));
   } catch {
     return [];
@@ -107,7 +157,8 @@ export function getArticleSlugs(): string[] {
 }
 
 function metaFrom(slug: string, content: string): Omit<Article, 'content'> {
-  const { meta } = parseFrontmatter(content);
+  const { meta, body } = parseFrontmatter(content);
+  const tags = parseTags(meta.tags);
   return {
     slug,
     title: extractTitle(content, slug),
@@ -115,6 +166,8 @@ function metaFrom(slug: string, content: string): Omit<Article, 'content'> {
     date: /^\d{4}-\d{2}-\d{2}$/.test(meta.date ?? '') ? meta.date : DEFAULT_DATE,
     category: FRONTMATTER_CATEGORIES.has(meta.category) ? meta.category : categorize(slug),
     draft: isDraft(content),
+    readTime: meta.readTime?.trim() || calculateReadTime(body),
+    ...(tags.length > 0 ? { tags } : {}),
   };
 }
 
@@ -131,12 +184,15 @@ export function getArticleMeta(slug: string): Omit<Article, 'content'> {
       date: DEFAULT_DATE,
       category: categorize(slugClean),
       draft: false,
+      readTime: '10 min read',
     };
   }
 }
 
 export function getAllArticleMeta(): Omit<Article, 'content'>[] {
-  return getArticleSlugs().map(slug => getArticleMeta(slug));
+  return getArticleSlugs()
+    .map(slug => getArticleMeta(slug))
+    .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
 export async function getArticleBySlug(slug: string): Promise<Article> {

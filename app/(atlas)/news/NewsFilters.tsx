@@ -64,6 +64,13 @@ export default function NewsFilters({ rows, regions, categories }: { rows: Row[]
         </div>
       </div>
       <p className="tnum mt-4 text-[13.5px] text-atl-steel" aria-live="polite">{shown} {shown === 1 ? 'item' : 'items'} shown</p>
+      {shown === 0 && (
+        <div className="atl-panel mt-3 p-5 text-center">
+          <p className="text-[15px] text-atl-ice">Nothing matches these filters.</p>
+          <p className="mt-1 text-[13.5px] text-atl-steel">Try another region or category, or include lower-impact items.</p>
+          <button type="button" onClick={() => { setRegion(''); setCategory(''); setImpact('all'); }} className="atl-btn mt-4">Show everything</button>
+        </div>
+      )}
     </div>
   );
 }

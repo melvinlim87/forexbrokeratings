@@ -79,10 +79,10 @@ export function LiveOffers() {
               <li key={b.slug} className="py-3">
                 <div className="flex items-baseline justify-between gap-3">
                   {b.page ? <Link href={(brokerPath(b.slug) ?? '/brokers/')} className="text-[15px] font-semibold text-atl-ice hover:underline">{b.name}</Link> : <span className="text-[15px] font-semibold text-atl-ice">{b.name}</span>}
-                  <span className={`shrink-0 text-[12.5px] ${p.type === 'deposit-bonus' || p.type === 'no-deposit' ? 'text-atl-amber' : 'text-atl-steel'}`}>{TYPE[p.type] ?? 'Offer'}{p.until ? `, ends ${short(p.until)}` : ''}</span>
+                  <span className={`shrink-0 text-[13px] ${p.type === 'deposit-bonus' || p.type === 'no-deposit' ? 'text-atl-amber' : 'text-atl-steel'}`}>{TYPE[p.type] ?? 'Offer'}{p.until ? `, ends ${short(p.until)}` : ''}</span>
                 </div>
                 <p className="mt-0.5 truncate text-[13.5px] text-[#C3D0DE]">{p.title}</p>
-                <p className="truncate text-[12.5px] text-atl-steel">{p.eligibility}</p>
+                <p className="truncate text-[13px] text-atl-steel">{p.eligibility}</p>
               </li>
             ))}
           </ul>
@@ -118,10 +118,10 @@ export function AvoidShelf() {
             <li key={b.slug} className="atl-panel flex flex-col p-4">
               <div className="flex items-baseline justify-between gap-3">
                 <span className="text-[16px] font-semibold text-atl-ice">{b.name}</span>
-                <span className="rounded-md border border-atl-red/50 bg-atl-red/[0.08] px-2 py-0.5 text-[12px] font-semibold text-atl-red">Avoid</span>
+                <span className="rounded-md border border-atl-red/50 bg-atl-red/[0.08] px-2 py-0.5 text-[13px] font-semibold text-atl-red">Avoid</span>
               </div>
               <p className="mt-2 line-clamp-4 text-[14px] leading-relaxed text-[#C3D0DE]">{b.one}</p>
-              {e && <p className="mt-auto pt-3 text-[12.5px] text-atl-steel">{EV[e.type] ?? 'Evidence'}{/^\d{4}/.test(e.date) ? `, ${e.date.slice(0, 4)}` : ''}</p>}
+              {e && <p className="mt-auto pt-3 text-[13px] text-atl-steel">{EV[e.type] ?? 'Evidence'}{/^\d{4}/.test(e.date) ? `, ${e.date.slice(0, 4)}` : ''}</p>}
             </li>
           );
         })}

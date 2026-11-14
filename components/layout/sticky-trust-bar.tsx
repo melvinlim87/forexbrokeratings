@@ -47,19 +47,19 @@ export default function StickyTrustBar() {
             <div className="flex items-center justify-between h-11">
               {/* Trust stats */}
               <div className="hidden md:flex items-center gap-6">
-                <div className="flex items-center gap-1.5 text-xs">
+                <div className="flex items-center gap-1.5 text-[13px]">
                   <Users className="h-3.5 w-3.5 text-blue-500" />
                   <span className="text-gray-600 dark:text-gray-300">
                     <strong className="text-gray-900 dark:text-white">{siteStats.activeBrokerCount}+</strong> brokers reviewed
                   </span>
                 </div>
-                <div className="flex items-center gap-1.5 text-xs">
+                <div className="flex items-center gap-1.5 text-[13px]">
                   <Award className="h-3.5 w-3.5 text-amber-500" />
                   <span className="text-gray-600 dark:text-gray-300">
                     Licences re-checked <strong className="text-gray-900 dark:text-white">{siteStats.checkedLabel}</strong>
                   </span>
                 </div>
-                <div className="flex items-center gap-1.5 text-xs">
+                <div className="flex items-center gap-1.5 text-[13px]">
                   <ShieldCheck className="h-3.5 w-3.5 text-emerald-500" />
                   <span className="text-gray-600 dark:text-gray-300">
                     Closed &amp; flagged firms <strong className="text-gray-900 dark:text-white">removed</strong>
@@ -68,7 +68,7 @@ export default function StickyTrustBar() {
               </div>
 
               {/* Mobile: just show count */}
-              <div className="md:hidden flex items-center gap-1.5 text-xs">
+              <div className="md:hidden flex items-center gap-1.5 text-[13px]">
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-500" />
                 <span className="text-gray-600 dark:text-gray-300">
                   Licences re-checked <strong className="text-gray-900 dark:text-white">{siteStats.checkedLabel}</strong>
@@ -79,14 +79,14 @@ export default function StickyTrustBar() {
               <div className="flex items-center gap-3">
                 <Link
                   href="/methodology"
-                  className="flex items-center gap-1 text-xs font-medium text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
+                  className="flex items-center gap-1 text-[13px] font-medium text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
                 >
                   How We Rate
                   <ArrowRight className="h-3 w-3" />
                 </Link>
                 <Link
                   href="/#quick-compare"
-                  className="hidden sm:flex items-center gap-1 text-xs font-semibold text-white bg-blue-600 hover:bg-blue-700 px-3 py-1.5 rounded-full transition-colors shadow-sm"
+                  className="hidden sm:flex items-center gap-1 text-[13px] font-semibold text-white bg-blue-600 hover:bg-blue-700 px-3 py-1.5 rounded-full transition-colors shadow-sm"
                 >
                   Find Your Broker
                   <ArrowRight className="h-3 w-3" />

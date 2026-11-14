@@ -100,7 +100,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                   className="flex-1 bg-transparent text-gray-900 dark:text-white placeholder:text-gray-400 outline-none text-base"
                   autoComplete="off"
                 />
-                <kbd className="hidden sm:inline-flex items-center gap-1 px-2 py-1 text-xs font-medium text-gray-500 bg-gray-100 dark:bg-gray-800 dark:text-gray-400 rounded border border-gray-200 dark:border-gray-700">
+                <kbd className="hidden sm:inline-flex items-center gap-1 px-2 py-1 text-[13px] font-medium text-gray-500 bg-gray-100 dark:bg-gray-800 dark:text-gray-400 rounded border border-gray-200 dark:border-gray-700">
                   ESC
                 </kbd>
                 <button
@@ -116,7 +116,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                 {/* No query — show popular searches */}
                 {query.length < 2 && (
                   <div className="p-4">
-                    <div className="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-3">
+                    <div className="text-[13px] uppercase tracking-wider text-gray-400 font-semibold mb-3">
                       Quick Links
                     </div>
                     <div className="space-y-1">
@@ -138,7 +138,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                       ))}
                     </div>
 
-                    <div className="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-3 mt-5">
+                    <div className="text-[13px] uppercase tracking-wider text-gray-400 font-semibold mb-3 mt-5">
                       Popular Brokers
                     </div>
                     <div className="space-y-1">
@@ -163,9 +163,9 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                             <div className="text-sm font-medium text-gray-900 dark:text-white truncate">
                               {broker.name}
                             </div>
-                            <div className="text-xs text-gray-500 truncate">{broker.bestFor}</div>
+                            <div className="text-[13px] text-gray-500 truncate">{broker.bestFor}</div>
                           </div>
-                          <div className="flex items-center gap-1 text-xs">
+                          <div className="flex items-center gap-1 text-[13px]">
                             <Star className="h-3 w-3 text-amber-400 fill-amber-400" />
                             <span className="font-medium text-gray-700 dark:text-gray-300">
                               {broker.rating}
@@ -186,13 +186,13 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                         <p className="text-sm text-gray-500">
                           No brokers found for "{query}"
                         </p>
-                        <p className="text-xs text-gray-400 mt-1">
+                        <p className="text-[13px] text-gray-400 mt-1">
                           Try searching by name, regulation, or feature
                         </p>
                       </div>
                     ) : (
                       <>
-                        <div className="px-3 py-1.5 text-xs uppercase tracking-wider text-gray-400 font-semibold">
+                        <div className="px-3 py-1.5 text-[13px] uppercase tracking-wider text-gray-400 font-semibold">
                           {filteredBrokers.length} result{filteredBrokers.length !== 1 ? 's' : ''}
                         </div>
                         {filteredBrokers.slice(0, 8).map((broker, i) => (
@@ -220,12 +220,12 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                               <div className="text-sm font-medium text-gray-900 dark:text-white truncate">
                                 {broker.name}
                               </div>
-                              <div className="text-xs text-gray-500 truncate">
+                              <div className="text-[13px] text-gray-500 truncate">
                                 {broker.bestFor} · {broker.regulations.slice(0, 2).join(', ')}
                               </div>
                             </div>
                             <div className="flex items-center gap-1.5">
-                              <span className="text-xs bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-1.5 py-0.5 rounded font-medium">
+                              <span className="text-[13px] bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-1.5 py-0.5 rounded font-medium">
                                 {broker.rating}/10
                               </span>
                             </div>
@@ -239,7 +239,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
 
               {/* Footer */}
               <div className="px-4 py-2.5 border-t border-gray-200 dark:border-gray-700 flex items-center justify-between">
-                <div className="flex items-center gap-3 text-xs text-gray-400">
+                <div className="flex items-center gap-3 text-[13px] text-gray-400">
                   <span className="flex items-center gap-1">
                     <kbd className="px-1.5 py-0.5 bg-gray-100 dark:bg-gray-800 rounded border border-gray-200 dark:border-gray-700">↑↓</kbd>
                     Navigate
@@ -252,7 +252,7 @@ export default function SearchOverlay({ isOpen, onClose }: SearchOverlayProps) {
                 <Link
                   href="/brokers"
                   onClick={onClose}
-                  className="text-xs text-blue-600 dark:text-blue-400 hover:underline"
+                  className="text-[13px] text-blue-600 dark:text-blue-400 hover:underline"
                 >
                   View all brokers →
                 </Link>

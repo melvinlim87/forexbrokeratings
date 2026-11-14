@@ -47,9 +47,22 @@ export function PlatformBadge({ name }: { name: string }) {
 
 export function PlatformBadges({ platforms }: { platforms: string[] }) {
   if (!platforms?.length) return null;
+  const seen = new Set<string>();
+  const deduped = platforms.filter((p) => {
+    const lower = p.trim().toLowerCase();
+    const key =
+      lower === 'mt4' || lower === 'metatrader 4'
+        ? 'mt4'
+        : lower === 'mt5' || lower === 'metatrader 5'
+          ? 'mt5'
+          : lower;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
   return (
     <div className="flex flex-wrap gap-2">
-      {platforms.map((p) => (
+      {deduped.map((p) => (
         <PlatformBadge key={p} name={p} />
       ))}
     </div>

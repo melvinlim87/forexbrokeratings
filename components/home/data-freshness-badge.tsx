@@ -28,11 +28,11 @@ export default function DataFreshnessBadge() {
           <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
         </span>
         <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
-        <span className="text-xs font-medium text-emerald-700 dark:text-emerald-300">
+        <span className="text-[13px] font-medium text-emerald-700 dark:text-emerald-300">
           All broker data verified {month} {year}
         </span>
       </div>
-      <div className="hidden sm:flex items-center gap-1.5 text-xs text-gray-400 dark:text-gray-500">
+      <div className="hidden sm:flex items-center gap-1.5 text-[13px] text-gray-400 dark:text-gray-500">
         <Clock className="h-3 w-3" />
         <span>Updated quarterly</span>
       </div>

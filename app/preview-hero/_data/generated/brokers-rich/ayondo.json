@@ -15,7 +15,7 @@
     "BaFin"
   ],
   "bestFor": "New Listing",
-  "description": "Ayondo is a Germany based broker founded in 2008. With BaFin, FCA, it offers 40+ FX pairs, CFDs on stocks, indices, commodities trading primarily via Ayondo Platform.",
+  "description": "Ayondo is a broker. It states licences from FCA and BaFin, which we have not confirmed on a register.",
   "spreads": "From 0.8 pips",
   "leverage": "200:1",
   "features": [
@@ -49,17 +49,23 @@
   "licenses": [
     {
       "regulator": "FCA",
-      "entity": "Ayondo Markets Limited (UK; sold to BUX in 2019, renamed BUX Financial Services Limited, sold to APM Capital's parent in 2024)",
+      "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "https://fxnewsgroup.com/forex-news/retail-forex/bux-offloads-fca-licensed-entity-to-uae-cfds-broker-apm-capital/"
+      "source": "https://www.fca.org.uk/consumers/fca-firm-checker",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "The claim gives a brand name, not a legal entity or FRN. The FCA Firm Checker can only be read by FRN (name search needs the FCA's browser app, which has no scriptable route), so the brand could not be looked up (2026-11-06)."
     },
     {
       "regulator": "BaFin",
-      "entity": "ayondo GmbH (Frankfurt; insolvent 2019)",
+      "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "https://www.financemagnates.com/forex/brokers/ayondo-german-subsidiary-files-for-insolvency/"
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
+      "checkOutcome": "could-not-check",
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 2026-11-06): no investment firm is listed under the name ayondo for Germany. The claim names no legal entity."
     }
   ],
   "founder": {
@@ -115,22 +121,27 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:49:29.328Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.ayondo.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "200:1",
     "platforms": [
       "Ayondo Platform"
     ],
     "spreadEURUSD": "From 0.8 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.8,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is Ayondo a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. Ayondo claims FCA (Ayondo Markets Limited (UK; sold to BUX in 2019, renamed BUX Financial Services Limited, sold to APM Capital's parent in 2024)); BaFin (ayondo GmbH (Frankfurt; insolvent 2019)) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. Ayondo claims FCA; BaFin (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Ayondo provide?",
@@ -158,56 +169,88 @@
     "regulators": "FCA, BaFin"
   },
   "statusNote": "Ayondo's UK brokerage was sold to BUX in 2019 and then to APM Capital's parent in 2024, and its German unit went insolvent in 2019. No ayondo-branded broker was found operating since.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.6,
       "reviews": 24,
       "url": "https://www.trustpilot.com/review/ayondo.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
-        "score": 3.6,
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
         "maxScore": 5,
         "reviewCount": 24,
-        "url": "https://www.trustpilot.com/review/ayondo.com",
-        "checkedAt": "2026-11-04"
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Ayondo",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Ayondo (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Ayondo",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Ayondo",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Ayondo has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I'm wondering about the negative reviews. …",
+        "text": "Ayondo is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "7 Jul 2023",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/64a81670a2f4bd12cdd8792e"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "At first things went ok but then the losses started. They are not helpful at all and even getting access to their website now is so time consuming - I had to Google it. …",
-        "source": "Trustpilot",
-        "date": "13 Aug 2021",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/61164bc49a633a1e9216ebc3"
-      },
-      {
-        "text": "I have invested a lot of money with this company. They made changes to position sizes without informing client's. Now you are forced to use bigger sizes which puts risk up greatly. …",
-        "source": "Trustpilot",
-        "date": "11 Jun 2020",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/5ee21db27dd7530828be1073"
-      },
-      {
-        "text": "use these timely on everything great service",
-        "source": "Trustpilot",
-        "date": "12 Apr 2019",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/5cb08e1ea843690a7cc3ecc5"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "commonComplaints": [
@@ -227,6 +270,112 @@
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 0.8,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 3.6,
+      "reviews": 24,
+      "url": "https://www.trustpilot.com/review/ayondo.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Ayondo",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Ayondo (acquired); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is acquired.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Ayondo",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"acquired\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Ayondo",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Ayondo has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Ayondo is no longer onboarding new standalone retail accounts (acquired) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

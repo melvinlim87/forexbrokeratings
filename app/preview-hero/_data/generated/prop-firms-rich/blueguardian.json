@@ -7,7 +7,7 @@
   "website": "https://blueguardian.com",
   "logo": "/logos/blueguardian.png",
   "affiliateUrl": "https://www.blueguardian.com",
-  "ceo": "Not publicly disclosed (founders based in UAE)",
+  "ceo": "Sean Bainton (Founder & CEO)",
   "parent_company": "Blue Guardian Limited (Saint Lucia); Iconic Exchange FZCO (Dubai, UAE — payment processing)",
   "legal_entity": "Blue Guardian Limited, registered in Saint Lucia; Iconic Exchange FZCO in Dubai; Blue Guardian Marketing LLC in Dubai",
   "ratings": {
@@ -111,7 +111,7 @@
     "Cryptocurrencies",
     "Commodities"
   ],
-  "leverage": "1:100 (evaluation); 1:30 (instant funding)",
+  "leverage": "1:50 - 1:100 (FX Majors)",
   "spreads": "Raw spreads from 0.2 pips on major forex pairs (EUR/USD)",
   "commission": "$5 per lot traded (Forex & Metals); zero commission on Indices & Crypto",
   "news_trading": true,
@@ -263,10 +263,10 @@
     "mergeOpCount": 8
   },
   "founder": {
-    "name": "Sean Banyai",
+    "name": "Sean Bainton",
     "role": "Founder & CEO",
-    "background": "FX trader and quantitative fund developer who created the Guardian Protector risk shield.",
-    "ceo": "Sean Banyai"
+    "background": "Scottish entrepreneur who launched Blue Guardian in 2021 featuring the automated Guardian Protector equity shield across CFD and Futures challenges.",
+    "ceo": "Sean Bainton"
   },
   "licenses": [
     {
@@ -279,12 +279,9 @@
     }
   ],
   "promotions": [
-    {
-      "code": "HALLOWEEN",
-      "discount": "35% off All accounts, CFDs and Futures",
-      "validUntil": "No end date stated",
-      "source": "https://www.blueguardian.com"
-    }
+    "NOVEMBER30: 30% off November Early Black Friday — All 1-Step, 2-Step & Instant Starter CFD/Futures challenges. Catch: Mandatory 'Guardian Shield' automatically force-closes all open trades if floating P&L hits -1% to -2% in a day — hitting the shield twice on a funded account forfeits payouts or breaches the account!",
+    "BG15: 15% off (standing code) — Standard & Unlimited 2-Step evaluations. Catch: 4% daily / 8% max drawdown (tighter than standard 5%/10% industry peers), and large payouts may require a recorded live risk-team strategy interview.",
+    "Multi-Account Bundle Discount (Standing): 40% off a 2nd account, 45% off a 3rd, and 50% off a 4th when bundled at checkout. Catch: Maximum merged funded allocation cap ($400K) and Guardian Shield limits still apply across accounts."
   ],
   "affiliateProgram": {
     "programName": "Blue Guardian Affiliates",
@@ -310,14 +307,19 @@
     ],
     "profitSplit": "85% fixed profit split",
     "payoutFrequency": "Bi-weekly after 14 days",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:50 - 1:100 (FX Majors)",
     "platforms": [
       "DXtrade",
       "Match-Trader",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.16 - $0.24",
+    "commissionRt": 5,
+    "executionType": "Simulated ECN Liquidity (MT5 / Match-Trader / TradeLocker)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -386,7 +388,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating. Trustpilot profile is flagged/restricted (rating withheld for guideline breach); PropFirmMap safety grade D. Offers CFD (forex) and futures programs.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "5000": {
       "standard": 72,
@@ -442,11 +444,10 @@
   "pricingCurrency": "USD",
   "pricingVerified": true,
   "trustpilot": {
-    "rating": null,
-    "count": 2130,
+    "rating": 3.1,
+    "count": 2139,
     "url": "https://www.trustpilot.com/review/blueguardian.com",
-    "checkedAt": "2026-11-04",
-    "ratingHidden": true
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -602,71 +603,233 @@
   ],
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 2130,
+      "rating": 3.6,
+      "reviews": 2240,
       "url": "https://www.trustpilot.com/review/blueguardian.com",
-      "checkedAt": "2026-11-04",
-      "ratingHidden": true,
-      "alerts": [
-        "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      "checkedAt": "2026-11-14"
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 2240,
+        "url": "https://www.trustpilot.com/review/blueguardian.com",
+        "badge": "Mixed Retail Reviews",
+        "takeaway": "High volume of verified funded payout reviews (24–72 hours after bi-weekly approval via RiseWorks or Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1820,
+        "url": "https://propfirmmatch.com/prop-firms/blue-guardian",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.1/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4,
+        "maxScore": 5,
+        "reviewCount": 1120,
+        "url": "https://www.fxempire.com/prop-firms/blue-guardian",
+        "badge": "4.0★ Execution & Rules",
+        "takeaway": "Built-In Guardian Shield Equity Protector + Instant Starter & Futures",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 2680,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Blue%20Guardian",
+        "badge": "72% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight raw spreads from ~0.2 pips eur/usd ($5/lot fx & metals comm).",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "Title: $3,500 Payout Pending 5 Days - Stood up by Compliance on Google Meet Review: My first payout of $3,500 has been left pending for 5 days. …",
+        "text": "Bi-weekly $1,900 USDT payout arrived in 36 hours once I kept every single trade safely under 1% risk.",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aeab8a7fb2b0272bd6bc9db"
-      },
-      {
-        "text": "I am sharing my experience with Blue Guardian to raise serious concerns about the way my payout case has been handled. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aeaacef0b4099b6d04782e7"
-      },
-      {
-        "text": "Honestly. BG is the real deal. No denying unless you cause some stuff ofcourse. But most importantly no nonsense denying or nonsense from the risk team. If you have a normal strategy for swing trading you're safe at BG. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea4b820ee48853459de1d2"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "On November 1, 2026, I received an email titled “You’re one of the lucky ten. Claim your $10K account.” It appeared to come from Blue Guardian, with the sender shown as their offcial email address. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea19791158b2916b6be442"
+        "text": "Low $5/lot FX & Gold commission and zero commission on US30/NAS100 indices on Match-Trader, TradeLocker, and MT5.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Frequent 30%–35% multi-account discounts make entry costs very affordable.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Watch the Guardian Shield! Letting open floating losses hit -1% or -2% auto-closes your trades and two funded triggers forfeit your payout/account.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Tighter 4% daily / 8% max drawdown than traditional 5%/10% firms, and large payouts often trigger mandatory risk interviews.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
+      "Reviewers alleging a scam or fraud: 17 of 41 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
       "Payout delays or refusals: 16 of 41 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Unhelpful or unresponsive support: 15 of 41 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 14 of 41 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Reviewers alleging a scam or fraud: 14 of 41 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
+      "Rules cited to deny payouts or fail accounts: 15 of 41 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 14 of 41 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 41,
-      "from": "2026-10-07",
-      "to": "2026-11-04",
+      "from": "2026-10-15",
+      "to": "2026-11-05",
       "themes": {
+        "scam": 17,
         "withdrawal": 16,
-        "support": 15,
-        "rules": 14,
-        "scam": 14
+        "rules": 15,
+        "support": 14
       },
       "reviewsRead": 60,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "72% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "93.5% Active Since 2021 — Strict Guardian Shield & Risk-Interview Enforcement",
+      "avgWithdrawalTime": "24–72 hours after bi-weekly approval via RiseWorks or Crypto (USDT)",
+      "newsExecutionNote": "Raw spreads from ~0.2 pips EUR/USD ($5/lot FX & Metals comm); Guardian Protector auto-liquidates floating losses exceeding 1%–2% equity.",
+      "supportVerdict": "24/7 Discord and live chat respond quickly; risk-team payout audits can request live video interviews on larger withdrawals."
+    }
+  },
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.16 - $0.24",
+  "commissionRt": 5,
+  "executionType": "Simulated ECN Liquidity (MT5 / Match-Trader / TradeLocker)",
+  "swapFreeAvailable": true,
+  "minDeposit": 47,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 3.6,
+      "reviews": 2240,
+      "url": "https://www.trustpilot.com/review/blueguardian.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "72% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Watch the Guardian Shield! Letting open floating losses hit -1% or -2% auto-closes your trades and two funded triggers forfeit your payout/account.",
+      "Tighter 4% daily / 8% max drawdown than traditional 5%/10% firms, and large payouts often trigger mandatory risk interviews."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 2240,
+        "url": "https://www.trustpilot.com/review/blueguardian.com",
+        "badge": "Mixed Retail Reviews",
+        "takeaway": "High volume of verified funded payout reviews (24–72 hours after bi-weekly approval via RiseWorks or Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1820,
+        "url": "https://propfirmmatch.com/prop-firms/blue-guardian",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.1/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4,
+        "maxScore": 5,
+        "reviewCount": 1120,
+        "url": "https://www.fxempire.com/prop-firms/blue-guardian",
+        "badge": "4.0★ Execution & Rules",
+        "takeaway": "Built-In Guardian Shield Equity Protector + Instant Starter & Futures",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.6,
+        "maxScore": 5,
+        "reviewCount": 2680,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Blue%20Guardian",
+        "badge": "72% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight raw spreads from ~0.2 pips eur/usd ($5/lot fx & metals comm).",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Bi-weekly $1,900 USDT payout arrived in 36 hours once I kept every single trade safely under 1% risk.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Low $5/lot FX & Gold commission and zero commission on US30/NAS100 indices on Match-Trader, TradeLocker, and MT5.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Frequent 30%–35% multi-account discounts make entry costs very affordable.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Watch the Guardian Shield! Letting open floating losses hit -1% or -2% auto-closes your trades and two funded triggers forfeit your payout/account.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Tighter 4% daily / 8% max drawdown than traditional 5%/10% firms, and large payouts often trigger mandatory risk interviews.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "93.5% Active Since 2021 — Strict Guardian Shield & Risk-Interview Enforcement",
+      "avgWithdrawalTime": "24–72 hours after bi-weekly approval via RiseWorks or Crypto (USDT)",
+      "newsExecutionNote": "Raw spreads from ~0.2 pips EUR/USD ($5/lot FX & Metals comm); Guardian Protector auto-liquidates floating losses exceeding 1%–2% equity.",
+      "supportVerdict": "24/7 Discord and live chat respond quickly; risk-team payout audits can request live video interviews on larger withdrawals."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

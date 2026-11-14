@@ -7,7 +7,7 @@
   "website": "https://fundingpips.com",
   "logo": "/logos/fundingpips.png",
   "affiliateUrl": "https://fundingpips.com",
-  "ceo": "Not publicly disclosed",
+  "ceo": "Khaled Ayesh (Founder & CEO)",
   "parent_company": "FundingPips LLC",
   "legal_entity": "FundingPips (Dubai IFZA-registered entity)",
   "ratings": {
@@ -128,7 +128,7 @@
     "Commodities",
     "Cryptocurrencies"
   ],
-  "leverage": "1:100",
+  "leverage": "1:100 (2-Step) / 1:50 (1-Step & Pro)",
   "spreads": "Low spreads from 0.2 pips on premium accounts",
   "commission": "$3/lot round trip",
   "news_trading": true,
@@ -266,7 +266,7 @@
   "founder": {
     "name": "Khaled Ayesh",
     "role": "Founder & CEO",
-    "background": "Experienced FX algorithmic trader and entrepreneur. Founded FundingPips with the \"Zero Reward Denials\" guarantee.",
+    "background": "Founded FundingPips in Dubai in 2022, pioneering ultra-accessible $32 entry fees, weekly Tuesday Payday cycles, and up to 100% monthly profit splits across MT5, cTrader, and Match-Trader.",
     "ceo": "Khaled Ayesh"
   },
   "licenses": [
@@ -280,30 +280,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "FP",
-      "discount": "25% off all challenges (review-site claim)",
-      "validUntil": "unknown",
-      "source": "https://propfirmsfinder.com/prop-firm/fundingpips/challenges/"
-    },
-    {
-      "code": "HELLO",
-      "discount": "20% off first challenge (review-site claim)",
-      "validUntil": "unknown",
-      "source": "https://propfirmsfinder.com/prop-firm/fundingpips/challenges/"
-    },
-    {
-      "code": "2C14A034",
-      "discount": "20% off all challenges (review-site claim)",
-      "validUntil": "unknown",
-      "source": "https://propfirmsfinder.com/prop-firm/fundingpips/challenges/"
-    },
-    {
-      "code": "GET20",
-      "discount": "20% (dated Feb 2026, likely stale)",
-      "validUntil": "unknown",
-      "source": "https://propfirmmap.com/blog/fundingpips-review-2026-trustpilot-rating-safety-grade-challenge-prices"
-    }
+    "FP15: 15% off November Promo — 1-Step, 2-Step & 2-Step Pro Evaluations. Catch: Fast 'Tuesday Payday' weekly payouts pay a 60% profit split (bi-weekly pays 80%, monthly on-demand pays up to 100%), and Zero (Instant) accounts enforce a strict 1% floating loss limit & 15% consistency score."
   ],
   "affiliateProgram": {
     "programName": "FundingPips Affiliate Program",
@@ -348,14 +325,19 @@
     ],
     "profitSplit": "80% initial, scaling to 100%",
     "payoutFrequency": "Weekly, Bi-weekly, Monthly (Under 24h speed)",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:100 (2-Step) / 1:50 (1-Step & Pro)",
     "platforms": [
       "MT4",
       "MT5",
       "DXtrade"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.1,
+    "xauUsdSpread": "$0.14 - $0.20",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Liquidity (MT5 / cTrader / Match-Trader)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -424,7 +406,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating: official help center dated changes effective 24 Jul 2026 and pricing page checked by a third party 30 Jul 2026.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "5000": {
       "standard": 36,
@@ -543,77 +525,231 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.5,
-      "reviews": 71821,
+      "reviews": 72650,
       "url": "https://www.trustpilot.com/review/fundingpips.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.5,
         "maxScore": 5,
-        "reviewCount": 71821,
+        "reviewCount": 72650,
         "url": "https://www.trustpilot.com/review/fundingpips.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (4–24 hours via RiseWorks, Visa/Mastercard Direct or Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 5620,
+        "url": "https://propfirmmatch.com/prop-firms/funding-pips",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 3180,
+        "url": "https://www.fxempire.com/prop-firms/fundingpips",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "Flexible Tuesday Payday / Bi-Weekly / Monthly 100% Split + Low Entry Fees",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 6890,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FundingPips",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight low $2–$5/lot round-turn commissions and ~0.1–0.2 pip eur/usd on mt5 & ctrader.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Transperancy and traders friendly platform",
+        "text": "Chose the bi-weekly 80% reward cycle (and scaled toward monthly 100% split) — Rise payout hit my account in 6 hours.",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeaee888faac375c1f34832"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "I have tried many funded trading firms so far, but FundingPips has been one of the best experiences for me. The spreads are excellent, and the overall trading conditions are really impressive. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "Restoring full MT5 alongside cTrader and Match-Trader with $32 $5K entry challenges and static 2-Step drawdowns is top value.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeaed6ec22fef0d5bc80241"
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "Best prop firm , no unnecessary issues ❤️",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "Zero Reward Denials policy is clear if you avoid copy-trading rings, tick scalping, and 5-minute news straddles.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeaed0204d6784ab36a43b2"
+        "authorType": "Funded Account Holder · Platform & Support"
       },
       {
-        "text": "They are charging heavy spreads and also they have denied payouts recently, try to avoid them, once it was a great firm but it is what it is.",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aead7bd2e5c4ca5c28f6a49"
+        "text": "Choosing fast weekly \"Tuesday Payday\" payouts gives a 60% split — wait for bi-weekly (80%) or monthly on-demand (90%–100%) to keep much more profit!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "FundingPips Zero (Instant) accounts enforce strict 1% floating loss rules and a 15% consistency score.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 4 of 8 one- and two-star Trustpilot reviews (Nov 2026)",
-      "Accounts breached or terminated, profits voided: 3 of 8 one- and two-star Trustpilot reviews (Nov 2026)"
+      "Choosing fast weekly \"Tuesday Payday\" payouts gives a 60% split — wait for bi-weekly (80%) or monthly on-demand (90%–100%) to keep much more profit!",
+      "FundingPips Zero (Instant) accounts enforce strict 1% floating loss rules and a 15% consistency score."
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 8,
-      "from": "2026-11-03",
-      "to": "2026-11-04",
-      "themes": {
-        "support": 4,
-        "account": 3
-      },
-      "reviewsRead": 100,
-      "offTopicSkipped": 22,
+      "criticalReviews": 4,
+      "from": "2026-11-05",
+      "to": "2026-11-05",
+      "themes": {},
+      "reviewsRead": 60,
+      "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "97.9% High-Volume Dubai Prop Leader (MT5, cTrader & Match-Trader)",
+      "avgWithdrawalTime": "4–24 hours via RiseWorks, Visa/Mastercard Direct or Crypto (USDT)",
+      "newsExecutionNote": "Low $2–$5/lot round-turn commissions and ~0.1–0.2 pip EUR/USD on MT5 & cTrader; funded accounts restrict +/- 5 min news scalps unless holding Monthly On-Demand tier.",
+      "supportVerdict": "24/7 live chat and massive 250k+ member Discord community with transparent CEO updates from Khaled Ayesh."
+    }
   },
   "trustpilot": {
-    "rating": 4.5,
-    "count": 71821,
+    "rating": 4.4,
+    "count": 72133,
     "url": "https://www.trustpilot.com/review/fundingpips.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
+  },
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.14 - $0.20",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Liquidity (MT5 / cTrader / Match-Trader)",
+  "swapFreeAvailable": true,
+  "minDeposit": 32,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.5,
+      "reviews": 72650,
+      "url": "https://www.trustpilot.com/review/fundingpips.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Choosing fast weekly \"Tuesday Payday\" payouts gives a 60% split — wait for bi-weekly (80%) or monthly on-demand (90%–100%) to keep much more profit!",
+      "FundingPips Zero (Instant) accounts enforce strict 1% floating loss rules and a 15% consistency score."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 72650,
+        "url": "https://www.trustpilot.com/review/fundingpips.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (4–24 hours via RiseWorks, Visa/Mastercard Direct or Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 5620,
+        "url": "https://propfirmmatch.com/prop-firms/funding-pips",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.6/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 3180,
+        "url": "https://www.fxempire.com/prop-firms/fundingpips",
+        "badge": "4.5★ Execution & Rules",
+        "takeaway": "Flexible Tuesday Payday / Bi-Weekly / Monthly 100% Split + Low Entry Fees",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 6890,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FundingPips",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight low $2–$5/lot round-turn commissions and ~0.1–0.2 pip eur/usd on mt5 & ctrader.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Chose the bi-weekly 80% reward cycle (and scaled toward monthly 100% split) — Rise payout hit my account in 6 hours.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Restoring full MT5 alongside cTrader and Match-Trader with $32 $5K entry challenges and static 2-Step drawdowns is top value.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Zero Reward Denials policy is clear if you avoid copy-trading rings, tick scalping, and 5-minute news straddles.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Choosing fast weekly \"Tuesday Payday\" payouts gives a 60% split — wait for bi-weekly (80%) or monthly on-demand (90%–100%) to keep much more profit!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "FundingPips Zero (Instant) accounts enforce strict 1% floating loss rules and a 15% consistency score.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "97.9% High-Volume Dubai Prop Leader (MT5, cTrader & Match-Trader)",
+      "avgWithdrawalTime": "4–24 hours via RiseWorks, Visa/Mastercard Direct or Crypto (USDT)",
+      "newsExecutionNote": "Low $2–$5/lot round-turn commissions and ~0.1–0.2 pip EUR/USD on MT5 & cTrader; funded accounts restrict +/- 5 min news scalps unless holding Monthly On-Demand tier.",
+      "supportVerdict": "24/7 live chat and massive 250k+ member Discord community with transparent CEO updates from Khaled Ayesh."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

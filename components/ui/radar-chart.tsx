@@ -92,7 +92,7 @@ export default function RadarChart({ brokers, size = 280 }: RadarChartProps) {
               y={p.y}
               textAnchor="middle"
               dominantBaseline="middle"
-              className="text-xs font-medium fill-gray-500 dark:fill-gray-400"
+              className="text-[13px] font-medium fill-gray-500 dark:fill-gray-400"
             >
               {a.label}
             </text>
@@ -138,7 +138,7 @@ export default function RadarChart({ brokers, size = 280 }: RadarChartProps) {
         {brokers.map((b, i) => (
           <div key={i} className="flex items-center gap-1.5">
             <div className="w-3 h-3 rounded-full" style={{ backgroundColor: b.color }} />
-            <span className="text-xs font-medium text-gray-700 dark:text-gray-300">{b.name}</span>
+            <span className="text-[13px] font-medium text-gray-700 dark:text-gray-300">{b.name}</span>
           </div>
         ))}
       </div>

@@ -96,7 +96,7 @@ export default function SocialProofToast() {
             </div>
 
             <div className="min-w-0">
-              <p className="text-xs font-medium text-gray-900 dark:text-white leading-tight">
+              <p className="text-[13px] font-medium text-gray-900 dark:text-white leading-tight">
                 {signal.message}
               </p>
             </div>

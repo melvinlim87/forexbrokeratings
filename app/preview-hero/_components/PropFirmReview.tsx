@@ -14,7 +14,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import CountUp from 'react-countup';
 import {
   ArrowLeft,
@@ -41,6 +41,9 @@ import {
 import { initialsOf, isImageLogo } from '../_data/entities';
 import { MarkdownProse, ReviewsPanel, FactRow } from './ReviewShared';
 import { BrokerLogo } from './BrokerLogo';
+import { ReviewActionBar } from './ReviewActionBar';
+import PropChallengeCashbackCalculator from './PropChallengeCashbackCalculator';
+import { AggregatedReviewsSection, type AggregatedReviewsData } from './AggregatedReviewsSection';
 import { PlatformBadges } from './PlatformBadges';
 import { AuthProvider, useBrokerAuth } from '@/lib/auth-context';
 
@@ -197,10 +200,6 @@ function PhaseCard({ phase, idx, total }: { phase: ChallengePhase; idx: number; 
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.4, delay: idx * 0.1 }}
       className="relative overflow-hidden rounded-2xl p-4 md:p-5"
       style={{
         background: 'rgba(255,255,255,0.03)',
@@ -325,10 +324,10 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
     '';
   const summaryText  = typeof rich?.summary === 'string' ? rich.summary : typeof rich?.description === 'string' ? rich.description : '';
   // Shown without em dashes (house style); the wording itself comes from the data.
-  const pros         = (rich?.pros ?? []).map(noDash);
-  const cons         = (rich?.cons ?? []).map(noDash);
-  const phases       = rich?.challenge_phases ?? [];
-  const faqs         = rich?.faqData ?? [];
+  const pros         = Array.isArray(rich?.pros) ? rich.pros.map(noDash) : [];
+  const cons         = Array.isArray(rich?.cons) ? rich.cons.map(noDash) : [];
+  const phases       = Array.isArray(rich?.challenge_phases) ? rich.challenge_phases : [];
+  const faqs         = Array.isArray(rich?.faqData) ? rich.faqData : Array.isArray((rich as { faq?: { question: string; answer: string }[] } | null)?.faq) ? ((rich as { faq?: { question: string; answer: string }[] } | null)?.faq ?? []) : [];
   // Verified pricing carries its own currency; closed firms keep the page but lose every CTA.
   const extra        = summary as unknown as { pricingCurrency?: string; pricingVerified?: boolean; promoCode?: { code: string; discount?: string; validUntil?: string; source?: string }; operationalStatus?: string; lastVerified?: string; pricingPeriod?: string; pricingProgram?: string };
   // Prices not re-checked on the firm's own site are not shown at all (same rule as the /prop-firms/ list).
@@ -336,7 +335,7 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
   const cur          = extra.pricingCurrency === 'EUR' ? '€' : extra.pricingCurrency === 'GBP' ? '£' : '$';
   const firmClosed   = ['defunct', 'suspended', 'not-found', 'ceased'].includes(String(extra.operationalStatus ?? (rich as { operationalStatus?: string } | null)?.operationalStatus ?? ''));
   const statusNote   = String((rich as { statusNote?: string } | null)?.statusNote ?? '');
-  const userReviews  = rich?.userReviewsData ?? null;
+  const userReviews  = rich?.userReviewsData ?? (rich as { userReviews?: unknown } | null)?.userReviews ?? null;
   const trust        = rich?.trust_and_credibility ?? null;
 
   // Feature flags for quick facts display
@@ -396,7 +395,7 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
               {/* Left: logo + name + meta */}
               <div className="flex items-center gap-4 md:gap-5">
-                <BrokerLogo logo={summary.logo} name={summary.name} logoColor={summary.logoColor} size={70} className="md:!h-20 md:!w-20" />
+                <BrokerLogo logo={summary.logo} name={summary.name} logoColor={summary.logoColor} size={70} wide className="md:!h-20 md:!w-[116px]" />
 
                 <div>
                   <div className="mb-1.5 flex flex-wrap items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-text-3)' }}>
@@ -487,45 +486,33 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
               <InlineMetric icon={Wallet}     label="Min Challenge" value={priced ? `${cur}${lowestPrice.toLocaleString()}` : 'Not checked yet'} color="var(--ph-violet)" />
               {priced && <InlineMetric icon={Activity}   label="Tiers"         value={`${summary.accountSizes.length} sizes`} color="var(--ph-amber)" />}
             </div>
+            {!firmClosed && (
+              <ReviewActionBar
+                slug={summary.slug}
+                name={summary.name}
+                kind="prop"
+                showCashback={priced}
+                rateLabel={totalCashback > 0 ? `save up to ${cur}${totalCashback}` : 'Challenge Fee Rebate'}
+              />
+            )}
           </div>
         </motion.header>
 
-        {/* ── Cashback / saving strip ────────────────────────────── */}
-        {priced && <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.1 }}
-          className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
-          style={{ background: 'radial-gradient(ellipse at 0% 50%,rgba(100, 160, 255,0.10) 0%,transparent 60%),rgba(10,14,26,0.85)' }}
-        >
-          <div className="flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
-            <div>
-              <div className="mb-1 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-emerald)' }}>
-                Your saving on this firm
-              </div>
-              <div className="flex items-baseline gap-2">
-                <span
-                  className="ph-money text-4xl font-bold md:text-5xl"
-                  style={{
-                    background: 'linear-gradient(180deg,#fff 0%,#cbd5e1 100%)',
-                    WebkitBackgroundClip: 'text',
-                    backgroundClip: 'text',
-                    WebkitTextFillColor: 'transparent',
-                  }}
-                >
-                  <CountUp end={totalCashback} duration={1.2} separator="," prefix="$" />
-                </span>
-                <span className="text-[13px]" style={{ color: 'var(--ph-text-3)' }}>across all tiers</span>
-              </div>
-            </div>
-            <div className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px]"
-              style={{ background: 'rgba(100, 160, 255,0.12)', border: '1px solid rgba(100, 160, 255,0.3)', color: 'var(--ph-emerald)' }}>
-              <Zap className="h-3.5 w-3.5" />
-              Discount + additional rebate
-            </div>
-          </div>
-        </motion.div>}
+        {/* ── Interactive Challenge Fee & Cashback Calculator ───── */}
+        {priced && !firmClosed && pricingRows.length > 0 && (
+          <PropChallengeCashbackCalculator
+            slug={summary.slug}
+            name={summary.name}
+            logo={summary.logo}
+            currencySymbol={cur}
+            pricingRows={pricingRows}
+            profitSplit={summary.profitSplit}
+            promoCode={extra.promoCode}
+            pricingProgram={extra.pricingProgram}
+            lastVerifiedLabel={longDay(extra.lastVerified ?? summary.lastVerified)}
+            affiliateUrl={summary.affiliateUrl}
+          />
+        )}
 
         {/* ── Pricing table with savings % ──────────────────────── */}
         {!priced && (
@@ -538,10 +525,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
           </section>
         )}
         {priced && <motion.section
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.12 }}
           className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
         >
           <div className="mb-4 flex items-center justify-between">
@@ -597,10 +580,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
                       <td className="py-3 text-right">
                         <motion.span
                           className="inline-block ph-money text-[13px] font-bold"
-                          initial={{ opacity: 0 }}
-                          whileInView={{ opacity: 1 }}
-                          viewport={{ once: true }}
-                          transition={{ delay: ridx * 0.07 }}
                           style={{ color: savePct >= 20 ? 'var(--ph-emerald)' : 'var(--ph-cyan)' }}
                         >
                           {savePct}%
@@ -617,10 +596,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         {/* ── Challenge phases — visual stepper ─────────────────── */}
         {phases.length > 0 && (
           <motion.section
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.14 }}
             className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <div className="mb-5">
@@ -672,10 +647,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         {/* ── Payout + trust metrics ─────────────────────────────── */}
         {(rich?.payout_frequency || rich?.payout_speed || trust?.total_payouts_amount || trust?.total_funded_traders) && (
           <motion.section
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.15 }}
             className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 60% 40% at 0% 0%,rgba(100, 200, 255,0.07) 0%,transparent 60%)' }} />
@@ -750,10 +721,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         {/* ── Trading rules quick-flags ──────────────────────────── */}
         {tradingFlags.length > 0 && (
           <motion.section
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.155 }}
             className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <h2 className="mb-4 text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>
@@ -783,10 +750,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         {/* ── Pros / Cons ────────────────────────────────────────── */}
         {(pros.length > 0 || cons.length > 0) && (
           <motion.section
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.16 }}
             className="mb-6 grid gap-4 md:grid-cols-2"
           >
             {pros.length > 0 && (
@@ -801,10 +764,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
                     {pros.map((p, i) => (
                       <motion.li
                         key={i}
-                        initial={{ opacity: 0, x: -8 }}
-                        whileInView={{ opacity: 1, x: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.3, delay: i * 0.06 }}
                         className="flex items-start gap-2 text-[14px] leading-[1.55]"
                         style={{ color: 'var(--ph-text-2)' }}
                       >
@@ -828,10 +787,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
                     {cons.map((c, i) => (
                       <motion.li
                         key={i}
-                        initial={{ opacity: 0, x: -8 }}
-                        whileInView={{ opacity: 1, x: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.3, delay: i * 0.06 }}
                         className="flex items-start gap-2 text-[14px] leading-[1.55]"
                         style={{ color: 'var(--ph-text-2)' }}
                       >
@@ -849,10 +804,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         {/* Summary fallback */}
         {!fullReview && summaryText && (
           <motion.section
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.18 }}
             className="mb-6 rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <h2 className="mb-3 text-lg font-bold md:text-xl" style={{ color: 'var(--ph-text-1)' }}>Overview</h2>
@@ -864,10 +815,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         {fullReview && (
           <motion.section
             id="review"
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.18 }}
             className="relative mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-8"
           >
             <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 50% 30% at 100% 0%,rgba(100, 200, 255,0.07) 0%,transparent 55%)' }} />
@@ -889,12 +836,18 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         )}
 
         {/* ── User reviews ───────────────────────────────────────── */}
+        {!firmClosed && (
+          <AggregatedReviewsSection
+            entityKind="prop"
+            brokerName={summary.name}
+            brokerLogo={summary.logo}
+            brokerColor={summary.logoColor}
+            overallRating={Math.round((summary.rating / 2) * 10) / 10}
+            userReviews={(userReviews as unknown as AggregatedReviewsData) ?? null}
+          />
+        )}
         <motion.section
           id="reviews"
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.2 }}
           className="mb-6"
         >
           <ReviewsPanel reviews={userReviews} entityName={summary.name} isPropFirm={true} />
@@ -903,10 +856,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
         {/* ── FAQ accordion ──────────────────────────────────────── */}
         {faqs.length > 0 && (
           <motion.section
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.22 }}
             className="mb-6 overflow-hidden rounded-3xl ph-glass-strong p-5 md:p-6"
           >
             <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(ellipse 40% 30% at 50% 0%,rgba(100, 200, 255,0.06) 0%,transparent 60%)' }} />
@@ -967,10 +916,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
 
         {/* ── Quick facts + CTA ──────────────────────────────────── */}
         <motion.section
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.24 }}
           className="mb-6 grid gap-4 md:grid-cols-2"
         >
           <div className="rounded-3xl ph-glass-strong p-5 md:p-6">
@@ -1031,10 +976,6 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
 
         {/* ── Verification footer ────────────────────────────────── */}
         <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.26 }}
           className="flex flex-col items-center gap-1.5 rounded-2xl p-5 text-center text-[13px] ph-glass"
           style={{ color: 'var(--ph-text-3)' }}
         >
@@ -1056,7 +997,9 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
 export default function PropFirmReview({ summary, rich }: { summary: Summary; rich: Rich | null }) {
   return (
     <AuthProvider>
+      <MotionConfig reducedMotion="user">
       <PropFirmReviewInner summary={summary} rich={rich} />
+      </MotionConfig>
     </AuthProvider>
   );
 }

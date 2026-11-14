@@ -46,7 +46,7 @@ export default function InlineStats() {
                   <CountUp end={item.value} duration={1.2} separator="," preserveValue />
                 </div>
                 <div
-                  className="text-[12px] uppercase tracking-[0.08em] leading-tight"
+                  className="text-[13px] uppercase tracking-[0.08em] leading-tight"
                   style={{ color: 'var(--ph-text-2)' }}
                 >
                   {item.label}
@@ -58,7 +58,7 @@ export default function InlineStats() {
       </div>
       {LIVE_STATS.latestCheck && (
         <div
-          className="mt-3 flex items-center gap-1.5 border-t pt-3 text-[12px]"
+          className="mt-3 flex items-center gap-1.5 border-t pt-3 text-[13px]"
           style={{ borderColor: 'var(--ph-border-subtle)', color: 'var(--ph-text-3)' }}
         >
           <ShieldCheck className="h-3.5 w-3.5" style={{ color: 'var(--ph-emerald)' }} />

@@ -228,7 +228,7 @@ export default function BrokerMatchQuiz() {
               animate={{ opacity: 1, y: 0 }}
               className="text-center mb-8"
             >
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 text-xs font-medium mb-3">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 text-[13px] font-medium mb-3">
                 <Check className="h-3.5 w-3.5" />
                 Quiz Complete
               </div>
@@ -277,10 +277,10 @@ export default function BrokerMatchQuiz() {
                               <h3 className="text-base font-semibold text-gray-900 dark:text-white">
                                 {broker.name}
                                 {index === 0 && (
-                                  <Badge className="ml-2 bg-emerald-500 text-white text-xs px-1.5 py-0">Best Match</Badge>
+                                  <Badge className="ml-2 bg-emerald-500 text-white text-[13px] px-1.5 py-0">Best Match</Badge>
                                 )}
                               </h3>
-                              <p className="text-xs text-blue-600 dark:text-blue-400 font-medium">{broker.bestFor}</p>
+                              <p className="text-[13px] text-blue-600 dark:text-blue-400 font-medium">{broker.bestFor}</p>
                             </div>
                             <ScoreRing score={broker.rating} size={40} strokeWidth={3} />
                           </div>
@@ -288,11 +288,11 @@ export default function BrokerMatchQuiz() {
                           {/* Match Reason */}
                           <div className="flex items-start gap-1.5 mt-2 bg-indigo-50 dark:bg-indigo-900/20 rounded-lg px-3 py-2">
                             <Sparkles className="h-3.5 w-3.5 text-indigo-500 flex-shrink-0 mt-0.5" />
-                            <p className="text-xs text-indigo-700 dark:text-indigo-300">{broker.matchReason}</p>
+                            <p className="text-[13px] text-indigo-700 dark:text-indigo-300">{broker.matchReason}</p>
                           </div>
 
                           {/* Quick Stats */}
-                          <div className="flex items-center gap-3 mt-2 text-xs text-gray-500 dark:text-gray-400">
+                          <div className="flex items-center gap-3 mt-2 text-[13px] text-gray-500 dark:text-gray-400">
                             <span>Min: <strong className="text-gray-700 dark:text-gray-300">${broker.minDeposit}</strong></span>
                             <span>Spreads: <strong className="text-gray-700 dark:text-gray-300">{broker.spreads}</strong></span>
                             <span>{broker.platforms.slice(0, 2).join(', ')}</span>
@@ -300,12 +300,12 @@ export default function BrokerMatchQuiz() {
 
                           {/* Actions */}
                           <div className="flex items-center gap-2 mt-3">
-                            <Button size="sm" className="h-7 text-xs px-3 bg-blue-600 hover:bg-blue-700 text-white gap-1" asChild>
+                            <Button size="sm" className="h-7 text-[13px] px-3 bg-blue-600 hover:bg-blue-700 text-white gap-1" asChild>
                               <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer">
                                 Visit Broker <ExternalLink className="h-3 w-3" />
                               </a>
                             </Button>
-                            <Button size="sm" variant="outline" className="h-7 text-xs px-3" asChild>
+                            <Button size="sm" variant="outline" className="h-7 text-[13px] px-3" asChild>
                               <Link href={`/broker/${broker.slug}`}>Full Review</Link>
                             </Button>
                           </div>
@@ -348,7 +348,7 @@ export default function BrokerMatchQuiz() {
         <div className="max-w-2xl mx-auto">
           {/* Header */}
           <div className="text-center mb-6">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs font-medium mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-[13px] font-medium mb-3">
               <Target className="h-3.5 w-3.5" />
               Broker Match Quiz
             </div>
@@ -363,8 +363,8 @@ export default function BrokerMatchQuiz() {
           {/* Progress Bar */}
           <div className="mb-8">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-xs text-gray-500 dark:text-gray-400">Question {currentStep + 1} of {questions.length}</span>
-              <span className="text-xs text-gray-500 dark:text-gray-400">{Math.round(((currentStep + 1) / questions.length) * 100)}%</span>
+              <span className="text-[13px] text-gray-500 dark:text-gray-400">Question {currentStep + 1} of {questions.length}</span>
+              <span className="text-[13px] text-gray-500 dark:text-gray-400">{Math.round(((currentStep + 1) / questions.length) * 100)}%</span>
             </div>
             <div className="h-2 bg-gray-100 dark:bg-gray-800 rounded-full overflow-hidden">
               <motion.div
@@ -420,7 +420,7 @@ export default function BrokerMatchQuiz() {
                       </div>
                       <div className="flex-1">
                         <div className="font-semibold text-gray-900 dark:text-white">{answer.label}</div>
-                        <div className="text-xs text-gray-500 dark:text-gray-400">{answer.description}</div>
+                        <div className="text-[13px] text-gray-500 dark:text-gray-400">{answer.description}</div>
                       </div>
                       {isSelected && (
                         <div className="flex-shrink-0 w-6 h-6 rounded-full bg-indigo-500 flex items-center justify-center">

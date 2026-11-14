@@ -8,6 +8,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import { HeaderAuthPill } from '@/components/auth/HeaderAuthPill';
 
 export default function AtlasMobileMenu({ nav, more, current }: { nav: [string, string][]; more: [string, string][]; current?: string }) {
   const [open, setOpen] = useState(false);
@@ -51,6 +52,9 @@ export default function AtlasMobileMenu({ nav, more, current }: { nav: [string, 
           id="atlas-mobile-menu"
           className="absolute inset-x-0 top-full z-40 border-y border-atl-line bg-[#040A14]/[0.97] shadow-[0_30px_60px_-30px_rgba(0,0,0,0.9)] backdrop-blur"
         >
+          <div className="mx-auto max-w-[1440px] px-4 pt-4 md:hidden">
+            <HeaderAuthPill mobile />
+          </div>
           <div className="mx-auto grid max-w-[1440px] gap-6 px-4 py-5 sm:grid-cols-2 md:px-8">
             <nav aria-label="Mobile main">
               <ul className="grid">

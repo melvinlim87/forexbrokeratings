@@ -161,7 +161,7 @@ export default function QuickCompare() {
               </div>
             ))}
           </div>
-          <div className="flex justify-between text-xs text-gray-500 dark:text-gray-400">
+          <div className="flex justify-between text-[13px] text-gray-500 dark:text-gray-400">
             <span>Experience</span>
             <span>What you trade</span>
             <span>Priority</span>
@@ -264,11 +264,11 @@ export default function QuickCompare() {
                       <h3 className="font-semibold text-gray-900 dark:text-white">
                         {broker.name}
                       </h3>
-                      <span className="text-xs bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-2 py-0.5 rounded-full font-medium">
+                      <span className="text-[13px] bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-2 py-0.5 rounded-full font-medium">
                         {broker.rating}/10
                       </span>
                       {index === 0 && (
-                        <span className="text-xs bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 px-2 py-0.5 rounded-full font-medium">
+                        <span className="text-[13px] bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 px-2 py-0.5 rounded-full font-medium">
                           Best Match
                         </span>
                       )}
@@ -278,7 +278,7 @@ export default function QuickCompare() {
                     </p>
                     <div className="flex flex-wrap gap-1.5 mt-2">
                       {broker.regulations.slice(0, 3).map((reg) => (
-                        <span key={reg} className="text-xs bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 px-1.5 py-0.5 rounded">
+                        <span key={reg} className="text-[13px] bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 px-1.5 py-0.5 rounded">
                           {reg}
                         </span>
                       ))}
@@ -291,13 +291,13 @@ export default function QuickCompare() {
                       <div className="font-semibold text-gray-900 dark:text-white">
                         {broker.avgSpreadEurUsd} pips
                       </div>
-                      <div className="text-xs text-gray-500">EUR/USD</div>
+                      <div className="text-[13px] text-gray-500">EUR/USD</div>
                     </div>
                     <div className="text-center">
                       <div className="font-semibold text-gray-900 dark:text-white">
                         ${broker.minDeposit}
                       </div>
-                      <div className="text-xs text-gray-500">Min Deposit</div>
+                      <div className="text-[13px] text-gray-500">Min Deposit</div>
                     </div>
                   </div>
 

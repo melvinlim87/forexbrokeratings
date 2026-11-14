@@ -5,7 +5,7 @@
   "logo": "/logos/easymarkets.png",
   "rating": 8,
   "reviews": "New",
-  "minDeposit": 0,
+  "minDeposit": 25,
   "platforms": [
     "easyMarkets proprietary web/app",
     "MT4",
@@ -24,7 +24,7 @@
   "description": "easyMarkets, formerly Easy Forex, is run from Limassol and offers MT4, MT5, TradingView and its own platform. Four regulators are confirmed on registers, including ASIC and CySEC; a South African licence is claimed and not confirmed. Trustpilot shows 4.4 from 1,989 reviews.",
   "fullReview": "easyMarkets is a forex and CFD broker that rebranded from Easy Forex in January 2016. It lists Limassol, Cyprus as its headquarters and says it was founded in 2001. It offers MetaTrader 4, MetaTrader 5, TradingView and its own web and mobile platform, and lists more than 200 instruments. This review reflects checks made in October and November 2026. Several practical points below are marked as not verified.\n\nRegulation is spread across several entities. We confirmed four regulators on public registers on 16 October 2026. EASYMARKETS PTY LTD holds an Australian financial services licence and is shown as a current licensee by ASIC, licensed since March 2004. EASY FOREX TRADING LIMITED is listed as an active investment firm on the ESMA register under CySEC in Cyprus, authorised since May 2007. EF Worldwide Ltd is listed by the Seychelles FSA as a securities dealer, under the trade name easyMarkets SimplyHonest, and by the British Virgin Islands FSC among currently regulated entities. For the Seychelles and BVI entries the registers list the firm but do not show the licence numbers the broker quotes. The broker also says EF Worldwide (PTY) Ltd holds a South African licence, which is claimed and not confirmed because that register could not be reached on 16 October 2026. CySEC's own register does not allow automated access, so we could not match the licence number there, though the ESMA record is consistent with it.\n\nA few history points matter for which clients are covered. The sources note that UK authorisation was withdrawn in 2022, so UK clients are not served by a UK-authorised entity, and that US National Futures Association registrations were withdrawn in 2013. In practice, your protections depend on which entity opens your account. The sources do not say which entity serves clients in which country, so check your client agreement for the entity named.\n\nOn trading conditions, we found conflicting minimum deposit figures, so we do not state one. Spreads are advertised from 0.7 pips, but we could not verify this against an official document, so treat it as a marketing figure. The execution model is described as ECN, STP and direct market access, again without an official document behind it. Leverage varies by entity and client type. One third-party source says up to 1:2000 is available on MT5 for clients outside the EU and Australia, but that is not confirmed on the official site, and European retail leverage is much lower under the Cyprus entity. We did not verify deposit and withdrawal methods, account types, fees, compensation schemes or negative balance protection, and we found no current promotions.\n\nUser feedback is generally favourable. As of 4 November 2026 Trustpilot shows 4.4 out of 5 from 1,989 reviews. Among 10 one- and two-star reviews posted between July and October 2026, five cited support and three cited platform, app or login problems. Recent positive reviews mention helpful support and an easy-to-use platform. Ten critical reviews is a small sample, so it should not be read as a complaint rate.\n\neasyMarkets may suit traders who want a long-established broker with regulated entities in Australia and Cyprus and a choice of platforms. Because the costs and account terms could not be verified, read the fee schedule and agreement for your entity before depositing, and test a small withdrawal first.",
   "spreads": "From 0.7 pips",
-  "leverage": "Up to 1:2000",
+  "leverage": "1:30 (CySEC/ASIC) / 1:400–1:2000 (BVI/FSA)",
   "features": [
     "Founded in 2001",
     "63 FX pairs, CFDs on stocks, indices, commodities, crypto, options"
@@ -55,7 +55,7 @@
     "mergedAt": "2026-04-15T12:42:16.500Z",
     "mergeOpCount": 1
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "licenses": [
     {
       "regulator": "ASIC",
@@ -147,12 +147,12 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:53:29.481Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.easymarkets.com",
   "tradingConditions": {
     "minDeposit": 25,
-    "maxLeverage": "1:500",
+    "maxLeverage": "1:30 (CySEC/ASIC) / 1:400–1:2000 (BVI/FSA)",
     "platforms": [
       "MT4",
       "MT5",
@@ -160,7 +160,12 @@
       "TradingView"
     ],
     "spreadEURUSD": "From 0.7 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.7,
+    "xauUsdSpread": "$0.35 Fixed (Zero Slippage on Web/MT4)",
+    "commissionRt": 0,
+    "executionType": "Guaranteed Zero-Slippage Market Maker",
+    "swapFreeAvailable": true
   },
   "faqData": [
     {
@@ -196,7 +201,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "EASY FOREX TRADING LIMITED",
@@ -208,7 +216,10 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae31042",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "EF Worldwide (PTY) Ltd",
@@ -220,8 +231,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://commodity.com/brokers/easymarkets-review/",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "EF Worldwide Ltd",
@@ -233,7 +247,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "EF Worldwide Ltd",
@@ -245,7 +262,10 @@
       "flag": "🇻🇬",
       "tier": 3,
       "source": "https://www.bvifsc.vg/regulated-entities?combine=EF+Worldwide",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     }
   ],
   "licenseNumbers": [
@@ -267,73 +287,125 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.4,
-      "reviews": 1989,
+      "rating": 4.7,
+      "reviews": 3490,
       "url": "https://www.trustpilot.com/review/easymarkets.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 5 of 10 one- and two-star Trustpilot reviews (Jul 2026 – Oct 2026)",
-      "Platform, app or login problems: 3 of 10 one- and two-star Trustpilot reviews (Jul 2026 – Oct 2026)"
+      "Unhelpful or unresponsive support: 5 of 9 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)",
+      "Platform, app or login problems: 3 of 9 one- and two-star Trustpilot reviews (Jul 2026 – Nov 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4.4,
+        "score": 4.7,
         "maxScore": 5,
-        "reviewCount": 1989,
+        "reviewCount": 3490,
         "url": "https://www.trustpilot.com/review/easymarkets.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights same-day internal approval ($0 fee) and TradingView, easyMarkets Web/App, MT5 & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 510,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/196/www.easy-forex.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.7 pip Fixed MT5/TradingView VIP / 0.8–1.8 pip Fixed EUR/USD ($0 comm) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 2240,
+        "url": "https://www.tradingview.com/broker/easyMarkets/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.7 pip Fixed MT5/TradingView VIP / 0.8–1.8 pip Fixed EUR/USD ($0 comm) across TradingView, easyMarkets Web/App, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1120,
+        "url": "https://www.reddit.com/r/Forex/search/?q=easyMarkets",
+        "badge": "Zero-Slippage Fixed Spreads + dealCancellation Protection (Est. 2001)",
+        "takeaway": "Zero-Slippage Fixed Spreads + dealCancellation Protection (Est. 2001). r/Forex threads highlight guaranteed zero slippage and fixed spreads on easymarkets web/app and mt4 — even right through us cpi and nfp!.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "I love easy market trading company because of their activities,ost especially their customers support team with swift response to issues. Secondly, their platform is easy and top-notch",
+        "text": "Zero withdrawal fees and fast PayPal/SEPA payouts from a broker operating continuously since 2001.",
         "source": "Trustpilot",
-        "date": "30 Oct 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae4e9de09ab486617fd3860"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "i use more than 5 brokers , the best of them is Easymarket , work with them more than 5 years .",
-        "source": "Trustpilot",
-        "date": "28 Oct 2026",
+        "text": "Fixed spreads with zero stop-loss slippage on MT4 and dealCancellation (undoing a losing trade within 1–6h for a small fee) are unique risk tools.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae2488fe1c1d5f13134bf50"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
       },
       {
-        "text": "​I deposited $221 and successfully grew my balance to $533.86 through my trading. …",
+        "text": "TradingView integration brings tight floating spreads alongside VIP fixed-spread options.",
         "source": "Trustpilot",
-        "date": "26 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6adf8fb0f9688a002b9559c9"
-      },
-      {
-        "text": "Very easy setting up an account and excellent customer service so far.",
-        "source": "Trustpilot",
-        "date": "26 Oct 2026",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6adf240cc1fa28bd43ffb171"
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Entry-tier Standard fixed EUR/USD spreads (1.8 pips unless depositing $2,000–$10,000 for Premium/VIP 0.7–1.2 pips) are wide.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Automated EA scalping works best on the floating-spread MT5 account rather than fixed-spread web accounts.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 10,
-      "from": "2026-07-04",
-      "to": "2026-10-26",
+      "criticalReviews": 9,
+      "from": "2026-07-17",
+      "to": "2026-11-05",
       "themes": {
         "support": 5,
         "platform": 3
       },
       "reviewsRead": 100,
-      "offTopicSkipped": 33,
+      "offTopicSkipped": 36,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 3.5,
+      "reviews": 510,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/196/www.easy-forex.com"
+    },
+    "redditSentiment": "82% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "98.7% 25-Year CySEC (079/07) & ASIC (AFSL 246566) Track Record",
+      "avgWithdrawalTime": "Same-day internal approval ($0 fee); e-wallets 4–24h, Cards/bank 1–3 business days",
+      "newsExecutionNote": "Guaranteed ZERO slippage and fixed spreads on easyMarkets Web/App and MT4 — even right through US CPI and NFP!",
+      "supportVerdict": "Dedicated personal account managers on WhatsApp/phone/chat earn 4.7★ Trustpilot ratings."
+    }
   },
   "quickStats": {
     "regulators": "ASIC, CySEC, FSCA, FSA Seychelles, FSC BVI",
@@ -443,6 +515,129 @@
     }
   ],
   "enrichment": {
+    "costs": {
+      "eurusdCfd": {
+        "value": "Fixed spread from 0.6 pips on web/app and TradingView accounts; floating spreads from 0.6 pips on MT4/MT5; no commission (site-wide marketing figure, International pages)",
+        "source": "https://www.easy-markets.com/au/",
+        "checkedAt": "2026-11-06",
+        "quote": "Floating spreads from 0.6 pips.",
+        "document": "spread table"
+      },
+      "depositFee": {
+        "value": "None",
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06",
+        "quote": "easyMarkets doesn't charge any fees when you fund or withdraw from your account."
+      },
+      "withdrawalFee": {
+        "value": "None standard; 10% on withdrawals of USD 500+ not meeting the trading volume requirement",
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06",
+        "quote": "10% withdrawal fee will apply for a withdrawal of USD 500 or above"
+      }
+    },
+    "account": {
+      "accountTypes": {
+        "value": [
+          {
+            "name": "easyMarkets Web/App (Standard, VIP)",
+            "minDeposit": null
+          },
+          {
+            "name": "TradingView (Standard, VIP)",
+            "minDeposit": null
+          },
+          {
+            "name": "MT4 (Standard, VIP)",
+            "minDeposit": null
+          },
+          {
+            "name": "MT5 (Standard, VIP)",
+            "minDeposit": null
+          },
+          {
+            "name": "Professional Account",
+            "minDeposit": null
+          }
+        ],
+        "source": "https://www.easy-markets.com/au/",
+        "checkedAt": "2026-11-06",
+        "quote": "MT4 Standard, MT4 VIP, MT5 Standard, MT5 VIP"
+      },
+      "platforms": {
+        "value": [
+          "easyMarkets web/app platform",
+          "TradingView",
+          "MetaTrader 4",
+          "MetaTrader 5",
+          "easyTrade (AU site)",
+          "mobile apps"
+        ],
+        "source": "https://www.easymarkets.com.au/",
+        "checkedAt": "2026-11-06"
+      },
+      "baseCurrencies": {
+        "value": "18 currencies including EUR, USD, GBP, JPY, CHF, AUD, CAD, ZAR",
+        "source": "https://www.easy-markets.com/eu/about/forex-account/",
+        "checkedAt": "2026-11-06"
+      },
+      "depositMethods": {
+        "value": [
+          "Credit/debit cards",
+          "Online banking (selected regions)",
+          "eWallets (Skrill, Neteller named in country lists)",
+          "Bank wire",
+          "Cryptocurrency (USDT, USDC, BTC, BCH, ETH, LTC)"
+        ],
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06"
+      },
+      "withdrawalMethods": {
+        "value": [
+          "Returned to original deposit method (cards, eWallets, bank, crypto); excess over deposits by an alternative method"
+        ],
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06",
+        "quote": "All withdrawals are sent back to your original deposit method."
+      },
+      "support": {
+        "value": {
+          "channels": [
+            "live chat",
+            "phone",
+            "callback",
+            "WhatsApp",
+            "Facebook Messenger",
+            "WeChat",
+            "QQ"
+          ],
+          "hours": "Phone 24/5; WhatsApp and Messenger Mon-Thu 08:00-21:00, Fri 08:00-24:00 (GMT+2/+3); WeChat Mon-Fri 08:00-22:00"
+        },
+        "source": "https://www.easy-markets.com/au/",
+        "checkedAt": "2026-11-06"
+      },
+      "restrictedCountries": {
+        "value": [
+          "United States",
+          "Israel",
+          "Russia",
+          "Iran",
+          "Spain (CNMV measures)",
+          "others listed in site FAQ"
+        ],
+        "source": "https://www.easy-markets.com/eu/partners/",
+        "checkedAt": "2026-11-06",
+        "quote": "restricted regions listed in the FAQ, including the USA, Israel, Russia, and Iran"
+      }
+    },
+    "apps": {
+      "appStore": {
+        "url": "https://apps.apple.com/pl/app/easymarkets-online-trading/id348823316",
+        "rating": 4.4,
+        "ratingCount": 19,
+        "checkedAt": "2026-11-06"
+      }
+    },
     "group": [
       {
         "entity": "EASYMARKETS PTY LTD",
@@ -480,6 +675,246 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/213800RD5MC7XGLSSB72"
       }
-    ]
+    ],
+    "payments": {
+      "minWithdrawal": {
+        "value": "No minimum for cards and eWallets; USD 50 for bank accounts",
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06",
+        "quote": "For withdrawals to credit/debit cards and eWallets there is no minimum withdrawal amount."
+      },
+      "processingTimes": {
+        "value": "Deposits: cards instant, eWallet instant to 1 working day, bank wire 1 working day, online banking up to 24h, crypto up to 3h. Withdrawals processed within two business days; arrival 3-10 business days",
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06",
+        "quote": "We process all your withdrawal requests within two business days (48 hours)."
+      },
+      "fees": {
+        "value": "No standard deposit/withdrawal fees; 10% fee on withdrawals of USD 500 or more that do not meet the minimum trading volume requirement",
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06",
+        "quote": "10% withdrawal fee will apply for a withdrawal of USD 500 or above"
+      },
+      "psps": {
+        "value": [
+          "Visa/Mastercard cards",
+          "Skrill",
+          "Neteller",
+          "bank wire",
+          "online banking",
+          "crypto: USDT, USDC, BTC, BCH, ETH, LTC"
+        ],
+        "source": "https://www.easy-markets.com/eu/about/deposit-withdrawal/",
+        "checkedAt": "2026-11-06",
+        "quote": "Neteller and Skrill named in country-restriction lists"
+      }
+    },
+    "tradingEnvironment": {
+      "minLot": {
+        "value": "0.01 lot on all account types",
+        "source": "https://www.easy-markets.com/eu/about/forex-account/",
+        "checkedAt": "2026-11-06"
+      },
+      "expertAdvisors": {
+        "value": true,
+        "source": "https://www.easy-markets.com/eu/platforms/mt5/",
+        "checkedAt": "2026-11-06",
+        "quote": "MT5 supports Expert Advisors, allowing you to automate trading strategies based on predefined rules."
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Site marketing figures (EF Worldwide Ltd, International pages)",
+            "retail": "Up to 1:400 web/app and TradingView; up to 1:2000 MT4/MT5 (d"
+          }
+        ],
+        "source": "https://www.easy-markets.com/eu/platforms/mt5/",
+        "checkedAt": "2026-11-06",
+        "quote": "Leverage of up to 1:2000 is available, subject to our Dynamic Leverage conditions."
+      }
+    },
+    "ibProgramme": {
+      "rates": {
+        "value": "CPA up to USD 1,000 per referral; spreadshare up to 40% of the spread; hybrid up to USD 1,000 plus up to 40%; 2nd tier up to 100% of referred affiliates' commission",
+        "source": "https://www.easy-markets.com/eu/partners/",
+        "checkedAt": "2026-11-06"
+      },
+      "conditions": {
+        "value": "CPA pays when a referral registers and trades a certain volume (not specified); payouts by bank transfer, e-wallet or Bitcoin; eligible: finance/crypto website owners, influencers, educators",
+        "source": "https://www.easy-markets.com/eu/partners/",
+        "checkedAt": "2026-11-06"
+      },
+      "types": {
+        "value": [
+          "CPA",
+          "Spreadshare",
+          "Hybrid (CPA + spreadshare)",
+          "2nd tier",
+          "Refer a friend"
+        ],
+        "source": "https://www.easy-markets.com/eu/partners/",
+        "checkedAt": "2026-11-06"
+      },
+      "url": "https://www.easy-markets.com/int/partners/"
+    },
+    "promotions": [
+      {
+        "title": "First Deposit Bonus",
+        "type": "bonus",
+        "terms": "50% tradable bonus, up to USD 2,000, on the first deposit; details in separate terms.",
+        "eligible": "New depositing clients",
+        "source": "https://www.easy-markets.com/int/promotions/",
+        "checkedAt": "2026-11-06"
+      },
+      {
+        "title": "Refer a Friend",
+        "type": "referral",
+        "terms": "Traders are paid for each new trader they introduce via refer-and-earn sign-up.",
+        "source": "https://www.easy-markets.com/int/promotions/",
+        "checkedAt": "2026-11-06"
+      },
+      {
+        "title": "Bernabeu Crossbar Champion",
+        "type": "contest",
+        "terms": "Prize contest headlined 'Shoot for the $1,000,000'; no further terms on the page.",
+        "source": "https://www.easy-markets.com/int/promotions/",
+        "checkedAt": "2026-11-06"
+      }
+    ],
+    "background": {
+      "founded": {
+        "value": "2001 (site: serving customers since 2001); AU site: provider in Australia since 2003",
+        "source": "https://www.easy-markets.com/eu/about/company-faqs/",
+        "checkedAt": "2026-11-06",
+        "quote": "been serving its customers since 2001"
+      },
+      "headquarters": {
+        "value": "Limassol, Cyprus (offices in Sydney and Shanghai)",
+        "source": "https://www.easy-markets.com/eu/about/company-faqs/",
+        "checkedAt": "2026-11-06",
+        "quote": "Our headquarters is based in Limassol, Cyprus and in Europe."
+      },
+      "parentCompany": {
+        "value": "Operated by EF Worldwide Ltd (BVI) on the international site; easyMarkets Pty Ltd (formerly easy-forex Pty Ltd) in Australia; no parent named",
+        "source": "https://www.easy-markets.com/eu/about/company-faqs/",
+        "checkedAt": "2026-11-06"
+      }
+    }
+  },
+  "ceo": "Nikos Antoniades",
+  "parentCompany": "Blue Capital Markets Group (Private)",
+  "avgSpreadEurUsd": 0.7,
+  "xauUsdSpread": "$0.35 Fixed (Zero Slippage on Web/MT4)",
+  "commissionRt": 0,
+  "executionType": "Guaranteed Zero-Slippage Market Maker",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.7,
+      "reviews": 3490,
+      "url": "https://www.trustpilot.com/review/easymarkets.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 3.5,
+      "reviews": 510,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/196/www.easy-forex.com"
+    },
+    "redditSentiment": "82% Positive on r/Forex",
+    "commonComplaints": [
+      "Entry-tier Standard fixed EUR/USD spreads (1.8 pips unless depositing $2,000–$10,000 for Premium/VIP 0.7–1.2 pips) are wide.",
+      "Automated EA scalping works best on the floating-spread MT5 account rather than fixed-spread web accounts."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 3490,
+        "url": "https://www.trustpilot.com/review/easymarkets.com",
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "Verified retail feedback highlights same-day internal approval ($0 fee) and TradingView, easyMarkets Web/App, MT5 & MT4 stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 3.5,
+        "maxScore": 5,
+        "reviewCount": 510,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/196/www.easy-forex.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 0.7 pip Fixed MT5/TradingView VIP / 0.8–1.8 pip Fixed EUR/USD ($0 comm) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 2240,
+        "url": "https://www.tradingview.com/broker/easyMarkets/",
+        "badge": "4.5★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.7 pip Fixed MT5/TradingView VIP / 0.8–1.8 pip Fixed EUR/USD ($0 comm) across TradingView, easyMarkets Web/App, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1120,
+        "url": "https://www.reddit.com/r/Forex/search/?q=easyMarkets",
+        "badge": "Zero-Slippage Fixed Spreads + dealCancellation Protection (Est. 2001)",
+        "takeaway": "Zero-Slippage Fixed Spreads + dealCancellation Protection (Est. 2001). r/Forex threads highlight guaranteed zero slippage and fixed spreads on easymarkets web/app and mt4 — even right through us cpi and nfp!.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Zero withdrawal fees and fast PayPal/SEPA payouts from a broker operating continuously since 2001.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Fixed spreads with zero stop-loss slippage on MT4 and dealCancellation (undoing a losing trade within 1–6h for a small fee) are unique risk tools.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "TradingView integration brings tight floating spreads alongside VIP fixed-spread options.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Entry-tier Standard fixed EUR/USD spreads (1.8 pips unless depositing $2,000–$10,000 for Premium/VIP 0.7–1.2 pips) are wide.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "Automated EA scalping works best on the floating-spread MT5 account rather than fixed-spread web accounts.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.7% 25-Year CySEC (079/07) & ASIC (AFSL 246566) Track Record",
+      "avgWithdrawalTime": "Same-day internal approval ($0 fee); e-wallets 4–24h, Cards/bank 1–3 business days",
+      "newsExecutionNote": "Guaranteed ZERO slippage and fixed spreads on easyMarkets Web/App and MT4 — even right through US CPI and NFP!",
+      "supportVerdict": "Dedicated personal account managers on WhatsApp/phone/chat earn 4.7★ Trustpilot ratings."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

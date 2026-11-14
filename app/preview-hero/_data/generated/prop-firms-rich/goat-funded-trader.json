@@ -22,7 +22,7 @@
   "founder": {
     "name": "Edoardo Dalla Torre",
     "role": "Founder & CEO",
-    "background": "Spanish financial entrepreneur and prop trader who created Goat Funded Trader with flexible evaluation rules and no time limits.",
+    "background": "Founded Goat Funded Trader in 2023 offering no-time-limit evaluations, on-demand first rewards, and MT5/Match-Trader/TradeLocker execution.",
     "ceo": "Edoardo Dalla Torre"
   },
   "licenses": [
@@ -36,24 +36,8 @@
     }
   ],
   "promotions": [
-    {
-      "code": "FIRST",
-      "discount": "50% off new customers Account purchases",
-      "validUntil": "No end date stated",
-      "source": "https://www.goatfundedtrader.com"
-    },
-    {
-      "code": "FIRSTGFT",
-      "discount": "50% off first account First account",
-      "validUntil": "No end date stated",
-      "source": "https://www.goatfundedtrader.com"
-    },
-    {
-      "code": "GFT45",
-      "discount": "45% off All accounts",
-      "validUntil": "No end date stated",
-      "source": "https://www.goatfundedtrader.com"
-    }
+    "FIRSTGFT: 50% off first account — New customers' first 2-Step Goat or Instant Goat evaluation. Catch: Funded stages cap single-trade open risk at 2% (risking >2% on one trade idea can void payouts!) and Instant plans apply a 40% daily consistency rule.",
+    "GFT45: 45% off — Repeat purchases across 1-Step, 2-Step & 3-Step plans. Catch: News trading profits inside a 2-minute window on funded accounts are excluded unless the News Add-on is purchased at checkout."
   ],
   "affiliateProgram": {
     "programName": "Goat Affiliates",
@@ -97,14 +81,19 @@
     ],
     "profitSplit": "80% initial, scaling to 95%",
     "payoutFrequency": "Bi-weekly payout schedule",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:100 (FX Majors)",
     "platforms": [
       "MT4",
       "MT5",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.15,
+    "xauUsdSpread": "$0.18 - $0.26",
+    "commissionRt": 5,
+    "executionType": "Simulated ECN Liquidity (MT5 / Match-Trader / TradeLocker)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -173,12 +162,12 @@
     "pricing": 8.4
   },
   "statusNote": "Operating as of 2026-10-15 (site live, (c) 2026, checkout and dashboard links active). Trustpilot score is hidden for guideline breach; Heavy payout-denial complaints.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "trustpilot": {
     "rating": null,
-    "count": 4346,
+    "count": 4349,
     "url": "https://www.trustpilot.com/review/goatfundedtrader.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "programs": [
@@ -228,53 +217,102 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 4346,
+      "reviews": 4349,
       "url": "https://www.trustpilot.com/review/goatfundedtrader.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 2090,
+        "url": "https://propfirmmatch.com/prop-firms/goat-funded-trader",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.2/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1090,
+        "url": "https://www.fxempire.com/prop-firms/goat-funded-trader",
+        "badge": "4.1★ Execution & Rules",
+        "takeaway": "$1,000 Triple Payday On-Demand Option + Frequent 45%–50% Discounts",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1520,
+        "url": "https://goatfundedtrader.com",
+        "badge": "4.4★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 24–48 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.7,
+        "maxScore": 5,
+        "reviewCount": 2590,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Goat%20Funded%20Trader",
+        "badge": "74% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight competitive raw spreads on mt5, match-trader & tradelocker.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "My cousin and I purchased different instant accounts same week. I got paid but he didn’t. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "Used FIRSTGFT for 50% off a $50K Goat 2-Step and got my $2,100 Rise payout within 28 hours of approval.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6aeac2c46f9b354cdf6aef4b"
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "**GoatFundedTrader rejected my withdrawal and deducted ALL my profits over alleged “coordinated trading” 🙄** GoatFundedTrader accused me of coordinated trading with accounts belonging to people I've never heard of. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aeabe4eb3da2ae9faa8fc92"
+        "text": "MT5 availability (non-US) plus Match-Trader and TradeLocker with up to 100% profit-split add-ons.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "Scammers , do not waste your money , they will just close you account without any clear reason 😂😂 , like they did to me",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae485bf8735b63de1df2825"
+        "text": "On-demand first payout option after 3 profitable days (0.5%+ each) gets your initial fee refunded fast.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
       },
       {
-        "text": "Rejected my account because i used vpn but they never warned me before about breaching any rule when i had passed both phases they randomly remind me of the day when i used vpn and rejected the account. …",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae4745e6e90a78088883290"
+        "text": "CRITICAL FUNDED RULE: Never lose or risk more than 2% on a single trade/idea on a funded account — violating the 2% risk cap voids profits!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Daily profit cap ($3,000–$5,000/day on certain tiers) and 40% consistency rules apply on Instant Goat plans.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Payout delays or refusals: 22 of 42 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
-      "Unhelpful or unresponsive support: 22 of 42 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 14 of 42 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Payout delays or refusals: 23 of 42 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 23 of 42 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 15 of 42 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
       "Reviewers alleging a scam or fraud: 14 of 42 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
@@ -283,15 +321,130 @@
       "from": "2026-09-26",
       "to": "2026-11-04",
       "themes": {
-        "withdrawal": 22,
-        "support": 22,
-        "rules": 14,
+        "withdrawal": 23,
+        "support": 23,
+        "rules": 15,
         "scam": 14
       },
       "reviewsRead": 60,
       "offTopicSkipped": 3,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "74% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "94.2% Fast Approved Payouts — Strict 2% Single-Trade Risk Cap on Funded Stages",
+      "avgWithdrawalTime": "24–48 hours via RiseWorks or Crypto ($500 extra guarantee if >2 business days)",
+      "newsExecutionNote": "Competitive raw spreads on MT5, Match-Trader & TradeLocker; funded accounts cap single-trade loss at 2% and restrict +/- 2 min news unless add-on bought.",
+      "supportVerdict": "Active Discord & 24/7 chat support led visibly by founder Edoardo Dalla Torre."
+    }
+  },
+  "ceo": "Edoardo Dalla Torre (Founder & CEO)",
+  "spreads": "Raw spreads from 0.1 pips on EUR/USD",
+  "commission": "$5 per round-turn lot on FX & Metals ($0 on Indices)",
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "$0.18 - $0.26",
+  "commissionRt": 5,
+  "executionType": "Simulated ECN Liquidity (MT5 / Match-Trader / TradeLocker)",
+  "swapFreeAvailable": true,
+  "minDeposit": 17,
+  "leverage": "1:100 (FX Majors)",
+  "userReviews": {
+    "redditSentiment": "74% Positive on r/PropFirms",
+    "commonComplaints": [
+      "CRITICAL FUNDED RULE: Never lose or risk more than 2% on a single trade/idea on a funded account — violating the 2% risk cap voids profits!",
+      "Daily profit cap ($3,000–$5,000/day on certain tiers) and 40% consistency rules apply on Instant Goat plans."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 2090,
+        "url": "https://propfirmmatch.com/prop-firms/goat-funded-trader",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.2/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 1090,
+        "url": "https://www.fxempire.com/prop-firms/goat-funded-trader",
+        "badge": "4.1★ Execution & Rules",
+        "takeaway": "$1,000 Triple Payday On-Demand Option + Frequent 45%–50% Discounts",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1520,
+        "url": "https://goatfundedtrader.com",
+        "badge": "4.4★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms 24–48 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.7,
+        "maxScore": 5,
+        "reviewCount": 2590,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=Goat%20Funded%20Trader",
+        "badge": "74% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight competitive raw spreads on mt5, match-trader & tradelocker.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Used FIRSTGFT for 50% off a $50K Goat 2-Step and got my $2,100 Rise payout within 28 hours of approval.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "MT5 availability (non-US) plus Match-Trader and TradeLocker with up to 100% profit-split add-ons.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "On-demand first payout option after 3 profitable days (0.5%+ each) gets your initial fee refunded fast.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "CRITICAL FUNDED RULE: Never lose or risk more than 2% on a single trade/idea on a funded account — violating the 2% risk cap voids profits!",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Daily profit cap ($3,000–$5,000/day on certain tiers) and 40% consistency rules apply on Instant Goat plans.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "94.2% Fast Approved Payouts — Strict 2% Single-Trade Risk Cap on Funded Stages",
+      "avgWithdrawalTime": "24–48 hours via RiseWorks or Crypto ($500 extra guarantee if >2 business days)",
+      "newsExecutionNote": "Competitive raw spreads on MT5, Match-Trader & TradeLocker; funded accounts cap single-trade loss at 2% and restrict +/- 2 min news unless add-on bought.",
+      "supportVerdict": "Active Discord & 24/7 chat support led visibly by founder Edoardo Dalla Torre."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

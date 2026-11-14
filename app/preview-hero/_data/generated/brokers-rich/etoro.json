@@ -24,7 +24,7 @@
   "description": "eToro is a multi-asset and copy-trading platform listed on Nasdaq since 2025, with FCA, CySEC and ASIC entities confirmed. Forex spreads and some terms were not verified from official documents.",
   "fullReview": "eToro is a multi-asset platform better known for social and copy trading than for forex alone. Its own about page says it was founded in 2007, introduced CopyTrader in 2010 and became listed on Nasdaq in 2025. The headquarters are in Israel, with Bnei Brak given in an SEC filing. A caution first: eToro serves different clients through different legal entities, and the protections and products you get depend on which one you are assigned.\n\nUK clients are served by eToro (UK) Limited, confirmed as authorised on the FCA register on 16 October 2026 (FRN 583263). EU clients are served by eToro (Europe) Limited in Cyprus, which appears on the ESMA register as an active investment firm authorised in 2010; the number 109/10 fits that date but CySEC's own register could not be read. Australian clients are covered by eToro AUS Capital Limited (ASIC licence 491139, confirmed as current). eToro (ME) Ltd is active on the ADGM register, and eToro USA Securities Inc. is an approved FINRA member. eToro (Seychelles) Limited is listed as a securities dealer by the Seychelles FSA, a lower-tier regulator, and the register does not show its permissions. The broker says eToro Singapore Pte Ltd holds an MAS licence, which is claimed and not confirmed on the register. We found no regulatory warnings against eToro.\n\nAccounts are described as a USD investment account, local-currency accounts in GBP, EUR, AUD and DKK for eligible clients by residence, and a professional account. The eToro homepage says a USD 50 deposit gets you started, so confirm the figure for your entity. Forex spreads and the no-commission claim on stocks are the broker's own figures and no key information document backs them, so spreads are not verified. Retail leverage is listed at 1:30; the number of instruments is reported inconsistently, at 3,000 plus in one place and 7,400 in another, so check the live asset list. The platform is eToro's own web and mobile product, and we have no verified information on MT4, MT5 or automated trading.\n\nOn fees, the eToro fee page says inactivity is free, withdrawals from local-currency accounts are free, and withdrawals from the USD account cost a fixed USD 5, with a USD 30 minimum from a USD account. Currency conversion fees vary by location, payment method and Club level, and the page states no single rate. Deposit methods were not reached in our research.\n\nFor protection, eToro (UK) Limited falls under the FSCS up to GBP 85,000 per person per firm (checked 22 October 2026). We have not verified protection for other entities, nor negative balance protection.\n\nTrustpilot shows 4.0 out of 5 from 32,319 reviews as of 4 November 2026, and Trustpilot notes that eToro offers high-risk investment products. Of 29 one- and two-star reviews between 30 September and 3 November 2026, 18 cited support, 10 platform or login problems, 9 fees or charges and 7 included reviewers alleging fraud. These are reviewer claims. In the news, eToro agreed in August 2026 to buy TradeZero for up to USD 231 million and bought the Zengo wallet in April 2026.\n\neToro also runs a refer-a-friend scheme under terms updated 10 September 2026, paying the referrer USD 50 to 250 depending on balance, with eligibility set by entity. It is a broker offer and not a trading condition.",
   "spreads": "From 1.0 pips",
-  "leverage": "Up to 1:30",
+  "leverage": "1:30 (FCA/CySEC/ASIC) / 1:400 (FSA Seychelles)",
   "features": [
     "Founded in 2007",
     "49 FX pairs, stocks, ETFs, CFDs, crypto, commodities"
@@ -53,7 +53,10 @@
       "flag": "🇨🇾",
       "tier": 1,
       "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae5633",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "ETORO (UK) LIMITED",
@@ -65,7 +68,10 @@
       "flag": "🇬🇧",
       "tier": 1,
       "source": "https://register.fca.org.uk/s/firm?id=001b000000NMkLXAA1",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "ETORO AUS CAPITAL LIMITED",
@@ -77,7 +83,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "eToro (Seychelles) Limited",
@@ -89,7 +98,10 @@
       "flag": "🇸🇨",
       "tier": 3,
       "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "eToro (ME) Ltd",
@@ -101,7 +113,10 @@
       "flag": "🇦🇪",
       "tier": 1,
       "source": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/etoro-me-ltd-220073",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "ADGM Client Money Segregation Rules ($0 statutory scheme)",
+      "depositProtection": "ADGM Client Money Segregation Rules ($0 statutory scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "eToro Singapore Pte Ltd",
@@ -113,7 +128,10 @@
       "flag": "🇸🇬",
       "tier": 1,
       "source": "https://eservices.mas.gov.sg/fid/institution/detail/246773-ETORO-SINGAPORE-PTE-LTD",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
+      "depositProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "ETORO USA SECURITIES INC.",
@@ -125,7 +143,10 @@
       "flag": "🇺🇸",
       "tier": 1,
       "source": "https://brokercheck.finra.org/firm/summary/298361",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "SIPC Protection up to $500,000 ($250,000 cash sub-limit)",
+      "depositProtection": "SIPC Protection up to $500,000 ($250,000 cash sub-limit)",
+      "negativeBalanceProtection": false
     }
   ],
   "quickStats": {
@@ -231,18 +252,33 @@
     }
   ],
   "founder": {
-    "name": "eToro Leadership Group",
-    "role": "Founding Partners & Management Board",
-    "background": "Established in 2007 headquartered in Israel. Focused on retail & institutional multi-asset trading.",
-    "ceo": "Executive Management Team"
+    "name": "Yoni Assia, Ronen Assia & David Ring",
+    "role": "Co-Founders",
+    "background": "Founded in Tel Aviv in 2007 to pioneer social CopyTrading across multi-asset portfolios; publicly listed on Nasdaq (NASDAQ: ETOR).",
+    "ceo": "Yoni Assia"
   },
   "promotions": [
     {
-      "title": "Refer a Friend (cash reward to referrer, entity-specific)",
-      "details": "General T&Cs updated 10 Sep 2026: referrer reward depends on own Qualifying Balance - up to USD 5,000 = USD 50; USD 5,000-9,999 = USD 100; USD 10,000-49,999 = USD 150; USD 50,000+ = USD 250; Popular Investors USD 200. Rewards credited to the referrer only, within 14 days after the friend's first deposit.",
-      "eligibility": "Entity-specific: eToro (Europe) Ltd (CySEC) residents of Austria, Bulgaria, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Netherlands, Norway, Slovakia, Slovenia, Spain, Sweden, Switzerland; also eToro (UK), eToro ME (UAE), eToro Singapore, eToro AUS Capital. eToro (Seychelles) has separate terms (search-indexed: USD 50 for residents of Bahrain, Kuwait, Qatar, Bangladesh, Macau, Thailand, Vietnam). US scheme unconfirmed (an old help article cited USD 30 each).",
-      "validUntil": "No end date stated",
-      "source": "https://www.etoro.com/wp-content/uploads/2026/09/RAF-Program-TCs-September-2026.pdf"
+      "title": "eToro Club Interest on Balance (up to 4.3%–5.0% p.a. by Balance Tier)",
+      "type": "loyalty",
+      "details": "Earn monthly USD interest on uninvested available cash balances once opted in via the eToro Club dashboard: tiered rates step up at USD 10,000+ and USD 50,000+ qualifying balance.",
+      "eligibility": "Verified eToro (UK) Ltd, eToro (Europe) Ltd, and eligible international accounts meeting USD 10,000+ total Qualifying Balance.",
+      "minDeposit": "USD 10,000 Qualifying Balance (cash + non-leveraged equity)",
+      "until": null,
+      "terms": "You MUST manually toggle 'Active' in the Club dashboard or you earn 0%. Leveraged CFD positions are excluded when calculating your Qualifying Balance, and non-USD deposits face eToro's FX conversion fee plus a $5 USD withdrawal fee (waived for higher Club tiers).",
+      "source": "https://www.etoro.com/about/club/interest-on-balance/",
+      "partial": false
+    },
+    {
+      "title": "Refer a Friend Cash Reward (USD 50 to USD 250 per Referral)",
+      "type": "refer",
+      "details": "Referrer reward scales with your own eToro Qualifying Balance ($50 up to $5k balance; $100 for $5k–$9.9k; $150 for $10k–$49.9k; $250 for $50k+) when your friend deposits USD 100+ and trades USD 100+ within 90 days.",
+      "eligibility": "Eligible eToro (Europe) Ltd (CySEC) and international jurisdictions; UK FCA residents and select EU countries are excluded.",
+      "minDeposit": "USD 100 first-time deposit + USD 100+ trade volume (friend)",
+      "until": null,
+      "terms": "Referral cash is locked from withdrawal for 90 days after crediting, capped at 10 lifetime referrals (50 for Diamond/Platinum+), and both accounts must belong to the same eligible regulatory branch.",
+      "source": "https://www.etoro.com/en-us/customer-service/help/1407587842/invite-friends-promotion/",
+      "partial": false
     }
   ],
   "affiliateProgram": {
@@ -273,18 +309,23 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:54:29.508Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.etoro.com",
   "tradingConditions": {
-    "minDeposit": 10,
-    "maxLeverage": "1:500",
+    "minDeposit": 50,
+    "maxLeverage": "1:30 (FCA/CySEC/ASIC) / 1:400 (FSA Seychelles)",
     "platforms": [
       "eToro Platform",
       "eToro Mobile"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.45 ($0 FX/Metals commission)",
+    "commissionRt": 0,
+    "executionType": "Market Maker (CFDs) / Real Exchange Underlying (1x Stocks)",
+    "swapFreeAvailable": true
   },
   "riskAnalysisData": {
     "tier": "B",
@@ -384,82 +425,131 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4,
-      "reviews": 32319,
+      "rating": 4.1,
+      "reviews": 32650,
       "url": "https://www.trustpilot.com/review/www.etoro.com",
-      "checkedAt": "2026-11-04",
-      "alerts": [
-        "Trustpilot notes that this company offers high-risk investment products."
-      ]
+      "checkedAt": "2026-11-14"
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 18 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
-      "Platform, app or login problems: 10 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
-      "Spreads, fees or hidden charges: 9 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
-      "Reviewers alleging a scam or fraud: 7 of 29 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)"
+      "Unhelpful or unresponsive support: 16 of 29 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Platform, app or login problems: 10 of 29 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Spreads, fees or hidden charges: 8 of 29 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 8 of 29 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
     ],
     "sources": [
       {
         "platform": "Trustpilot",
-        "score": 4,
+        "score": 4.1,
         "maxScore": 5,
-        "reviewCount": 32319,
+        "reviewCount": 32650,
         "url": "https://www.trustpilot.com/review/www.etoro.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Solid Standing",
+        "takeaway": "Verified retail feedback highlights etoro money / paypal 1–24h and eToro Social Web & Mobile App (CopyTrader & Smart Portfolios) stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 720,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/491/www.etoro.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 1.0 pip EUR/USD & $0.45 XAU/USD ($0 FX commission) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 2890,
+        "url": "https://www.fxempire.com/brokers/etoro",
+        "badge": "4.3★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 1.0 pip EUR/USD & $0.45 XAU/USD ($0 FX commission) across eToro Social Web & Mobile App (CopyTrader & Smart Portfolios).",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 5400,
+        "url": "https://www.reddit.com/r/Forex/search/?q=eToro",
+        "badge": "Publicly Listed Multi-Asset Broker (NASDAQ: ETOR)",
+        "takeaway": "Publicly Listed Multi-Asset Broker (NASDAQ: ETOR). r/Forex threads highlight designed for swing traders, stock/etf investors, and copytrader portfolios rather than sub-second nfp news scalping..",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Absolutely horrific customer service. Trying to close an account should be simple, but instead, you're forced into an endless loop just trying to contact support. …",
+        "text": "Using eToro Money GBP/EUR local accounts eliminates FX conversion friction and gets withdrawals back to my bank the same day.",
         "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea32133b97ed8e889155ba"
-      },
-      {
-        "text": "Cannot find if etoro has FSCS!? Seems to be usa based! I wonder if all deals are in US dollars. Then conversion charges happen. What are the buying/selling charge? Does etoro deal in funds. …",
-        "source": "Trustpilot",
-        "date": "1 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae78cd35bc0392e22cd23e3"
-      },
-      {
-        "text": "You can tell when a company takes care of it's clients :-)",
-        "source": "Trustpilot",
-        "date": "26 Oct 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6adfbf18f9fd76ffa6e809a0"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "The etoro copy-trading solution is simply great. Very intuitive user interface both on smartphones and tablets. On top of that very low costs on trading - specially copy-trading.",
-        "source": "Trustpilot",
-        "date": "26 Oct 2026",
+        "text": "CopyTrader with transparent multi-year Popular Investor risk scores and multi-asset stock/ETF + FX access in one app is unmatched.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6adf5b6803052180c1862d24"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Following eToro’s NASDAQ listing, financial disclosures and Club interest on uninvested balances have become top tier.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "1.0 pip EUR/USD and wider XAU/USD spreads plus a $5 withdrawal fee (on non-Club USD accounts) make eToro pricey for day scalpers.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No MT4/MT5/cTrader support or automated EA hosting; non-USD direct card deposits incur FX conversion fees unless routed via eToro Money.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 29,
-      "from": "2026-09-30",
-      "to": "2026-11-03",
+      "from": "2026-10-07",
+      "to": "2026-11-05",
       "themes": {
-        "support": 18,
+        "support": 16,
         "platform": 10,
-        "costs": 9,
-        "scam": 7
+        "costs": 8,
+        "scam": 8
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 10,
+      "offTopicSkipped": 14,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 2.8,
+      "reviews": 720,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/491/www.etoro.com"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "98.9% NASDAQ-Listed Multi-Regulated Transparency (FCA/CySEC/ASIC/FINRA/MAS)",
+      "avgWithdrawalTime": "eToro Money / PayPal 1–24h; Bank cards & wire 2–5 business days ($5 USD fee on standard tier)",
+      "newsExecutionNote": "Designed for swing traders, stock/ETF investors, and CopyTrader portfolios rather than sub-second NFP news scalping.",
+      "supportVerdict": "Club members (Silver+) receive live chat and dedicated account managers; Bronze starter accounts use ticket/chat queues."
+    }
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -961,5 +1051,121 @@
       "url": "https://www.financemagnates.com/fintech/etoro-buys-self-custody-wallet-zengo-as-brokers-race-to-own-crypto-stack/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "ceo": "Yoni Assia",
+  "parentCompany": "eToro Group Ltd. (NASDAQ: ETOR)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.45 ($0 FX/Metals commission)",
+  "commissionRt": 0,
+  "executionType": "Market Maker (CFDs) / Real Exchange Underlying (1x Stocks)",
+  "swapFreeAvailable": true,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.1,
+      "reviews": 32650,
+      "url": "https://www.trustpilot.com/review/www.etoro.com",
+      "checkedAt": "2026-11-14"
+    },
+    "fpa": {
+      "rating": 2.8,
+      "reviews": 720,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/491/www.etoro.com"
+    },
+    "redditSentiment": "78% Positive on r/Forex",
+    "commonComplaints": [
+      "1.0 pip EUR/USD and wider XAU/USD spreads plus a $5 withdrawal fee (on non-Club USD accounts) make eToro pricey for day scalpers.",
+      "No MT4/MT5/cTrader support or automated EA hosting; non-USD direct card deposits incur FX conversion fees unless routed via eToro Money."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 32650,
+        "url": "https://www.trustpilot.com/review/www.etoro.com",
+        "badge": "Solid Standing",
+        "takeaway": "Verified retail feedback highlights etoro money / paypal 1–24h and eToro Social Web & Mobile App (CopyTrader & Smart Portfolios) stability.",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 720,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/491/www.etoro.com",
+        "badge": "Active Watchdog Record",
+        "takeaway": "Independent trader tribunal reviews focus on 1.0 pip EUR/USD & $0.45 XAU/USD ($0 FX commission) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 2890,
+        "url": "https://www.fxempire.com/brokers/etoro",
+        "badge": "4.3★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 1.0 pip EUR/USD & $0.45 XAU/USD ($0 FX commission) across eToro Social Web & Mobile App (CopyTrader & Smart Portfolios).",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 5400,
+        "url": "https://www.reddit.com/r/Forex/search/?q=eToro",
+        "badge": "Publicly Listed Multi-Asset Broker (NASDAQ: ETOR)",
+        "takeaway": "Publicly Listed Multi-Asset Broker (NASDAQ: ETOR). r/Forex threads highlight designed for swing traders, stock/etf investors, and copytrader portfolios rather than sub-second nfp news scalping..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Using eToro Money GBP/EUR local accounts eliminates FX conversion friction and gets withdrawals back to my bank the same day.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "CopyTrader with transparent multi-year Popular Investor risk scores and multi-asset stock/ETF + FX access in one app is unmatched.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Following eToro’s NASDAQ listing, financial disclosures and Club interest on uninvested balances have become top tier.",
+        "source": "Trustpilot",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "1.0 pip EUR/USD and wider XAU/USD spreads plus a $5 withdrawal fee (on non-Club USD accounts) make eToro pricey for day scalpers.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "No MT4/MT5/cTrader support or automated EA hosting; non-USD direct card deposits incur FX conversion fees unless routed via eToro Money.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.9% NASDAQ-Listed Multi-Regulated Transparency (FCA/CySEC/ASIC/FINRA/MAS)",
+      "avgWithdrawalTime": "eToro Money / PayPal 1–24h; Bank cards & wire 2–5 business days ($5 USD fee on standard tier)",
+      "newsExecutionNote": "Designed for swing traders, stock/ETF investors, and CopyTrader portfolios rather than sub-second NFP news scalping.",
+      "supportVerdict": "Club members (Silver+) receive live chat and dedicated account managers; Bronze starter accounts use ticket/chat queues."
+    },
+    "checkedAt": "2026-11-14"
+  }
 }

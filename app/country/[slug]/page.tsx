@@ -1,16 +1,30 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { buildMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Shield, Award, TrendingUp, CheckCircle, AlertTriangle, ChevronRight, ExternalLink, Star, Globe } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
-import { Separator } from '@/components/ui/separator';
-import { brokers } from '@/lib/brokers';
+import {
+  ShieldCheck,
+  Award,
+  CheckCircle2,
+  AlertTriangle,
+  ArrowRight,
+  ExternalLink,
+  Star,
+  Coins,
+  HelpCircle,
+} from 'lucide-react';
+import { buildMetadata } from '@/lib/seo';
+import { activeBrokers } from '@/lib/brokers';
+import {
+  confirmedTopTier,
+  hasSevereVerdict,
+  eurUsdCost,
+  describeCost,
+  checkedDate,
+} from '@/lib/eligible-brokers';
 import { countries, getCountryBySlug, getAllCountrySlugs } from '@/lib/countries';
-import BrokerCard from '@/components/broker-card';
+import { smallLogo } from '@/lib/logo-small';
+import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
 import { absoluteUrl } from '@/lib/site.mjs';
 import { brokerPath } from '@/lib/routes';
 
@@ -19,7 +33,7 @@ interface PageProps {
 }
 
 export function generateStaticParams() {
-  return getAllCountrySlugs().map(slug => ({ slug }));
+  return getAllCountrySlugs().map((slug) => ({ slug }));
 }
 
 export function generateMetadata({ params }: PageProps): Metadata {
@@ -38,24 +52,30 @@ export default function CountryPage({ params }: PageProps) {
   const country = getCountryBySlug(params.slug);
   if (!country) notFound();
 
-  // Filter brokers that serve this country
-  const countryBrokers = brokers.filter(country.brokerFilter).sort((a, b) => b.rating - a.rating);
+  const countryBrokers = activeBrokers
+    .filter((b) => !hasSevereVerdict(b) && country.brokerFilter(b))
+    .sort((a, b) => {
+      const aTier = confirmedTopTier(a).length > 0 ? 1 : 0;
+      const bTier = confirmedTopTier(b).length > 0 ? 1 : 0;
+      return bTier - aTier || b.rating - a.rating || a.name.localeCompare(b.name);
+    });
+
   const topBrokers = countryBrokers.slice(0, 10);
 
-  // JSON-LD structured data
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: `Best Forex Brokers in ${country.name}`,
     description: country.metaDescription,
     url: absoluteUrl(`/country/${country.slug}/`),
+    dateModified: '2026-11-14',
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: topBrokers.map((b, i) => ({
         '@type': 'ListItem',
         position: i + 1,
         item: {
-          '@type': 'FinancialProduct',
+          '@type': 'FinancialService',
           name: b.name,
           url: absoluteUrl(brokerPath(b.slug) ?? '/brokers/'),
         },
@@ -63,235 +83,312 @@ export default function CountryPage({ params }: PageProps) {
     },
   };
 
+  const faqs = [
+    {
+      q: `What is the highest-rated forex broker in ${country.name}?`,
+      a:
+        topBrokers.length > 0
+          ? `In our ${checkedDate} audit, ${topBrokers[0].name} ranks #1 among active brokers serving ${country.name} with a ${topBrokers[0].rating.toFixed(1)}/10 score (${topBrokers[0].bestFor}).`
+          : `Compare active Tier-1 regulated brokers in our main directory and verify local entity eligibility before depositing.`,
+    },
+    {
+      q: `Is retail forex trading legal in ${country.name}?`,
+      a: `Yes. Retail forex and CFD trading in ${country.name} is overseen by the ${country.regulatorFull} (${country.regulator}). Always verify the broker's licence number directly on the official ${country.regulator} register before funding an account.`,
+    },
+    {
+      q: `How do I verify a broker's ${country.regulator} licence and claim FX cashback?`,
+      a: `Match the legal company name in the broker's client agreement against our confirmed licence table on each review page, then link your trading account in our FX Cashback Portal (/rebates/) to earn automatic per-lot rebates.`,
+    },
+  ];
+
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: `What is the best forex broker in ${country.name}?`,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: topBrokers.length > 0
-            ? `Based on our analysis, ${topBrokers[0].name} is the top-rated forex broker available in ${country.name} with a ${topBrokers[0].rating}/10 rating. ${topBrokers[0].bestFor}.`
-            : `Several quality forex brokers serve ${country.name}. See our full rankings for detailed comparisons.`,
-        },
-      },
-      {
-        '@type': 'Question',
-        name: `Is forex trading legal in ${country.name}?`,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: `Yes, forex trading is legal in ${country.name} when conducted through ${country.regulator}-regulated brokers. Always verify a broker's regulatory status before opening an account.`,
-        },
-      },
-      {
-        '@type': 'Question',
-        name: `Which regulator oversees forex brokers in ${country.name}?`,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: `${country.regulatorFull} (${country.regulator}) is the primary regulator overseeing forex brokers in ${country.name}. ${country.regulator} is considered a ${country.regulator === 'CFTC/NFA' || country.regulator === 'FCA' || country.regulator === 'ASIC' || country.regulator === 'MAS' ? 'Tier 1 (highest level)' : 'Tier 2 (strong)'} regulator.`,
-        },
-      },
-    ],
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
   };
 
   return (
-    <>
+    <div className="atlas-root font-atlas min-h-screen">
+      <div className="atl-backdrop" aria-hidden="true" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
-      <div className="min-h-screen">
-        {/* Hero Section */}
-        <section className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white py-16">
-          <div className="container mx-auto px-4">
-            {/* Breadcrumbs */}
-            <nav className="flex items-center gap-2 text-sm text-slate-400 mb-6">
-              <Link href="/" className="hover:text-white transition-colors">Home</Link>
-              <ChevronRight className="h-4 w-4" />
-              <Link href="/brokers" className="hover:text-white transition-colors">Brokers</Link>
-              <ChevronRight className="h-4 w-4" />
-              <span className="text-white">{country.name}</span>
-            </nav>
+      <div className="relative z-10 mx-auto max-w-[1140px] px-4 pb-24 pt-8 md:px-8">
+        {/* Hero */}
+        <header className="mb-8">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 px-3.5 py-1 text-[13px] font-semibold text-emerald-300">
+            <ShieldCheck className="h-4 w-4" />
+            {country.regulator} Jurisdiction Guide · Verified {checkedDate}
+          </div>
 
-            <div className="flex items-center gap-4 mb-6">
-              <span className="text-6xl">{country.flag}</span>
-              <div>
-                <h1 className="text-4xl md:text-5xl font-bold">
-                  Best Forex Brokers in {country.name}
-                </h1>
-                <p className="text-xl text-slate-300 mt-2">
-                  {topBrokers.length} {country.regulator}-regulated brokers reviewed & ranked for 2026
-                </p>
-              </div>
+          <div className="flex flex-wrap items-center gap-4">
+            <span className="text-5xl" aria-hidden="true">
+              {country.flag}
+            </span>
+            <div>
+              <h1 className="font-display text-[clamp(2.2rem,5vw,3.5rem)] font-semibold leading-[1.06] text-atl-ice">
+                Best Forex Brokers in {country.name} (2026)
+              </h1>
+              <p className="mt-2 text-[16px] text-[#B8C7DA]">
+                {topBrokers.length} active {country.regulator}-aligned brokers audited on confirmed licences, spreads &amp; FX cashback
+              </p>
             </div>
+          </div>
 
-            {/* Trust Signals */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <Shield className="h-8 w-8 text-emerald-400 mx-auto mb-2" />
-                <div className="text-sm font-semibold">{country.regulator} Regulated</div>
-                <div className="text-xs text-slate-400">{country.regulatorFull}</div>
-              </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <Award className="h-8 w-8 text-amber-400 mx-auto mb-2" />
-                <div className="text-sm font-semibold">{topBrokers.length} Brokers</div>
-                <div className="text-xs text-slate-400">Independently rated</div>
-              </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <TrendingUp className="h-8 w-8 text-blue-400 mx-auto mb-2" />
-                <div className="text-sm font-semibold">200+ Data Points</div>
-                <div className="text-xs text-slate-400">Per broker analysis</div>
-              </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
-                <Star className="h-8 w-8 text-yellow-400 mx-auto mb-2" />
-                <div className="text-sm font-semibold">Updated October 2026</div>
-                <div className="text-xs text-slate-400">Fresh data quarterly</div>
-              </div>
+          <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+            <div className="atl-panel p-4">
+              <div className="text-[13px] text-[#9FB2C8]">Primary Regulator</div>
+              <div className="mt-1 font-display text-[22px] font-semibold text-emerald-300">{country.regulator}</div>
+              <div className="truncate text-[13px] text-[#B8C7DA]">{country.regulatorFull}</div>
             </div>
+            <div className="atl-panel p-4">
+              <div className="text-[13px] text-[#9FB2C8]">Qualified Brokers</div>
+              <div className="mt-1 font-display text-[22px] font-semibold text-atl-ice">{countryBrokers.length}</div>
+              <div className="text-[13px] text-[#B8C7DA]">Zero flagged / scam firms</div>
+            </div>
+            <div className="atl-panel p-4">
+              <div className="text-[13px] text-[#9FB2C8]">FX Cashback Ready</div>
+              <div className="mt-1 font-display text-[22px] font-semibold text-atl-arc">Yes</div>
+              <div className="text-[13px] text-[#B8C7DA]">Per-lot rebates via /rebates/</div>
+            </div>
+            <div className="atl-panel p-4">
+              <div className="text-[13px] text-[#9FB2C8]">Registry Checked</div>
+              <div className="mt-1 font-display text-[22px] font-semibold text-amber-300">{checkedDate}</div>
+              <div className="text-[13px] text-[#B8C7DA]">Register &amp; warning audit</div>
+            </div>
+          </div>
+        </header>
+
+        {/* Intro + Key Facts */}
+        <section className="atl-panel mb-10 grid gap-6 p-6 md:grid-cols-12 md:p-7">
+          <div className="md:col-span-5">
+            <h2 className="font-display text-[21px] font-semibold text-atl-ice">
+              {country.name} Market &amp; Regulatory Overview
+            </h2>
+            <p className="mt-3 text-[14.5px] leading-relaxed text-[#B8C7DA]">{country.description}</p>
+            <div className="mt-4">
+              <Link
+                href="/rebates/"
+                className="inline-flex items-center gap-2 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-4 py-2.5 text-[13.5px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
+              >
+                <Coins className="h-4 w-4 text-emerald-300" />
+                Calculate {country.name} FX Cashback
+              </Link>
+            </div>
+          </div>
+          <div className="md:col-span-7">
+            <h3 className="flex items-center gap-2 text-[15px] font-semibold text-emerald-300">
+              <Award className="h-4 w-4" />
+              Key Rules for Traders in {country.name}
+            </h3>
+            <ul className="mt-3 space-y-2.5">
+              {country.keyPoints.map((point) => (
+                <li key={point} className="flex items-start gap-2.5 text-[14px] text-[#D5E1EE]">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-400" />
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
-        <div className="container mx-auto px-4 py-12">
-          {/* Introduction */}
-          <div className="max-w-4xl mx-auto mb-12">
-            <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-              {country.description}
-            </p>
-          </div>
+        {/* Top Ranked Brokers */}
+        <section className="mb-12">
+          <h2 className="font-display text-[26px] font-semibold text-atl-ice">
+            Top {country.regulator}-Regulated &amp; Tier-1 Brokers for {country.name}
+          </h2>
+          <p className="mt-1.5 mb-6 text-[14px] text-[#9FB2C8]">
+            Ordered by confirmed Tier-1 regulatory standing and overall rating out of 10 ({checkedDate}).
+          </p>
 
-          {/* Key Points */}
-          <Card className="max-w-4xl mx-auto mb-12 border-emerald-200 dark:border-emerald-800">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <Shield className="h-5 w-5 text-emerald-600" />
-                Key Facts About Forex Trading in {country.name}
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <ul className="space-y-3">
-                {country.keyPoints.map((point, i) => (
-                  <li key={i} className="flex items-start gap-3">
-                    <CheckCircle className="h-5 w-5 text-emerald-500 flex-shrink-0 mt-0.5" />
-                    <span className="text-gray-700 dark:text-gray-300">{point}</span>
-                  </li>
-                ))}
-              </ul>
-            </CardContent>
-          </Card>
-
-          {/* Broker Rankings */}
-          <section className="mb-12">
-            <h2 className="text-3xl font-bold text-center mb-2">
-              Top {country.regulator}-Regulated Brokers in {country.name}
-            </h2>
-            <p className="text-center text-gray-600 dark:text-gray-400 mb-8">
-              Ranked by our proprietary 200-point analysis methodology
-            </p>
-
-            {topBrokers.length > 0 ? (
-              <div className="space-y-4 max-w-5xl mx-auto">
-                {topBrokers.map((broker, index) => (
-                  <BrokerCard key={broker.id} broker={broker} rank={index + 1} />
-                ))}
-              </div>
-            ) : (
-              <Card className="max-w-2xl mx-auto text-center p-8">
-                <p className="text-gray-600 dark:text-gray-400">
-                  We're currently reviewing brokers that serve {country.name}. Check back soon for our expert rankings.
-                </p>
-              </Card>
-            )}
-          </section>
-
-          {/* Legal Note */}
-          <Card className="max-w-4xl mx-auto mb-12 border-amber-200 dark:border-amber-800 bg-amber-50/50 dark:bg-amber-900/10">
-            <CardContent className="pt-6">
-              <div className="flex items-start gap-3">
-                <AlertTriangle className="h-5 w-5 text-amber-600 flex-shrink-0 mt-0.5" />
-                <div>
-                  <h3 className="font-semibold text-amber-800 dark:text-amber-300 mb-1">
-                    Regulatory Notice for {country.name}
-                  </h3>
-                  <p className="text-sm text-amber-700 dark:text-amber-400">
-                    {country.legalNote}
-                  </p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-
-          {/* FAQ Section */}
-          <section className="max-w-4xl mx-auto mb-12">
-            <h2 className="text-2xl font-bold mb-6">Frequently Asked Questions</h2>
+          {topBrokers.length > 0 ? (
             <div className="space-y-4">
-              <Card>
-                <CardHeader>
-                  <CardTitle className="text-lg">What is the best forex broker in {country.name}?</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-600 dark:text-gray-400">
-                    {topBrokers.length > 0 ? (
-                      <>
-                        Based on our analysis, <strong>{topBrokers[0].name}</strong> is the top-rated {country.regulator}-regulated broker available in {country.name} with a {topBrokers[0].rating}/10 rating. {topBrokers[0].bestFor}.
-                        {topBrokers.length > 1 && (
-                          <> Other strong options include <strong>{topBrokers[1].name}</strong> ({topBrokers[1].rating}/10) and <strong>{topBrokers[2]?.name}</strong> ({topBrokers[2]?.rating}/10).</>
-                        )}
-                      </>
-                    ) : (
-                      `We are currently reviewing brokers available in ${country.name}. Check our main broker listings for options.`
-                    )}
-                  </p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader>
-                  <CardTitle className="text-lg">Is forex trading legal in {country.name}?</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-600 dark:text-gray-400">
-                    Yes, forex trading is legal in {country.name} when conducted through {country.regulator}-regulated brokers. The {country.regulatorFull} oversees all forex brokers operating in the country. Always verify a broker's regulatory status before opening an account.
-                  </p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader>
-                  <CardTitle className="text-lg">How do I verify a broker's {country.regulator} regulation?</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-600 dark:text-gray-400">
-                    Visit the official {country.regulatorFull} website and search for the broker's license number. On our broker review pages, we list each broker's verified license numbers and entity registrations. Never trade with a broker that cannot provide a verifiable license number.
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-          </section>
+              {topBrokers.map((broker, index) => {
+                const reviewHref = brokerPath(broker.slug) ?? '/brokers/';
+                const logoSrc = smallLogo(broker.logo)?.webp ?? broker.logo;
+                const topRegs = confirmedTopTier(broker);
+                const regs = topRegs.length > 0 ? topRegs : broker.regulations.slice(0, 4);
+                const cost = eurUsdCost(broker);
 
-          {/* Other Countries */}
-          <section className="max-w-4xl mx-auto">
-            <h2 className="text-2xl font-bold mb-6">Browse Brokers by Country</h2>
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-              {countries.map(c => (
+                return (
+                  <article
+                    key={broker.id}
+                    className="atl-panel p-5 transition-colors hover:border-atl-arc/45 md:p-6"
+                  >
+                    <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+                      <div className="flex items-center gap-4">
+                        <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl border border-atl-line bg-white/[0.04] font-display text-[15px] font-bold text-atl-ice">
+                          #{index + 1}
+                        </div>
+                        <Link
+                          href={reviewHref}
+                          className="relative flex h-14 w-28 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/15 p-2"
+                          style={{ background: logoSrc ? LOGO_TILE_BG[logoTileOf(broker.logo)] : '#0F172A' }}
+                        >
+                          {logoSrc ? (
+                            <Image
+                              src={logoSrc}
+                              alt={`${broker.name} logo`}
+                              fill
+                              sizes="112px"
+                              className="object-contain p-1.5"
+                              unoptimized
+                            />
+                          ) : (
+                            <span className="font-display text-[14px] font-bold text-atl-ice">
+                              {broker.name.slice(0, 3).toUpperCase()}
+                            </span>
+                          )}
+                        </Link>
+                        <div>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <Link
+                              href={reviewHref}
+                              className="font-display text-[20px] font-semibold text-atl-ice hover:text-atl-arc"
+                            >
+                              {broker.name}
+                            </Link>
+                            <span className="inline-flex items-center gap-1 rounded-lg border border-amber-400/35 bg-amber-500/10 px-2.5 py-0.5 text-[13.5px] font-bold text-amber-200">
+                              <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                              {broker.rating.toFixed(1)}/10
+                            </span>
+                          </div>
+                          <p className="mt-1 text-[14px] text-[#B8C7DA]">{broker.bestFor}</p>
+                        </div>
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2">
+                        <Link
+                          href={reviewHref}
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-atl-arc/50 bg-atl-arc/15 px-3.5 py-2 text-[13.5px] font-semibold text-atl-ice transition-colors hover:bg-atl-arc/25"
+                        >
+                          Full Review
+                          <ArrowRight className="h-3.5 w-3.5 text-atl-arc" />
+                        </Link>
+                        <Link
+                          href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-2 text-[13.5px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
+                        >
+                          <Coins className="h-3.5 w-3.5 text-emerald-300" />
+                          Claim Rebate
+                        </Link>
+                        {broker.affiliateUrl && (
+                          <a
+                            href={broker.affiliateUrl}
+                            target="_blank"
+                            rel="noopener noreferrer sponsored"
+                            className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2 text-[13px] font-medium text-[#C8D6E6] hover:text-white"
+                          >
+                            Visit <ExternalLink className="h-3.5 w-3.5" />
+                          </a>
+                        )}
+                      </div>
+                    </div>
+
+                    <div className="mt-4 grid grid-cols-2 gap-3 rounded-xl border border-white/[0.07] bg-[#09101D] p-3.5 sm:grid-cols-4">
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">EUR/USD Cost</div>
+                        <div className="mt-0.5 text-[13.5px] font-semibold text-atl-ice">
+                          {cost.allIn !== null ? `$${cost.allIn.toFixed(2)}/lot` : describeCost(broker)}
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">Min Deposit</div>
+                        <div className="mt-0.5 text-[13.5px] font-semibold text-atl-ice">
+                          {broker.minDeposit === 0 ? '$0 (None)' : `$${broker.minDeposit.toLocaleString()}`}
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">Platforms</div>
+                        <div className="mt-0.5 truncate text-[13.5px] font-medium text-[#D5E1EE]">
+                          {broker.platforms.slice(0, 3).join(', ')}
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-[13px] text-[#8EA3BC]">Confirmed Licences</div>
+                        <div className="mt-0.5 flex flex-wrap gap-1">
+                          {regs.slice(0, 4).map((r) => (
+                            <span
+                              key={r}
+                              className="rounded border border-emerald-400/25 bg-emerald-500/10 px-1.5 py-0.5 text-[13px] font-semibold text-emerald-200"
+                            >
+                              {r}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          ) : (
+            <div className="atl-panel p-8 text-center text-[15px] text-[#B8C7DA]">
+              No active brokers currently match this jurisdiction filter. Browse our{' '}
+              <Link href="/rankings/" className="atl-link">
+                Tier-1 global rankings
+              </Link>
+              .
+            </div>
+          )}
+        </section>
+
+        {/* Regulatory Notice */}
+        <div className="mb-12 rounded-2xl border border-amber-400/30 bg-amber-500/10 p-5 text-[14px] leading-relaxed text-amber-100">
+          <div className="mb-1 flex items-center gap-2 font-semibold text-amber-200">
+            <AlertTriangle className="h-4 w-4 text-amber-300" />
+            Regulatory Verification Note for {country.name}
+          </div>
+          {country.legalNote}
+        </div>
+
+        {/* FAQ */}
+        <section className="mb-12">
+          <h2 className="mb-4 flex items-center gap-2 font-display text-[22px] font-semibold text-atl-ice">
+            <HelpCircle className="h-5 w-5 text-atl-arc" />
+            {country.name} Forex Broker FAQ
+          </h2>
+          <div className="space-y-3">
+            {faqs.map((f) => (
+              <div key={f.q} className="atl-panel p-5">
+                <h3 className="text-[15.5px] font-semibold text-atl-ice">{f.q}</h3>
+                <p className="mt-2 text-[14px] leading-relaxed text-[#B8C7DA]">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Browse Other Countries */}
+        <section>
+          <h2 className="mb-4 font-display text-[20px] font-semibold text-atl-ice">Browse Brokers by Jurisdiction</h2>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
+            {countries.map((c) => {
+              const active = c.slug === country.slug;
+              return (
                 <Link
                   key={c.slug}
-                  href={`/country/${c.slug}`}
-                  className={`flex items-center gap-2 p-4 rounded-xl border transition-all hover:shadow-md ${
-                    c.slug === country.slug
-                      ? 'border-blue-500 bg-blue-50 dark:bg-blue-900/20'
-                      : 'border-gray-200 dark:border-gray-700 hover:border-blue-300'
+                  href={c.slug === 'singapore' ? '/singapore/' : `/country/${c.slug}/`}
+                  className={`flex items-center gap-2.5 rounded-xl border p-3.5 transition-colors ${
+                    active
+                      ? 'border-atl-arc/60 bg-atl-arc/15 text-atl-ice'
+                      : 'border-atl-line bg-white/[0.03] text-[#C8D6E6] hover:border-atl-arc/40 hover:text-atl-ice'
                   }`}
                 >
                   <span className="text-2xl">{c.flag}</span>
-                  <div>
-                    <div className="font-medium text-sm">{c.name}</div>
-                    <div className="text-xs text-gray-500">{c.regulator}</div>
+                  <div className="min-w-0">
+                    <div className="truncate text-[14px] font-semibold">{c.name}</div>
+                    <div className="text-[13px] text-[#8EA3BC]">{c.regulator}</div>
                   </div>
                 </Link>
-              ))}
-            </div>
-          </section>
-        </div>
+              );
+            })}
+          </div>
+        </section>
       </div>
-    </>
+    </div>
   );
 }

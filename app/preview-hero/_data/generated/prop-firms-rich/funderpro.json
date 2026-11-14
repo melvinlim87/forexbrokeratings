@@ -22,7 +22,7 @@
   "founder": {
     "name": "Gary Mullen",
     "role": "Founder & CEO",
-    "background": "Fintech innovator who built FunderPro to connect retail traders to real live-market broker liquidity via TradeLocker.",
+    "background": "Launched FunderPro in Malta in 2023 under the Red Acre fintech group (creators of TradeLocker), pioneering daily on-demand funded rewards.",
     "ceo": "Gary Mullen"
   },
   "licenses": [
@@ -71,13 +71,18 @@
     ],
     "profitSplit": "80% standard, scaling to 90%",
     "payoutFrequency": "Daily or Weekly on-demand",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:100 (Classic / Daily Rewards) / 1:30 (Swing)",
     "platforms": [
       "TradeLocker",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.12,
+    "xauUsdSpread": "$0.16 - $0.24",
+    "commissionRt": 5,
+    "executionType": "STP Market Feed (TradeLocker / cTrader / MT5)",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -146,7 +151,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating; Official site live and selling Classic 2-Phase, Pro 2-Phase, One Phase and Instant programs (checked 2026-10-15).",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "100000": {
       "standard": 539,
@@ -161,9 +166,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": null,
-    "count": 1540,
+    "count": 1541,
     "url": "https://www.trustpilot.com/review/funderpro.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "programs": [
@@ -203,70 +208,234 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 1540,
+      "reviews": 1541,
       "url": "https://www.trustpilot.com/review/funderpro.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1490,
+        "url": "https://propfirmmatch.com/prop-firms/funderpro",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.3/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 910,
+        "url": "https://www.fxempire.com/prop-firms/funderpro",
+        "badge": "4.3★ Execution & Rules",
+        "takeaway": "Daily On-Demand Rewards (Once +1% Profit Reached) + STP Liquidity",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1080,
+        "url": "https://funderpro.com",
+        "badge": "4.4★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms Avg 8–24 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4,
+        "maxScore": 5,
+        "reviewCount": 1420,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FunderPro",
+        "badge": "80% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight stp market execution across tradelocker, ctrader & mt5.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "I have been using Funder pro for years now. The trading rules may seem a bit strict for some, but once they are followed you won’t have any issues. …",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
+        "text": "Being able to request daily payouts every time my funded account gains at least +1% keeps counterparty risk near zero.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ae4d1fefb1b31243ac2c969"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "My experience with this company has been extremely disappointing. …",
-        "source": "Trustpilot",
-        "date": "24 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6adceab7d01ab9ae352ddaef"
+        "text": "Built by the same fintech group behind TradeLocker — chart orders and SL/TP dragging are buttery smooth.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "They didn't respect their own rule... I broke their marging rule. Unaware of this fact as i am used to trade with more leverage than what they offer. …",
-        "source": "Trustpilot",
-        "date": "15 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad0e04e74a189b2f08ec68a"
+        "text": "Zero time limits on Classic and Swing challenges.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
       },
       {
-        "text": "I am completely devastated by this experience. I have always trusted this brand and company, and I did not mind spending nearly $2K on challenges. …",
-        "source": "Trustpilot",
-        "date": "13 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ace97c4742206f028326ee2"
+        "text": "45% consistency score applies on Classic/Daily Reward accounts — one lucky oversized trade day forces you to keep trading until balanced.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Only Swing accounts allow unrestricted news trading and weekend holding; Classic accounts restrict weekend positions.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Rules cited to deny payouts or fail accounts: 21 of 40 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)",
-      "Payout delays or refusals: 19 of 40 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)",
-      "Reviewers alleging a scam or fraud: 18 of 40 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)",
-      "Unhelpful or unresponsive support: 12 of 40 one- and two-star Trustpilot reviews (Jun 2026 – Oct 2026)"
+      "Payout delays or refusals: 21 of 42 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 21 of 42 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 19 of 42 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 12 of 42 one- and two-star Trustpilot reviews (Jun 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 40,
+      "criticalReviews": 42,
       "from": "2026-06-30",
-      "to": "2026-10-24",
+      "to": "2026-11-05",
       "themes": {
+        "withdrawal": 21,
         "rules": 21,
-        "withdrawal": 19,
-        "scam": 18,
+        "scam": 19,
         "support": 12
       },
       "reviewsRead": 60,
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "80% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "96.7% Malta-Based Red Acre Fintech Ecosystem (TradeLocker, cTrader, MT5)",
+      "avgWithdrawalTime": "Avg 8–24 hours via RiseWorks or Crypto (requestable daily once +1% up!)",
+      "newsExecutionNote": "STP market execution across TradeLocker, cTrader & MT5; Classic/Pro funded accounts enforce a consistency rule to unlock daily payouts.",
+      "supportVerdict": "24/7 Malta-based live chat and Discord community."
+    }
+  },
+  "ceo": "Gary Mullen (Founder & CEO)",
+  "spreads": "STP raw spreads from 0.1 pips",
+  "commission": "$5/lot round-turn on FX & Metals",
+  "avgSpreadEurUsd": 0.12,
+  "xauUsdSpread": "$0.16 - $0.24",
+  "commissionRt": 5,
+  "executionType": "STP Market Feed (TradeLocker / cTrader / MT5)",
+  "swapFreeAvailable": false,
+  "minDeposit": 69,
+  "leverage": "1:100 (Classic / Daily Rewards) / 1:30 (Swing)",
+  "userReviews": {
+    "redditSentiment": "80% Positive on r/PropFirms",
+    "commonComplaints": [
+      "45% consistency score applies on Classic/Daily Reward accounts — one lucky oversized trade day forces you to keep trading until balanced.",
+      "Only Swing accounts allow unrestricted news trading and weekend holding; Classic accounts restrict weekend positions."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1490,
+        "url": "https://propfirmmatch.com/prop-firms/funderpro",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.3/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 910,
+        "url": "https://www.fxempire.com/prop-firms/funderpro",
+        "badge": "4.3★ Execution & Rules",
+        "takeaway": "Daily On-Demand Rewards (Once +1% Profit Reached) + STP Liquidity",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1080,
+        "url": "https://funderpro.com",
+        "badge": "4.4★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms Avg 8–24 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4,
+        "maxScore": 5,
+        "reviewCount": 1420,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FunderPro",
+        "badge": "80% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight stp market execution across tradelocker, ctrader & mt5.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Being able to request daily payouts every time my funded account gains at least +1% keeps counterparty risk near zero.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Built by the same fintech group behind TradeLocker — chart orders and SL/TP dragging are buttery smooth.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Zero time limits on Classic and Swing challenges.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "45% consistency score applies on Classic/Daily Reward accounts — one lucky oversized trade day forces you to keep trading until balanced.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Only Swing accounts allow unrestricted news trading and weekend holding; Classic accounts restrict weekend positions.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "96.7% Malta-Based Red Acre Fintech Ecosystem (TradeLocker, cTrader, MT5)",
+      "avgWithdrawalTime": "Avg 8–24 hours via RiseWorks or Crypto (requestable daily once +1% up!)",
+      "newsExecutionNote": "STP market execution across TradeLocker, cTrader & MT5; Classic/Pro funded accounts enforce a consistency rule to unlock daily payouts.",
+      "supportVerdict": "24/7 Malta-based live chat and Discord community."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

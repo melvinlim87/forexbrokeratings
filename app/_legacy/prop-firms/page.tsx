@@ -44,23 +44,23 @@ export default function PropFirmsPage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto">
             <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm">
               <div className="text-2xl font-black text-amber-400">{stats.listed}</div>
-              <div className="text-xs text-slate-400 font-medium">Operating prop firms listed</div>
+              <div className="text-[13px] text-slate-400 font-medium">Operating prop firms listed</div>
             </div>
             <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm">
               <div className="text-2xl font-black text-emerald-400">{stats.pricingChecked} of {stats.listed}</div>
-              <div className="text-xs text-slate-400 font-medium">Prices checked on the firm&apos;s own site</div>
+              <div className="text-[13px] text-slate-400 font-medium">Prices checked on the firm&apos;s own site</div>
             </div>
             {stats.topSplit !== null && (
               <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm">
                 <div className="text-2xl font-black text-cyan-400">{stats.topSplit}%</div>
-                <div className="text-xs text-slate-400 font-medium">
+                <div className="text-[13px] text-slate-400 font-medium">
                   Highest profit split recorded{stats.topSplitConditional ? ', with conditions' : ''}
                 </div>
               </div>
             )}
             <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 backdrop-blur-sm">
               <div className="text-2xl font-black text-purple-400">{stats.checkedDate}</div>
-              <div className="text-xs text-slate-400 font-medium">Data last checked</div>
+              <div className="text-[13px] text-slate-400 font-medium">Data last checked</div>
             </div>
           </div>
         </div>

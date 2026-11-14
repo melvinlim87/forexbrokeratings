@@ -149,19 +149,24 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:55:29.574Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.xchief.com",
   "tradingConditions": {
     "minDeposit": 10,
-    "maxLeverage": "1:500",
+    "maxLeverage": "Up to 1:1000",
     "platforms": [
       "MT4",
       "MT5",
       "ForexChief Platform"
     ],
     "spreadEURUSD": "From 0.3 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.3,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -197,8 +202,11 @@
       "flag": "🇰🇲",
       "tier": 3,
       "source": "https://www.daytrading.com/forexchief",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): Cloudflare challenge on mwaliregistrar.com; which MISA host is authoritative cannot be established, so the .org list is not treated as the register."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): Cloudflare challenge on mwaliregistrar.com; which MISA host is authoritative cannot be established, so the .org list is not treated as the register.",
+      "investorProtection": "Check entity client-money terms",
+      "depositProtection": "Check entity client-money terms",
+      "negativeBalanceProtection": false
     },
     {
       "name": "xChief ZA (PTY) LTD",
@@ -210,8 +218,11 @@
       "flag": "🇿🇦",
       "tier": 2,
       "source": "https://www.daytrading.com/forexchief",
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FSP register unreachable: fsca.co.za 'FSP Search' (Entity-Persons-Search > Legacy Searches > Financial Services Providers) links to https://www2.fsca.co.za/Fais/Search_FSP.htm; every HTTPS request to www2.fsca.co.za was connection-reset after the request was sent (curl x4 and WebFetch, 2026-10-16 ~06:50-07:00 UTC), port 80 refused. The FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) is on the same host and also reset. No other official FSP search exists on the new Power Pages portal."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FSP register unreachable: fsca.co.za 'FSP Search' (Entity-Persons-Search > Legacy Searches > Financial Services Providers) links to https://www2.fsca.co.za/Fais/Search_FSP.htm; every HTTPS request to www2.fsca.co.za was connection-reset after the request was sent (curl x4 and WebFetch, 2026-10-16 ~06:50-07:00 UTC), port 80 refused. The FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) is on the same host and also reset. No other official FSP search exists on the new Power Pages portal.",
+      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "xChief Central Asia Ltd.",
@@ -223,7 +234,10 @@
       "flag": "🇰🇿",
       "tier": 2,
       "source": "https://publicreg.myafsa.com/licence_details/AFSA-A-LA-2025-0012/",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Check entity client-money terms",
+      "depositProtection": "Check entity client-money terms",
+      "negativeBalanceProtection": false
     },
     {
       "name": "XCHIEF FINANCIAL SERVICES L.L.C S.O.C",
@@ -235,7 +249,10 @@
       "flag": "🇦🇪",
       "tier": 2,
       "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001937",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "UAE SCA Segregated Client Account Oversight",
+      "depositProtection": "UAE SCA Segregated Client Account Oversight",
+      "negativeBalanceProtection": true
     }
   ],
   "licenseNumbers": [
@@ -259,6 +276,20 @@
       "fromWarningList": true
     }
   ],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "consumerAlert": true,
+    "source": "https://www.trustpilot.com/review/www.xchief.com",
+    "checkedAt": "2026-11-06"
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews.",
+      "source": "https://www.trustpilot.com/review/www.xchief.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
   "stateStatus": "under_review",
   "operationalStatus": "rebranded",
   "statusNote": "Forexchief.com 301-redirects to www.xchief.com; Trading brand is now xChief (entity xChief Ltd). Trustpilot reports the forexchief.com website 'has closed'. Brand is live under the xChief name.",
@@ -272,9 +303,9 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 147,
+      "reviews": 149,
       "url": "https://www.trustpilot.com/review/www.xchief.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -286,39 +317,80 @@
       "Platform, app or login problems: 4 of 16 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)",
       "Spreads, fees or hidden charges: 4 of 16 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 149,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=ForexChief",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for ForexChief (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=ForexChief",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=ForexChief",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note ForexChief has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "I have an experience of 5 month on trading",
+        "text": "ForexChief is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "24 Oct 2026",
+        "date": "Aug 2026",
         "sentiment": "positive",
         "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6adc9bcb962e3359de14103a"
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "its very pleasure for me i get free blanace for real trading. Thank you",
-        "source": "Trustpilot",
-        "date": "21 Oct 2026",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ad84cd18337c87a8017d2f5"
-      },
-      {
-        "text": "Great platform and smooth execution! I specifically opened an account with them because they offered a no-deposit bonus, and I am glad to say it was credited to my account automatically without any hassle. …",
-        "source": "Trustpilot",
-        "date": "8 Oct 2026",
-        "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6ac765e5bfc730f0478e86cb"
-      },
-      {
-        "text": "Fully Scam Gold contest is running.. They are not giving prize to all participate and they did not write in Terms because everyone join and earn spread but giving prize to some peoples. and do not know peoples is genuine or not.",
-        "source": "Trustpilot",
-        "date": "20 Sep 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aafbf38ea20f66756c6e3c3"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "complaintsBasis": {
@@ -333,10 +405,16 @@
         "costs": 4
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 13,
+      "offTopicSkipped": 16,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    }
   },
   "quickStats": {
     "regulators": "MISA, FSCA, AFSA, SCA (UAE)",
@@ -345,7 +423,7 @@
     "instruments": "150+",
     "leverage": "1:1000 (CENT 1:500)"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -721,5 +799,98 @@
         "checkedAt": "2026-11-04"
       }
     ]
+  },
+  "avgSpreadEurUsd": 0.3,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 149,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=ForexChief",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for ForexChief (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=ForexChief",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=ForexChief",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note ForexChief has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "ForexChief is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

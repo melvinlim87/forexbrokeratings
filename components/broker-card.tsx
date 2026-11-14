@@ -1,3 +1,4 @@
+import { smallLogo } from '@/lib/logo-small';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ShieldCheck, Star, ExternalLink, Zap, Award, Trophy, Flame } from 'lucide-react';
@@ -31,7 +32,7 @@ function SpreadBar({ spreads }: { spreads: string }) {
       <div className="h-1.5 w-16 bg-gray-100 dark:bg-gray-800 rounded-full overflow-hidden">
         <div className={cn("h-full rounded-full transition-all", color)} style={{ width: `${pct}%` }} />
       </div>
-      <span className="text-xs text-gray-500 dark:text-gray-400">{spreads}</span>
+      <span className="text-[13px] text-gray-500 dark:text-gray-400">{spreads}</span>
     </div>
   );
 }
@@ -49,7 +50,7 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
     )}>
       {style && (
         <div className="absolute top-0 right-0 z-10">
-          <Badge className={cn("rounded-bl-lg rounded-tr-lg px-2 py-1 text-xs font-bold gap-1", style.badge)}>
+          <Badge className={cn("rounded-bl-lg rounded-tr-lg px-2 py-1 text-[13px] font-bold gap-1", style.badge)}>
             <style.icon className="h-3 w-3" />
             {style.label}
           </Badge>
@@ -68,7 +69,7 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
           {/* Logo */}
           <div className="h-10 w-20 relative bg-gray-50 dark:bg-gray-800 rounded flex-shrink-0 overflow-hidden">
             <Image
-              src={broker.logo}
+              src={smallLogo(broker.logo)?.webp ?? broker.logo}
               alt={broker.name}
               fill
               className="object-contain p-1"
@@ -82,12 +83,12 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
               <h3 className="text-base font-semibold text-gray-900 dark:text-white truncate">{broker.name}</h3>
               <div className="flex items-center gap-1.5 flex-shrink-0 ml-2">
                 <ScoreRing score={broker.rating} size={40} strokeWidth={3} />
-                <Badge variant="secondary" className="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs px-1.5 py-0">
+                <Badge variant="secondary" className="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-[13px] px-1.5 py-0">
                   <ShieldCheck className="h-2.5 w-2.5 mr-0.5" />
                   Regulated
                 </Badge>
                 {broker.userReviewsData?.trustpilot && (
-                  <a href={broker.userReviewsData.trustpilot.url} target="_blank" rel="noopener noreferrer" aria-label={`${broker.name} TrustPilot rating: ${broker.userReviewsData.trustpilot.rating} out of 5`} className="flex items-center gap-0.5 bg-[#00b67a]/10 text-[#00b67a] rounded px-1.5 py-0.5 text-xs font-medium hover:bg-[#00b67a]/20 transition-colors">
+                  <a href={broker.userReviewsData.trustpilot.url} target="_blank" rel="noopener noreferrer" aria-label={`${broker.name} TrustPilot rating: ${broker.userReviewsData.trustpilot.rating} out of 5`} className="flex items-center gap-0.5 bg-[#00b67a]/10 text-[#00b67a] rounded px-1.5 py-0.5 text-[13px] font-medium hover:bg-[#00b67a]/20 transition-colors">
                     <Star className="h-2.5 w-2.5 fill-current" aria-hidden="true" />
                     {broker.userReviewsData.trustpilot.rating}/5
                   </a>
@@ -98,7 +99,7 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
             <p className="text-sm text-gray-500 dark:text-gray-400 line-clamp-2">{broker.description.slice(0, 140)}...</p>
 
             {/* Quick Stats */}
-            <div className="flex items-center gap-3 mt-2 text-xs text-gray-500 dark:text-gray-400">
+            <div className="flex items-center gap-3 mt-2 text-[13px] text-gray-500 dark:text-gray-400">
               <span className="flex items-center gap-0.5">
                 <Zap className="h-2.5 w-2.5 text-emerald-500" />
                 Min: <strong className="text-gray-700 dark:text-gray-300">${broker.minDeposit}</strong>
@@ -111,11 +112,11 @@ export default function BrokerCard({ broker, rank }: BrokerCardProps) {
             <div className="flex items-center gap-2 mt-2">
               {/* Firms outside the registry (e.g. some US stock brokers) have no review page. */}
               {brokerPath(broker.slug) && (
-                <Button size="sm" variant="outline" className="h-7 text-xs px-2.5" asChild>
+                <Button size="sm" variant="outline" className="h-7 text-[13px] px-2.5" asChild>
                   <Link href={brokerPath(broker.slug)!} aria-label={`Read full review of ${broker.name}`}>Full Review</Link>
                 </Button>
               )}
-              <Button size="sm" className="h-7 text-xs px-2.5 bg-blue-600 hover:bg-blue-700 text-white gap-1" asChild>
+              <Button size="sm" className="h-7 text-[13px] px-2.5 bg-blue-600 hover:bg-blue-700 text-white gap-1" asChild>
                 <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${broker.name} broker website`}>
                   Visit Broker <ExternalLink className="h-3 w-3" aria-hidden="true" />
                 </a>

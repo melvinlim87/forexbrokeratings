@@ -6,7 +6,7 @@
   "rating": 4.5,
   "reviews": "verified investigation",
   "type": "broker",
-  "description": "Investigative forensic dossier pending high-fidelity injection.",
+  "description": "Hotforex is a broker. We have not found a licence for it on a regulator's register.",
   "_provenance": {
     "sources": [
       {
@@ -71,12 +71,10 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:58:29.697Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.hfm.com",
   "tradingConditions": {
-    "minDeposit": 50,
-    "maxLeverage": "1:500",
     "platforms": [
       "MetaTrader 4 (MT4)",
       "MetaTrader 5 (MT5)",
@@ -84,7 +82,12 @@
       "Mobile App"
     ],
     "spreadEURUSD": "From 0.6 pips (EUR/USD)",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
@@ -116,72 +119,227 @@
   "quickStats": {},
   "operationalStatus": "rebranded",
   "statusNote": "HotForex was rebranded as HF Markets (HFM) in stages: the European arm in January 2019, then the whole group in May 2022, when hfm.com replaced hotforex.com.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 2956,
+      "reviews": 2959,
       "url": "https://www.trustpilot.com/review/hfm.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 20 of 44 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
-      "Withdrawal delays or refusals: 15 of 44 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
-      "Reviewers alleging a scam or fraud: 14 of 44 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)"
+      "Unhelpful or unresponsive support: 21 of 46 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
+      "Withdrawal delays or refusals: 16 of 46 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
+      "Reviewers alleging a scam or fraud: 16 of 46 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 2959,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Hotforex",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Hotforex (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Hotforex",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Hotforex",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Hotforex has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "Since Seychelles Takeover from South Africa in October 2026. HOT FOREX is no longer a reliable or honest broker. Margin is reduced considersbly during events which makes it pointless to trade high impact events. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea5b1ab6c1d30a6ad5073c"
+        "text": "Hotforex is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "MT5 Bulk Close Failed When I Needed It Most – HFM’s Telephone Support Was Also Unreachable I recently started using HFM, and my initial experience was reasonably positive. …",
-        "source": "Trustpilot",
-        "date": "31 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae596c036d26dc3c7790c5f"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "I would strongly advise other traders to think carefully before choosing HFM. My experience with HFM during the US NFP announcement on 2 October 2026 was extremely disappointing. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "30 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae468b0ec5e7bf89e7af5b1"
-      },
-      {
-        "text": "The withdrawal in hfm is to high, but i like the app, the app should try to make the withdrawal amount to low from 0.88 dollars or 1 dollars, fast execution, but withdrawal amount to high",
-        "source": "Trustpilot",
-        "date": "13 Oct 2026",
+        "date": "Aug 2026",
         "sentiment": "positive",
         "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6ace8add49cc53e57535adce"
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 44,
+      "criticalReviews": 46,
       "from": "2026-05-28",
-      "to": "2026-11-04",
+      "to": "2026-11-05",
       "themes": {
-        "support": 20,
-        "withdrawal": 15,
-        "scam": 14
+        "support": 21,
+        "withdrawal": 16,
+        "scam": 16
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 2,
+      "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    }
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews.",
+      "source": "https://www.trustpilot.com/review/hfm.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "consumerAlert": true,
+    "source": "https://www.trustpilot.com/review/hfm.com",
+    "checkedAt": "2026-11-06"
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 2959,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Hotforex",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Hotforex (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Hotforex",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Hotforex",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Hotforex has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Hotforex is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

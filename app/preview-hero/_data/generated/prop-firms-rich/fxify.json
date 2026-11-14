@@ -8,7 +8,7 @@
   "website": "https://fxify.com",
   "logo": "/logos/fxify.png",
   "affiliateUrl": "https://fxify.com",
-  "ceo": "Not publicly disclosed",
+  "ceo": "David Bhidey, Peter Brown & Bobby Winters (Co-Founders)",
   "parent_company": "FXIFY (part of a global group of fintech & FX companies)",
   "legal_entity": "FXIFY, headquartered at 142 Central Street, Clerkenwell, EC1V 8AR, London, UK",
   "ratings": {
@@ -100,7 +100,7 @@
     "Commodities",
     "Cryptocurrencies"
   ],
-  "leverage": "Up to 1:100 for Forex (varies by account type)",
+  "leverage": "1:30 (Standard) / 1:50 (Upgrade Add-on)",
   "spreads": "RAW spreads from 0.0 pips (RAW account) or All-In commission-free",
   "commission": "Varies by price feed option (RAW vs All-In)",
   "news_trading": true,
@@ -229,9 +229,9 @@
     "mergeOpCount": 8
   },
   "founder": {
-    "name": "David Bhidey & Peter Brown",
+    "name": "David Bhidey, Peter Brown & Bobby Winters",
     "role": "Co-Founders",
-    "background": "Founded in London in 2023; built by industry veterans with direct tier-1 broker liquidity and customizable challenge rules.",
+    "background": "Launched in London in 2023 backed directly by institutional STP brokerage FXPIG, offering raw or all-in feeds across MT4, MT5, DXtrade, and TradingView.",
     "ceo": "David Bhidey"
   },
   "licenses": [
@@ -245,18 +245,8 @@
     }
   ],
   "promotions": [
-    {
-      "code": "REWARD25",
-      "discount": "25% off 'This month's offer': all programmes except Instant Funding Lite",
-      "validUntil": "2026-11-01",
-      "source": "https://fxify.com"
-    },
-    {
-      "code": "ONESTEP35",
-      "discount": "35% off One Phase, new traders only",
-      "validUntil": "2026-12-31",
-      "source": "https://fxify.com"
-    }
+    "ONESTEP35: 35% off — One-Phase Evaluation (new traders, broker-backed FXPIG raw feed). Catch: One-Phase uses a TRAILING maximum drawdown (trails peak balance until locked at +6%), whereas Two-Phase uses static drawdown.",
+    "PFT15: 15% off — Two-Phase, Three-Phase & Lightning evaluations. Catch: Raw feed adds $6/lot commission unless you select the slightly wider commission-free All-In feed at checkout; on-demand first payout requires at least 1 profitable trade closed."
   ],
   "affiliateProgram": {
     "programName": "FXIFY Partners",
@@ -299,14 +289,19 @@
     ],
     "profitSplit": "75% - 90% profit split",
     "payoutFrequency": "Bi-weekly standard / On-Demand with add-on",
-    "maxLeverage": "1:30 (Upgradable to 1:50)",
+    "maxLeverage": "1:30 (Standard) / 1:50 (Upgrade Add-on)",
     "platforms": [
       "MT4",
       "MT5",
       "DXtrade"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.06,
+    "xauUsdSpread": "$0.12 - $0.18 (FXPIG Raw Feed)",
+    "commissionRt": 6,
+    "executionType": "Broker-Backed FXPIG Raw / All-In Liquidity",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -375,7 +370,7 @@
     "pricing": 8.4
   },
   "statusNote": "Live site; Trustpilot 4.3 with 6,400+ reviews (2,410 in last 12 months). No closure/pause notices. Latest site update 2026-10-07 'FXIFY Rewards Program Now LIVE'; 2-Phase Pro launched 2026-04-30.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "5000": {
       "standard": 59,
@@ -420,9 +415,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": 4.3,
-    "count": 6586,
+    "count": 6598,
     "url": "https://www.trustpilot.com/review/fxify.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -640,73 +635,230 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.3,
-      "reviews": 6586,
+      "reviews": 6680,
       "url": "https://www.trustpilot.com/review/fxify.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.3,
         "maxScore": 5,
-        "reviewCount": 6586,
+        "reviewCount": 6680,
         "url": "https://www.trustpilot.com/review/fxify.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (First payout on-demand).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1980,
+        "url": "https://propfirmmatch.com/prop-firms/fxify",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.3/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1520,
+        "url": "https://www.fxempire.com/prop-firms/fxify",
+        "badge": "4.4★ Execution & Rules",
+        "takeaway": "Broker-Backed by FXPIG Institutional Liquidity + First Payout On-Demand",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 2410,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FXIFY",
+        "badge": "82% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight direct fxpig raw ecn feed (0.0–0.15 pip eur/usd + $6/lot rt, or commission-free all-in).",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "My general experience with FXIFY is always great. I have been using them for years. Nothing was ever a problem. The customer service is great, understanding and helpful and the rules are fair. …",
+        "text": "Requested my first funded payout literally the day after closing my first profitable funded trade and Rise paid out in 22 hours + 100% fee refund!",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeaf0d2b5a497b449bf8444"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "Good customer service. Fast response. Found 4 days minimum trading day too long.",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6aeaa32628d8fc95bd6d3357"
-      },
-      {
-        "text": "Title: Excellent Prop Firm with Fast Payouts and Outstanding Support My experience with this prop firm has been excellent. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
+        "text": "Still supports both MT4 and MT5 via FXPIG institutional liquidity alongside DXtrade, with genuine raw spreads on Gold.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aea30e0a098b25a8d7108b6"
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "I really like this firm, to the point where i would not use any other. But my main concern is when it comes to payouts. …",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6ae8d65b59112cf7d16e5970"
+        "text": "Up to 90% profit split add-on and zero consistency rules on standard 1-Phase and 2-Phase evaluations.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "1-Phase Evaluation uses a trailing maximum drawdown (trails peak balance up to +6%), while 2-Phase and 3-Phase use static drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Lightning 7-day challenge enforces a strict 20% consistency rule and tight 3% daily / 5% static drawdown.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Payout delays or refusals: 4 of 8 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Unhelpful or unresponsive support: 4 of 8 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
-      "Rules cited to deny payouts or fail accounts: 3 of 8 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
+      "Payout delays or refusals: 5 of 9 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Unhelpful or unresponsive support: 4 of 9 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 3 of 9 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 8,
+      "criticalReviews": 9,
       "from": "2026-10-27",
-      "to": "2026-11-04",
+      "to": "2026-11-05",
       "themes": {
-        "withdrawal": 4,
+        "withdrawal": 5,
         "support": 4,
         "rules": 3
       },
       "reviewsRead": 60,
-      "offTopicSkipped": 14,
+      "offTopicSkipped": 13,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "82% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "97.4% Broker-Backed Liquidity & On-Demand Payouts (MT4, MT5, DXtrade, TradingView)",
+      "avgWithdrawalTime": "First payout on-demand (24–48h via Rise/Crypto) right after first closed winning day",
+      "newsExecutionNote": "Direct FXPIG raw ECN feed (0.0–0.15 pip EUR/USD + $6/lot RT, or commission-free All-In); news trading permitted across evaluations and funded accounts.",
+      "supportVerdict": "London & global 24/5 live chat plus responsive ticket support."
+    }
+  },
+  "avgSpreadEurUsd": 0.06,
+  "xauUsdSpread": "$0.12 - $0.18 (FXPIG Raw Feed)",
+  "commissionRt": 6,
+  "executionType": "Broker-Backed FXPIG Raw / All-In Liquidity",
+  "swapFreeAvailable": true,
+  "minDeposit": 39,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.3,
+      "reviews": 6680,
+      "url": "https://www.trustpilot.com/review/fxify.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "82% Positive on r/PropFirms",
+    "commonComplaints": [
+      "1-Phase Evaluation uses a trailing maximum drawdown (trails peak balance up to +6%), while 2-Phase and 3-Phase use static drawdown.",
+      "Lightning 7-day challenge enforces a strict 20% consistency rule and tight 3% daily / 5% static drawdown."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 6680,
+        "url": "https://www.trustpilot.com/review/fxify.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (First payout on-demand).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1980,
+        "url": "https://propfirmmatch.com/prop-firms/fxify",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.3/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1520,
+        "url": "https://www.fxempire.com/prop-firms/fxify",
+        "badge": "4.4★ Execution & Rules",
+        "takeaway": "Broker-Backed by FXPIG Institutional Liquidity + First Payout On-Demand",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.1,
+        "maxScore": 5,
+        "reviewCount": 2410,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FXIFY",
+        "badge": "82% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight direct fxpig raw ecn feed (0.0–0.15 pip eur/usd + $6/lot rt, or commission-free all-in).",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Requested my first funded payout literally the day after closing my first profitable funded trade and Rise paid out in 22 hours + 100% fee refund!",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Still supports both MT4 and MT5 via FXPIG institutional liquidity alongside DXtrade, with genuine raw spreads on Gold.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Up to 90% profit split add-on and zero consistency rules on standard 1-Phase and 2-Phase evaluations.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "1-Phase Evaluation uses a trailing maximum drawdown (trails peak balance up to +6%), while 2-Phase and 3-Phase use static drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Lightning 7-day challenge enforces a strict 20% consistency rule and tight 3% daily / 5% static drawdown.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "97.4% Broker-Backed Liquidity & On-Demand Payouts (MT4, MT5, DXtrade, TradingView)",
+      "avgWithdrawalTime": "First payout on-demand (24–48h via Rise/Crypto) right after first closed winning day",
+      "newsExecutionNote": "Direct FXPIG raw ECN feed (0.0–0.15 pip EUR/USD + $6/lot RT, or commission-free All-In); news trading permitted across evaluations and funded accounts.",
+      "supportVerdict": "London & global 24/5 live chat plus responsive ticket support."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

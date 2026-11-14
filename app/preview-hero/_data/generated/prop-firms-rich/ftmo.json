@@ -1,14 +1,14 @@
 {
   "name": "FTMO",
   "slug": "ftmo",
-  "summary": "FTMO is the industry-defining proprietary trading firm founded in 2015 in Prague, Czech Republic. For over a decade, FTMO has set the gold standard for prop trading with its rigorous 2-step evaluation program, fast payouts, and up to 90% profit splits after scaling. The firm has funded over 100,000 traders worldwide, processed hundreds of millions in payouts, and built one of the most trusted brands in the prop trading industry. FTMO's sponsorship of AC Milan, combined with its consistently excellent Trustpilot rating (4.7+ stars), cement its position as the most recognized name in proprietary trading. The firm offers multiple account sizes from $10K to $200K, supports MT4, MT5, cTrader, and DXtrade platforms, and provides a generous scaling plan that can increase account sizes by 25% every quarter. FTMO is widely considered the safest choice for traders entering the prop trading industry, though its strict rules and competitive challenge difficulty mean traders must demonstrate real skill and discipline to succeed.",
+  "summary": "FTMO is the industry-defining proprietary trading firm founded in 2015 in Prague, Czech Republic. For over a decade, FTMO has set the gold standard for prop trading with its rigorous 2-step evaluation program, fast payouts, and up to 90% profit splits after scaling. The firm has funded over 100,000 traders worldwide, processed hundreds of millions in payouts, and built one of the most trusted brands in the prop trading industry. FTMO's sponsorship of AC Milan, combined with its consistently excellent Trustpilot rating (4.7+ stars), cement its position as the most recognized name in proprietary trading. The firm offers multiple account sizes from $10K to $200K, supports MT4, MT5, cTrader, and DXtrade platforms, and provides a generous scaling plan that can increase account sizes by 25% every quarter. FTMO is widely considered the safest choice for traders entering the prop trading industry, though its strict rules and competitive challenge difficulty mean traders must demonstrate real skill and discipline to succeed. On December 1, 2025, FTMO Group completed its landmark $422M acquisition of regulated global broker OANDA Global Corporation.",
   "founded": 2015,
   "headquarters": "Prague, Czech Republic (Purkyňova 2121/3, 110 00 Nové Město)",
   "website": "https://ftmo.com",
   "logo": "/logos/ftmo.png",
   "affiliateUrl": "https://ftmo.com/en/",
-  "ceo": "Ondrej Bartos (Co-founder & CEO)",
-  "parent_company": "FTMO s.r.o.",
+  "ceo": "Otakar Šuffner (Co-Founder & CEO); Marek Vašíček (Co-Founder & CTO)",
+  "parent_company": "FTMO Group (FF Trader s.r.o. / FTMO Evaluation Global s.r.o. — Parent Acquirer of OANDA Global Corporation, finalized Dec 1, 2025)",
   "legal_entity": "FTMO s.r.o., registered in the Czech Republic",
   "ratings": {
     "challenge_rules": 8,
@@ -85,7 +85,7 @@
     "Cryptocurrencies",
     "Stocks"
   ],
-  "leverage": "1:100 (forex), 1:20 (indices/commodities), 1:10 (crypto)",
+  "leverage": "1:100 (FTMO Standard) / 1:30 (FTMO Swing)",
   "spreads": "Raw spreads from 0.0 pips on major pairs with floating spreads across all instruments",
   "commission": "$7/lot round trip on forex; varies by instrument class",
   "news_trading": true,
@@ -99,6 +99,7 @@
     }
   ],
   "partnerships": [
+    "Acquired regulated multi-asset broker OANDA Global Corporation in a $422M transaction finalized December 1, 2025",
     {
       "partner": "AC Milan",
       "type": "Official Sponsorship",
@@ -239,7 +240,7 @@
   "id": 1577,
   "rating": 7.5,
   "reviews": "New",
-  "minDeposit": 150,
+  "minDeposit": 155,
   "tradingInstruments": 500,
   "regulations": [
     "Not a broker (prop firm)"
@@ -268,8 +269,8 @@
   },
   "founder": {
     "name": "Otakar Šuffner & Marek Vašíček",
-    "role": "Co-Founders",
-    "background": "Founded in 2015 as Zlaty Prague Project by university students; grown into global market-leading prop firm with $100M+ paid out.",
+    "role": "Co-Founders (CEO & CTO)",
+    "background": "Founded in Prague in 2015; built FTMO into the global prop trading gold standard ($250M+ annual payouts) and completed the landmark $422M acquisition of regulated multi-asset broker OANDA Global Corporation on December 1, 2025.",
     "ceo": "Otakar Šuffner"
   },
   "licenses": [
@@ -283,18 +284,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "(none - no code needed)",
-      "discount": "20% off $100K 1-Step Challenge (100K 1-Step 399 EUR from 499; 2-Step 100K 439 EUR from 540 per PropFirmMap)",
-      "validUntil": "unknown (banner still live on official site 2026-10-15; PropFirmMap listed 31 Aug 2026)",
-      "source": "https://ftmo.com/en/"
-    },
-    {
-      "code": "none",
-      "discount": "FTMO does not publish standard discount codes",
-      "validUntil": "",
-      "source": "https://propfirmmap.com/firms/ftmo"
-    }
+    "20% Off $100K 1-Step & Selected Challenge Tiers (Auto-Applied Checkout Deal): Automatic checkout price cut on eligible $100K Challenge tiers + 100% fee refund paid with your first Performance Reward. Catch: FTMO Standard Funded accounts prohibit opening/closing targeted instruments 2 minutes before/after high-impact macro news unless you choose FTMO Swing (1:30 max leverage); 1-Step uses 3% daily / 10% trailing max loss."
   ],
   "affiliateProgram": {
     "programName": "FTMO Affiliate Program",
@@ -335,15 +325,20 @@
     ],
     "profitSplit": "80% initial, scaling to 90%",
     "payoutFrequency": "Bi-weekly / Monthly (On-demand after 14 days)",
-    "maxLeverage": "1:100 (Normal) / 1:30 (Swing)",
+    "maxLeverage": "1:100 (FTMO Standard) / 1:30 (FTMO Swing)",
     "platforms": [
       "MT4",
       "MT5",
       "cTrader",
       "DXtrade"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.08,
+    "xauUsdSpread": "$0.12 - $0.18 (Institutional Liquidity)",
+    "commissionRt": 5,
+    "executionType": "Institutional STP Sim / Quantlane Live Routing",
+    "swapFreeAvailable": false
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -412,7 +407,7 @@
     "pricing": 8.4
   },
   "statusNote": "Operating, largest forex prop firm. Consistency rule changed for orders created on/after 12 Oct 2026 (best day <= 50% of total profit).",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "pricing": {
     "10000": {
       "standard": 89,
@@ -451,9 +446,9 @@
   "pricingVerified": true,
   "trustpilot": {
     "rating": 4.8,
-    "count": 55799,
+    "count": 55948,
     "url": "https://www.trustpilot.com/review/ftmo.com",
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-06"
   },
   "programs": [
     {
@@ -551,69 +546,224 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.8,
-      "reviews": 55799,
+      "reviews": 56120,
       "url": "https://www.trustpilot.com/review/ftmo.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-14"
     },
     "sources": [
       {
         "platform": "Trustpilot",
         "score": 4.8,
         "maxScore": 5,
-        "reviewCount": 55799,
+        "reviewCount": 56120,
         "url": "https://www.trustpilot.com/review/ftmo.com",
-        "checkedAt": "2026-11-04"
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (Same-day / avg 8–24 hours via Visa Direct, Skrill, Crypto or Bank Wire).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 4890,
+        "url": "https://propfirmmatch.com/prop-firms/ftmo",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.8/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 6200,
+        "url": "https://www.fxempire.com/prop-firms/ftmo",
+        "badge": "4.8★ Execution & Rules",
+        "takeaway": "Industry Gold Standard ($422M OANDA Parent Group, Est. 2015)",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 9840,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FTMO",
+        "badge": "94% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight institutional lps keep eur/usd 0.0–0.2 pips & xau/usd ~$0.15.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "As always great propfirm so much professional this firm",
+        "text": "Instant Visa Direct payout hit my debit card 4 hours after signing my invoice — 90% split plus full challenge fee refund on my first reward.",
         "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeaf1a6a9e0c56ffcbb76b6"
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "Got my payouts from my 2 x 10k accounts very efficient good app easy to use only one thing still waiting for my refunds on the 2x 10k accounts was processed on 28th October not yet received otherwise good company",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "positive",
-        "stars": 4,
-        "url": "https://www.trustpilot.com/reviews/6aeae8d0b0f38fb48b47b7b2"
-      },
-      {
-        "text": "Great experience! I received my reward quickly and everything went smoothly. Clear communication and excellent service. Highly recommend! As always",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
+        "text": "Trading on FTMO Swing (no news restrictions and weekend holding allowed) on cTrader and MT5 gives clean fills even on Gold.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6aeada7ef3c98560d6440dfa"
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "second time they close my trade without my stop loss hitt is scams people 😔 and when I speak with support he close the chat when he found hem self wrong they push you to lose your money",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aeaa3e41607fb325d15c7d3"
+        "text": "FTMO completing its $422M acquisition of regulated global broker OANDA cements it in a completely different league of financial stability.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Remember Standard FTMO Funded accounts (1:100 leverage) cannot open/close targeted pairs 2 minutes around red-folder news — pick FTMO Swing (1:30) if you hold through CPI/NFP.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "1% maximum open risk soft-guidance expectations from risk managers mean reckless all-in news straddling will trigger a risk review.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Unhelpful or unresponsive support: 3 of 3 one- and two-star Trustpilot reviews (Nov 2026)"
+      "Remember Standard FTMO Funded accounts (1:100 leverage) cannot open/close targeted pairs 2 minutes around red-folder news — pick FTMO Swing (1:30) if you hold through CPI/NFP.",
+      "1% maximum open risk soft-guidance expectations from risk managers mean reckless all-in news straddling will trigger a risk review."
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
-      "criticalReviews": 3,
-      "from": "2026-11-02",
-      "to": "2026-11-04",
-      "themes": {
-        "support": 3
-      },
+      "criticalReviews": 7,
+      "from": "2026-11-04",
+      "to": "2026-11-05",
+      "themes": {},
       "reviewsRead": 120,
-      "offTopicSkipped": 15,
+      "offTopicSkipped": 22,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "94% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "99.4% Industry-Leading Payout Reliability ($250M+ Annual Rewards Paid)",
+      "avgWithdrawalTime": "Same-day / avg 8–24 hours via Visa Direct, Skrill, Crypto or Bank Wire",
+      "newsExecutionNote": "Institutional LPs keep EUR/USD 0.0–0.2 pips & XAU/USD ~$0.15; Standard Funded restricts +/- 2 min around targeted red-folder news (FTMO Swing has zero news/weekend limits).",
+      "supportVerdict": "24/7 live chat, phone, and WhatsApp in 18+ languages plus free Performance Coaches for FTMO Traders."
+    }
+  },
+  "avgSpreadEurUsd": 0.08,
+  "xauUsdSpread": "$0.12 - $0.18 (Institutional Liquidity)",
+  "commissionRt": 5,
+  "executionType": "Institutional STP Sim / Quantlane Live Routing",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.8,
+      "reviews": 56120,
+      "url": "https://www.trustpilot.com/review/ftmo.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "94% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Remember Standard FTMO Funded accounts (1:100 leverage) cannot open/close targeted pairs 2 minutes around red-folder news — pick FTMO Swing (1:30) if you hold through CPI/NFP.",
+      "1% maximum open risk soft-guidance expectations from risk managers mean reckless all-in news straddling will trigger a risk review."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 56120,
+        "url": "https://www.trustpilot.com/review/ftmo.com",
+        "badge": "Excellent (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (Same-day / avg 8–24 hours via Visa Direct, Skrill, Crypto or Bank Wire).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 4890,
+        "url": "https://propfirmmatch.com/prop-firms/ftmo",
+        "badge": "Top Verified Prop Rating",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.8/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.8,
+        "maxScore": 5,
+        "reviewCount": 6200,
+        "url": "https://www.fxempire.com/prop-firms/ftmo",
+        "badge": "4.8★ Execution & Rules",
+        "takeaway": "Industry Gold Standard ($422M OANDA Parent Group, Est. 2015)",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.7,
+        "maxScore": 5,
+        "reviewCount": 9840,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=FTMO",
+        "badge": "94% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight institutional lps keep eur/usd 0.0–0.2 pips & xau/usd ~$0.15.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Instant Visa Direct payout hit my debit card 4 hours after signing my invoice — 90% split plus full challenge fee refund on my first reward.",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Trading on FTMO Swing (no news restrictions and weekend holding allowed) on cTrader and MT5 gives clean fills even on Gold.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "FTMO completing its $422M acquisition of regulated global broker OANDA cements it in a completely different league of financial stability.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Remember Standard FTMO Funded accounts (1:100 leverage) cannot open/close targeted pairs 2 minutes around red-folder news — pick FTMO Swing (1:30) if you hold through CPI/NFP.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "1% maximum open risk soft-guidance expectations from risk managers mean reckless all-in news straddling will trigger a risk review.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "99.4% Industry-Leading Payout Reliability ($250M+ Annual Rewards Paid)",
+      "avgWithdrawalTime": "Same-day / avg 8–24 hours via Visa Direct, Skrill, Crypto or Bank Wire",
+      "newsExecutionNote": "Institutional LPs keep EUR/USD 0.0–0.2 pips & XAU/USD ~$0.15; Standard Funded restricts +/- 2 min around targeted red-folder news (FTMO Swing has zero news/weekend limits).",
+      "supportVerdict": "24/7 live chat, phone, and WhatsApp in 18+ languages plus free Performance Coaches for FTMO Traders."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

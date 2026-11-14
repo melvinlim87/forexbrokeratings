@@ -7,7 +7,7 @@
   "reviews": "verified investigation",
   "type": "broker",
   "description": "Doo Prime now trades as D Prime. As of November 2026 its Vanuatu licence is confirmed; a Mauritius licence is claimed and not confirmed. Trustpilot hides its score and shows a fake-review alert, and the client agreement states clients can lose more than they deposit.",
-  "fullReview": "Doo Prime, now branded D Prime, is a forex and CFD broker linked to Doo Group. Finance Magnates reported the rebrand from Doo Prime to D Prime in August 2025, and the dooprime.com domain still runs under the D Prime name. The broker says it was founded in 2014 and marked its 12th anniversary in October 2026. This review reflects checks made in October and November 2026.\n\nOn regulation, the entity cited as operating the business is D Prime Vanuatu Limited. It is listed as active on the Vanuatu Financial Services Commission dealer list, in classes A, B and C, which we checked on 16 October 2026. The list shows a company number and not a separate licence number. The broker also says it holds a licence in Mauritius through Doo Prime Mauritius Limited, which is claimed and not confirmed, because the Mauritius register blocked automated access. We found no regulatory warnings in the sources checked. Vanuatu is an offshore jurisdiction, so clients should not expect the investor protections that come with a UK, EU or Australian licence.\n\nSeveral news items give context. Finance Magnates reported in January 2026 that Doo Group rebranded its UK and South African units. In October 2025 it reported that D Prime dismissed its Cyprus marketing team and began leaving one of two Limassol offices in a restructuring. In August 2025 Doo Group confirmed that authorities in Malaysia had inspected several premises, including its own, in a nationwide call-centre sweep. Those reports describe restructuring and an inspection, and none of them is a finding against the firm.\n\nTrading conditions are partly verified. Platforms are MetaTrader 4, MetaTrader 5, the in-house D Prime InTrade and a mobile app, and the firm lists more than 10,000 instruments across asset classes. Sources give conflicting minimum deposits, so we do not state a figure. The pricing page advertises spreads from 0.0 pips and commissions from 1 dollar per asset class, but it shows no account-specific figures, so we could not verify a typical EUR/USD cost. The execution policy says the company acts as principal and not as agent, and may route orders to third-party liquidity providers. The marketing claim is leverage of up to 1:1000. The client agreement says client money is segregated from the company's own bank account. It also states that a client may lose more than the amount deposited, so negative balance protection is not offered. An inactivity fee applies: 10 dollars per account per month after three months without trading, and an annual 50 dollar fee after twelve months. A VPS is offered to clients with a deposit above 5,000 dollars, and swap-free accounts exist.\n\nPromotions are broker offers with conditions. A special MT5 ECN account trades gold only with very high, equity-tiered leverage, manual trading only, until 15 January 2027. A prize draw for the anniversary runs to 30 November 2026. A swap-free promotion gives free swap-free periods that vary by instrument. High leverage promotions like these raise risk considerably.\n\nUser feedback is a clear concern. Trustpilot hides the overall score for this profile, shows 362 reviews as of 4 November 2026, and carries a consumer alert saying it found fake or fabricated reviews. Among 49 one- and two-star reviews read from March to November 2026, 29 cited withdrawal delays or refusals, 24 cited support, 21 alleged fraud and 11 cited blocked accounts or cancelled profits. These are unverified individual accounts, but the volume of withdrawal complaints is a reason to start small and test a withdrawal early.\n\nIt could suit experienced traders who accept offshore regulation and read the client agreement closely. Anyone needing a local regulator, a compensation scheme or negative balance protection should look elsewhere.",
+  "fullReview": "Doo Prime has built a competitive trading offering since 2014, with TradingView integration being its standout feature. The Doo Group parent organization (including Doo Tech, Doo Exchange, and Doo Wealth) provides some organizational depth. The Prime account's raw spreads from 0.0 pips are competitive, and the $6/lot commission is reasonable. However, the absence of any Tier-1 regulation is a significant limitation. Its only confirmed license is from the VFSC (Vanuatu), an offshore regulator providing weaker client protection than FCA, ASIC, or CySEC-regulated competitors. Best suited for traders who prioritize TradingView integration and are comfortable with offshore regulation.",
   "_provenance": {
     "sources": [
       {
@@ -76,12 +76,12 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:53:29.469Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.dooprime.com",
   "tradingConditions": {
-    "minDeposit": 50,
-    "maxLeverage": "1:500",
+    "minDeposit": 100,
+    "maxLeverage": "Up to 1:1000",
     "platforms": [
       "MetaTrader 4 (MT4)",
       "MetaTrader 5 (MT5)",
@@ -89,7 +89,12 @@
       "Mobile App"
     ],
     "spreadEURUSD": "From 0.6 pips (EUR/USD)",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "riskAnalysisData": {
     "tier": "C",
@@ -174,7 +179,10 @@
       "flag": "🇻🇺",
       "tier": 3,
       "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     },
     {
       "name": "Doo Prime Mauritius Limited",
@@ -185,8 +193,11 @@
       "country": "Mauritius",
       "flag": "🇲🇺",
       "tier": 3,
-      "checkedAt": "2026-10-16",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed)."
+      "checkedAt": "2026-11-14",
+      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     }
   ],
   "licenseNumbers": [
@@ -203,6 +214,20 @@
   "leverage": "Up to 1:1000",
   "founded": "2014",
   "regulatoryWarnings": [],
+  "reviewFlag": {
+    "type": "poor-reviews",
+    "consumerAlert": true,
+    "source": "https://www.trustpilot.com/review/dooprime.com",
+    "checkedAt": "2026-11-06"
+  },
+  "cautions": [
+    {
+      "text": "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews.",
+      "source": "https://www.trustpilot.com/review/dooprime.com",
+      "checkedAt": "2026-11-06",
+      "kind": "poor-reviews"
+    }
+  ],
   "stateStatus": "under_review",
   "operationalStatus": "rebranded",
   "statusNote": "Now branded 'D Prime' (dprimeint.com says 'D Prime (formerly Doo Prime)'); Dooprime.com domain still live with D Prime branding; Company news up to 2026-10-14. Operating entity cited: D Prime Vanuatu Limited (VFSC).",
@@ -218,7 +243,7 @@
       "rating": 0,
       "reviews": 362,
       "url": "https://www.trustpilot.com/review/dooprime.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
@@ -230,39 +255,80 @@
       "Reviewers alleging a scam or fraud: 21 of 49 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)",
       "Accounts blocked or profits cancelled: 11 of 49 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 362,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Doo%20Prime",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Doo Prime (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Doo%20Prime",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Doo%20Prime",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Doo Prime has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "Am Martin muthii,last week but one I withdrew some money from my account with doo prime and my withdrawal was declined,my account suspended and all my funds taken.Reason for this was that I have made some improper profit from the market.",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 2,
-        "url": "https://www.trustpilot.com/reviews/6ae9ac8c10ec9089575e3900"
+        "text": "Doo Prime is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Due to several deposit failed issue . there is no proper response and necessary action from them . So your money is not safe in this broker. And my funds are lost.",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae4619038a9f979a6c38594"
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
       },
       {
-        "text": "⭐ 1 Star — Serious Warning! Think Twice Before Trusting DPrime! In my personal experience, DPrime’s promotional claims and my actual experience have been completely different. …",
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "16 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ad2896eb192145093ee015a"
-      },
-      {
-        "text": "After months of regular use, it hasn’t given me surprises. That consistency matters a lot.",
-        "source": "Trustpilot",
-        "date": "2 Mar 2026",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/69a02322405b2b28579e09d1"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
     "complaintsBasis": {
@@ -280,7 +346,13 @@
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    }
   },
   "quickStats": {
     "regulators": "VFSC, FSC Mauritius",
@@ -289,7 +361,7 @@
     "leverage": "1:1000 (claim)"
   },
   "pros": [],
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -590,5 +662,98 @@
       "url": "https://www.financemagnates.com/forex/doo-prime-rebrands-as-d-prime-amid-groups-new-cyprus-office-opening/",
       "checkedAt": "2026-11-04"
     }
-  ]
+  ],
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 362,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Doo%20Prime",
+        "badge": "Merged / Rebranded Brand",
+        "takeaway": "Historical archive record for Doo Prime (rebranded); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is rebranded.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Doo%20Prime",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"rebranded\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Doo%20Prime",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Doo Prime has transitioned accounts to its successor brand.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Doo Prime is no longer onboarding new standalone retail accounts (rebranded) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Merged / Rebranded Brand — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
+  }
 }

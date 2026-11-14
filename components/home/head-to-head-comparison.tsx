@@ -119,7 +119,7 @@ function BrokerCard({ broker }: { broker: ComparisonPair['brokerA'] }) {
         </div>
         <div className="flex justify-between">
           <span className="text-slate-400">Platforms</span>
-          <span className="text-right text-slate-200 text-xs leading-tight max-w-[60%]">
+          <span className="text-right text-slate-200 text-[13px] leading-tight max-w-[60%]">
             {broker.platforms}
           </span>
         </div>
@@ -129,13 +129,13 @@ function BrokerCard({ broker }: { broker: ComparisonPair['brokerA'] }) {
             {broker.regulations.slice(0, 4).map((reg) => (
               <span
                 key={reg}
-                className="rounded bg-slate-700 px-1.5 py-0.5 text-xs text-slate-300"
+                className="rounded bg-slate-700 px-1.5 py-0.5 text-[13px] text-slate-300"
               >
                 {reg}
               </span>
             ))}
             {broker.regulations.length > 4 && (
-              <span className="text-xs text-slate-500">
+              <span className="text-[13px] text-slate-500">
                 +{broker.regulations.length - 4}
               </span>
             )}
@@ -172,7 +172,7 @@ export default function HeadToHeadComparison() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-white">{pair.title}</h3>
-                  <p className="text-xs text-slate-400">{pair.subtitle}</p>
+                  <p className="text-[13px] text-slate-400">{pair.subtitle}</p>
                 </div>
               </div>
 
@@ -180,7 +180,7 @@ export default function HeadToHeadComparison() {
               <div className="mb-4 flex items-start gap-2">
                 <BrokerCard broker={pair.brokerA} />
                 <div className="flex items-center self-center">
-                  <span className="rounded-full bg-slate-700 px-2 py-1 text-xs font-bold text-slate-300">
+                  <span className="rounded-full bg-slate-700 px-2 py-1 text-[13px] font-bold text-slate-300">
                     VS
                   </span>
                 </div>

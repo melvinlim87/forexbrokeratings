@@ -53,15 +53,15 @@ export default function AwardsBanner() {
                 >
                   <div className="flex items-center gap-1 mb-2">
                     <Star className="h-4 w-4 text-amber-500 fill-amber-500" />
-                    <span className="text-xs font-semibold text-amber-700 dark:text-amber-400 uppercase tracking-wider">{cat.label}</span>
+                    <span className="text-[13px] font-semibold text-amber-700 dark:text-amber-400 uppercase tracking-wider">{cat.label}</span>
                   </div>
                   <h3 className="font-bold text-gray-900 dark:text-white mb-1 group-hover:text-amber-700 dark:group-hover:text-amber-400 transition-colors">
                     {winner.name}
                   </h3>
                   <div className="flex items-center gap-2">
                     <span className="text-sm font-medium text-gray-600 dark:text-gray-300">{winner.rating}/10</span>
-                    <span className="text-xs text-gray-400">•</span>
-                    <span className="text-xs text-gray-500 dark:text-gray-400">EUR/USD {winner.avgSpreadEurUsd} pips</span>
+                    <span className="text-[13px] text-gray-400">•</span>
+                    <span className="text-[13px] text-gray-500 dark:text-gray-400">EUR/USD {winner.avgSpreadEurUsd} pips</span>
                   </div>
                 </Link>
               );

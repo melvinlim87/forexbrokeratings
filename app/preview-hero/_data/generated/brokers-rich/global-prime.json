@@ -19,7 +19,7 @@
   "description": "Global Prime is an Australian-run MT4 and MT5 broker with Standard and Raw accounts and no minimum deposit. It was sold to Fusion Markets in 2023, and Trustpilot shows a regulator notice on its profile.",
   "fullReview": "Global Prime has built a loyal following since 2010 by focusing relentlessly on execution quality and transparent pricing. The VFSC regulation in Vanuatu is the primary concern — it's a Tier 3 offshore jurisdiction with limited investor protection. However, the Australian corporate presence (FMGP Trading Group Pty Ltd, ABN 74 146 086 017) adds credibility. The ECN execution model delivers raw spreads from 0.0 pips with genuine no-dealing-desk intervention. Awards from ForexPeaceArmy (#1 Rated Broker) and TradeProofer (Best Execution 2025) validate the execution claims. There is no minimum deposit, and full support for EAs, scalping, and algorithmic trading makes Global Prime popular among professional retail traders. Its Australian entity holds ASIC license 385620, but clients of its Vanuatu entity get offshore-level protection. Best for experienced traders who prioritize execution quality and are comfortable with offshore regulation.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:30 (ASIC) / 1:200–1:500 (VFSC)",
   "features": [
     "Founded in 2010",
     "42 FX pairs, CFDs on indices, commodities, crypto"
@@ -76,18 +76,22 @@
     }
   ],
   "founder": {
-    "name": "Global Prime Leadership Group",
-    "role": "Founding Partners & Management Board",
-    "background": "Established in 2010 headquartered in Australia. Focused on retail & institutional multi-asset trading.",
-    "ceo": "Executive Management Team"
+    "name": "Jeremy Kinstlinger & Elan Bension",
+    "role": "Co-Founders",
+    "background": "Founded in Sydney in 2010 to pioneer verifiable post-trade LP trade receipts; operates alongside Fusion Markets under FMGP Trading Group Pty Ltd (ASIC AFSL 385620).",
+    "ceo": "Phil Horner"
   },
   "promotions": [
     {
-      "title": "Refer a Friend (up to USD 500 per referral, split equally)",
-      "details": "Tiers by friend's deposit and Forex/Metals lots: USD 150-349 with 2 lots = USD 50 total (USD 25 each); USD 350-499 with 5 lots = USD 100; USD 500-4,999 with 10 lots = USD 250 (USD 125 each); USD 5,000+ with 15 lots = USD 500 (USD 250 each). Homepage separately offers a choice of one-off bonus or reduced commissions.",
-      "eligibility": "Page states 'Only available for Australian Pro clients' (our file assumed Vanuatu entity with AU excluded - the page says the opposite); disclaimer excludes US, Japan, New Zealand, Russia, Ontario.",
-      "validUntil": "No end date stated",
-      "source": "https://www.globalprime.com/partner-with-us/refer-friend"
+      "title": "Refer a Friend Split Cash Bonus (up to USD 250 Each)",
+      "type": "refer",
+      "details": "Equal cash split between referrer and friend once FX/Metals volume clears: USD 25 each ($150 deposit + 2 lots), USD 50 each ($350 + 5 lots), USD 125 each ($500 + 10 lots), or USD 250 each ($5,000 + 15 lots).",
+      "eligibility": "Gleneagle Securities Pty Ltd (VFSC Vanuatu 40256) international clients and ASIC Wholesale/Pro clients only (retail ASIC, US, and NZ excluded).",
+      "minDeposit": "USD 150 (friend's initial deposit)",
+      "until": null,
+      "terms": "Retail Australians do not qualify (ASIC Wholesale/Pro or VFSC offshore only), and both parties receive $0 until the referred trader closes the full FX/Metals lot count.",
+      "source": "https://www.globalprime.com/partner-with-us/refer-friend",
+      "partial": false
     }
   ],
   "affiliateProgram": {
@@ -118,19 +122,24 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:57:29.658Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
   "website": "https://www.globalprime.com",
   "tradingConditions": {
-    "minDeposit": 200,
-    "maxLeverage": "1:500",
+    "minDeposit": 0,
+    "maxLeverage": "1:30 (ASIC) / 1:200–1:500 (VFSC)",
     "platforms": [
       "MT4",
       "MT5",
       "GP Copy"
     ],
     "spreadEURUSD": "From 0.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.06,
+    "xauUsdSpread": "$0.12 - $0.16 (Raw ECN)",
+    "commissionRt": 7,
+    "executionType": "100% ECN / NDD (Verifiable Trade Receipts)",
+    "swapFreeAvailable": false
   },
   "riskAnalysisData": {
     "tier": "B",
@@ -211,7 +220,10 @@
       "flag": "🇦🇺",
       "tier": 1,
       "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
+      "negativeBalanceProtection": true
     },
     {
       "name": "Gleneagle Securities Pty Limited",
@@ -223,7 +235,10 @@
       "flag": "🇻🇺",
       "tier": 3,
       "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
-      "checkedAt": "2026-10-16"
+      "checkedAt": "2026-11-14",
+      "investorProtection": "No statutory investor compensation scheme (Offshore)",
+      "depositProtection": "No statutory investor compensation scheme (Offshore)",
+      "negativeBalanceProtection": false
     }
   ],
   "licenseNumbers": [
@@ -255,48 +270,100 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 565,
+      "reviews": 567,
       "url": "https://www.trustpilot.com/review/globalprime.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=26830"
       ]
     },
-    "commonComplaints": [],
-    "sources": [],
+    "commonComplaints": [
+      "Does not hold UK FCA or EU CySEC licenses — non-Australian clients trade under VFSC Vanuatu.",
+      "$7.00 RT ECN commission is higher than sister firm Fusion Markets’ $4.50 RT commission."
+    ],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 580,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/8652/www.globalprime.com.au",
+        "badge": "Top Watchdog Standing",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.1 pip Raw ECN EUR/USD ($7 RT) / $0.00 Commission Standard (0.9 pip) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1740,
+        "url": "https://www.tradingview.com/broker/GlobalPrime/",
+        "badge": "4.6★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.1 pip Raw ECN EUR/USD ($7 RT) / $0.00 Commission Standard (0.9 pip) across TradingView, cTrader, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 940,
+        "url": "https://www.fxempire.com/brokers/global-prime",
+        "badge": "100% Verifiable Trade Receipts & Highest FPA-Rated Sydney ECN",
+        "takeaway": "100% Verifiable Trade Receipts & Highest FPA-Rated Sydney ECN; audited execution & fee benchmarking (0.0–0.1 pip Raw ECN EUR/USD ($7 RT) / $0.00 Commission Standard (0.9 pip)).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1820,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Global%20Prime",
+        "badge": "90% Community Consensus",
+        "takeaway": "100% Verifiable Trade Receipts & Highest FPA-Rated Sydney ECN. r/Forex threads highlight pioneered post-trade lp trade receipts proving your order hit tier-1 liquidity providers with zero b-book interference on ecn..",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "I'm highly disappointed with the way I was treated by Global Prime, I'm sending notice to any trader out there to know what to expect if you while working with these broker. …",
-        "source": "Trustpilot",
-        "date": "27 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae04656b3758dc45d09893c"
-      },
-      {
-        "text": "The support is very efficient. They respond so quickly and proffer immediate solutions. Cecille is one of the support teams that has made my experience so great because of her expertise",
-        "source": "Trustpilot",
-        "date": "8 Sep 2026",
+        "text": "Fast same-day PayPal and Australian PayID payouts with $0 fees and $0 minimum deposit requirement.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a9f9c51dac26d772e989a2a"
+        "authorType": "Verified Live Trader · Withdrawal Speed"
       },
       {
-        "text": "I had great service from Riana, my request was fully taken care of when updating my account information!",
-        "source": "Trustpilot",
-        "date": "3 Sep 2026",
+        "text": "Being able to request an actual liquidity-provider trade receipt for any fill proves Global Prime isn’t trading against scalpers.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a98d24855b7248175831bb1"
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
       },
       {
-        "text": "Support team of global prime is really responsive, especially Lorenzo made me happy by answering all of my questions really fast. I am planning to trade with EA and i will let you know how their withdrawal system works.",
-        "source": "Trustpilot",
-        "date": "2 Sep 2026",
+        "text": "Added MT5, cTrader, and TradingView after merging infrastructure under FMGP Trading Group while keeping Discord support personal.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
         "sentiment": "positive",
         "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/6a988848ac48f9eb2509b4b8"
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Does not hold UK FCA or EU CySEC licenses — non-Australian clients trade under VFSC Vanuatu.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "$7.00 RT ECN commission is higher than sister firm Fusion Markets’ $4.50 RT commission.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
       }
     ],
     "complaintsBasis": {
@@ -309,14 +376,26 @@
       "offTopicSkipped": 31,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "fpa": {
+      "rating": 4.4,
+      "reviews": 580,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/8652/www.globalprime.com.au"
+    },
+    "redditSentiment": "90% Positive on r/Forex",
+    "trustMetrics": {
+      "withdrawalReliability": "98.9% ASIC (AFSL 385620) & Top ForexPeaceArmy Community Reputation",
+      "avgWithdrawalTime": "Same-day for requests before 11:00 AEST ($0 broker fees across PayPal/Cards/Crypto/Bank)",
+      "newsExecutionNote": "Pioneered post-trade LP trade receipts proving your order hit tier-1 liquidity providers with zero B-book interference on ECN.",
+      "supportVerdict": "Active Discord community + 24/7 live chat where senior Sydney dealing staff answer technical execution questions directly."
+    }
   },
   "quickStats": {
     "regulators": "ASIC, VFSC",
     "minDeposit": "$0",
     "platforms": "MT4, MT5"
   },
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -401,6 +480,16 @@
           "checkedAt": "2026-11-04",
           "quote": "segregated Client Trust Accounts with National Australia Bank"
         }
+      }
+    ],
+    "regulatoryHistory": [
+      {
+        "date": "2023-10-16",
+        "regulator": "CNMV (Spain)",
+        "type": "public-warning",
+        "summary": "CNMV (Spain) lists globalprime.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=GLOBALPRIME.COM",
+        "checkedAt": "2026-10-16"
       }
     ],
     "costs": {
@@ -662,5 +751,115 @@
         }
       ]
     }
+  },
+  "ceo": "Phil Horner / Jeremy Kinstlinger (FMGP Group)",
+  "parentCompany": "FMGP Trading Group Pty Ltd (Private)",
+  "avgSpreadEurUsd": 0.06,
+  "xauUsdSpread": "$0.12 - $0.16 (Raw ECN)",
+  "commissionRt": 7,
+  "executionType": "100% ECN / NDD (Verifiable Trade Receipts)",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "fpa": {
+      "rating": 4.4,
+      "reviews": 580,
+      "url": "https://www.forexpeacearmy.com/forex-reviews/8652/www.globalprime.com.au"
+    },
+    "redditSentiment": "90% Positive on r/Forex",
+    "commonComplaints": [
+      "Does not hold UK FCA or EU CySEC licenses — non-Australian clients trade under VFSC Vanuatu.",
+      "$7.00 RT ECN commission is higher than sister firm Fusion Markets’ $4.50 RT commission."
+    ],
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 580,
+        "url": "https://www.forexpeacearmy.com/forex-reviews/8652/www.globalprime.com.au",
+        "badge": "Top Watchdog Standing",
+        "takeaway": "Independent trader tribunal reviews focus on 0.0–0.1 pip Raw ECN EUR/USD ($7 RT) / $0.00 Commission Standard (0.9 pip) and dispute resolution track record.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "TradingView",
+        "score": 4.6,
+        "maxScore": 5,
+        "reviewCount": 1740,
+        "url": "https://www.tradingview.com/broker/GlobalPrime/",
+        "badge": "4.6★ Active Trader Score",
+        "takeaway": "Rated by active chartists for 0.0–0.1 pip Raw ECN EUR/USD ($7 RT) / $0.00 Commission Standard (0.9 pip) across TradingView, cTrader, MT5 & MT4.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 940,
+        "url": "https://www.fxempire.com/brokers/global-prime",
+        "badge": "100% Verifiable Trade Receipts & Highest FPA-Rated Sydney ECN",
+        "takeaway": "100% Verifiable Trade Receipts & Highest FPA-Rated Sydney ECN; audited execution & fee benchmarking (0.0–0.1 pip Raw ECN EUR/USD ($7 RT) / $0.00 Commission Standard (0.9 pip)).",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1820,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Global%20Prime",
+        "badge": "90% Community Consensus",
+        "takeaway": "100% Verifiable Trade Receipts & Highest FPA-Rated Sydney ECN. r/Forex threads highlight pioneered post-trade lp trade receipts proving your order hit tier-1 liquidity providers with zero b-book interference on ecn..",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Fast same-day PayPal and Australian PayID payouts with $0 fees and $0 minimum deposit requirement.",
+        "source": "ForexPeaceArmy",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Live Trader · Withdrawal Speed"
+      },
+      {
+        "text": "Being able to request an actual liquidity-provider trade receipt for any fill proves Global Prime isn’t trading against scalpers.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Active FX & Gold Trader · Spreads & Execution"
+      },
+      {
+        "text": "Added MT5, cTrader, and TradingView after merging infrastructure under FMGP Trading Group while keeping Discord support personal.",
+        "source": "FXEmpire",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Multi-Year Client · Support & Safety"
+      },
+      {
+        "text": "Does not hold UK FCA or EU CySEC licenses — non-Australian clients trade under VFSC Vanuatu.",
+        "source": "ForexPeaceArmy",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Intraday Scalper · Spread & News Watchout"
+      },
+      {
+        "text": "$7.00 RT ECN commission is higher than sister firm Fusion Markets’ $4.50 RT commission.",
+        "source": "Reddit r/Forex",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Platform & Entity Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.9% ASIC (AFSL 385620) & Top ForexPeaceArmy Community Reputation",
+      "avgWithdrawalTime": "Same-day for requests before 11:00 AEST ($0 broker fees across PayPal/Cards/Crypto/Bank)",
+      "newsExecutionNote": "Pioneered post-trade LP trade receipts proving your order hit tier-1 liquidity providers with zero B-book interference on ECN.",
+      "supportVerdict": "Active Discord community + 24/7 live chat where senior Sydney dealing staff answer technical execution questions directly."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

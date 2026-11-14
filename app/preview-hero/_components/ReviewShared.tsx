@@ -868,7 +868,7 @@ export function ReviewsPanel({
             <div className="rounded-2xl border border-atl-line bg-white/[0.02] p-4">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[14px] font-semibold text-atl-ice">Reddit</span>
-                {sentiment && <span className={`rounded-full border px-2 py-0.5 text-[12px] ${sentiment[1]}`}>{sentiment[0]}</span>}
+                {sentiment && <span className={`rounded-full border px-2 py-0.5 text-[13px] ${sentiment[1]}`}>{sentiment[0]}</span>}
               </div>
               <p className="mt-2 text-[14px] leading-relaxed text-atl-steel">{reddit}</p>
               <a
@@ -947,7 +947,7 @@ export function ReviewsPanel({
                         {q.date && <span className="tnum">/ {q.date}</span>}
                       </>
                     )}
-                    {tone && <span className={`rounded-full border px-2 py-0.5 text-[12px] ${tone[1]}`}>{q.sentiment?.toLowerCase() === 'negative' ? 'Critical' : q.sentiment?.toLowerCase() === 'positive' ? 'Positive' : 'Mixed'}</span>}
+                    {tone && <span className={`rounded-full border px-2 py-0.5 text-[13px] ${tone[1]}`}>{q.sentiment?.toLowerCase() === 'negative' ? 'Critical' : q.sentiment?.toLowerCase() === 'positive' ? 'Positive' : 'Mixed'}</span>}
                   </div>
                 </li>
               );

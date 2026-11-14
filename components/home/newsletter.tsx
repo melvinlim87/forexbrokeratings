@@ -87,7 +87,7 @@ export default function Newsletter() {
                     <div className="flex gap-2 mb-4">
                       <button
                         onClick={() => setActiveTab('subscribe')}
-                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
+                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium transition-all ${
                           activeTab === 'subscribe'
                             ? 'bg-blue-600 text-white shadow-md'
                             : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700'
@@ -98,7 +98,7 @@ export default function Newsletter() {
                       </button>
                       <button
                         onClick={() => setActiveTab('checklist')}
-                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
+                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium transition-all ${
                           activeTab === 'checklist'
                             ? 'bg-emerald-600 text-white shadow-md'
                             : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700'
@@ -134,7 +134,7 @@ export default function Newsletter() {
                           )}
                         </Button>
                       </div>
-                      <p className="text-xs text-gray-500 dark:text-gray-400">
+                      <p className="text-[13px] text-gray-500 dark:text-gray-400">
                         {activeTab === 'subscribe' 
                           ? 'We respect your privacy. Unsubscribe at any time.'
                           : 'Instant download. No credit card required. We\'ll also send you weekly broker insights.'

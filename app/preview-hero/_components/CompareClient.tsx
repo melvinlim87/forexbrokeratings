@@ -194,10 +194,18 @@ export default function CompareClient({ confirmed = {} }: { confirmed?: Record<s
                       {slots.map((slot, i) => {
                         const v = slot ? f.get(slot, confirmed) : null;
                         const win = winners[f.label] === i;
+                        // Scored rows get a thin bar, scaled to the best value in the row (rating to 10).
+                        const sc = slot && f.score ? f.score(slot) : null;
+                        const rowMax = f.label === 'Rating' ? 10 : Math.max(0, ...slots.map((x) => (x && f.score ? f.score(x) ?? 0 : 0)));
                         return (
                           <td key={i} className={`border-l border-atl-line p-3 align-top md:px-4 ${win ? 'bg-[rgba(100,200,255,0.07)]' : ''}`}>
                             <CellView v={slot ? v : null} empty={!slot} />
-                            {win && <span className="mt-1 block text-[12.5px] text-atl-arc">Best in this row</span>}
+                            {sc !== null && sc !== undefined && rowMax > 0 && (
+                              <span aria-hidden="true" className="mt-2 block h-1.5 w-full max-w-[160px] overflow-hidden rounded-full bg-white/[0.06]">
+                                <span className={`block h-full rounded-full ${win ? 'bg-atl-arc' : 'bg-atl-arc/45'}`} style={{ width: `${Math.max(4, (sc / rowMax) * 100)}%` }} />
+                              </span>
+                            )}
+                            {win && <span className="mt-1 block text-[13px] text-atl-arc">Best in this row</span>}
                           </td>
                         );
                       })}

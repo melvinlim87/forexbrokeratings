@@ -28,7 +28,7 @@ export default function SidebarTopBrokers({
           <Star className="h-4 w-4 fill-yellow-300 text-yellow-300" />
           {title}
         </h3>
-        <p className="text-xs text-blue-100 mt-0.5">Updated March 2026</p>
+        <p className="text-[13px] text-blue-100 mt-0.5">Updated March 2026</p>
       </div>
 
       {/* Broker List */}
@@ -40,7 +40,7 @@ export default function SidebarTopBrokers({
             className="group flex items-center gap-3 px-4 py-3 hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors"
           >
             {/* Rank Badge */}
-            <div className={`flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold ${
+            <div className={`flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-[13px] font-bold ${
               idx === 0
                 ? 'bg-yellow-100 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400'
                 : idx === 1
@@ -72,14 +72,14 @@ export default function SidebarTopBrokers({
               </div>
               <div className="flex items-center gap-2 mt-0.5">
                 {/* Rating */}
-                <span className="inline-flex items-center gap-0.5 text-xs">
+                <span className="inline-flex items-center gap-0.5 text-[13px]">
                   <Star className="h-3 w-3 fill-yellow-400 text-yellow-400" />
                   <span className="font-medium text-gray-700 dark:text-gray-300">
                     {broker.rating.toFixed(1)}
                   </span>
                 </span>
                 {/* Min Deposit */}
-                <span className="inline-flex items-center gap-0.5 text-xs text-gray-500 dark:text-gray-400">
+                <span className="inline-flex items-center gap-0.5 text-[13px] text-gray-500 dark:text-gray-400">
                   <DollarSign className="h-2.5 w-2.5" />
                   {broker.minDeposit === 0 ? 'No min' : `$${broker.minDeposit}`}
                 </span>
@@ -96,7 +96,7 @@ export default function SidebarTopBrokers({
       <div className="px-4 py-3 bg-gray-50 dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800">
         <Link
           href="/brokers"
-          className="text-xs font-medium text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
+          className="text-[13px] font-medium text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
         >
           View All Brokers <ExternalLink className="h-3 w-3" />
         </Link>

@@ -31,7 +31,7 @@ const pips = (n: number) => `${Number.isInteger(n) ? n.toFixed(1) : n} pips`;
 export function StatusChip({ st, os }: { st: Status; os?: string }) {
   const [base, cls] = STATUS_LABEL[st] ?? STATUS_LABEL.ok;
   const label = st === 'changing' && os && SUB_LABEL[os] ? SUB_LABEL[os] : base;
-  return <span className={`inline-flex items-center rounded-md border px-2 py-0.5 text-[12px] font-semibold ${cls}`}>{label}</span>;
+  return <span className={`inline-flex items-center rounded-md border px-2 py-0.5 text-[13px] font-semibold ${cls}`}>{label}</span>;
 }
 
 function Licences({ b, compact = false }: { b: IdxBroker; compact?: boolean }) {
@@ -41,9 +41,9 @@ function Licences({ b, compact = false }: { b: IdxBroker; compact?: boolean }) {
     return (
       <div className="flex flex-wrap gap-1">
         {b.rg.slice(0, compact ? 3 : 8).map((r) => (
-          <span key={r} className="rounded-md border border-atl-amber/40 px-1.5 py-0.5 text-[12px] text-atl-amber" title="Listed, not yet individually confirmed">{r}</span>
+          <span key={r} className="rounded-md border border-atl-amber/40 px-1.5 py-0.5 text-[13px] text-atl-amber" title="Listed, not yet individually confirmed">{r}</span>
         ))}
-        {!b.rg.length && <span className="text-[12px] text-atl-steel">None on record</span>}
+        {!b.rg.length && <span className="text-[13px] text-atl-steel">None on record</span>}
       </div>
     );
   }
@@ -53,12 +53,12 @@ function Licences({ b, compact = false }: { b: IdxBroker; compact?: boolean }) {
   return (
     <div className="flex flex-wrap gap-1">
       {conf.slice(0, compact ? 3 : 8).map(([r, n]) => (
-        <span key={`c-${r}`} className="rounded-md border border-atl-mint/45 bg-atl-mint/[0.07] px-1.5 py-0.5 text-[12px] font-semibold text-atl-mint" title={`Confirmed: ${r} ${n}`}>{r}</span>
+        <span key={`c-${r}`} className="rounded-md border border-atl-mint/45 bg-atl-mint/[0.07] px-1.5 py-0.5 text-[13px] font-semibold text-atl-mint" title={`Confirmed: ${r} ${n}`}>{r}</span>
       ))}
       {claim.slice(0, compact ? 2 : 6).map(([r, n]) => (
-        <span key={`u-${r}`} className="rounded-md border border-dashed border-atl-amber/45 px-1.5 py-0.5 text-[12px] text-atl-amber" title={`Claimed, not yet confirmed: ${r} ${n}`}>{r}</span>
+        <span key={`u-${r}`} className="rounded-md border border-dashed border-atl-amber/45 px-1.5 py-0.5 text-[13px] text-atl-amber" title={`Claimed, not yet confirmed: ${r} ${n}`}>{r}</span>
       ))}
-      {!conf.length && !claim.length && <span className="text-[12px] text-atl-steel">None confirmed</span>}
+      {!conf.length && !claim.length && <span className="text-[13px] text-atl-steel">None confirmed</span>}
     </div>
   );
 }
@@ -66,7 +66,7 @@ function Licences({ b, compact = false }: { b: IdxBroker; compact?: boolean }) {
 function Fact({ label, value }: { label: string; value: React.ReactNode }) {
   return (
     <div className="min-w-0">
-      <dt className="text-[12px] text-atl-steel">{label}</dt>
+      <dt className="text-[13px] text-atl-steel">{label}</dt>
       <dd className="tnum truncate text-[15px] text-atl-ice">{value ?? 'Not listed'}</dd>
     </div>
   );
@@ -128,7 +128,7 @@ function BrokerTable({ items, sortedBy }: { items: IdxBroker[]; sortedBy: string
       <div className="hidden md:block">
         <table className="w-full text-left text-[14px]">
           <caption className="sr-only">Brokers ranked by {sortedBy}</caption>
-          <thead className="text-[12px] text-atl-steel">
+          <thead className="text-[13px] text-atl-steel">
             <tr className="border-b border-atl-line">
               <th className="px-4 py-2.5 font-medium">Broker</th>
               <th className="px-2 py-2.5 font-medium">Rating</th>
@@ -216,7 +216,7 @@ function CompareTable({ items }: { items: IdxBroker[] }) {
           })}
         </tbody>
       </table>
-      <p className="border-t border-atl-line px-4 py-2 text-[12px] text-atl-steel">Blue marks the better value in each row. Cashback is indicative.</p>
+      <p className="border-t border-atl-line px-4 py-2 text-[13px] text-atl-steel">Blue marks the better value in each row. Cashback is indicative.</p>
     </div>
   );
 }
@@ -233,7 +233,7 @@ function PropPanel({ p }: { p: IdxProp }) {
       {p.prog && <p className="mt-1 text-[14px] text-atl-steel">{p.prog}{p.per === 'month' ? ', billed monthly' : ''}</p>}
       {sizes.length > 0 && p.st === 'ok' && (
         <table className="mt-3 w-full max-w-lg text-[14px]">
-          <thead className="text-[12px] text-atl-steel"><tr><th className="py-1 text-left font-medium">Account</th><th className="py-1 text-right font-medium">List price</th><th className="py-1 text-right font-medium">With code</th></tr></thead>
+          <thead className="text-[13px] text-atl-steel"><tr><th className="py-1 text-left font-medium">Account</th><th className="py-1 text-right font-medium">List price</th><th className="py-1 text-right font-medium">With code</th></tr></thead>
           <tbody>
             {sizes.map((s) => {
               const [list, disc] = p.px![String(s)];
@@ -269,7 +269,7 @@ function PropTable({ items, size }: { items: IdxProp[]; size?: number }) {
   return (
     <div className="atl-panel overflow-x-auto">
       <table className="w-full min-w-[520px] text-left text-[14px]">
-        <thead className="text-[12px] text-atl-steel">
+        <thead className="text-[13px] text-atl-steel">
           <tr className="border-b border-atl-line">
             <th className="px-4 py-2.5 font-medium">Firm</th>
             <th className="px-2 py-2.5 font-medium">Model</th>
@@ -334,7 +334,7 @@ function Cashback({ b, lots: initial }: { b: IdxBroker; lots: number }) {
           ))}
         </fieldset>
       </div>
-      <p className="mt-3 text-[12px] text-atl-steel">Indicative until confirmed in your account. Cashback never makes a broker safer — check the licence panel first.</p>
+      <p className="mt-3 text-[13px] text-atl-steel">Indicative until confirmed in your account. Cashback never makes a broker safer — check the licence panel first.</p>
     </div>
   );
 }

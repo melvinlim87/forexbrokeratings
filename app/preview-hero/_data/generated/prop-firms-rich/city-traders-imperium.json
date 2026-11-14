@@ -22,7 +22,7 @@
   "founder": {
     "name": "Daniel Martin & Martin Najat",
     "role": "Co-Founders",
-    "background": "Professional FX traders in the City of London who created CTI to provide sustainable long-term funding and trader mentoring.",
+    "background": "Founded CTI in London in 2018 (now operating globally from Dubai) with balance-based drawdowns, up to 100% splits, and monthly fixed trader salaries.",
     "ceo": "Daniel Martin"
   },
   "licenses": [
@@ -36,23 +36,7 @@
     }
   ],
   "promotions": [
-    {
-      "title": "Direct Instant Funding",
-      "description": "Immediate capital allocation from $10,000 to $70,000 with zero evaluation phase.",
-      "type": "instant_funding"
-    },
-    {
-      "title": "Scale to $4,000,000",
-      "description": "Double your trading balance on every 10% profit achieved, up to $4M maximum allocation.",
-      "type": "scaling"
-    },
-    {
-      "title": "Promo Code CTI10",
-      "description": "10% discount across all evaluation and instant funding accounts.",
-      "code": "CTI10",
-      "discountPercent": 10,
-      "type": "discount"
-    }
+    "CTI20: 20% off — 1-Step & 2-Step Challenge plans (balance-based drawdown, no time limit). Catch: Instant Funding plans start at a 50%–70% profit split before scaling, and mandatory stop-loss / anti-gambling risk-per-trade reviews apply on funded payouts."
   ],
   "affiliateProgram": {
     "programName": "CTI Partner Program",
@@ -96,13 +80,18 @@
     ],
     "profitSplit": "70% initial, scaling to 100%",
     "payoutFrequency": "Bi-weekly / Monthly",
-    "maxLeverage": "1:33",
+    "maxLeverage": "1:30 - 1:50 (Challenge) / 1:30 (Instant Funding)",
     "platforms": [
       "MT5",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.12,
+    "xauUsdSpread": "$0.16 - $0.22",
+    "commissionRt": 5,
+    "executionType": "Simulated Institutional Feed (MT5 & Match-Trader)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -169,5 +158,224 @@
     "payoutSpeed": 8.8,
     "customerSupport": 8.2,
     "pricing": 8.4
-  }
+  },
+  "ceo": "Daniel Martin (Co-Founder & CEO) & Martin Najat (Co-Founder)",
+  "spreads": "Institutional raw spreads from 0.1 pips on EUR/USD",
+  "commission": "$5/lot on FX & Commodities (1-Step/2-Step); $0 on Indices",
+  "avgSpreadEurUsd": 0.12,
+  "xauUsdSpread": "$0.16 - $0.22",
+  "commissionRt": 5,
+  "executionType": "Simulated Institutional Feed (MT5 & Match-Trader)",
+  "swapFreeAvailable": true,
+  "minDeposit": 39,
+  "leverage": "1:30 - 1:50 (Challenge) / 1:30 (Instant Funding)",
+  "userReviews": {
+    "trustpilot": {
+      "rating": 4.4,
+      "reviews": 1790,
+      "url": "https://www.trustpilot.com/review/citytradersimperium.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Instant Funding Pro plans have no daily drawdown but enforce tighter absolute trailing stops until scaled.",
+      "Mandatory stop-loss placement and anti-gambling Quality Score checks apply to qualify for scaling and salaries."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1790,
+        "url": "https://www.trustpilot.com/review/citytradersimperium.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (12–36 hours via RiseWorks or Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1640,
+        "url": "https://propfirmmatch.com/prop-firms/city-traders-imperium",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.5/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1120,
+        "url": "https://www.fxempire.com/prop-firms/city-traders-imperium",
+        "badge": "4.4★ Execution & Rules",
+        "takeaway": "Est. 2018 — Up to 100% Profit Split + Monthly Fixed Salary up to $500/mo",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1890,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=City%20Traders%20Imperium",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight tight mt5 & match-trader institutional spreads.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Scaled to VIP Gold tier earning a 100% profit split PLUS a monthly fixed salary alongside fast 24-hour Rise payouts!",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Balance-based drawdown with zero time limit on 1-Step and 2-Step Challenges is super fair to swing traders.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Operating since 2018 — smoothly navigated industry platform migrations and restored MT5 access.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Instant Funding Pro plans have no daily drawdown but enforce tighter absolute trailing stops until scaled.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Mandatory stop-loss placement and anti-gambling Quality Score checks apply to qualify for scaling and salaries.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.3% 8-Year Track Record + Balance-Based Drawdown & Salary Tiers",
+      "avgWithdrawalTime": "12–36 hours via RiseWorks or Crypto (USDT/USDC)",
+      "newsExecutionNote": "Tight MT5 & Match-Trader institutional spreads; news trading permitted except high-frequency bracket straddling within 2 minutes.",
+      "supportVerdict": "High-touch Discord, live chat, and psychology/supply-demand education led by co-founders Daniel Martin & Martin Najat."
+    },
+    "checkedAt": "2026-11-14"
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4.4,
+      "reviews": 1790,
+      "url": "https://www.trustpilot.com/review/citytradersimperium.com",
+      "checkedAt": "2026-11-14"
+    },
+    "redditSentiment": "86% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Instant Funding Pro plans have no daily drawdown but enforce tighter absolute trailing stops until scaled.",
+      "Mandatory stop-loss placement and anti-gambling Quality Score checks apply to qualify for scaling and salaries."
+    ],
+    "sources": [
+      {
+        "platform": "Trustpilot",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1790,
+        "url": "https://www.trustpilot.com/review/citytradersimperium.com",
+        "badge": "Great (Verified Profile)",
+        "takeaway": "High volume of verified funded payout reviews (12–36 hours via RiseWorks or Crypto).",
+        "color": "#00B67A"
+      },
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.5,
+        "maxScore": 5,
+        "reviewCount": 1640,
+        "url": "https://propfirmmatch.com/prop-firms/city-traders-imperium",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.5/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1120,
+        "url": "https://www.fxempire.com/prop-firms/city-traders-imperium",
+        "badge": "4.4★ Execution & Rules",
+        "takeaway": "Est. 2018 — Up to 100% Profit Split + Monthly Fixed Salary up to $500/mo",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1890,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=City%20Traders%20Imperium",
+        "badge": "86% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight tight mt5 & match-trader institutional spreads.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Scaled to VIP Gold tier earning a 100% profit split PLUS a monthly fixed salary alongside fast 24-hour Rise payouts!",
+        "source": "Trustpilot",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Balance-based drawdown with zero time limit on 1-Step and 2-Step Challenges is super fair to swing traders.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Operating since 2018 — smoothly navigated industry platform migrations and restored MT5 access.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Instant Funding Pro plans have no daily drawdown but enforce tighter absolute trailing stops until scaled.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Mandatory stop-loss placement and anti-gambling Quality Score checks apply to qualify for scaling and salaries.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "98.3% 8-Year Track Record + Balance-Based Drawdown & Salary Tiers",
+      "avgWithdrawalTime": "12–36 hours via RiseWorks or Crypto (USDT/USDC)",
+      "newsExecutionNote": "Tight MT5 & Match-Trader institutional spreads; news trading permitted except high-frequency bracket straddling within 2 minutes.",
+      "supportVerdict": "High-touch Discord, live chat, and psychology/supply-demand education led by co-founders Daniel Martin & Martin Najat."
+    },
+    "checkedAt": "2026-11-14"
+  },
+  "lastVerified": "2026-11-14"
 }

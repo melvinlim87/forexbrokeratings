@@ -97,7 +97,7 @@ export default function TopBrokersByCountry() {
     <section className="py-10 bg-gradient-to-br from-indigo-50 via-white to-purple-50 dark:from-gray-950 dark:via-gray-900 dark:to-indigo-950">
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs font-medium mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-[13px] font-medium mb-3">
             <Award className="h-3.5 w-3.5" />
             Top 3 Per Country
           </div>
@@ -124,12 +124,12 @@ export default function TopBrokersByCountry() {
               }`}
             >
               <span className="text-2xl">{c.flag}</span>
-              <span className="text-xs font-semibold text-gray-900 dark:text-white text-center leading-tight">
+              <span className="text-[13px] font-semibold text-gray-900 dark:text-white text-center leading-tight">
                 {c.country}
               </span>
               <div className="flex items-center gap-1">
                 <Shield className="h-2.5 w-2.5 text-indigo-500" />
-                <span className="text-xs text-gray-500 dark:text-gray-400">{c.regulator}</span>
+                <span className="text-[13px] text-gray-500 dark:text-gray-400">{c.regulator}</span>
               </div>
             </motion.button>
           ))}
@@ -152,7 +152,7 @@ export default function TopBrokersByCountry() {
                       Top 3 Brokers in {selected.country}
                     </h3>
                     <div className="flex items-center gap-2 mt-0.5">
-                      <Badge variant="secondary" className="bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs">
+                      <Badge variant="secondary" className="bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-[13px]">
                         <Shield className="h-2.5 w-2.5 mr-0.5" />
                         {selected.regulator}
                       </Badge>
@@ -184,21 +184,21 @@ export default function TopBrokersByCountry() {
                           </span>
                           <div className="flex items-center gap-1 flex-shrink-0">
                             <Star className="h-3 w-3 text-yellow-500 fill-yellow-500" />
-                            <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
+                            <span className="text-[13px] font-medium text-gray-700 dark:text-gray-300">
                               {broker.rating}/10
                             </span>
                           </div>
                         </div>
-                        <p className="text-xs text-gray-500 dark:text-gray-400 truncate">
+                        <p className="text-[13px] text-gray-500 dark:text-gray-400 truncate">
                           {broker.bestFor}
                         </p>
                       </div>
 
                       <div className="flex gap-2 flex-shrink-0">
-                        <Button size="sm" variant="outline" className="text-xs h-7" asChild>
+                        <Button size="sm" variant="outline" className="text-[13px] h-7" asChild>
                           <Link href={`/broker/${broker.slug}`}>Review</Link>
                         </Button>
-                        <Button size="sm" className="text-xs h-7 bg-indigo-600 hover:bg-indigo-700" asChild>
+                        <Button size="sm" className="text-[13px] h-7 bg-indigo-600 hover:bg-indigo-700" asChild>
                           <a href={broker.affiliateUrl} target="_blank" rel="noopener noreferrer">Visit</a>
                         </Button>
                       </div>

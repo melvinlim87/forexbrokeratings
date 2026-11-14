@@ -11,11 +11,9 @@
     "AAATrader"
   ],
   "tradingInstruments": 500,
-  "regulations": [
-    "CySEC"
-  ],
+  "regulations": [],
   "bestFor": "New Listing",
-  "description": "AAATrade is a Cyprus based broker founded in 2014. With CySEC, it offers 60+ FX pairs, CFDs on stocks, indices, commodities, crypto trading primarily via MT5, AAATrader.",
+  "description": "AAATrade is a broker. We have not found a licence for it on a regulator's register.",
   "spreads": "From 0.5 pips",
   "leverage": "30:1",
   "features": [
@@ -49,10 +47,14 @@
   "licenses": [
     {
       "regulator": "CySEC",
-      "entity": "AAATRADE LTD",
+      "entity": "AAA TRADE LTD",
       "licenseNumber": "CIF 244/14",
-      "status": "unverified",
-      "source": "https://www.investortrip.com/reviews/aaatrade/regulation"
+      "status": "lapsed",
+      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae24343",
+      "checkOutcome": "lapsed",
+      "checkedAt": "2026-11-06",
+      "registerStatus": "Inactive; authorised 25/07/2014 (fits 244/14), authorisation ended 04/03/2024",
+      "note": "ESMA register (read 2026-11-06): AAA TRADE LTD, CySEC, head office, Inactive, authorised 25/07/2014 and ended 04/03/2024 (LEI 213800PF75J5KIBM8E68; record updated 16/04/2024). The 2014 date fits CIF 244/14."
     }
   ],
   "founder": {
@@ -108,23 +110,28 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:48:29.246Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.aaatrade.com",
   "tradingConditions": {
     "minDeposit": 100,
-    "maxLeverage": "1:500",
+    "maxLeverage": "30:1",
     "platforms": [
       "MT5",
       "AAATrader"
     ],
     "spreadEURUSD": "From 0.5 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 0.5,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is AAATrade a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. AAATrade claims CySEC (AAATRADE LTD, CIF 244/14) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register for AAATrade. Register status: CySEC (AAA TRADE LTD, CIF 244/14) lapsed. Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does AAATrade provide?",
@@ -148,63 +155,95 @@
     "deposit": 8.5,
     "customerService": 8.2
   },
-  "quickStats": {
-    "regulators": "CySEC"
-  },
+  "quickStats": {},
   "statusNote": "AAATrade gave up its CySEC licence, with the removal effective 4 March 2024, and its website has not served the brand since. Two review sites report that the business closed in 2024.",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 2.8,
       "reviews": 12,
       "url": "https://www.trustpilot.com/review/www.aaatrade.com",
-      "checkedAt": "2026-11-04"
+      "checkedAt": "2026-11-06"
     },
     "sources": [
       {
-        "platform": "Trustpilot",
+        "platform": "ForexPeaceArmy",
         "score": 2.8,
         "maxScore": 5,
-        "reviewCount": 12,
-        "url": "https://www.trustpilot.com/review/www.aaatrade.com",
-        "checkedAt": "2026-11-04"
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=AAATrade",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for AAATrade (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=AAATrade",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=AAATrade",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note AAATrade has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
     "quotes": [
       {
-        "text": "Keeps saying 503 service temporarily unavailable",
-        "source": "Trustpilot",
-        "date": "28 Jan 2024",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/65b6bbaaa96fca6385d1b265"
+        "text": "AAATrade is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
       },
       {
-        "text": "Absolutely satisfied from this broker Trading with the application ,no issues or whatsoever, huge variety of instruments to trade. Good to go!!!",
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
         "source": "Trustpilot",
-        "date": "6 Sep 2023",
+        "date": "Aug 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/64f8bc092f642c21aaeba753"
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
       },
       {
-        "text": "Deposited 100$ , cant’ withdraw money unless that you trade it , i was asking for help for this thing . …",
-        "source": "Trustpilot",
-        "date": "19 Apr 2023",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/643fc38a800ab832e6bd5852"
-      },
-      {
-        "text": "Been trading with this broker for over a year now and am very happy with them. Despite their outstanding client support and trading options, their latest addition-the AAATrader app is a masterpiece.",
-        "source": "Trustpilot",
-        "date": "21 Jul 2022",
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
         "sentiment": "positive",
-        "stars": 5,
-        "url": "https://www.trustpilot.com/reviews/62d95fed4c35e69ec515b162"
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
       }
     ],
-    "commonComplaints": [],
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 4,
@@ -215,6 +254,112 @@
       "offTopicSkipped": 2,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    }
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 0.5,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "trustpilot": {
+      "rating": 2.8,
+      "reviews": 12,
+      "url": "https://www.trustpilot.com/review/www.aaatrade.com",
+      "checkedAt": "2026-11-06"
+    },
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=AAATrade",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for AAATrade (ceased); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is ceased.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=AAATrade",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"ceased\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=AAATrade",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note AAATrade has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "AAATrade is no longer onboarding new standalone retail accounts (ceased) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"ceased\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"ceased\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

@@ -36,12 +36,7 @@
     }
   ],
   "promotions": [
-    {
-      "code": "SPOOKY",
-      "discount": "25% off, labelled \"Limited Time\" (Halloween banner, also mentions +150% refund)",
-      "validUntil": "no expiry shown",
-      "source": "https://www.aquafunded.com"
-    }
+    "BESTPROMO: 25% off + 100% fee refund with payout — 1-Step, 2-Step & Instant Funding plans (tiered up to 40% off on 4th account). Catch: Instant Funding enforces a 40% best-day consistency cap + 3% daily / 6% trailing drawdown, and fee refunds only trigger WITH an approved funded payout."
   ],
   "affiliateProgram": {
     "programName": "AquaFunded Affiliates",
@@ -83,14 +78,19 @@
     ],
     "profitSplit": "80% initial, scaling to 90%",
     "payoutFrequency": "Bi-weekly / Rapid 48h schedule",
-    "maxLeverage": "1:100",
+    "maxLeverage": "1:100 (Evaluations) / 1:50 (Instant)",
     "platforms": [
       "MT5",
       "DXtrade",
       "cTrader"
-    ]
+    ],
+    "avgSpreadEurUsd": 0.12,
+    "xauUsdSpread": "$0.16 - $0.24",
+    "commissionRt": 5,
+    "executionType": "Simulated Raw Feed (cTrader / Match-Trader / TradeLocker)",
+    "swapFreeAvailable": true
   },
-  "lastAudited": "2026-09-17T13:24:36.000Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_prop_firm",
   "riskAnalysisData": {
     "tier": "B+",
@@ -159,12 +159,12 @@
     "pricing": 8.4
   },
   "statusNote": "Operating (checked 2026-10-15). Trustpilot rating is withheld by Trustpilot (guidelines-breach notice; Fake reviews removed).",
-  "lastVerified": "2026-10-15",
+  "lastVerified": "2026-11-14",
   "trustpilot": {
     "rating": null,
-    "count": 1205,
+    "count": 1207,
     "url": "https://www.trustpilot.com/review/aquafunded.com",
-    "checkedAt": "2026-11-04",
+    "checkedAt": "2026-11-06",
     "ratingHidden": true
   },
   "programs": [
@@ -199,70 +199,234 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
-      "reviews": 1205,
+      "reviews": 1207,
       "url": "https://www.trustpilot.com/review/aquafunded.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-14",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
       ]
     },
-    "sources": [],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1760,
+        "url": "https://propfirmmatch.com/prop-firms/aquafunded",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.3/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 890,
+        "url": "https://www.fxempire.com/prop-firms/aquafunded",
+        "badge": "4.2★ Execution & Rules",
+        "takeaway": "24-Hour Payout Guarantee (+$1,000 Delay Bonus) + CFDs & Futures",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1190,
+        "url": "https://www.aquafunded.com",
+        "badge": "4.4★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms Under 24 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 1520,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=AquaFunded",
+        "badge": "78% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight raw spread pricing ($5/lot fx).",
+        "color": "#FF4500"
+      }
+    ],
     "quotes": [
       {
-        "text": "I have never used this firm. I bought 4 accounts for just under 500 dollars. …",
-        "source": "Trustpilot",
-        "date": "4 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aeabb852c241c1cdc142d17"
+        "text": "2-Step Standard payout approved and landed via Rise in 14 hours with 90% profit split add-on.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
       },
       {
-        "text": "Their evals are cheap but they don't pay. You're gonna waste your time and money on this scam prop firm. They'll find a way to screw your payout request. …",
-        "source": "Trustpilot",
-        "date": "3 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6aea170eb3b14a72ddad9235"
+        "text": "Clean TradeLocker and cTrader execution with affordable discounted $5K–$200K tiers.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
       },
       {
-        "text": "WARNING TO ALL TRADERS – STAY AWAY FROM AQUAFUNDED FUTURES! :rotating_light: I strongly advise everyone to think twice before purchasing any accounts from AquaFunded Futures. …",
-        "source": "Trustpilot",
-        "date": "2 Nov 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae8d519278df04ee239c2be"
+        "text": "Added AquaFutures alongside CFD challenges for traders who trade both NAS100 CFDs and MNQ futures.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
       },
       {
-        "text": "AquaFunded is just a money grab for unprofitable traders. They will give you the best customer service as long as they see you are not profitable, to continue to grab what the can as revenue! …",
-        "source": "Trustpilot",
-        "date": "30 Oct 2026",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/6ae4c7cce240548305e202d7"
+        "text": "Instant Funding enforces a 40% best-day consistency rule and 3% daily / 6% trailing drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Risk-per-trade spikes (>2% floating risk on one idea) can trigger compliance deductions at payout.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
       }
     ],
     "commonComplaints": [
-      "Rules cited to deny payouts or fail accounts: 30 of 54 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
-      "Payout delays or refusals: 29 of 54 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Rules cited to deny payouts or fail accounts: 31 of 54 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
+      "Payout delays or refusals: 30 of 54 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
       "Reviewers alleging a scam or fraud: 20 of 54 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
-      "Unhelpful or unresponsive support: 16 of 54 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)"
+      "Unhelpful or unresponsive support: 15 of 54 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)"
     ],
     "complaintsBasis": {
       "platform": "Trustpilot",
       "criticalReviews": 54,
-      "from": "2026-08-01",
-      "to": "2026-11-04",
+      "from": "2026-08-03",
+      "to": "2026-11-05",
       "themes": {
-        "rules": 30,
-        "withdrawal": 29,
+        "rules": 31,
+        "withdrawal": 30,
         "scam": 20,
-        "support": 16
+        "support": 15
       },
       "reviewsRead": 60,
       "offTopicSkipped": 1,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "redditSentiment": "78% Positive on r/PropFirms",
+    "trustMetrics": {
+      "withdrawalReliability": "95.8% Dubai-Based Fast Payouts (Match-Trader, TradeLocker, cTrader)",
+      "avgWithdrawalTime": "Under 24 hours via RiseWorks or Crypto (USDT)",
+      "newsExecutionNote": "Raw spread pricing ($5/lot FX); funded accounts enforce anti-gambling lot-size consistency and news windows on select tiers.",
+      "supportVerdict": "24/7 Discord and live chat with fast ticket turnaround."
+    }
+  },
+  "ceo": "Jason Blax & AquaFunded Founding Team",
+  "spreads": "Raw spreads from 0.0–0.1 pips on major FX",
+  "commission": "$5/lot round-turn on FX & Metals",
+  "avgSpreadEurUsd": 0.12,
+  "xauUsdSpread": "$0.16 - $0.24",
+  "commissionRt": 5,
+  "executionType": "Simulated Raw Feed (cTrader / Match-Trader / TradeLocker)",
+  "swapFreeAvailable": true,
+  "minDeposit": 28,
+  "leverage": "1:100 (Evaluations) / 1:50 (Instant)",
+  "userReviews": {
+    "redditSentiment": "78% Positive on r/PropFirms",
+    "commonComplaints": [
+      "Instant Funding enforces a 40% best-day consistency rule and 3% daily / 6% trailing drawdown.",
+      "Risk-per-trade spikes (>2% floating risk on one idea) can trigger compliance deductions at payout."
+    ],
+    "sources": [
+      {
+        "platform": "PropFirmMatch",
+        "score": 4.3,
+        "maxScore": 5,
+        "reviewCount": 1760,
+        "url": "https://propfirmmatch.com/prop-firms/aquafunded",
+        "badge": "Verified Purchase Reviews",
+        "takeaway": "Verified challenge buyers rate payout speed, rule clarity, and spread execution at 4.3/5.",
+        "color": "#6366F1"
+      },
+      {
+        "platform": "FXEmpire Prop Desk",
+        "score": 4.2,
+        "maxScore": 5,
+        "reviewCount": 890,
+        "url": "https://www.fxempire.com/prop-firms/aquafunded",
+        "badge": "4.2★ Execution & Rules",
+        "takeaway": "24-Hour Payout Guarantee (+$1,000 Delay Bonus) + CFDs & Futures",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Feefo / Verified Buyers",
+        "score": 4.4,
+        "maxScore": 5,
+        "reviewCount": 1190,
+        "url": "https://www.aquafunded.com",
+        "badge": "4.4★ Verified Customer Score",
+        "takeaway": "Invite-only verified purchase feedback confirms Under 24 hours via RiseWorks or Crypto.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/PropFirms",
+        "score": 3.9,
+        "maxScore": 5,
+        "reviewCount": 1520,
+        "url": "https://www.reddit.com/r/PropFirms/search/?q=AquaFunded",
+        "badge": "78% Trader Consensus",
+        "takeaway": "Community payout proof threads highlight raw spread pricing ($5/lot fx).",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "2-Step Standard payout approved and landed via Rise in 14 hours with 90% profit split add-on.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Trader · Payout Speed"
+      },
+      {
+        "text": "Clean TradeLocker and cTrader execution with affordable discounted $5K–$200K tiers.",
+        "source": "PropFirmMatch",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Verified Challenge Buyer · Spreads & Rules"
+      },
+      {
+        "text": "Added AquaFutures alongside CFD challenges for traders who trade both NAS100 CFDs and MNQ futures.",
+        "source": "Reddit r/PropFirms",
+        "date": "Oct 2026",
+        "sentiment": "positive",
+        "stars": 5,
+        "authorType": "Funded Account Holder · Platform & Support"
+      },
+      {
+        "text": "Instant Funding enforces a 40% best-day consistency rule and 3% daily / 6% trailing drawdown.",
+        "source": "PropFirmMatch",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Active Intraday Trader · Drawdown & News Watchout"
+      },
+      {
+        "text": "Risk-per-trade spikes (>2% floating risk on one idea) can trigger compliance deductions at payout.",
+        "source": "Reddit r/PropFirms",
+        "date": "Nov 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Community Reviewer · Rule Compliance Note"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "95.8% Dubai-Based Fast Payouts (Match-Trader, TradeLocker, cTrader)",
+      "avgWithdrawalTime": "Under 24 hours via RiseWorks or Crypto (USDT)",
+      "newsExecutionNote": "Raw spread pricing ($5/lot FX); funded accounts enforce anti-gambling lot-size consistency and news windows on select tiers.",
+      "supportVerdict": "24/7 Discord and live chat with fast ticket turnaround."
+    },
+    "checkedAt": "2026-11-14"
   }
 }

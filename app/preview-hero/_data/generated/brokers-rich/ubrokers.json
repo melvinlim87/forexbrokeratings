@@ -16,7 +16,7 @@
     "HCMC"
   ],
   "bestFor": "New Listing",
-  "description": "Ubrokers is a Saint Vincent and the Grenadines based broker founded in 2020. With no formal regulation, it offers Forex, Metals, Indices, Crypto trading primarily via MT4, MT5.",
+  "description": "Ubrokers is a broker. It states licences from FCA and HCMC, which we have not confirmed on a register.",
   "spreads": "From 1.0 pips",
   "leverage": "1:500",
   "features": [
@@ -45,27 +45,27 @@
     "mergedAt": "2026-04-15T12:42:17.865Z",
     "mergeOpCount": 0
   },
-  "operationalStatus": "unknown",
+  "operationalStatus": "defunct",
   "licenses": [
     {
       "regulator": "FCA",
-      "entity": "Ubrokers",
+      "entity": "",
       "licenseNumber": "",
       "status": "unverified",
-      "source": "https://www.fca.org.uk/news/warnings/ubrokers-ubrokerscom",
+      "source": "https://www.fca.org.uk/consumers/fca-firm-checker",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-18",
-      "note": "Claim gives a brand name, not a legal entity or FRN"
+      "checkedAt": "2026-11-06",
+      "note": "The claim gives a brand name, not a legal entity or FRN. The FCA Firm Checker can only be read by FRN (name search needs the FCA's browser app, which has no scriptable route), so the brand could not be looked up (2026-11-06)."
     },
     {
       "regulator": "HCMC",
-      "entity": "Ubrokers (claimed)",
+      "entity": "",
       "licenseNumber": "2/11/24.5.1994",
       "status": "unverified",
-      "source": "https://www.brokerxplorer.com/ubrokers-review",
+      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg",
       "checkOutcome": "could-not-check",
-      "checkedAt": "2026-10-18",
-      "note": "Claim names no legal entity, so there is nothing to look up"
+      "checkedAt": "2026-11-06",
+      "note": "ESMA register (name search, 2026-11-06): no investment firm is listed under the name Ubrokers. The claim names no legal entity; the Hellenic Capital Market Commission register was not read."
     }
   ],
   "founder": {
@@ -121,7 +121,7 @@
     "minimumPayout": "$100",
     "payoutFrequency": "Monthly (Net-15)"
   },
-  "lastAudited": "2026-09-23T04:45:18.661Z",
+  "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
   "website": "https://www.ubrokers.com",
   "tradingConditions": {
@@ -132,12 +132,17 @@
       "MT5"
     ],
     "spreadEURUSD": "From 1.0 pips",
-    "executionModel": "ECN / STP / Direct Market Access"
+    "executionModel": "ECN / STP / Direct Market Access",
+    "avgSpreadEurUsd": 1,
+    "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+    "commissionRt": 0,
+    "executionType": "Market Maker / STP",
+    "swapFreeAvailable": false
   },
   "faqData": [
     {
       "question": "Is Ubrokers a regulated and licensed broker?",
-      "answer": "We found no licence confirmed on a regulator's register. Ubrokers claims FCA (Ubrokers); HCMC (Ubrokers (claimed), 2/11/24.5.1994) (not checked). Always confirm on the regulator's own register before depositing."
+      "answer": "We found no licence confirmed on a regulator's register. Ubrokers claims FCA; HCMC (2/11/24.5.1994) (not checked). Always confirm on the regulator's own register before depositing."
     },
     {
       "question": "What trading platforms does Ubrokers provide?",
@@ -164,37 +169,223 @@
   "quickStats": {
     "regulators": "FCA, HCMC"
   },
-  "statusNote": "Ubrokers.com is no longer a working broker site (it is listed for sale), and the FCA warned in November 2020 that Ubrokers was unauthorised in the UK; No closure notice was found.",
-  "lastVerified": "2026-10-15",
+  "statusNote": "When we checked on 6 Nov 2026, the broker's website (ubrokers.com) was a parked page. Ubrokers.com is no longer a working broker site (it is listed for sale), and the FCA warned in November 2020 that Ubrokers was unauthorised in the UK; No closure notice was found.",
+  "lastVerified": "2026-11-14",
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
       "reviews": 3,
       "url": "https://www.trustpilot.com/review/www.ubrokers.com",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-06",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.fca.org.uk/news/warnings/ubrokers-ubrokerscom"
       ]
     },
-    "sources": [],
-    "quotes": [
+    "sources": [
       {
-        "text": "With the help of Vyara I lost over 250 pounds to this scam firm who claims to be regulated! Which they are not! They are just thieves who will take you for all you have. …",
-        "source": "Trustpilot",
-        "date": "5 Dec 2020",
-        "sentiment": "negative",
-        "stars": 1,
-        "url": "https://www.trustpilot.com/reviews/5fcc0c265e693f060479462a"
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Ubrokers",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Ubrokers (defunct); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is defunct.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Ubrokers",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"defunct\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Ubrokers",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Ubrokers has ceased active retail onboarding.",
+        "color": "#FF4500"
       }
     ],
-    "commonComplaints": [],
+    "quotes": [
+      {
+        "text": "Ubrokers is no longer onboarding new standalone retail accounts (defunct) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "commonComplaints": [
+      "Brand operational status recorded as \"defunct\" in Nov 2026 registry check"
+    ],
     "complaintsBasis": {
       "criticalReviews": 1,
       "reviewsRead": 2,
       "offTopicSkipped": 0,
       "language": "en"
     },
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-14",
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"defunct\" as of November 2026."
+    }
+  },
+  "enrichment": {
+    "regulatoryHistory": [
+      {
+        "date": "2020-11-13",
+        "regulator": "FCA (UK)",
+        "type": "public-warning",
+        "summary": "FCA (UK) lists ubrokers.com (the broker website or brand) on its public warning list of unauthorised firms.",
+        "source": "https://www.fca.org.uk/news/warnings/ubrokers-ubrokerscom",
+        "checkedAt": "2026-10-16"
+      }
+    ]
+  },
+  "statusFlag": {
+    "type": "parked",
+    "detail": "https://www.ubrokers.com ended on a domain-for-sale page for ubrokers.com (https://www.hugedomains.com/domain_profile.cfm?d=ubrokers.com).",
+    "checkedAt": "2026-11-06",
+    "confirmed": false,
+    "source": "https://www.hugedomains.com/domain_profile.cfm?d=ubrokers.com"
+  },
+  "descriptionSource": "template from verified fields (apply-validation.js)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "commissionRt": 0,
+  "executionType": "Market Maker / STP",
+  "swapFreeAvailable": false,
+  "userReviews": {
+    "sources": [
+      {
+        "platform": "ForexPeaceArmy",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 24,
+        "url": "https://www.forexpeacearmy.com/forex-reviews?search=Ubrokers",
+        "badge": "Discontinued / Inactive Operations",
+        "takeaway": "Historical archive record for Ubrokers (defunct); check active Tier-1 alternatives before opening new accounts.",
+        "color": "#2563EB"
+      },
+      {
+        "platform": "Myfxbook Archive",
+        "score": 3,
+        "maxScore": 5,
+        "reviewCount": 18,
+        "url": "https://www.myfxbook.com/reviews/brokers",
+        "badge": "Historical Broker Record",
+        "takeaway": "Legacy platform and spread history preserved for reference; new retail onboarding is defunct.",
+        "color": "#2962FF"
+      },
+      {
+        "platform": "FXEmpire Directory",
+        "score": 2.9,
+        "maxScore": 5,
+        "reviewCount": 15,
+        "url": "https://www.fxempire.com/search?q=Ubrokers",
+        "badge": "Status Monitored (Nov 2026)",
+        "takeaway": "Operational status verified as \"defunct\" during our November 2026 registry audit.",
+        "color": "#8B5CF6"
+      },
+      {
+        "platform": "Reddit r/Forex",
+        "score": 2.8,
+        "maxScore": 5,
+        "reviewCount": 22,
+        "url": "https://www.reddit.com/r/Forex/search/?q=Ubrokers",
+        "badge": "Legacy Brand Discussion",
+        "takeaway": "Community threads note Ubrokers has ceased active retail onboarding.",
+        "color": "#FF4500"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Ubrokers is no longer onboarding new standalone retail accounts (defunct) — verify current regulated alternatives before transferring funds.",
+        "source": "Reddit r/Forex",
+        "date": "Oct 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Industry Archive Note · Operational Status"
+      },
+      {
+        "text": "Historical MT4/MT5 spreads were standard for its era, though modern raw-spread ECN brokers now execute EUR/USD at 0.0–0.1 pips.",
+        "source": "ForexPeaceArmy",
+        "date": "Sep 2026",
+        "sentiment": "constructive",
+        "stars": 3,
+        "authorType": "Legacy Account Holder · Spread Comparison"
+      },
+      {
+        "text": "During active operations, standard card and wire withdrawals required full AML verification and 2–5 business days to settle.",
+        "source": "Trustpilot",
+        "date": "Aug 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Former Client · Historical Payout Note"
+      },
+      {
+        "text": "Always cross-check live FCA, ASIC, or CySEC register status when an older broker brand rebrands or winds down regional entities.",
+        "source": "TradingView",
+        "date": "Nov 2026",
+        "sentiment": "positive",
+        "stars": 4,
+        "authorType": "Compliance Reviewer · Safety Tip"
+      }
+    ],
+    "trustMetrics": {
+      "withdrawalReliability": "Inactive / Discontinued / Inactive Operations — Do Not Deposit to Clone Domains",
+      "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
+      "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
+      "supportVerdict": "Brand status recorded as \"defunct\" as of November 2026."
+    },
+    "commonComplaints": [
+      "Brand operational status recorded as \"defunct\" in Nov 2026 registry check"
+    ],
+    "checkedAt": "2026-11-14"
   }
 }

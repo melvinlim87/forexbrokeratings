@@ -183,7 +183,7 @@ export default function HowToChoose() {
 
                           {/* Pro Tip */}
                           <div className="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-xl p-3.5">
-                            <p className="text-xs font-semibold text-amber-700 dark:text-amber-400 uppercase tracking-wider mb-1">
+                            <p className="text-[13px] font-semibold text-amber-700 dark:text-amber-400 uppercase tracking-wider mb-1">
                               💡 Pro Tip
                             </p>
                             <p className="text-sm text-amber-800 dark:text-amber-300">
