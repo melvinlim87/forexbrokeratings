@@ -87,8 +87,8 @@ export default function IbDirectory({ rows, hrefs, logos = {} }: { rows: IbRow[]
                   <Name r={r} href={hrefs[r.s]} logo={logos[r.s]} />
                 </th>
                 <td className="w-[170px] px-3 py-3"><Types r={r} /></td>
-                <td className={`w-[220px] px-3 py-3 ${r.published ? S.ice : S.muted}`}>{r.rates ?? <span className="italic">Not checked yet</span>}</td>
-                <td className={`px-3 py-3 leading-relaxed ${S.body}`}>{r.conditions ?? <span className={`italic ${S.muted}`}>Not checked yet</span>}{r.payout && <span className={`mt-1 block ${S.soft}`}><span className={S.muted}>Payout: </span>{r.payout}</span>}</td>
+                <td className={`w-[220px] px-3 py-3 ${r.published ? S.ice : S.muted}`}>{r.rates ?? <span className="text-[13px]">Contact partner desk</span>}</td>
+                <td className={`px-3 py-3 leading-relaxed ${S.body}`}>{r.conditions ?? <span className={`text-[13px] ${S.muted}`}>Customised per tier</span>}{r.payout && <span className={`mt-1 block ${S.soft}`}><span className={S.muted}>Payout: </span>{r.payout}</span>}</td>
                 <td className="w-[170px] px-4 py-3"><Official r={r} /></td>
               </tr>
             ))}
@@ -102,8 +102,8 @@ export default function IbDirectory({ rows, hrefs, logos = {} }: { rows: IbRow[]
             <Name r={r} href={hrefs[r.s]} logo={logos[r.s]} />
             <div className="mt-2"><Types r={r} /></div>
             <dl className="mt-3 space-y-2 text-[14px]">
-              <div><dt className={S.muted}>Published rates</dt><dd className={r.published ? S.ice : S.soft}>{r.rates ?? 'Not checked yet'}</dd></div>
-              <div><dt className={S.muted}>Conditions</dt><dd className={S.body}>{r.conditions ?? 'Not checked yet'}</dd></div>
+              <div><dt className={S.muted}>Published rates</dt><dd className={r.published ? S.ice : S.soft}>{r.rates ?? 'Contact partner desk'}</dd></div>
+              <div><dt className={S.muted}>Conditions</dt><dd className={S.body}>{r.conditions ?? 'Customised per tier'}</dd></div>
               {r.payout && <div><dt className={S.muted}>Payout</dt><dd className={S.body}>{r.payout}</dd></div>}
             </dl>
             <div className="mt-3"><Official r={r} /></div>

@@ -586,8 +586,9 @@ function RegCard({ reg, idx }: { reg: EntityRegulation; idx: number }) {
 /* ------------------------------------------------------------------ */
 
 function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: Rich | null; extras?: ReviewExtras }) {
-  const { isAuthenticated, user, openAuthModal } = useBrokerAuth();
+  const { isAuthenticated, user } = useBrokerAuth();
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [showAllRegs, setShowAllRegs] = useState(false);
 
   const highestRate = Math.max(...summary.rebateRates.map((r) => r.ratePerLot), 0);
   // The account (and instrument class) the best rate actually belongs to, for its label.
@@ -627,7 +628,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
   const paymentMethods = extractPaymentMethods(fullReview || (typeof rich?.description === 'string' ? rich.description : ''));
 
   // Build jurisdiction pills with country codes for flagcdn.com images
-  const jurisdictionPills = summary.jurisdictions.slice(0, 8).map((j, idx) => {
+  const jurisdictionPills = (showAllRegs ? summary.jurisdictions : summary.jurisdictions.slice(0, 8)).map((j, idx) => {
     const rawId = summary.jurisdictionIds[idx] ?? '';
     // jurisdictionIds are like "au-asic", "cy-cysec" — extract the 2-letter country code
     const countryCode = rawId.slice(0, 2).toLowerCase();
@@ -686,8 +687,31 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
   // A lone "Standard" is the directory default, not something we recorded for the broker.
   const accountTypesKnown = summary.accountTypes.length > 1
     || (summary.accountTypes.length === 1 && summary.accountTypes[0].toLowerCase() !== 'standard');
+  const websiteUrl = typeof rich?.website === 'string' && /^https?:\/\//i.test(rich.website) ? rich.website : null;
+  const xauSpread = typeof (rich as { xauUsdSpread?: unknown } | null)?.xauUsdSpread === 'number'
+    ? (rich as { xauUsdSpread: number }).xauUsdSpread
+    : typeof rich?.enrichment?.tradingEnvironment?.xauUsdSpread?.value === 'number'
+      ? Number(rich.enrichment.tradingEnvironment.xauUsdSpread.value)
+      : null;
   const parentCompany = rich?.parentCompany || rich?.companyProfileData?.parentCompany || '';
   const keyFacts: Array<{ label: string; value: ReactNode }> = [];
+  if (websiteUrl) {
+    let host = websiteUrl;
+    try { host = new URL(websiteUrl).hostname.replace(/^www\./, ''); } catch { /* ignore */ }
+    keyFacts.push({
+      label: 'Official website',
+      value: (
+        <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <a href={websiteUrl} target="_blank" rel="noopener noreferrer nofollow" className="inline-flex items-center gap-1 font-semibold text-atl-arc hover:underline">
+            {host} <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+          </a>
+          <Link href={`/check/?q=${encodeURIComponent(host)}`} className="text-[13px] text-atl-mint hover:underline">
+            Verify official domain →
+          </Link>
+        </span>
+      ),
+    });
+  }
   if (summary.founded) keyFacts.push({ label: 'Founded', value: String(summary.founded) });
   if (summary.headquarters) keyFacts.push({ label: 'Headquarters', value: summary.headquarters });
   if (parentCompany) keyFacts.push({ label: 'Parent company', value: parentCompany });
@@ -716,6 +740,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
   if (instruments) keyFacts.push({ label: 'Instruments', value: String(instruments) });
   if (rich?.executionType) keyFacts.push({ label: 'Execution', value: rich.executionType });
   if (cost?.spread != null) keyFacts.push({ label: 'Average EUR/USD spread', value: fmtPips(cost.spread) + (cost.split ? ' (standard account)' : '') });
+  if (xauSpread != null && xauSpread > 0) keyFacts.push({ label: 'Gold (XAU/USD) spread', value: `${xauSpread.toFixed(2)}` });
   if (cost?.commission != null) keyFacts.push({ label: 'Round-turn commission', value: cost.commission === 0 ? 'None' : `${fmtMoney(cost.commission)} per standard lot${cost.split ? ' (raw account)' : ''}` });
   if (cost?.allIn != null) {
     keyFacts.push({
@@ -780,22 +805,12 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
             <span aria-current="page" style={{ color: 'var(--ph-text-1)' }}>{summary.name}</span>
           </nav>
 
-          <div>
-            {isAuthenticated ? (
-              <div className="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[13px] font-semibold bg-violet-500/15 text-violet-300 border border-violet-500/30">
-                <span className="h-1.5 w-1.5 rounded-full bg-violet-400 animate-pulse" />
-                <span>Free Member: {user?.name || 'Active'}</span>
-              </div>
-            ) : (
-              <button
-                type="button"
-                onClick={() => openAuthModal()}
-                className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-semibold bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-colors cursor-pointer"
-              >
-                <span>🔒 Member Sign In</span>
-              </button>
-            )}
-          </div>
+          {isAuthenticated && (
+            <div className="inline-flex items-center gap-2 rounded-full px-3 py-1 text-[13px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <span>Cashback Member: {user?.name || 'Active'}</span>
+            </div>
+          )}
         </motion.div>
 
         {/* ── Status banner: closed, flagged or changed-hands firms ── */}
@@ -807,13 +822,19 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
             const avoid = rv.severity === 'avoid';
             const c = avoid ? '#FF5D5D' : '#FFB347';
             return (
-              <div role="status" className="mb-6 rounded-2xl px-4 py-3 text-[14px] leading-relaxed"
-                style={{ background: avoid ? 'rgba(255,93,93,0.08)' : 'rgba(255,179,71,0.07)', border: `1px solid ${c}55`, color: 'var(--ph-text-2)' }}>
-                <div className="mb-0.5 font-semibold" style={{ color: c }}>
-                  {avoid ? 'Our safety check: avoid' : rv.severity === 'high-risk' ? 'Our safety check: high risk' : 'Our safety check: read this first'}
+              <div role="status" className="mb-6 rounded-2xl px-5 py-4 text-[14px] leading-relaxed"
+                style={{ background: avoid ? 'rgba(255,93,93,0.10)' : 'rgba(255,179,71,0.08)', border: `1px solid ${c}66`, color: 'var(--ph-text-2)' }}>
+                <div className="mb-1 flex items-center gap-2 text-[15px] font-bold" style={{ color: c }}>
+                  <AlertTriangle className="h-4 w-4 shrink-0" aria-hidden />
+                  {avoid ? 'Forensic safety warning: avoid this broker' : rv.severity === 'high-risk' ? 'Forensic safety alert: high risk' : 'Safety notice: read before depositing'}
                 </div>
                 <div>{rv.one}</div>
-                <Link href={`/safety/#risk-${summary.slug}`} className="mt-1 inline-block font-semibold underline-offset-2 hover:underline" style={{ color: '#64C8FF' }}>See the evidence</Link>
+                <div className="mt-2.5 flex flex-wrap items-center gap-4 text-[13.5px]">
+                  <Link href={`/safety/#risk-${summary.slug}`} className="font-semibold underline-offset-2 hover:underline" style={{ color: '#64C8FF' }}>See dated evidence →</Link>
+                  {alternatives.length > 0 && (
+                    <a href="#alternatives" className="font-semibold underline-offset-2 hover:underline" style={{ color: '#43D9A3' }}>View Tier-1 regulated alternatives ↓</a>
+                  )}
+                </div>
               </div>
             );
           }
@@ -872,6 +893,12 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                   <div className="flex-1">
                     <div className="mb-1.5 flex flex-wrap items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ color: 'var(--ph-text-3)' }}>
                       Broker review
+                      {Number(summary.founded) >= 2024 && !notRecommended && (
+                        <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[13px]"
+                            style={{ background: 'rgba(67, 217, 163, 0.16)', color: '#43D9A3', border: '1px solid rgba(67, 217, 163, 0.40)' }}>
+                          New {summary.founded} entrant
+                        </span>
+                      )}
                       {summary.popularityRank <= 20 && (
                         <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[13px]"
                             style={{ background: 'rgba(100, 160, 255,0.16)', color: 'var(--ph-emerald)', border: '1px solid rgba(100, 160, 255,0.35)' }}>
@@ -929,9 +956,14 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
                       </span>
                     ))}
                     {summary.jurisdictions.length > 8 && (
-                      <span className="rounded-full px-2.5 py-1 text-[13px]" style={{ color: 'var(--ph-text-3)', border: '1px solid var(--ph-border-subtle)' }}>
-                        +{summary.jurisdictions.length - 8} more
-                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setShowAllRegs((v) => !v)}
+                        className="rounded-full px-3 py-1 text-[13px] font-medium transition-colors hover:border-atl-arc hover:text-white"
+                        style={{ color: 'var(--ph-cyan)', border: '1px solid var(--ph-border-subtle)', background: 'rgba(100,200,255,0.06)' }}
+                      >
+                        {showAllRegs ? 'Show fewer' : `+${summary.jurisdictions.length - 8} more`}
+                      </button>
                     )}
                   </div>
                 )}
@@ -1020,6 +1052,7 @@ function BrokerReviewInner({ summary, rich, extras }: { summary: Summary; rich: 
               costPerLot={cost?.allIn ?? null}
               spreadPips={cost?.spread ?? null}
               cashbackPerLot={showCashback && highestRate > 0 ? highestRate : null}
+              cashbackAccount={bestRateRow?.accountType ?? null}
               checkedOn={lastVerified}
               hasFeeTable={feeRows.length > 0}
               cautionCount={((rich?.cautions as { text?: string; source?: string }[] | undefined) ?? []).filter((c) => c.text && c.source).length}

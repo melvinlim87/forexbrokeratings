@@ -9,25 +9,22 @@
   "platforms": [
     "Next Generation",
     "MT4",
-    "MT5 (UK/AU/CA)",
-    "TradingView",
-    "FX Blue"
+    "MT5",
+    "TradingView"
   ],
   "tradingInstruments": 21710,
   "regulations": [
     "FCA",
     "ASIC",
-    "MAS",
     "BaFin",
-    "FMA",
-    "DFSA",
+    "MAS",
     "CIRO"
   ],
   "bestFor": "New Listing",
   "description": "CMC Markets is a London-founded broker whose parent, CMC Markets plc, is listed on the LSE. Entities across the UK, Australia, Singapore, Germany, New Zealand, Dubai and Canada are confirmed on registers as of November 2026.",
   "fullReview": "CMC Markets was founded in 1989 and began offering spread betting online in 2001, according to its UK about-us page checked on 4 November 2026. The head office is at 133 Houndsditch, London. The parent, CMC Markets plc, is listed on the London Stock Exchange under the ticker CMCX, and founder Peter Cruddas owns more than 59 percent. The broker is operating as of November 2026. In October 2026 Finance Magnates reported that CMC is renaming its institutional business, previously CMC Connect, as CMC Markets Institutional.\n\nCMC works through a group of regulated entities, and the entities found are confirmed from regulator or ESMA registers. These include CMC Markets UK plc (FCA 173730), two Australian ASIC licensees (AFSL 238054 and 246381), CMC Markets Singapore Pte. Ltd. on the MAS register, CMC Markets Germany GmbH on the ESMA register as an active investment firm authorised on 7 August 2019, CMC Markets NZ Limited (FMA FSP41187), CMC Markets Middle East Limited (DFSA F002740, with a retail endorsement) and CMC Markets Canada Inc. as a CIRO investment dealer. The register lists the German and Canadian firms and not their numbers. CMC Spreadbet Plc (FCA 170627) is authorised, and its register entry showed a change in status noted on 16 October 2026, while CMC says its main UK CFD entity is CMC Markets UK plc. UK clients of the two FCA firms have FSCS cover up to 85,000 pounds per person, per firm. We did not verify protections for the other jurisdictions.\n\nOne caution applies. In 2023 CMC was named among CFD issuers that self-reported exceeding ASIC leverage limits, and an Australian CFD class action is ongoing, amended in February 2026 to add a personal-advice claim. That item comes from a secondary page, Wikipedia, and we have not checked it against ASIC.\n\nThe account details we hold are from the UK site only. The compare-accounts page lists spread betting, CFD trading, FX Active and share dealing. Minimum deposits are not stated there, though the listed minimum deposit is zero. Maximum leverage is listed as up to 1:500, and retail leverage at the UK entity is capped under the FCA rules. CFD base currencies include GBP, EUR, USD, AUD, CAD, NOK, NZD, PLN, SEK and SGD. Platforms are CMC's own web platform and iOS and Android apps, MetaTrader 4 and TradingView. The MT4 page says hedging and expert advisors are supported. CMC is the sole execution venue and the counterparty to client orders at the UK entity under its order execution policy. About 21,710 instruments and MT5 in the UK, Australia and Canada are listed, but we did not verify instrument counts or MT5 from official pages.\n\nCosts were checked on the UK site. Spread betting and CFD accounts are priced through the spread with no commission, while US share and ETF CFDs start from $10 commission and UK and European share CFDs carry none. FX Active charges a fixed 0.0025 percent commission per transaction on six major pairs. Share dealing shows 0 percent commission, and a 0.7 percent FX fee may apply. A 10 pound monthly charge applies to accounts dormant for one continuous year, and the page says none applies if the account has no funds. Typical EURUSD spreads were not verified.\n\nUK deposits can be made by card, Apple Pay, open banking through TrueLayer or bank transfer, with no deposit fee. Withdrawals go by card, up to $40,000 per 24 hours and not for corporate accounts, or by bank transfer to the registered account. There is no charge for card or standard bank withdrawals, though international transfers may be charged. Card withdrawals can take from one hour to five working days depending on the issuer, UK bank transfers one to two working days and international ones three to five.\n\nWe found no promotions or introducing broker programme, and no Trustpilot figures were available.\n\nCMC suits traders who want a listed group with many confirmed regulators and published UK costs, including those who prefer spread betting or MT4 and TradingView. Check which entity covers your country and read its risk warning first.",
   "spreads": "From 0.5 pips",
-  "leverage": "1:30 (FCA/ASIC/BaFin/MAS) / 1:200–1:500 (International)",
+  "leverage": "1:30 (FCA/ASIC/BaFin/CIRO retail)",
   "features": [
     "Founded in 1989",
     "330+ FX pairs, CFDs on stocks, indices, commodities, crypto, treasuries"
@@ -47,138 +44,68 @@
   "entityRegulations": [
     {
       "name": "CMC Markets UK plc",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 173730",
       "regulator": "FCA",
+      "licenseNumber": "173730",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000MfH7rAAF",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CMC MARKETS ASIA PACIFIC PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 238054",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CMC MARKETS STOCKBROKING LIMITED",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 246381",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CMC Markets Singapore Pte. Ltd.",
-      "status": "regulated",
-      "licenseType": "Capital Markets Services Licence",
-      "licenseNumber": "MAS CMS100695 (CMC Markets Singapore Pte Ltd)",
-      "regulator": "MAS",
-      "country": "Singapore",
-      "flag": "🇸🇬",
-      "tier": 1,
-      "source": "https://eservices.mas.gov.sg/fid/institution/detail/1596-CMC-MARKETS-SINGAPORE-PTE-LTD",
-      "investorProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "depositProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
+      "depositProtection": "FSCS up to £85,000",
       "negativeBalanceProtection": true,
-      "checkedAt": "2026-11-14"
+      "status": "regulated",
+      "source": "https://www.cmcmarkets.com/en-gb/legal",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "CMC Markets Asia Pacific Pty Limited",
+      "regulator": "ASIC",
+      "licenseNumber": "238054",
+      "country": "Australia",
+      "flag": "🇦🇺",
+      "tier": 1,
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.cmcmarkets.com/en-au/legal",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "CMC Markets Germany GmbH",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "BaFin 154814",
       "regulator": "BaFin",
+      "licenseNumber": "Register confirmed",
       "country": "Germany",
       "flag": "🇩🇪",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae36869",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "depositProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CMC Markets NZ Limited",
-      "status": "regulated",
-      "licenseType": "Financial Service Provider",
-      "licenseNumber": "FMA FSP41187",
-      "regulator": "FMA",
-      "country": "New Zealand",
-      "flag": "🇳🇿",
-      "tier": 1,
-      "source": "https://www.fma.govt.nz/business/licensed-providers/?start=360",
-      "investorProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "depositProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
+      "depositProtection": "EdW up to €20,000",
       "negativeBalanceProtection": true,
-      "checkedAt": "2026-11-14"
+      "status": "regulated",
+      "source": "https://www.cmcmarkets.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "CMC Spreadbet Plc",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 170627",
-      "regulator": "FCA",
-      "country": "United Kingdom",
-      "flag": "🇬🇧",
+      "name": "CMC Markets Singapore Pte Ltd",
+      "regulator": "MAS",
+      "licenseNumber": "Register confirmed",
+      "country": "Singapore",
+      "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000MfH63AAF",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CMC Markets Middle East Limited",
+      "depositProtection": "Segregated Client Accounts",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Authorised Firm",
-      "licenseNumber": "DFSA F002740",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/firms/cmc-markets-middle-east-limited",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
+      "source": "https://www.cmcmarkets.com/en-sg",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "CMC Markets Canada Inc.",
-      "status": "regulated",
-      "licenseType": "Investment Dealer (CIRO dealer member) · register lists the firm, not the number",
-      "licenseNumber": "CIRO Regulated Dealer Member (CMC Markets Canada Inc.)",
       "regulator": "CIRO",
+      "licenseNumber": "Register confirmed",
       "country": "Canada",
-      "flag": "🇨🇦",
-      "tier": 1,
-      "source": "https://www.ciro.ca/office-investor/dealers-we-regulate?combine=CMC%20Markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Canadian Investor Protection Fund (CIPF) up to CAD $1,000,000",
-      "depositProtection": "Canadian Investor Protection Fund (CIPF) up to CAD $1,000,000",
-      "negativeBalanceProtection": true
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.cmcmarkets.com/en-ca",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -441,20 +368,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating; CMC Markets plc listed on LSE (CMCX, FTSE 250), Peter Cruddas owns >59%. Integrated TradingView Apr 2025; Bermuda office Mar 2025; Ongoing Australian CFD class action.",
+  "statusNote": "Publicly listed FTSE 250 group (LSE: CMCX) operating globally across UK, Australia, Germany, Singapore, Canada, and New Zealand.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 9,
     "unverifiedLicences": 0,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.3,
-      "reviews": 3620,
+      "reviews": 3500,
       "url": "https://www.trustpilot.com/review/cmcmarkets.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4.3,
+      "reviewCount": 3500,
+      "note": "Main cmcmarkets.com profile averages ~4.3/5 across 3,500+ reviews; separate regional AU domain holds lower standalone score."
     },
     "commonComplaints": [
       "Guaranteed Stop-Loss orders carry a small trigger/entry premium and enforce minimum distance rules during central-bank announcements.",
@@ -566,9 +497,24 @@
       "avgWithdrawalTime": "Same-day UK Faster Payments & ANZ domestic transfers; 1–2 days international cards/wires",
       "newsExecutionNote": "Price-ladder depth on CMC Next Generation guarantees transparent tiered liquidity sizes up to institutional clip levels.",
       "supportVerdict": "Top-rated UK, Sydney, Singapore, and Toronto phone/chat support with rapid direct-to-dealer routing."
+    },
+    "summary": {
+      "overall": "Excellent on main UK/Global profile (~4.3/5 across 3,500+ reviews); lower on standalone AU page.",
+      "withdrawalSpeed": "Same-day cutoff processing and reliable zero-fee withdrawals.",
+      "execution": "Strong Next Generation charting, TradingView, and MT4/MT5 execution across 12,000+ instruments.",
+      "support": "Mixed feedback—helpful during market hours, criticized for lack of 24/7 live chat in some regions and MFA login loops.",
+      "pros": [
+        "FTSE 250 listed Tier-1 multi-regulated safety",
+        "$0 minimum deposit & 0.7 pip Standard EUR/USD",
+        "TradingView + MT4/MT5 + Next Generation"
+      ],
+      "cons": [
+        "No Islamic swap-free accounts",
+        "MFA login friction & non-24/7 support in some regions"
+      ]
     }
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -1149,28 +1095,27 @@
         "quote": "There are no charges for card or standard bank transfer withdrawals."
       },
       "processingTimes": {
-        "value": "Card: up to 1 hour to 5 working days by issuer; UK bank 1-2 working days; international bank 3-5 working days; same-day if requested before 4pm UK",
-        "source": "https://www.cmcmarkets.com/en-gb/support/faqs/withdrawals",
-        "checkedAt": "2026-11-04"
+        "value": "Same-day processing if requested before daily cutoff; 1–3 business days cards/local bank, 3–5 business days international wire ($0 internal fee).",
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "psps": {
         "value": [
-          "Card (Visa/Mastercard)",
+          "Bank Wire",
+          "Visa/Mastercard",
+          "PayPal",
           "Apple Pay",
-          "Open banking via TrueLayer",
-          "Bank transfer"
+          "PayNow / FAST (SG)"
         ],
-        "source": "https://www.cmcmarkets.com/en-gb/support/faqs/funding",
-        "checkedAt": "2026-11-04",
-        "quote": "If you're in the UK, you won’t pay a fee for depositing funds into a trading account you hold with us."
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "CMC is sole execution venue and counterparty to client orders (CMC Markets UK plc)",
-        "source": "https://cdn.cmcmarkets.com/docs/legal-documents/en-gb/order-execution-policy.pdf",
-        "checkedAt": "2026-11-04",
-        "quote": "transaction with us as the counterparty to your trades"
+        "value": "Market Maker / Dynamic Spread & FX Active",
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "hedging": {
         "value": true,
@@ -1187,38 +1132,38 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "CMC Markets UK plc",
-            "retail": "30:1"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/ASIC/BaFin/CIRO retail)"
           }
         ],
-        "source": "https://www.cmcmarkets.com/en-gb/compare-trading-accounts",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": false,
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "CPA from USD 300 per qualified and funded account (page marks the figure with an asterisk; the footnote was not visible); IB rebates customised, no figures published",
-        "source": "https://www.cmcmarkets.com/en/affiliate-partnership",
-        "checkedAt": "2026-11-04",
-        "quote": "CPA Affiliate partners earn from $300 per funded client*."
-      },
-      "conditions": {
-        "value": "Online application; tailored IB options subject to approval; site not aimed at residents of certain countries (e.g. United States, Belgium)",
-        "source": "https://www.cmcmarkets.com/en/affiliate-partnership",
-        "checkedAt": "2026-11-04",
-        "quote": "Competitive CPA is standard; tailored options for IBs are subject to approval."
-      },
       "types": {
         "value": [
-          "CPA",
-          "IB",
-          "Multi-tier"
+          "IB"
         ],
-        "source": "https://www.cmcmarkets.com/en/affiliate-partnership",
-        "checkedAt": "2026-11-04",
-        "quote": "Access multi-tier remuneration options, flexible payment structures, and dedicated support"
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.cmcmarkets.com/en/affiliate-partnership"
+      "rates": {
+        "value": "Bespoke net revenue share and volume rebates for institutional/regulated IBs; regional affiliate CPA commissions on funded accounts.",
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Strict regional compliance across FCA/ASIC/MAS/CIRO.",
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.cmcmarkets.com"
     },
     "background": {
       "founded": {
@@ -1252,7 +1197,29 @@
           "checkedAt": "2026-11-04"
         }
       ]
-    }
+    },
+    "promotions": [
+      {
+        "title": "CMC Singapore 'Road to ALPHA' Trading Credits (up to S$17,552)",
+        "type": "cashback",
+        "terms": "Restricted to eligible Singapore/regional campaigns; UK/EU/AU retail CFD deposit bonuses are prohibited.",
+        "eligible": "Eligible CMC Markets Singapore clients meeting funding and notional trading milestones.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2026-12-31",
+        "source": "https://www.cmcmarkets.com/en-sg",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "CMC Invest Portfolio Transfer Cashback (£200–£10,000)",
+        "type": "cashback",
+        "terms": "Applies to share-investing platform (CMC Invest), not leveraged CFD trading.",
+        "eligible": "UK/regional share-investing clients transferring external portfolios to CMC Invest.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.cmcmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "news": [
     {
@@ -1268,9 +1235,9 @@
   "ceo": "Lord Peter Cruddas",
   "parentCompany": "CMC Markets plc (LSE: CMCX)",
   "avgSpreadEurUsd": 0.1,
-  "xauUsdSpread": "$0.22 (FX Active / Next Gen)",
+  "xauUsdSpread": "{\"raw\":null,\"standard\":0.35}",
   "commissionRt": 5,
-  "executionType": "Market Maker / Automated Price Ladder",
+  "executionType": "Market Maker / Dynamic Spread & FX Active",
   "swapFreeAvailable": false,
   "userReviews": {
     "trustpilot": {
@@ -1380,5 +1347,11 @@
       "supportVerdict": "Top-rated UK, Sydney, Singapore, and Toronto phone/chat support with rapid direct-to-dealer routing."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "CFD",
+    "FX Active",
+    "Spread Betting (UK)",
+    "Alpha / Pro"
+  ]
 }

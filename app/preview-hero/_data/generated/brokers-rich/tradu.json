@@ -5,24 +5,23 @@
   "logo": "/logos/tradu.png",
   "rating": 8.2,
   "reviews": "1,500",
-  "minDeposit": 50,
+  "minDeposit": 0,
   "platforms": [
-    "Tradu Proprietary",
-    "TradingView"
+    "Tradu Proprietary Web Platform",
+    "Tradu Mobile App (iOS/Android; no MT4/MT5)"
   ],
   "tradingInstruments": 13000,
   "regulations": [
     "FCA",
-    "ASIC",
     "CySEC",
-    "FSCA",
+    "ASIC",
     "FSA Seychelles"
   ],
   "bestFor": "Best for Lowest Trading Fees & Multi-Asset Access",
   "description": "Tradu is a Stratos Group brand that reportedly stopped onboarding in 2026. Its UK entity applied to cancel FCA authorisation on 15 October 2026, so check its status before opening an account.",
   "fullReview": "Read this review with its status in mind: as of November 2026 the Tradu brand is in transition. It reportedly halted new client onboarding in 2026 and began migrating users back to FXCM. Finance Magnates reported on 6 October 2026 that FXCM's UK client book is being sold to Trade Nation, with completion expected in late November 2026. On 9 October 2026 FastBull BrokersView reported that AvaTrade has agreed to buy the majority of FXCM Group's business, which it said also covers operations tied to the Tradu brand. The future of the Tradu brand is not stated in the reports we read.\n\nTradu is a brand of Stratos Group, which is described as owned by Jefferies Financial Group, founded in 2022 and headquartered in London. Its UK entity is Stratos Markets Limited (FRN 217689, formerly Forex Capital Markets Limited). On 16 October 2026 the FCA register showed it as Authorised with the sub-status applied to cancel since 15 October 2026, so the firm has asked to give up its authorisation. The register also records a GBP 4 million FCA penalty from 2014. We found no current regulatory warning against the brand.\n\nOther entities: Stratos Trading Pty Limited holds ASIC licence 309763 and was confirmed as a current licensee. Stratos Europe Limited, formerly FXCM EU Ltd, is an active investment firm on the ESMA register, and its number is matched only by authorisation date. Stratos Systems Limited is listed by the Seychelles FSA as a securities dealer, and the register does not show the scope of its permissions. The broker says it holds an FSCA licence, which is claimed and not confirmed on the register.\n\nOn conditions, the broker lists a minimum deposit of USD 50, a proprietary app for web and mobile, and TradingView. A Malaysia platform page did not mention MT4 or MT5, and the platform list does not include them. The broker cites over 13,000 tradable assets, including over 8,000 US-listed equities. It quotes EUR/USD spreads from 0.43 pips with no commission, but we have no key information document or official cost table behind this, so spreads are not verified. Maximum leverage is quoted as up to 1:200 without specifying which entity or client type it applies to. Payment logos on the Malaysia site show Visa, Mastercard, Google Pay and Skrill; we could not confirm withdrawal terms or fees.\n\nFor protection, the FCA entity is covered by the FSCS up to GBP 85,000 per person per firm (checked 22 October 2026). How that applies while the authorisation is being cancelled and the client book is sold has not been verified, and the transfer terms matter more to existing clients than the scheme limit alone.\n\nOn reviews, Trustpilot shows 4.7 out of 5 from 264 reviews as of 4 November 2026, but only 7 of those were posted in the last 12 months, so the score reflects an older period. Six critical reviews between October 2024 and January 2026 included three citing platform or login problems and three in which reviewers alleged fraud; these are reviewer claims and not findings.\n\nBroker data was last verified on 15 October 2026, before the cancellation filing was visible. In practice, new traders should confirm which entity would hold their account, and existing clients should read any migration notices from the firm.",
   "spreads": "From 0.43 pips",
-  "leverage": "Up to 1:200",
+  "leverage": "1:30 retail (FCA/CySEC); up to 1:400 offshore/Pro",
   "features": [
     "13,000+ Trading Instruments",
     "Lowest Industry Spreads",
@@ -48,7 +47,7 @@
   "riskLevel": "Low",
   "founded": "2022",
   "stateStatus": "under_review",
-  "avgSpreadEurUsd": 0.43,
+  "avgSpreadEurUsd": 0.59,
   "commissionRt": 0,
   "licenseNumbers": [
     "FCA 217689",
@@ -61,79 +60,56 @@
   "entityRegulations": [
     {
       "name": "Stratos Markets Limited",
-      "status": "regulated",
-      "licenseType": "Authorised, applied to cancel (15 Oct 2026)",
-      "licenseNumber": "FCA 217689",
       "regulator": "FCA",
+      "licenseNumber": "217689",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000MfNCCAA3",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.tradu.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "UK client book sold to Trade Nation Oct/Nov 2026"
     },
     {
-      "name": "STRATOS TRADING PTY. LIMITED",
+      "name": "Stratos Europe Limited",
+      "regulator": "CySEC",
+      "licenseNumber": "392/20",
+      "country": "Cyprus / EEA",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 309763",
+      "source": "https://www.tradu.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Stratos Trading Pty. Limited",
       "regulator": "ASIC",
+      "licenseNumber": "AFSL 309763",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "STRATOS EUROPE LIMITED (ex FXCM EU LTD)",
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 392/20",
-      "regulator": "CySEC",
-      "country": "Cyprus",
-      "flag": "🇨🇾",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae41157",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Stratos South Africa (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA 46534",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
-      "tier": 2,
       "source": "https://www.tradu.com",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Stratos Systems Limited",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD147",
+      "name": "Stratos Global LLC",
       "regulator": "FSA Seychelles",
+      "licenseNumber": "SD147",
       "country": "Seychelles",
       "flag": "🇸🇨",
       "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.tradu.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "companyProfileData": {
@@ -217,9 +193,12 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.7,
-      "reviews": 264,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/www.tradu.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4.7,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Platform, app or login problems: 3 of 6 one- and two-star Trustpilot reviews (Oct 2024 – Jan 2026)",
@@ -320,7 +299,8 @@
       "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
       "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
       "supportVerdict": "Brand status recorded as \"acquired\" as of November 2026."
-    }
+    },
+    "summary": "4.5-4.7/5 across ~264 reviews. Users praise clean multi-asset UI, Trading Central/TipRanks integration, and onboarding managers; criticisms cite withdrawal delays and confusion over FXCM-to-Tradu-to-FXCM migration and promos."
   },
   "faqData": [
     {
@@ -464,18 +444,19 @@
   "headquarters": "London, United Kingdom",
   "regulatoryWarnings": [],
   "operationalStatus": "acquired",
-  "statusNote": "Tradu is a brand of Stratos Group (FXCM/Tradu), owned by Jefferies. In 2026 Tradu halted new client onboarding and began migrating users back to FXCM. Oct 2026: Trade Nation agreed to buy the UK client book of Stratos Markets Ltd (completion expected late Nov 2026); 9 Oct 2026 AvaTrade agreed to buy the majority of FXCM Group's business and brand rights. Future of the Tradu brand not stated.",
+  "statusNote": "Acquired / Winding down onboarding. Jefferies/Stratos halted new Tradu onboarding and migrated users back to FXCM. In Oct 2026, Trade Nation agreed to buy Stratos Markets Ltd's UK client book (completed late Nov 2026) and AvaTrade agreed to acquire the majority of FXCM Group's business and brand rights.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 4,
     "unverifiedLicences": 2,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "acquired"
   },
   "quickStats": {
     "regulators": "FCA, ASIC, CySEC, FSCA, FSA Seychelles"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -716,14 +697,17 @@
     "payments": {
       "psps": {
         "value": [
-          "Visa",
-          "Mastercard",
-          "Google Pay",
-          "Skrill"
+          "Bank Wire",
+          "Debit/Credit Cards",
+          "Regional E-payments"
         ],
-        "source": "https://www.tradu.com/my/",
-        "checkedAt": "2026-11-04",
-        "quote": "Payment logos shown in footer (Malaysia site)"
+        "source": "https://www.tradu.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Up to 5 business days depending on payment method",
+        "source": "https://www.tradu.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "background": {
@@ -746,6 +730,39 @@
           "checkedAt": "2026-11-04"
         }
       ]
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (FCA/CySEC); up to 1:400 offshore/Pro"
+          }
+        ],
+        "source": "https://www.tradu.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://www.tradu.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Rates not published; managed privately via institutional/BD desk (info@tradu.com)",
+        "source": "https://www.tradu.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "New retail onboarding halted in 2026 amid Stratos/FXCM sale to Trade Nation and AvaTrade",
+        "source": "https://www.tradu.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.tradu.com"
     }
   },
   "news": [
@@ -768,7 +785,7 @@
       "checkedAt": "2026-11-04"
     }
   ],
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "xauUsdSpread": "Variable market spread (CFD)",
   "swapFreeAvailable": false,
   "userReviews": {
     "trustpilot": {
@@ -863,5 +880,9 @@
       "Brand operational status recorded as \"acquired\" in Nov 2026 registry check"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Multi-Asset Retail",
+    "Professional"
+  ]
 }

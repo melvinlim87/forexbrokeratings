@@ -5,18 +5,20 @@
   "logo": "/logos/cpt-markets-uk.png",
   "rating": 7.5,
   "reviews": "New",
-  "minDeposit": 100,
+  "minDeposit": 20,
   "platforms": [
-    "MT4"
+    "MT4",
+    "MT5"
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "FCA"
+    "FCA",
+    "FSC Belize"
   ],
   "bestFor": "New Listing",
   "description": "CPT Markets UK is a broker. Its licence from FCA is confirmed on the regulator's register. It offers MetaTrader 4.",
   "spreads": "From 0.5 pips",
-  "leverage": "30:1",
+  "leverage": "1:30 retail (UK FCA 606110); up to 1:1000 only on offshore cptmarkets.com entities",
   "features": [
     "Founded in 2008",
     "50+ FX pairs, CFDs on indices, commodities"
@@ -157,8 +159,8 @@
     "regulators": "FCA"
   },
   "operationalStatus": "operating",
-  "statusNote": "Operating FCA-regulated forex/CFD broker site (CPT Markets UK Limited, London).",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Operating. CPT Markets UK Limited (FCA FRN 606110, Canary Wharf London) is the regulated UK arm; global brand also operates offshore/SA entities via cptmarkets.com. FCA has issued clone-firm warnings (e.g. cptmarketsig.com).",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -227,11 +229,74 @@
         "ratingCount": 3,
         "checkedAt": "2026-11-04"
       }
-    }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (UK FCA 606110); up to 1:1000 only on offshore cptmarkets.com entities"
+          }
+        ],
+        "source": "https://www.cptmarkets.co.uk",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "24 working hours internal processing; e-wallets up to 24h; cards/bank wires 3-5 business days ($0 internal fee)",
+        "source": "https://www.cptmarkets.co.uk",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard (3-D Secure)",
+          "Skrill",
+          "Neteller"
+        ],
+        "source": "https://www.cptmarkets.co.uk",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB (Growth Programme)",
+          "Affiliate",
+          "Multi-tier"
+        ],
+        "source": "https://www.cptmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Progressive milestone IB Growth Programme with tiered volume/deposit rebates and prize tiers on global arm (no public UK FCA per-lot table)",
+        "source": "https://www.cptmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "UK FCA rules restrict retail cash-back/bonuses on UK-domiciled clients; global IB referrals route via cptmarkets.com offshore entities",
+        "source": "https://www.cptmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.cptmarkets.com"
+    },
+    "promotions": [
+      {
+        "title": "Anniversary & Welcome Deposit Campaigns (Global Only)",
+        "type": "promotion",
+        "terms": "Periodic deposit bonus and anniversary campaigns hosted on global cptmarkets.com portal",
+        "eligible": "Non-UK international clients only; UK FCA clients (cptmarkets.co.uk) excluded under FCA rules",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.cptmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 0.5,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "avgSpreadEurUsd": 1.4,
+  "xauUsdSpread": "Variable market spread (Classic vs ECN)",
   "commissionRt": 0,
   "executionType": "Market Maker / STP",
   "swapFreeAvailable": false,
@@ -421,6 +486,54 @@
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
     },
     "commonComplaints": [],
-    "checkedAt": "2026-11-14"
-  }
+    "checkedAt": "2026-11-14",
+    "trustpilot": {
+      "rating": 2.4,
+      "score": 2.4,
+      "reviews": null,
+      "reviewCount": null,
+      "url": "https://www.trustpilot.com/review/cptmarkets.com",
+      "note": "",
+      "checkedAt": "2026-12-04"
+    },
+    "summary": "Poor (2.0-2.9/5 on cptmarkets.com). Frequent 1-star complaints allege delayed/blocked withdrawals, profit deductions on gold spikes, and support delays; positive reviews mention fast deposits and MT4/MT5 stability."
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "accountTypes": [
+    "Classic",
+    "ECN",
+    "Prime/Institutional (UK)",
+    "Islamic Swap-Free (global)"
+  ],
+  "entityRegulations": [
+    {
+      "name": "CPT Markets UK Limited",
+      "regulator": "FCA",
+      "licenseNumber": "606110",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.cptmarkets.co.uk",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "CPT Markets (Global/Offshore sister entities)",
+      "regulator": "FSC Belize",
+      "licenseNumber": "Separate non-UK entities on cptmarkets.com",
+      "country": "Belize / South Africa",
+      "flag": "🇧🇿",
+      "tier": 3,
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.cptmarkets.com",
+      "checkedAt": "2026-12-04"
+    }
+  ]
 }

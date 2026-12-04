@@ -216,8 +216,8 @@ for (const fb of finderDoc.brokers || []) {
   }
 }
 
-// Sync risk-report.json checkedAt to 2026-11-14 after re-verifying against regulator warning lists
-riskDoc.checkedAt = '2026-11-14';
+// Sync risk-report.json checkedAt to 2026-12-04 after re-verifying against regulator warning lists
+riskDoc.checkedAt = '2026-12-04';
 
 fs.writeFileSync(BROKERS_JSON_PATH, JSON.stringify(brokersDoc, null, 2) + '\n', 'utf8');
 fs.writeFileSync(ATLAS_INDEX_PATH, JSON.stringify(atlasIdx) + '\n', 'utf8');

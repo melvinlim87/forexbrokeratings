@@ -113,7 +113,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
-  "website": "https://www.capitalix.com",
+  "website": "https://capitalix.com",
   "tradingConditions": {
     "minDeposit": 250,
     "maxLeverage": "200:1",
@@ -158,8 +158,8 @@
   "quickStats": {
     "regulators": "FSA Seychelles"
   },
-  "statusNote": "Live broker site with no closure or warning seen; Site is operated by 4Square SY Ltd, licensed by FSA Seychelles (SD052).",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Live offshore Seychelles broker (HTTP 200) with severe reputational risk: 1.1/5 Trustpilot score and persistent aggressive sales/withdrawal complaints.",
+  "lastVerified": "2026-12-04",
   "userReviewsData": {
     "trustpilot": {
       "rating": 0,
@@ -489,5 +489,17 @@
       "Withdrawal delays or refusals: 16 of 43 one- and two-star Trustpilot reviews (May 2024 – May 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "regulatoryWarnings": [
+    {
+      "issuer": "FSA Seychelles / CMF (Chile)",
+      "date": "2026-12-04",
+      "summary": "Operated by 4Square SY Ltd under Seychelles FSA licence SD052 with no Tier-1 regulation; flagged in regional alerts such as Chile's CMF.",
+      "source": null
+    }
+  ]
 }

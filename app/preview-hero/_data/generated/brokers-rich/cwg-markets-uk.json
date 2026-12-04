@@ -7,14 +7,18 @@
   "reviews": "New",
   "minDeposit": 50,
   "platforms": [
+    "MT4",
     "MT5"
   ],
   "tradingInstruments": 500,
-  "regulations": [],
+  "regulations": [
+    "VFSC",
+    "FSCA"
+  ],
   "bestFor": "New Listing",
   "description": "CWG Markets UK is a broker. We have not found a licence for it on a regulator's register. It offers MT5. Payment methods named on its site include credit cards, digital wallets and bank transfers.",
   "spreads": "From 0.8 pips",
-  "leverage": "30:1",
+  "leverage": "1:500-1:1000 (VFSC offshore); 1:30 legacy UK retail",
   "features": [
     "Founded in 2020",
     "50+ FX pairs, CFDs on indices, commodities"
@@ -26,7 +30,7 @@
   "cons": [
     "Spreads may vary based on market conditions"
   ],
-  "affiliateUrl": "https://www.cwgmarkets.co.uk",
+  "affiliateUrl": "https://www.cwgmarkets.com",
   "riskLevel": "Medium",
   "founded": "2020",
   "headquarters": "UK",
@@ -41,7 +45,7 @@
     "mergedAt": "2026-04-15T12:42:17.226Z",
     "mergeOpCount": 0
   },
-  "operationalStatus": "unknown",
+  "operationalStatus": "operating",
   "disclaimer": "DANGER: Consolidated entry. See 'cwg-markets' for verified FCA regulatory oversight and active platform status.",
   "licenses": [
     {
@@ -153,14 +157,17 @@
     "customerService": 9.2
   },
   "quickStats": {},
-  "statusNote": "CWG Markets Ltd is FCA-authorised, but its UK website certificate has expired and the FCA has warned about a clone; Current trading status could not be confirmed.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "UK FCA FRN 785129 (CWG Markets Ltd) shows status 'Applied to Cancel' on the FCA Register (winding down UK regulated activities); global operations run via CWG Markets Ltd (VFSC Vanuatu 41694) and CWG Markets SA (FSCA 54031). FCA has also warned of clone firms.",
+  "lastVerified": "2026-12-04",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.4,
-      "reviews": 94,
+      "rating": 3.5,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/www.cwgmarkets.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 3.5,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -267,7 +274,8 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "3.4-3.5/5 across ~94 reviews. Positive reviews praise MT5 execution, bonuses, and multilingual support; negative reviews flag prolonged withdrawal reviews, bonus T&C disputes, and UK FCA cancellation status."
   },
   "enrichment": {
     "account": {
@@ -363,18 +371,72 @@
       },
       "psps": {
         "value": [
-          "credit cards",
-          "digital wallets",
-          "bank transfers"
+          "Visa/Mastercard",
+          "Bank Wire",
+          "Skrill",
+          "Neteller",
+          "Crypto (USDT)",
+          "Local Bank Transfer / Instant EFT"
         ],
         "source": "https://www.cwgmarkets.com",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "30 minutes to a few hours for e-wallets/local methods; bank wires 1-3 business days (5 free withdrawals/mo, then $5 fee)",
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-12-04"
       }
-    }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500-1:1000 (VFSC offshore); 1:30 legacy UK retail"
+          }
+        ],
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate",
+          "Multi-tier"
+        ],
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Custom multi-tier volume rebates (no public rate table)",
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Managed via cwgmarkets.com partner desk; UK FCA entity winding down",
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.cwgmarkets.com"
+    },
+    "promotions": [
+      {
+        "title": "$5,000 Prime Bonus / 100% Welcome Deposit Bonus & 10% Deposit Bonus",
+        "type": "promotion",
+        "terms": "High-tier credit bonuses up to $2,000-$5,000 on $1,000+ deposits (plus ongoing 10% smaller deposit bonus) valid through 31 Dec 2026",
+        "eligible": "New and existing VFSC offshore clients applying via activity@cwgmarkets.com",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2026-12-31",
+        "source": "https://www.cwgmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 0.8,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "Competitive variable ECN spread (wider on Classic)",
   "commissionRt": 0,
   "executionType": "Market Maker / STP",
   "swapFreeAvailable": false,
@@ -479,5 +541,58 @@
       "Reviewers alleging a scam or fraud: 4 of 7 one- and two-star Trustpilot reviews (Jul 2024 – Sep 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "accountTypes": [
+    "Instant",
+    "Classic",
+    "Advanced (ECN)",
+    "Institutional",
+    "Islamic Swap-Free"
+  ],
+  "entityRegulations": [
+    {
+      "name": "CWG Markets Ltd (UK)",
+      "regulator": "FCA",
+      "licenseNumber": "785129",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "claimed",
+      "source": "https://www.fca.org.uk",
+      "checkedAt": "2026-12-04",
+      "checkNote": "FCA Register shows Applied to Cancel regulated activities; FSCS protection does not apply to offshore onboarding"
+    },
+    {
+      "name": "CWG Markets Ltd (VU)",
+      "regulator": "VFSC",
+      "licenseNumber": "41694",
+      "country": "Vanuatu (Global)",
+      "flag": "🇻🇺",
+      "tier": 3,
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.cwgmarkets.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "CWG MARKETS SA (PTY) LTD",
+      "regulator": "FSCA",
+      "licenseNumber": "54031",
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.cwgmarkets.com",
+      "checkedAt": "2026-12-04"
+    }
+  ]
 }

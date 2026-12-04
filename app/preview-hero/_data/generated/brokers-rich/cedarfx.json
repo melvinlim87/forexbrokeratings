@@ -331,7 +331,7 @@
     "mergedAt": "2026-04-15T12:42:16.447Z",
     "mergeOpCount": 1
   },
-  "operationalStatus": "unknown",
+  "operationalStatus": "rebranded",
   "disclaimer": "DANGER: Formally blacklisted by the US CFTC (RED List) in June 2023 for soliciting clients without authorization. High regulatory risk due to offshore status.",
   "licenses": [],
   "founder": {
@@ -371,7 +371,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
-  "website": "https://www.cedarfx.com",
+  "website": "https://lhfx.com",
   "tradingConditions": {
     "minDeposit": 10,
     "maxLeverage": "Up to 1:500",
@@ -387,17 +387,25 @@
     "executionType": "ECN/STP",
     "swapFreeAvailable": false
   },
-  "regulatoryWarnings": [],
-  "statusNote": "Cedarfx.com now 301-redirects to lhfx.com (LHFX, a different broker run by Longhorn Ltd). Trustpilot shows last company reply Sept 2025 and a Jan 2026 review saying the broker 'packed up and vanished'. Probably defunct or migrated, but not confirmed by an official source.",
+  "regulatoryWarnings": [
+    {
+      "issuer": "None verified",
+      "date": "2026-12-04",
+      "summary": "CedarFX wound down under its original brand and migrated clients to LHFX (Longhorn Ltd / LHFX International Ltd, citing Mauritius FSC and South Africa FSCA).",
+      "source": null
+    }
+  ],
+  "statusNote": "CedarFX brand closed; cedarfx.com permanently redirects (301) to lhfx.com following client migration.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 0,
     "unverifiedLicences": 1,
     "corrections": 5,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "rebranded"
   },
   "quickStats": {},
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

@@ -227,7 +227,7 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
 
         {/* Centre: the core and the command line */}
         <div className="order-1 flex flex-col items-center lg:order-2">
-          <div className="relative aspect-square w-full max-w-[300px] sm:max-w-[460px] lg:max-w-[560px]">
+          <div className="relative aspect-square w-full max-w-[280px] sm:max-w-[390px] lg:max-w-[440px]">
             {/* Static instrument drawing: shows before WebGL and is the fallback without it. */}
             {(coreOk !== true || lite !== false) && (
               <svg viewBox="0 0 400 400" className="absolute inset-0 h-full w-full" aria-hidden="true">
@@ -309,11 +309,11 @@ export default function AtlasConsole({ checkedAt, checkedLabel, counts, regs, al
           </h2>
           <dl className="grid grid-cols-2 gap-x-4 gap-y-4 lg:grid-cols-1">
             {[
-              ['Brokers tracked', counts.brokers.toLocaleString()],
-              ['Full licence reviews', counts.curated.toLocaleString()],
+              ['Operating brokers listed', counts.brokers.toLocaleString()],
+              ['Total profiles audited', counts.curated.toLocaleString()],
               ['Regulators confirmed', counts.regulators.toLocaleString()],
               ['Prop firms priced', counts.props.toLocaleString()],
-              ['Active regulator warnings', counts.warnings.toLocaleString()],
+              ['Flagged & warned firms', counts.warnings.toLocaleString()],
             ].map(([label, value]) => (
               <div key={label} className="border-l border-atl-line pl-3">
                 <dt className="text-[13px] text-atl-steel">{label}</dt>

@@ -316,15 +316,33 @@ export default function RebatesPortalClient({
 
         {/* 4 Live Wallet KPIs */}
         <div className="relative z-10 mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="rounded-2xl border border-white/12 bg-[#06101F]/90 p-5">
-            <p className="text-[13.5px] font-medium text-slate-300">Estimated Monthly Rebate</p>
-            <p className="tnum mt-2 font-display text-[34px] font-bold leading-none text-emerald-300">
-              ${totals.estimatedMonthlyUsd.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
-            </p>
-            <p className="mt-2 text-[13px] text-slate-300">
-              ${totals.estimatedYearlyUsd.toLocaleString('en-US', { maximumFractionDigits: 0 })}/yr projected at current volume
-            </p>
-          </div>
+          {(() => {
+            const showPreview = !isAuthenticated && totals.linkedCount === 0;
+            const displayMonthly = showPreview ? estMonthly : totals.estimatedMonthlyUsd;
+            const displayYearly = showPreview ? Math.round(estMonthly * 12) : totals.estimatedYearlyUsd;
+            return (
+              <div className="rounded-2xl border border-emerald-400/20 bg-[#06101F]/90 p-5 transition-colors hover:border-emerald-400/40">
+                <div className="flex items-center justify-between gap-2">
+                  <p className="text-[13.5px] font-medium text-slate-300">
+                    {showPreview ? 'Projected Monthly Rebate' : 'Estimated Monthly Rebate'}
+                  </p>
+                  {showPreview && (
+                    <span className="rounded-md border border-emerald-400/35 bg-emerald-500/10 px-2 py-0.5 text-[13px] font-semibold text-emerald-300">
+                      Preview
+                    </span>
+                  )}
+                </div>
+                <p className="tnum mt-2 font-display text-[34px] font-bold leading-none text-emerald-300">
+                  ${displayMonthly.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                </p>
+                <p className="mt-2 text-[13px] text-slate-300">
+                  {showPreview
+                    ? `$${displayYearly.toLocaleString('en-US')}/yr at ${entityKind === 'broker' ? `${monthlyLots} lots/mo (${activeBroker?.name})` : activeProp?.name}`
+                    : `$${displayYearly.toLocaleString('en-US', { maximumFractionDigits: 0 })}/yr projected at current volume`}
+                </p>
+              </div>
+            );
+          })()}
 
           <div className="rounded-2xl border border-white/12 bg-[#06101F]/90 p-5">
             <p className="text-[13.5px] font-medium text-slate-300">Available Accrued Balance</p>
@@ -414,7 +432,7 @@ export default function RebatesPortalClient({
                 className="mt-2 h-11 w-full rounded-xl border border-white/15 bg-[#050C18] px-4 text-[14.5px] text-white placeholder:text-slate-400 outline-none focus:border-sky-400"
               />
 
-              <div className="mt-3 grid max-h-64 grid-cols-2 gap-2.5 overflow-y-auto pr-1 sm:grid-cols-3">
+              <div className="mt-3 grid max-h-68 grid-cols-1 gap-2.5 overflow-y-auto pr-1 sm:grid-cols-2 xl:grid-cols-3">
                 {entityKind === 'broker'
                   ? filteredBrokers.map((b) => {
                       const active = b.slug === activeBroker?.slug;
@@ -430,9 +448,9 @@ export default function RebatesPortalClient({
                           }`}
                         >
                           <BrokerLogo logo={`/logos/${b.slug}.png`} name={b.name} logoColor="#38BDF8" size={38} />
-                          <div className="min-w-0">
-                            <p className="truncate text-[13.5px] font-semibold text-white">{b.name}</p>
-                            <p className="tnum text-[13px] font-medium text-emerald-300">${b.defaultRate.toFixed(2)}/lot</p>
+                          <div className="min-w-0 flex-1">
+                            <p className="line-clamp-1 text-[13.5px] font-semibold leading-tight text-white">{b.name}</p>
+                            <p className="tnum mt-0.5 text-[13px] font-medium text-emerald-300">${b.defaultRate.toFixed(2)}/lot</p>
                           </div>
                         </button>
                       );
@@ -451,9 +469,9 @@ export default function RebatesPortalClient({
                           }`}
                         >
                           <BrokerLogo logo={`/logos/${p.slug}.png`} name={p.name} logoColor="#10B981" size={38} />
-                          <div className="min-w-0">
-                            <p className="truncate text-[13.5px] font-semibold text-white">{p.name}</p>
-                            <p className="tnum text-[13px] font-medium text-emerald-300">${p.cashbackUsd} rebate</p>
+                          <div className="min-w-0 flex-1">
+                            <p className="line-clamp-1 text-[13.5px] font-semibold leading-tight text-white">{p.name}</p>
+                            <p className="tnum mt-0.5 text-[13px] font-medium text-emerald-300">${p.cashbackUsd} rebate</p>
                           </div>
                         </button>
                       );

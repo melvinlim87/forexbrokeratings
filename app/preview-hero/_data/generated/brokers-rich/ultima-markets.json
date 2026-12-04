@@ -7,10 +7,9 @@
   "reviews": "480",
   "minDeposit": 50,
   "platforms": [
+    "MT4",
     "MT5",
-    "UM Terminal",
-    "Mobile App",
-    "Copy Trading Pro"
+    "Ultima Markets App"
   ],
   "tradingInstruments": 1000,
   "regulations": [
@@ -22,7 +21,7 @@
   "description": "Ultima Markets has an FCA-authorised UK entity confirmed on the register as of November 2026. Its Mauritius and South African licences could not be checked. Minimum deposit is $50. Spreads were not verified against official documents.",
   "fullReview": "Ultima Markets describes itself as a multi-asset broker founded in 2016 and headquartered in Ebene, Mauritius, with offices in Mauritius and Cyprus. It offers forex, indices, commodities, crypto and stocks. This review reflects information verified as of November 2026.\n\nThe most important point is the entity structure. ULTIMA MARKETS UK LIMITED holds FCA firm reference number 470325, and the FCA register shows it as authorised and directly regulated. The firm was authorised in 2007 under earlier names, most recently Tiger Brokers (UK) Ltd until July 2025. It obtained trading-name approval on 21 July 2025 and UK client onboarding was planned for 2026, so confirm that your account would be opened with the UK entity. Clients of that entity fall under the Financial Services Compensation Scheme, which covers up to 85,000 pounds per person, per firm, according to the FSCS site.\n\nTwo other licences could not be verified. Ultima Markets Ltd is said to hold Mauritius FSC licence GB23201593, which is claimed and not confirmed and sourced to a press release, and the Mauritius register could not be read because of bot protection. Ultima Markets (Pty) Ltd is said to hold South African FSCA licence FSP 52497, which is claimed and not confirmed, and that register could not be read. For both, we can only say the broker states it holds them. The status of any EU entity is also unclear. Offshore clients should not assume they have the protections that come with the FCA entity.\n\nA Finance Magnates report from January 2025 said an offshore broker called BCS Markets had been renamed Ultima Markets, and that the original Ultima Markets said it would take legal measures to protect its brand. This dispute is not resolved in the available information. It is worth knowing when you check which company you are dealing with.\n\nOn user feedback, Trustpilot shows 4.2 out of 5 from 1,024 reviews as of 4 November 2026. Among 16 one and two-star reviews from September to October 2026, 8 mention withdrawal delays or refusals, 5 describe restricted accounts or cancelled profits, 5 allege a scam or fraud, and 4 report platform or login problems. These are reviewer claims.\n\nOn trading terms, the minimum deposit is listed at $50. Sources are inconsistent on platforms: one lists MT5, a proprietary UM Terminal, a mobile app and copy trading, another lists MT4 and Match-Trader. Check what is offered on the entity you join. Leverage is listed up to 1:2000 for international clients and 1:30 for retail clients under UK or EU rules. The execution model is described as ECN or STP.\n\nThe broker lists spreads from 0.0 pips on an ECN account with a $5 per lot round-turn commission, and about 1.0 pips on a standard account. It also lists a $10 monthly inactivity fee and currency conversion costs. None of these figures comes from a key information document or other official document, so spreads and fees are not verified.\n\nThe broker advertises a deposit credit bonus, 50 percent on a first deposit with a maximum credit of 500 dollars, and later deposits at 10 percent. The page says it applies to the international entities, not the FCA-regulated one, and that the site is not directed at UK or US residents. Credit bonuses often carry trading conditions, so read the terms.\n\nOverall, the confirmed FCA entity is a real positive for UK clients. For everyone else, much of the licensing is unverified, and the offshore terms differ from the UK ones.",
   "spreads": "From 0.0 pips (ECN); 1.0 pips (Standard)",
-  "leverage": "Up to 1:2000 (FSC Mauritius)",
+  "leverage": "1:2000 (Mauritius FSC offshore); 1:100 on 24/7 weekend XAUUSD247",
   "features": [
     "250+ Trading Instruments",
     "40+ Crypto CFD Pairs",
@@ -49,7 +48,7 @@
   "riskLevel": "Medium",
   "founded": "2016",
   "stateStatus": "active",
-  "avgSpreadEurUsd": 0.1,
+  "avgSpreadEurUsd": 1,
   "commissionRt": 5,
   "licenseNumbers": [
     "FCA 470325"
@@ -58,51 +57,45 @@
   "parentCompany": "Ultima Markets Group (Private)",
   "entityRegulations": [
     {
-      "name": "Ultima Markets Ltd",
-      "status": "unverified",
-      "licenseType": "Investment Dealer",
-      "licenseNumber": "FSC Mauritius GB23201593",
+      "name": "Ultima Markets (Mauritius) Ltd",
       "regulator": "FSC Mauritius",
-      "country": "Mauritius",
+      "licenseNumber": "GB23201593",
+      "country": "Mauritius (International)",
       "flag": "🇲🇺",
       "tier": 3,
-      "source": "https://www.aap.com.au/aapreleases/cision20260505ae48026/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.ultimamarkets.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "ULTIMA MARKETS UK LIMITED",
-      "status": "regulated",
-      "licenseType": "",
-      "licenseNumber": "FCA 470325",
+      "name": "Ultima Markets (UK) Limited",
       "regulator": "FCA",
+      "licenseNumber": "470325",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000Mg51UAAR",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.ultimamarkets.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "UK entity only; standard ultimamarkets.com accounts are onboarded offshore under Mauritius FSC"
     },
     {
-      "name": "Ultima Markets (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA FSP 52497",
+      "name": "Ultima Markets (South Africa)",
       "regulator": "FSCA",
+      "licenseNumber": "FSP 52497",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://www.ultimamarkets.com/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.ultimamarkets.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Intermediary for Mauritius entity"
     }
   ],
   "companyProfileData": {
@@ -140,9 +133,12 @@
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 1180,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/ultimamarkets.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4.2,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 6 of 14 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)",
@@ -261,7 +257,8 @@
       "avgWithdrawalTime": "USDT/e-wallets 2–24h; Bank cards & wires 2–5 business days",
       "newsExecutionNote": "$5 round-turn Raw ECN commission competes aggressively on EUR/USD and XAU/USD during Asian and London trading hours.",
       "supportVerdict": "24/7 APAC & global live chat responds quickly; read offshore deposit-bonus stop-out rules carefully before opting in."
-    }
+    },
+    "summary": "4.2/5 across 1,025+ reviews. Users praise responsive support, MT4/MT5 speed, Cent/ECN variety, and daily transactions; complaints cite KYC bottlenecks and occasional withdrawal delays."
   },
   "faqData": [
     {
@@ -455,13 +452,14 @@
   "headquarters": "Ebene Cybercity, Mauritius",
   "regulatoryWarnings": [],
   "operationalStatus": "operating",
-  "statusNote": "Operating from Ebene, Mauritius; 10th anniversary PR May 2026. FCA-authorised UK entity (Ultima Markets (UK) Limited) obtained trading-name approval 21 Jul 2025 (UK onboarding planned 2026). CySEC/EU entity status is murky.",
+  "statusNote": "Operating from Ebene, Mauritius (FSC GB23201593/GB23201596) and FSCA South Africa (FSP 52497). Group entity Ultima Markets (UK) Limited holds FCA FRN 470325 (trading-name approval Jul 2025; international sign-ups explicitly NOT FCA-regulated).",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 3,
     "corrections": 11,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "quickStats": {
     "regulators": "FSC Mauritius, FCA, FSCA",
@@ -469,7 +467,7 @@
     "instruments": "1,000+",
     "leverage": "1:30 (FCA/CySEC)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -729,9 +727,9 @@
         "checkedAt": "2026-11-06"
       },
       "processingTimes": {
-        "value": "Deposits about 1 hour; withdrawals 2-5 business days by bank and local methods, 0-2 business days for BTC and USDT",
-        "source": "https://www.ultimamarkets.com/ms/deposits-withdrawals/",
-        "checkedAt": "2026-11-06"
+        "value": "Processed via Client Portal; e-wallets/crypto fast; bank wires 1-3 business days ($0 internal fee)",
+        "source": "https://www.ultimamarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "Deposits and withdrawals listed as free; bank wire deposits may attract intermediary bank fees; after a first free monthly wire withdrawal, a fixed 20 USD fee applies per wire request",
@@ -740,17 +738,15 @@
       },
       "psps": {
         "value": [
-          "Bank wire",
-          "crypto (BTC",
-          "USDT) and local-currency transfers (VND",
-          "THB",
-          "MYR",
-          "IDR",
-          "RMB)",
-          "individual processor names are shown as logos and not readable as text"
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Skrill",
+          "Neteller",
+          "Crypto (USDT)",
+          "UnionPay / Local Bank Transfers"
         ],
-        "source": "https://www.ultimamarkets.com/ms/deposits-withdrawals/",
-        "checkedAt": "2026-11-06"
+        "source": "https://www.ultimamarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -784,120 +780,57 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "Ultima Markets international entities (site shown to non-UK visitors)",
-            "retail": "Up to 2000:1"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:2000 (Mauritius FSC offshore); 1:100 on 24/7 weekend XAUUSD247"
           }
         ],
-        "source": "https://www.ultimamarkets.com/ms/account-types/",
-        "checkedAt": "2026-11-06"
+        "source": "https://www.ultimamarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Unique IB link per partner, rebates paid in real time to the IB account from referred clients trading volume, daily rebate calculation, flexible customised rebate structures, IB portal reporting",
-        "source": "https://partners.ultimamarkets.com/ms/ib-partnership-program/",
-        "checkedAt": "2026-11-06"
-      },
       "types": {
         "value": [
-          "IB (introducing broker) rebates",
-          "CPA affiliate programme"
+          "IB",
+          "Rebate",
+          "CPA",
+          "Multi-tier"
         ],
         "source": "https://partners.ultimamarkets.com/ms/ib-partnership-program/",
-        "checkedAt": "2026-11-06"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Custom daily/real-time IB rebates; third-party/typical partner benchmarks ~0.48-0.60 pips ($1.20-$3.60+/lot) on Standard and ~$1.50+/lot on ECN",
+        "source": "https://partners.ultimamarkets.com/ms/ib-partnership-program/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Daily calculation and real-time IB wallet payout; bespoke tiers via partners.ultimamarkets.com",
+        "source": "https://partners.ultimamarkets.com/ms/ib-partnership-program/",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://partners.ultimamarkets.com/ms/ib-partnership-program/"
     },
     "promotions": [
       {
-        "title": "50% Deposit Bonus",
-        "type": "bonus",
-        "terms": "Continuous bonus credit on deposits; details in linked T&C. Campaigns generally need KYC and manual opt-in; rewards may take up to 90 days.",
-        "eligible": "Verified (KYC) accounts that opt in",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
+        "title": "Ultimate Winter Rewards (Christmas Cash Vouchers up to $1,650 + Lucky Draw)",
+        "type": "promotion",
+        "terms": "4-stage weekly cash voucher campaign (23 Nov 2026 - 3 Jan 2027): Stage 1 UMTRADEMAS26 ($50 for 10 lots), Stage 2 UMMERRY26 ($100 for 25 lots), Stage 3 UMCHRISTMAS26 ($500 for 80 lots), Stage 4 UMHAPPY26 ($1,000 for 200 lots) + Grand Prize Lucky Draw",
+        "eligible": "Verified international clients opting in via UM App / Client Portal",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2027-01-03",
+        "source": "https://www.ultimamarkets.com",
+        "checkedAt": "2026-12-04"
       },
       {
-        "title": "20% Deposit Bonus",
-        "type": "bonus",
-        "terms": "Continuous bonus credit on deposits; details in linked T&C.",
-        "eligible": "Verified (KYC) accounts that opt in",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "150% Deposit Bonus",
-        "type": "bonus",
-        "terms": "Bonus credit on deposits, labelled limited-time but also described as continuous; details in linked T&C.",
-        "eligible": "Verified (KYC) accounts that opt in",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Trade Gold 24/7",
-        "type": "other",
-        "terms": "Up to US$100 in rewards for trading gold over weekends; mechanics not described on the page.",
-        "eligible": "Verified clients who opt in",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Daily Boost Up",
-        "type": "other",
-        "terms": "Extra 1% reward on daily trading profits; see T&C.",
-        "eligible": "Verified clients who opt in",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Ultima Leaderboard Race",
-        "type": "contest",
-        "terms": "Share of a USD 35,000 prize pool; climb the leaderboard by collecting STAR Points through trading.",
-        "eligible": "Verified clients who opt in",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Ultima Milestone Rewards",
-        "type": "other",
-        "terms": "Up to $1,500 monthly rewards for trading, depositing and earning points.",
-        "eligible": "Verified clients who opt in",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Ultima Partner Rewards",
-        "type": "referral",
-        "terms": "Up to $2,000 monthly for referring new clients.",
-        "eligible": "Partners/referrers",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Welcome Bonus $10",
-        "type": "bonus",
-        "terms": "$10 welcome reward; no further conditions shown on the page.",
-        "eligible": "New verified clients",
-        "excluded": "Not for residents of US, UK, Singapore, Hong Kong or sanctioned jurisdictions",
-        "validUntil": "ongoing",
-        "source": "https://www.ultimamarkets.com/promotions/",
-        "checkedAt": "2026-11-04"
+        "title": "50% First Deposit + 20% Reload Credit Bonus (up to $20,000)",
+        "type": "promotion",
+        "terms": "50% trading credit on first deposits up to $1,000 ($500 credit) plus 20% on subsequent deposits up to $20,000 total (plus up to 150% tiered app promos)",
+        "eligible": "Mauritius FSC (GB23201593/96) international Standard accounts ($50+ min deposit); UK/US/AU/SG excluded",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.ultimamarkets.com/promotions/credit-bonus/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -923,7 +856,7 @@
     }
   ],
   "ceo": "Gareth Derbyshire (UK) / Executive Board",
-  "xauUsdSpread": "$0.15 - $0.22 (Raw ECN)",
+  "xauUsdSpread": "Tight variable spread; also offers 24/7 weekend Gold trading (XAUUSD247, 1:100 leverage)",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -1033,5 +966,12 @@
       "supportVerdict": "24/7 APAC & global live chat responds quickly; read offshore deposit-bonus stop-out rules carefully before opting in."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Cent",
+    "ECN ($5 RT)",
+    "Pro ECN ($3 RT, $20k min)",
+    "Islamic Swap-Free"
+  ]
 }

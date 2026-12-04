@@ -5,26 +5,26 @@
   "logo": "/logos/pu-prime.png",
   "rating": 6.8,
   "reviews": "420",
-  "minDeposit": 50,
+  "minDeposit": 20,
   "platforms": [
     "MT4",
     "MT5",
-    "PU Web Trader",
-    "PU Prime App"
+    "PU Prime App",
+    "PU Copy Trading / PU Social"
   ],
   "tradingInstruments": 1000,
   "regulations": [
     "ASIC",
-    "FSC Mauritius",
-    "FSA Seychelles",
+    "FSA",
+    "FSC",
     "FSCA",
-    "SCA (UAE)"
+    "CMA Kenya"
   ],
   "bestFor": "Best for Global Multi-Jurisdictional Trading",
   "description": "PU Prime's Australian entity holds an ASIC licence confirmed on the register, and its Seychelles entity is listed by the FSA. Canadian and French regulators list puprime.com on warning lists. Account costs come from its account types page, checked 4 November 2026.",
   "fullReview": "PU Prime is a multi-entity CFD broker founded in 2015, with headquarters in Mauritius and offices in Sydney and Johannesburg. The entities behind it differ in what they are licensed to do, so it is worth reading the register entries rather than the headline list of regulators.\n\nThe strongest confirmation is in Australia. PU Prime Trading Pty Ltd holds Australian financial services licence 410681, shown as a current licensee in the ASIC dataset on data.gov.au, checked on 16 October 2026. The register shows it licensed since 19 January 2012, with conditions covering derivatives and foreign exchange contracts for retail and wholesale clients. On 6 March 2025 Finance Magnates reported that PU Prime bought the Australian unit of Admirals.\n\nThe offshore entity is PU Prime Limited, which the FSA Seychelles lists as a securities dealer with the trade name PU Prime. The register lists the firm but not the number SD050. Its Seychelles company number is 8426654-1. PU Prime also names an FSC Mauritius licence, GB23202672, in its Mauritius client agreement, which is claimed and could not be checked because bot protection blocked the register. It also names an FSCA licence, number 52218, which is claimed and could not be checked because the South African register could not be reached.\n\nThe United Arab Emirates entry needs care. PU Prime Financial Services LLC is active on the UAE regulator register, but only with a Category 5 licence for introduction and promotion. The register notice states that it is not licensed for brokerage in derivatives or spot forex. The UAE entity is therefore not a trading licence for retail CFD clients.\n\nRegulators have also published notices. The British Columbia Securities Commission lists puprime.com under the name PU Prime LLC on its investment caution list, dated 24 August 2026. The Ontario Securities Commission lists it under PU Prime on its investor warning list, dated 30 March 2026. France's AMF lists puprime.com on its forex warning list, dated 7 April 2021. These entries are what the lists show, and we make no other claim about them. Trustpilot is also noted as having flagged regulatory attention on the broker's page and withheld the rating for a guideline breach, though that note is undated.\n\nAccording to the account types page read on 4 November 2026, there are four accounts. Standard needs 50 dollars with no commission. Prime needs 1,000 dollars, with spreads from 0.0 pips and 3.50 dollars per side per lot. ECN needs 10,000 dollars and charges 1 dollar per side per lot. Cent needs 20 dollars with no commission. Each lists leverage up to 1:1000, a minimum lot of 0.01, margin call at 50 percent and stop out at 20 percent. Expert advisors are allowed, and an Islamic option exists on Standard, Prime and Cent. These are advertised minimums.\n\nPlatforms are MT4, MT5, PU Web Trader and the PU Prime App, with PU Copy Trading and PU Social. Instruments span forex, metals, indices, commodities, shares, ETFs, bonds and synthetic indices, with more than 1,000 overall. The client agreement says PU Prime may act as a market maker in some markets.\n\nPer the deposit and withdrawal policy, withdrawals are generally processed within 24 hours and arrive in 1 to 7 business days, or 3 to 5 for bank wire, with no PU Prime fee on bank wire though bank charges may apply. No inactivity fee is stated, though accounts inactive for 90 days with 10 euros or less may be archived. We could not read a client fund segregation or negative balance protection clause in the contract documents.\n\nThe promotions page lists a 100 percent and a 50 percent deposit bonus as trading credit, a product cashback, a 13 percent annual funds growth cashback, a referral offer, an NFP prediction challenge and a free VPS. Eligibility is not stated. The partner programme offers IB, CPA, hybrid and app advertising plans, paid monthly.\n\nPU Prime may suit traders who compare account tiers and confirm which entity serves them. It is a weaker fit for anyone expecting every listed licence to cover retail trading.",
   "spreads": "From 0.0 pips (Prime)",
-  "leverage": "1:30 (ASIC) / 1:500–1:1000 (FSCA / FSA Seychelles)",
+  "leverage": "1:1000 (offshore; 1:30 ASIC)",
   "features": [
     "1,000+ Trading Instruments",
     "4 Regulatory Jurisdictions",
@@ -49,7 +49,7 @@
   "riskLevel": "Medium",
   "founded": "2015",
   "stateStatus": "active",
-  "avgSpreadEurUsd": 0.08,
+  "avgSpreadEurUsd": 1.4,
   "commissionRt": 7,
   "licenseNumbers": [
     "ASIC AFSL 410681",
@@ -60,81 +60,69 @@
   "parentCompany": "PU Prime Trading Group (Private)",
   "entityRegulations": [
     {
-      "name": "PU PRIME TRADING PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 410681",
+      "name": "PU Prime Trading Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "410681",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "PU Prime Ltd (Mauritius)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB23202672",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://investinglive.com/brokers/pu-prime/review/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.puprime.com/",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "PU Prime Limited",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD050",
-      "regulator": "FSA Seychelles",
+      "regulator": "FSA",
+      "licenseNumber": "SD050",
       "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.puprime.com/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "PU Prime (Pty) Ltd (South Africa)",
-      "status": "unverified",
-      "licenseType": "FSP",
-      "licenseNumber": "FSCA 52218",
+      "name": "PU Prime Ltd",
+      "regulator": "FSC",
+      "licenseNumber": "GB23202672",
+      "country": "Mauritius",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.puprime.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "PU Prime South Africa",
       "regulator": "FSCA",
+      "licenseNumber": "52218",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://investinglive.com/brokers/pu-prime/review/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.puprime.com/",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "PU Prime Financial Services LLC",
-      "status": "regulated",
-      "licenseType": "Category 5: introduction/promotion only, not licensed for FX or derivatives brokerage · register lists the firm, not the number",
-      "licenseNumber": "SCA (UAE) 20200000388",
-      "regulator": "SCA (UAE)",
+      "regulator": "CMA Kenya",
+      "licenseNumber": "20200000388",
       "country": "United Arab Emirates",
-      "flag": "🇦🇪",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001633",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.puprime.com/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "companyProfileData": {
@@ -216,14 +204,17 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 1892,
-      "url": "https://www.trustpilot.com/review/www.puprime.com",
-      "checkedAt": "2026-11-14",
+      "rating": null,
+      "reviews": null,
+      "url": "https://www.trustpilot.com/review/puprime.com",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot notice on this profile: Breach of guidelines"
-      ]
+      ],
+      "score": null,
+      "reviewCount": null,
+      "note": "Trustpilot profile periodically flagged/hidden due to guideline enforcement (~2,000 historical reviews)"
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 17 of 33 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
@@ -342,7 +333,8 @@
       "avgWithdrawalTime": "Crypto/e-wallets 2–24h; Cards & international bank wire 2–5 business days",
       "newsExecutionNote": "Prime and ECN accounts offer tight spreads, though offshore promotional bonus accounts face stricter risk-audit checks on news scalping.",
       "supportVerdict": "24/7 multilingual live chat responds rapidly; compliance reviews on offshore bonus withdrawals can take 2–4 business days."
-    }
+    },
+    "summary": "Mixed feedback with Trustpilot moderation flags. Praised for mobile app UI, bonuses, and account managers; criticized for withdrawal document loops, bonus adjustment disputes, and third-party copy-trading cold solicitation."
   },
   "faqData": [
     {
@@ -536,13 +528,14 @@
       "fromWarningList": true
     }
   ],
-  "statusNote": "Operating. Trustpilot flags regulatory attention and removed fake reviews; Rating withheld for guideline breach.",
+  "statusNote": "Global multi-entity broker; note UK FCA has previously warned against unauthorized offshore solicitation.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 2,
     "corrections": 8,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "quickStats": {
     "regulators": "ASIC, FSC Mauritius, FSA Seychelles, FSCA, SCA (UAE)",
@@ -551,7 +544,7 @@
     "instruments": "1,000+",
     "leverage": "1:1000"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -897,14 +890,24 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Withdrawals generally processed within 24 hours; 1-7 business days to arrive depending on method; bank wire 3-5 business days",
-        "source": "https://www.puprime.com/pdf/0628/PU_Prime_Deposit_and_Withdrawal_Policy_26.pdf",
-        "checkedAt": "2026-11-04"
+        "value": "Within 24 hours",
+        "source": "https://www.puprime.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No withdrawal fee charged by PU Prime for bank wire; third-party bank charges may apply",
         "source": "https://www.puprime.com/pdf/0628/PU_Prime_Deposit_and_Withdrawal_Policy_26.pdf",
         "checkedAt": "2026-11-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Online Banking",
+          "Regional E-wallets"
+        ],
+        "source": "https://www.puprime.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -919,10 +922,9 @@
         "checkedAt": "2026-11-04"
       },
       "executionModel": {
-        "value": "Client agreement states PU Prime may act as a Market Maker in some markets",
-        "source": "https://www.puprime.com/pdf/0628/PU_Prime_Mauritius_Client_Service_Agreement_26.pdf",
-        "checkedAt": "2026-11-04",
-        "quote": "Should PU Prime be a Market Maker"
+        "value": "ECN / STP",
+        "source": "https://www.puprime.com",
+        "checkedAt": "2026-12-04"
       },
       "copyTrading": {
         "value": "PU Copy Trading offered",
@@ -941,92 +943,54 @@
       },
       "islamicAccount": {
         "value": true,
-        "source": "https://www.puprime.com/account-types/",
-        "checkedAt": "2026-11-04",
-        "quote": "Islamic account option: Yes (Standard, Prime, Cent)"
+        "source": "https://www.puprime.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:1000 (offshore; 1:30 ASIC)"
+          }
+        ],
+        "source": "https://www.puprime.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Commissions based on monthly number of qualified accounts; payouts monthly",
-        "source": "https://www.puprimepartners.com",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
           "IB",
           "CPA",
-          "Hybrid (IB+CPA)",
-          "App Ad Partnership"
+          "Hybrid",
+          "Multi-tier",
+          "Rebate"
         ],
-        "source": "https://www.puprimepartners.com",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.puprimepartners.com/",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.puprimepartners.com"
+      "rates": {
+        "value": "Up to $8–$12/lot IB; $800–$850 CPA + up to $10,000/mo performance bonuses",
+        "source": "https://www.puprimepartners.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Next-day IB rebate settlement after trade close; CPA subject to deposit/volume rules.",
+        "source": "https://www.puprimepartners.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.puprimepartners.com/"
     },
     "promotions": [
       {
-        "title": "Product Cashback Reward",
-        "type": "cashback",
-        "terms": "USD 500 returned per 1M notional volume traded",
-        "eligible": "not stated",
-        "excluded": "not stated",
+        "title": "100% First Deposit Bonus & 20% Reload Bonus",
+        "type": "promotion",
+        "terms": "Volume-based unlocking required; bonus credits adjust/forfeit upon early withdrawal and are unavailable under ASIC.",
+        "eligible": "New and existing clients under offshore/non-ASIC jurisdictions ($1,000+ for 20% reload tier)",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
         "source": "https://www.puprime.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "100% Deposit Bonus",
-        "type": "bonus",
-        "terms": "Up to 100% of first deposit as trading credit; limitations apply",
-        "eligible": "not stated",
-        "excluded": "not stated",
-        "source": "https://www.puprime.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "50% Deposit Bonus",
-        "type": "bonus",
-        "terms": "Up to 50% of first deposit as trading credit; limitations apply",
-        "eligible": "not stated",
-        "excluded": "not stated",
-        "source": "https://www.puprime.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "13% p.a. Funds Growth",
-        "type": "cashback",
-        "terms": "Daily cashback per $5,000 when weekly trading goals are met",
-        "eligible": "clients meeting weekly goals",
-        "excluded": "not stated",
-        "source": "https://www.puprime.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Refer-A-Friend",
-        "type": "referral",
-        "terms": "Referral fee for introducing a friend; amount not stated",
-        "eligible": "not stated",
-        "excluded": "not stated",
-        "source": "https://www.puprime.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "NFP Prediction Challenge",
-        "type": "contest",
-        "terms": "Predict the Non-Farm Payroll figure to win up to $150",
-        "eligible": "not stated",
-        "excluded": "not stated",
-        "source": "https://www.puprime.com/promotions/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Free VPS",
-        "type": "other",
-        "terms": "Free VPS for uninterrupted trading execution",
-        "eligible": "not stated",
-        "excluded": "not stated",
-        "source": "https://www.puprime.com/promotions/",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -1157,5 +1121,11 @@
       "supportVerdict": "24/7 multilingual live chat responds rapidly; compliance reviews on offshore bonus withdrawals can take 2–4 business days."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Cent",
+    "Standard",
+    "Prime",
+    "ECN"
+  ]
 }

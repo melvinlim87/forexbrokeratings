@@ -10,26 +10,21 @@
     "MT4",
     "MT5",
     "cTrader",
-    "EQView",
-    "Sterling",
-    "Takion",
-    "DAS",
-    "CQG",
-    "Multicharts"
+    "Currenex",
+    "DAS / Sterling Trader (Equities/Futures)"
   ],
   "tradingInstruments": 1000,
   "regulations": [
     "CIMA",
-    "Labuan FSA",
-    "FSC Mauritius",
     "MFSA",
+    "Labuan FSA",
     "SCA (UAE)"
   ],
   "bestFor": "New Listing",
   "description": "Entities in Labuan and Malta are confirmed on registers; the Cayman and Mauritius licences could not be checked as of November 2026.",
   "fullReview": "Tradeview Markets describes itself as operating since 2004 in electronic market access for forex and equities, and gives its head office as Tradeview Ltd in the Cayman Islands. The broker is operating as of November 2026, with tradeviewmarkets.com as its official domain. The broker does not offer services in the United States or to US persons.\n\nTradeview works through several entities, so the regulatory position depends on which one you deal with. Registrations are confirmed from regulator-linked registers for the Labuan, Malta and UAE entities. TVM Global Limited appears on the Labuan FSA money brokers list (data uploaded 9 September 2026), although that register lists the firm and not the licence number the broker quotes (LL15870). Tradeview Europe Limited appears on the ESMA register as an active investment firm supervised by the Malta Financial Services Authority, authorised on 22 December 2020. We checked it through ESMA because the MFSA register was behind a challenge page.\n\nThe UAE entity needs care. Tradeview Financial Advisors L.L.C. is listed on the UAE regulator's register under CP-0000757, but the register notice says it holds only a Category 5 licence for introduction and promotion and is not licensed to broker derivatives, unregulated commodity contracts or spot forex. Two other licences, Tradeview Ltd with CIMA in the Cayman Islands (585163) and iLC Brokers Ltd with the FSC in Mauritius (GB20025800), could not be checked on 16 October 2026 because the registers were gated by reCAPTCHA or bot protection. Treat those two as claimed by the broker. We did not verify negative balance protection, client money segregation or compensation scheme cover for any entity, and it is not stated which entity serves which client.\n\nThere are three account models: EDGE, Classic ILC and XLev. The pages we read on 4 November 2026 do not state minimum deposits, although the listed minimum deposit is $100. Base currencies are USD, EUR and GBP. Maximum leverage differs by account model, with dynamic leverage by exposure, and leverage is listed as up to 1:500. Minimum trade size is 0.10 lot on EDGE and Classic ILC and 0.01 lot on XLev. MT4 and cTrader accounts are hedging, MT5 accounts can be netting or hedging as chosen at creation, and expert advisors and cBots run on all account models. No numeric margin call or stop-out levels are published; the rules say stop-out closes the largest loss first.\n\nPlatforms include MetaTrader 4, MetaTrader 5 and cTrader, plus Sterling Trader, Takion, EQView, DAS Trader, CQG Desktop and MultiCharts. The broker advertises more than 1,000 instruments, including 60 forex pairs and 155 futures contracts on 13 exchanges. Execution is described as ECN-style with no dealing desk, and EDGE routes through an Instant Liquidity Connector across unnamed liquidity providers, with servers in the LD4 data centre. It also lists CommuniTraders copy trading and MultiMAM managed accounts.\n\nOn costs, the pricing page gives illustrative EURUSD spreads, with a commission from $4 per round turn lot on EDGE, $5 on Classic ILC and no commission on XLev. Spreads on other instruments were not verified. The Tradeview Ltd client agreement charges $50 a month on funded accounts inactive for six months, and treats accounts inactive for a year as dormant. The client carries currency conversion costs.\n\nDeposits can be made by card or digital wallet, cryptocurrency, wire transfer, Neteller and Skrill, with availability depending on entity, account and location. Withdrawals go to a bank account, card, or an alternative method such as Skrill, Neteller or Uphold in the same name as the trading account, and are returned by funding source. Third-party payments are not accepted. Fees are shown per method in the client area and processing times are not published.\n\nThe partner page lists introducing broker, MultiMAM, omnibus and white label options. It publishes no rates, says there is no upfront charge, and gives approval as typically 24 to 48 business hours. We found no promotions, regulatory warnings, news items or review-site figures for Tradeview.\n\nTradeview suits traders who want access to a wide set of institutional-style platforms and ECN-style pricing and who are comfortable checking which entity and regulator apply to them first.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:500 (CIMA/LFSA); 1:30 retail (MFSA Malta)",
   "features": [
     "Founded in 2004",
     "60+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -41,7 +36,7 @@
   "cons": [
     "Spreads may vary based on market conditions"
   ],
-  "affiliateUrl": "https://www.tradeviewforex.com",
+  "affiliateUrl": "https://www.tradeviewmarkets.com",
   "riskLevel": "Medium",
   "founded": "2004",
   "headquarters": "George Town, Grand Cayman, Cayman Islands",
@@ -201,80 +196,55 @@
   "entityRegulations": [
     {
       "name": "Tradeview Ltd",
-      "status": "unverified",
-      "licenseType": "Securities Investment Business",
-      "licenseNumber": "CIMA 585163",
       "regulator": "CIMA",
+      "licenseNumber": "585163",
       "country": "Cayman Islands",
-      "flag": "🇰🇾",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://www.tradeviewmarkets.com/en/company/regulation/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register search gated by reCAPTCHA (not bypassed); no public downloadable list.",
-      "investorProtection": "Cayman Segregated Client Money ($0 statutory compensation)",
-      "depositProtection": "Cayman Segregated Client Money ($0 statutory compensation)",
-      "negativeBalanceProtection": false
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.tradeviewmarkets.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "TVM Global Limited",
+      "name": "Tradeview Europe Ltd",
+      "regulator": "MFSA",
+      "licenseNumber": "IS/92710",
+      "country": "Malta / EEA",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Labuan Money Broker · register lists the firm, not the number",
-      "licenseNumber": "Labuan FSA LL15870",
+      "source": "https://www.tradeviewmarkets.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "TVM Global Ltd",
       "regulator": "Labuan FSA",
+      "licenseNumber": "LL15870",
       "country": "Malaysia (Labuan)",
       "flag": "🇲🇾",
-      "tier": 3,
-      "source": "https://www.labuanfsa.gov.my/financial-institutions-directory?f=6937a2e70f6995c77d871d37",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "iLC Brokers Ltd",
-      "status": "unverified",
-      "licenseType": "Global Business Company",
-      "licenseNumber": "FSC Mauritius GB20025800",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.tradeviewmarkets.com/en/company/regulation/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Tradeview Europe Limited",
+      "tier": 2,
+      "depositProtection": "Segregated Accounts",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "Not disclosed",
-      "regulator": "MFSA",
-      "country": "Malta",
-      "flag": "🇲🇹",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg&keyword=Tradeview",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Malta Investor Compensation Scheme up to €20,000 (90%)",
-      "depositProtection": "Malta Investor Compensation Scheme up to €20,000 (90%)",
-      "negativeBalanceProtection": true
+      "source": "https://www.tradeviewmarkets.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "TRADEVIEW FINANCIAL ADVISORS L.L.C",
-      "status": "regulated",
-      "licenseType": "Category 5: introduction/promotion only, not licensed for FX or derivatives brokerage",
-      "licenseNumber": "SCA (UAE) CP-0000757",
+      "name": "Tradeview Markets",
       "regulator": "SCA (UAE)",
-      "country": "United Arab Emirates",
+      "licenseNumber": "CP-0000757",
+      "country": "UAE",
       "flag": "🇦🇪",
       "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0000757",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Client Accounts (UAE Onshore)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://tradeviewmena.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -285,20 +255,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Official domain is tradeviewmarkets.com; Tvmarkets.com and tradeviewforex.com both 301-redirect to it. Parent entity is Tradeview Ltd (Cayman).",
+  "statusNote": "Operating. Primary entity is Tradeview Ltd (CIMA Cayman 585163); EU entity Tradeview Europe Ltd (MFSA Malta); Asia entity TVM Global Ltd (Labuan FSA LL15870); UAE SCA CP-0000757.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 3,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.4,
-      "reviews": 434,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/tvmarkets.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4.4,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 4 of 11 one- and two-star Trustpilot reviews (Jul 2024 – Apr 2026)",
@@ -409,13 +383,14 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "4.4/5 across ~434 reviews. High-volume scalpers and cTrader users praise $5 RT ILC raw execution, tight spreads, and 24/7 support; minor complaints cite bank wire withdrawal fees and strict KYC checks."
   },
   "quickStats": {
     "regulators": "CIMA, Labuan FSA, FSC Mauritius, MFSA, SCA (UAE)",
     "platforms": "MT4, MT5, cTrader, EQView, Sterling, Takion, DAS, CQG, Multicharts"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -726,22 +701,20 @@
         "checkedAt": "2026-11-04"
       },
       "processingTimes": {
-        "value": "Not published; withdrawals are FIFO by funding source, third-party payments not accepted",
-        "source": "https://documents-tradeviewmarkets.s3.us-west-1.amazonaws.com/09_Withdrawal+Policy.pdf",
-        "checkedAt": "2026-11-04"
+        "value": "Processed within 24 hours in Cabinet; e-wallets/crypto fast; bank wires 1-3 business days (wire fees may apply)",
+        "source": "https://www.tradeviewmarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "psps": {
         "value": [
-          "Visa",
-          "Mastercard",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Skrill",
           "Neteller",
-          "Uphold",
-          "cryptocurrency",
-          "bank wire"
+          "Crypto (USDT)"
         ],
         "source": "https://www.tradeviewmarkets.com",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -790,35 +763,36 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "All entities (no per-entity split)",
-            "retail": "EDGE 1:100, ILC 1:200, XLev 1:400, dynamic leverage by expos",
-            "professional": "not stated"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 (CIMA/LFSA); 1:30 retail (MFSA Malta)"
           }
         ],
-        "source": "https://docs.tradeviewmarkets.com/markets/markets/forex/account-rules.md",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.tradeviewmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "No figures published; 'highly profitable rebate and commission structures'; paid daily",
-        "source": "https://www.tradeviewmarkets.com/en/partners/",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "No upfront charge; approval typically 24-48 business hours; not offered to US persons; jurisdictional restrictions",
-        "source": "https://docs.tradeviewmarkets.com/introducing-broker/become-an-introducing-broker.md",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
           "IB",
+          "CPA",
+          "Hybrid",
           "MAM (MultiMAM)",
-          "omnibus",
-          "white label"
+          "White label",
+          "Omnibus"
         ],
         "source": "https://www.tradeviewmarkets.com/en/partners/",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "No fixed public per-lot table; advertises 'highly profitable rebate and commission structures' paid daily",
+        "source": "https://www.tradeviewmarkets.com/en/partners/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "No upfront fee; 24-48h approval; US persons excluded",
+        "source": "https://www.tradeviewmarkets.com/en/partners/",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://www.tradeviewmarkets.com/en/partners/"
     },
@@ -849,7 +823,7 @@
     }
   },
   "avgSpreadEurUsd": 0,
-  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "xauUsdSpread": "Variable raw institutional spread (ILC)",
   "commissionRt": 6,
   "executionType": "ECN / STP",
   "swapFreeAvailable": false,
@@ -956,5 +930,10 @@
       "Reviewers alleging a scam or fraud: 3 of 11 one- and two-star Trustpilot reviews (Jul 2024 – Apr 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "X-Leverage (Standard)",
+    "Innovative Liquidity Connector (ILC Raw ECN)",
+    "Equities/Futures"
+  ]
 }

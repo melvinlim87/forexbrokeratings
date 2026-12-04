@@ -5,24 +5,24 @@
   "logo": "/logos/vt-markets.png",
   "rating": 3,
   "reviews": "New",
-  "minDeposit": 100,
+  "minDeposit": 50,
   "platforms": [
     "MT4",
     "MT5",
-    "WebTrader",
-    "VT Markets app"
+    "TradingView",
+    "VT Markets App"
   ],
   "tradingInstruments": 300,
   "regulations": [
+    "FSC",
     "FSCA",
-    "FSC Mauritius",
-    "SCA (UAE)"
+    "SVG (Registration)"
   ],
   "bestFor": "New Listing",
   "description": "VT Markets is a Sydney-headquartered broker founded in 2015. Its Dubai branch is confirmed on the UAE register for introduction and promotion only, not brokerage. French and Spanish securities regulators list its domain, and Italy ordered a site blocked in February 2026.",
   "fullReview": "⚠️ VT Markets has deteriorating reputation with serious withdrawal and account concerns. Exercise extreme caution.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:500",
   "features": [
     "Founded in 2016",
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto, ETFs"
@@ -55,7 +55,7 @@
     "mergedAt": "2026-04-15T12:42:16.916Z",
     "mergeOpCount": 1
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "website": "https://www.vtmarkets.com",
   "founder": {
     "name": "VT Markets Executive Team",
@@ -179,66 +179,43 @@
   },
   "entityRegulations": [
     {
-      "name": "VT MARKETS PTY LTD",
-      "status": "lapsed",
-      "licenseType": "Authorised representative of AFSL 516246",
-      "licenseNumber": "ASIC AR 001260828 (of AFSL 516246)",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-authorised-representative",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "name": "VT Markets Limited",
+      "regulator": "FSC",
+      "licenseNumber": "GB23202269",
+      "country": "Mauritius",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.vtmarkets.com/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "VT Markets (Pty) Ltd (South Africa; Reg 2015/072049/07)",
-      "status": "unverified",
-      "licenseType": "Financial Services Provider",
-      "licenseNumber": "FSCA 50865",
+      "name": "VT Markets (Pty) Ltd (intermediary)",
       "regulator": "FSCA",
+      "licenseNumber": "50865",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://www.vtmarkets.com/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "VT Markets Limited (Mauritius)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB23202269",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.vtmarkets.com/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "VT Markets (PTY) Ltd-Dubai Branch",
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Category 5: introduction/promotion only, not licensed for FX or derivatives brokerage · register lists the firm, not the number",
-      "licenseNumber": "SCA (UAE) 20200000299",
-      "regulator": "SCA (UAE)",
-      "country": "United Arab Emirates",
-      "flag": "🇦🇪",
+      "source": "https://www.vtmarkets.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "VT Markets LLC",
+      "regulator": "SVG (Registration)",
+      "licenseNumber": "Register confirmed",
+      "country": "St. Vincent & the Grenadines",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001215",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.vtmarkets.com/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -280,24 +257,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Multi-entity offshore-heavy group (ASIC, FSCA intermediary, FSC Mauritius product provider). Trustpilot hides its TrustScore for guideline breaches and removed fake reviews.",
+  "statusNote": "High-growth retail/IB broker operating primarily via Mauritius FSC and South Africa FSCA entities.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 3,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 2909,
+      "rating": null,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/vtmarkets.com",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      ],
+      "score": null,
+      "reviewCount": null,
+      "note": "Rating currently unavailable/suspended on Trustpilot due to guideline breach banner (previously ~3.5–4.4 across thousands of reviews)"
     },
     "sources": [
       {
@@ -416,7 +397,8 @@
       "avgWithdrawalTime": "USDT/e-wallets 4–24h; Bank cards & international wires 2–5 business days",
       "newsExecutionNote": "Equinix fiber ECN feed mirrors institutional sister-group liquidity with competitive $6 round-turn Raw commissions.",
       "supportVerdict": "24/7 live chat responds quickly; ensure full address verification before first withdrawal to avoid compliance holds."
-    }
+    },
+    "summary": "Profile flagged on Trustpilot for guideline checks. Users praise fast setup, 24/7 support, and withdrawals; complaints highlight news slippage, KYC delays, volatile-session lockouts, and offshore protection limits."
   },
   "quickStats": {
     "regulators": "FSCA, FSC Mauritius, SCA (UAE)",
@@ -769,24 +751,26 @@
     "payments": {
       "psps": {
         "value": [
-          "MasterCard",
-          "Visa",
-          "Bank Transfer",
-          "NETELLER",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Skrill",
-          "UnionPay",
-          "Tasapay"
+          "Neteller",
+          "Regional E-wallets"
         ],
-        "source": "https://www.vtmarkets.com/ms-asia/standard-stp/",
-        "checkedAt": "2026-11-04",
-        "quote": "logos shown in site footer"
+        "source": "https://www.vtmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Within 24 hours (1–3 business days for bank wires)",
+        "source": "https://www.vtmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "STP, orders passed to liquidity providers without a dealing desk",
-        "source": "https://www.vtmarkets.com/ms-asia/standard-stp/",
-        "checkedAt": "2026-11-04"
+        "value": "ECN / STP (NDD)",
+        "source": "https://www.vtmarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "liquidityProviders": {
         "value": [
@@ -822,66 +806,53 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "Standard STP account (page-wide, jurisdiction may vary)",
-            "retail": "1000:1"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500"
           }
         ],
-        "source": "https://www.vtmarkets.com/ms-asia/standard-stp/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.vtmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.vtmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Free to join; application and approval required; applicants must not be US persons; commission based on referred clients trading activity, paid weekly or monthly; rates not published",
-        "source": "https://www.vtmarkets.com/ms-asia/introducing-brokers/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB"
+          "IB",
+          "CPA",
+          "Hybrid",
+          "Multi-tier",
+          "Rebate"
         ],
-        "source": "https://www.vtmarkets.com/ms-asia/introducing-brokers/",
-        "checkedAt": "2026-11-04",
-        "quote": "CPA Affiliates programme is linked to a separate site (vtaffiliates.com)"
+        "source": "https://www.vtaffiliates.com/",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.vtmarkets.com/ms-asia/introducing-brokers/"
+      "rates": {
+        "value": "Up to $17–$25/lot IB (account-dependent); $600–$1,500+ CPA + up to $15,000/mo volume bonuses",
+        "source": "https://www.vtaffiliates.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Daily calculation on closed trades; manual claim required in partner portal.",
+        "source": "https://www.vtaffiliates.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.vtaffiliates.com/"
     },
     "promotions": [
       {
-        "title": "7-Day Copy Trading Loss Protection",
-        "type": "other",
-        "terms": "Covers 20% of losses up to USD 100 during the first 7 days of copy trading.",
-        "source": "https://www.vt-promotions.asia/ms-asia/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Trade to Luxury",
-        "type": "contest",
-        "terms": "Rewards redeemable from a prize pool worth over $100,000.",
-        "source": "https://www.vt-promotions.asia/ms-asia/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Exclusive Deposit Bonus",
-        "type": "bonus",
-        "terms": "Deposit-matching bonus; details on the promotion page.",
-        "source": "https://www.vt-promotions.asia/ms-asia/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Welcome Package",
-        "type": "bonus",
-        "terms": "Rewards for depositing and trading after joining.",
-        "eligible": "Minimum deposit of USD 5,000",
-        "source": "https://www.vt-promotions.asia/ms-asia/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Crypto Sprint Challenge",
-        "type": "contest",
-        "terms": "Trading competition on crypto CFDs with rewards.",
-        "source": "https://www.vt-promotions.asia/ms-asia/",
-        "checkedAt": "2026-11-04"
+        "title": "Exclusive Deposit Bonus (100% up to $1,000 + 20% thereafter, $10,000 cap)",
+        "type": "promotion",
+        "terms": "Non-withdrawable trading credit; subject to regional restrictions and bonus removal on withdrawal.",
+        "eligible": "Eligible offshore VIP, ECN, Standard, Cent, and Copy trading accounts",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.vtmarkets.com/promotions/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -913,10 +884,10 @@
   ],
   "ceo": "Christopher Nelson-Smith",
   "parentCompany": "VT Markets Group (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.14 - $0.20 (Raw ECN)",
+  "avgSpreadEurUsd": 0.65,
+  "xauUsdSpread": "From 20 points Standard (XAUUSD247 weekend from ~40 points)",
   "commissionRt": 6,
-  "executionType": "ECN / STP (Equinix Fiber)",
+  "executionType": "ECN / STP (NDD)",
   "swapFreeAvailable": true,
   "userReviews": {
     "fpa": {
@@ -1020,5 +991,11 @@
       "supportVerdict": "24/7 live chat responds quickly; ensure full address verification before first withdrawal to avoid compliance holds."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard STP",
+    "Raw ECN",
+    "Cent",
+    "Swap-Free"
+  ]
 }

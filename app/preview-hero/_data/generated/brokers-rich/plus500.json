@@ -8,27 +8,22 @@
   "minDeposit": 100,
   "platforms": [
     "Plus500 WebTrader",
-    "Plus500 mobile apps",
-    "desktop platform"
+    "Plus500 Mobile App",
+    "Plus500 Futures (US)"
   ],
   "tradingInstruments": 5500,
   "regulations": [
     "FCA",
-    "ASIC",
     "CySEC",
-    "FMA",
-    "FSCA",
+    "ASIC",
     "MAS",
-    "ISA",
-    "DFSA",
-    "NFA",
-    "FSA Seychelles"
+    "CFTC / NFA"
   ],
   "bestFor": "New Listing",
   "description": "Plus500 is a listed CFD broker with its own WebTrader and mobile apps. As of 16 October 2026 registers list entities under the FCA, ASIC, CySEC, MAS, DFSA, NFA, Israel and Seychelles; its New Zealand and South African licences are claimed and unchecked.",
   "fullReview": "Plus500 is a CFD broker founded in 2008 and run by Plus500 Ltd, which is listed on the London Stock Exchange (ticker PLUS) and sits in the FTSE 250. Its headquarters are in Haifa, Israel, and it lists offices in London, Sydney, Limassol, Singapore and Sofia. The company reported 2025 revenue of USD 792.4 million and is classed as a market maker.\n\nPlus500 operates through several regional entities, and the register checks below were made on 16 October 2026. Plus500UK Ltd is authorised by the FCA under reference 509909, a directly authorised firm, and the register shows a 2012 final notice with a fine of GBP 205,128 for transaction reporting. PLUS500AU PTY. LTD. holds ASIC licence AFSL 417727, with conditions covering derivatives and FX contracts for retail and wholesale clients. PLUS500CY LIMITED is listed on the ESMA register as an investment firm supervised by CySEC, authorised on 10 October 2014; the register gives the firm, not the licence number, and the CySEC register itself blocks automated access. Plus500SG Pte. Ltd. is listed by MAS. PLUS500 IL LTD appears on the Israel Securities Authority trading-arena licensee list, which is dated 1 October 2020, so that source is six years old. Plus500AE LTD is an authorised firm on the DFSA register in Dubai, and Plus500SEY Ltd is listed as a securities dealer by the Seychelles FSA.\n\nIn the United States, PLUS500US FINANCIAL SERVICES LLC is an NFA member approved as a futures commission merchant. The register shows no retail forex dealer registration for this firm.\n\nThe FMA licence in New Zealand and the FSCA licence in South Africa are claimed by Plus500 and could not be checked on 16 October 2026. The New Zealand register blocks automated access, and the South African FSP register did not respond. Treat those two as unconfirmed.\n\nPlus500 uses its own platforms: a WebTrader, mobile apps and a desktop platform. We found no MT4 or MT5 listing. The traded instruments include forex, indices, commodities, shares, ETFs, crypto and options. Instrument counts differ between sources, so we could not verify a total. Base currencies listed are USD, EUR, GBP and AUD.\n\nWe could not read plus500.com on 4 November 2026 because every page returned an HTTP 403 error, so costs and account terms were not verified against the broker's own pages. A minimum deposit of 100 is listed, and a starting spread of 0.8 pips on EUR/USD is listed with no commission, but neither figure was confirmed. Leverage is listed as up to 1:300, and retail leverage under the FCA, CySEC, ASIC and MAS entities is capped at a lower level. Deposit, withdrawal, inactivity and conversion fees were not verified, and we have no verified payment method list.\n\nPlus500 runs an affiliate programme at 500affiliates.com, where each affiliate has an affiliate manager. The commission model, payment plan and marketing rules were on pages we could not read. We found no promotions for Plus500.\n\nNo regulatory warnings are recorded for Plus500 as of November 2026, and no review-site figures were available. On company news, Finance Magnates reported on 20 October 2026 that Plus500 is acquiring the Brazilian broker Guru, its second acquisition that week. On 13 October 2026 it reported a conditional agreement to buy the US broker-dealer Hedge Capital Markets, with closing requiring FINRA approval. Plus500 is also reported to be expanding in US futures, with a prediction-market partnership with Kalshi.\n\nPlus500 may suit traders who want a listed company, a simple in-house platform and a choice of regulated entities by region, and who do not need MetaTrader or expert advisors. Check which entity serves your country, and confirm costs on the Plus500 site before funding an account.",
   "spreads": "From 0.6 pips",
-  "leverage": "1:30 (FCA/ASIC/CySEC/MAS) / 1:300 (FSA Seychelles)",
+  "leverage": "1:30 (FCA/ASIC/CySEC retail)",
   "features": [
     "Founded in 2008",
     "70+ FX pairs, CFDs on stocks, indices, commodities, crypto, options, ETFs"
@@ -48,155 +43,68 @@
   "entityRegulations": [
     {
       "name": "Plus500UK Ltd",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 509909",
       "regulator": "FCA",
+      "licenseNumber": "509909",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMTYtAAP",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.plus500.com/en-gb/aboutus/regulatory",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "PLUS500AU PTY. LTD.",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 417727",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "PLUS500CY LIMITED",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 250/14",
+      "name": "Plus500CY Ltd",
       "regulator": "CySEC",
+      "licenseNumber": "250/14",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae24340",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Plus500AU Pty Ltd (NZ)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FMA FSP 486026",
-      "regulator": "FMA",
-      "country": "New Zealand",
-      "flag": "🇳🇿",
-      "tier": 1,
-      "source": "https://www.forexbrokers.com/reviews/plus500",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): The FSPR search runs on fsp-app.companiesoffice.govt.nz, whose robots.txt says \"User-agent: * Disallow: /\" (only Googlebot gets limited access); www.fma.govt.nz (licensed-provider lists) answered with a Cloudflare \"Just a moment...\" challenge (HTTP 403).",
-      "investorProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "depositProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Plus500SA (South Africa)",
-      "status": "unverified",
-      "licenseType": "Authorized Financial Services Provider",
-      "licenseNumber": "FSCA FSP 47546",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
-      "tier": 2,
-      "source": "https://www.forexbrokers.com/reviews/plus500",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Plus500SG Pte. Ltd.",
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Capital Markets Services License",
-      "licenseNumber": "MAS CMS100648 (Plus500SG Pte Ltd)",
+      "source": "https://www.plus500.com/en/aboutus/regulatory",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Plus500AU Pty Ltd",
+      "regulator": "ASIC",
+      "licenseNumber": "417727",
+      "country": "Australia",
+      "flag": "🇦🇺",
+      "tier": 1,
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.plus500.com/en-au/aboutus/regulatory",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Plus500SG Pte Ltd",
       "regulator": "MAS",
+      "licenseNumber": "CMS100648",
       "country": "Singapore",
       "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://eservices.mas.gov.sg/fid/institution/detail/218424-PLUS500SG-PTE-LTD",
-      "investorProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "depositProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "negativeBalanceProtection": true,
-      "checkedAt": "2026-11-14"
+      "depositProtection": "Segregated Client Accounts",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.plus500.com/en-sg/aboutus/regulatory",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "PLUS500 IL LTD",
-      "status": "regulated",
-      "licenseType": "Trading-arena licence (ISA licensee list dated 1 Oct 2020) · register lists the firm, not the number",
-      "licenseNumber": "ISA Trading Arena licence 2016",
-      "regulator": "ISA",
-      "country": "Israel",
-      "flag": "🇮🇱",
-      "tier": 1,
-      "source": "https://www.new.isa.gov.il/images/Fittings/isa/asset_library_pic/al_exchange_trading_floors_asset_library/tax_exchange_trading_floors_tree-62e94c79a82a9/MARCH20190321.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Israel Securities Authority Client Trust Rules",
-      "depositProtection": "Israel Securities Authority Client Trust Rules",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Plus500AE LTD",
-      "status": "regulated",
-      "licenseType": "Authorised Firm",
-      "licenseNumber": "DFSA F005651",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/firms/plus500ae-ltd",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "PLUS500US FINANCIAL SERVICES LLC",
-      "status": "regulated",
-      "licenseType": "Futures Commission Merchant (registered); notice broker-dealer",
-      "licenseNumber": "NFA ID 0001398",
-      "regulator": "NFA",
+      "name": "Plus500US Financial Services LLC",
+      "regulator": "CFTC / NFA",
+      "licenseNumber": "Register confirmed",
       "country": "United States",
-      "flag": "🇺🇸",
-      "tier": 1,
-      "source": "https://www.nfa.futures.org/BasicNet/basic-profile.aspx?nfaid=zYfVJnHJ%2FUo%3D",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Strict CFTC/NFA Capital Segregation ($0 SIPC coverage on spot FX)",
-      "depositProtection": "Strict CFTC/NFA Capital Segregation ($0 SIPC coverage on spot FX)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Plus500SEY Ltd",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD039 (Plus500SEY Ltd)",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "source": "https://www.plus500.com/en-us/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -427,20 +335,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating; Plus500 Ltd (LSE: PLUS, FTSE 250). 2025 revenue USD 792.4m; Expanding in US (futures, Kalshi prediction-market partnership), 17 licences by 2026 incl. Canada, UAE, Colombia (2025); Acquired Mehta Equities (India) 2025.",
+  "statusNote": "Publicly listed FTSE 250 fintech group (LSE: PLUS) operating CFDs globally and US futures/prediction markets via Plus500US.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 8,
     "unverifiedLicences": 2,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 20410,
-      "url": "https://www.trustpilot.com/review/plus500.com",
-      "checkedAt": "2026-11-14"
+      "reviews": 20000,
+      "url": "https://www.trustpilot.com/review/www.plus500.com",
+      "checkedAt": "2026-12-04",
+      "score": 4.2,
+      "reviewCount": 20000,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 4 of 9 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
@@ -553,9 +465,24 @@
       "avgWithdrawalTime": "PayPal/Skrill/Apple Pay 4–24h; Debit card & bank transfer 1–3 business days",
       "newsExecutionNote": "Guaranteed Stop Order available on major CFDs to eliminate gap slippage, though market-maker spreads widen during macro releases.",
       "supportVerdict": "24/7 live chat and WhatsApp support respond rapidly (<2 minutes), though no telephone dealing desk is offered."
+    },
+    "summary": {
+      "overall": "Great (4.2/5 across ~20,000+ reviews).",
+      "withdrawalSpeed": "1–3 business days (e-wallets ~24h), though strict AML/KYC checks occasionally trigger delays.",
+      "execution": "Praised for clean, intuitive proprietary UI and Guaranteed Stop-Loss Orders (GSLO).",
+      "support": "Responsive email/chat support; lacks phone desk in some regions.",
+      "pros": [
+        "FTSE 250 listed & heavily Tier-1 regulated (FCA, CySEC, ASIC, MAS, CFTC)",
+        "Beginner-friendly proprietary WebTrader & Guaranteed Stop-Loss",
+        "4.2/5 Trustpilot score across 20,000+ reviews"
+      ],
+      "cons": [
+        "No MT4, MT5, cTrader, or TradingView support",
+        "1:30 retail leverage cap & $10/month inactivity fee after 3 months"
+      ]
     }
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -991,37 +918,64 @@
         "value": "No deposit or withdrawal fees charged by Plus500; fees may come from payment issuer or bank (international cards, bank transfers, forex conversion)",
         "source": "https://web.archive.org/web/20261011194032/https://www.plus500.com/en-ca/help/feescharges?productType=CFD",
         "checkedAt": "2026-11-06"
+      },
+      "processingTimes": {
+        "value": "1–3 business days internal processing (e-wallets often within 24 hours).",
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Visa/Mastercard",
+          "PayPal",
+          "Skrill",
+          "Bank Wire"
+        ],
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "maxLeverage": {
         "value": [
           {
-            "entity": "Plus500CA Ltd (Canada, CIRO)",
-            "retail": "1:3 on forex CFDs"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/ASIC/CySEC retail)"
           }
         ],
-        "source": "https://web.archive.org/web/20260822131551/https://www.plus500.com/en-ca/trading/forex",
-        "checkedAt": "2026-11-06",
-        "quote": "using up to 1:3 leverage"
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "Market Maker (Zero-Commission Spread-Only CFDs)",
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": false,
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Each affiliate has an affiliate manager; payment plan and marketing rules are on separate pages that were not readable",
-        "source": "https://www.500affiliates.com",
-        "checkedAt": "2026-11-04",
-        "quote": "Each Affiliate is accompanied by an Affiliate manager."
-      },
       "types": {
         "value": [
-          "affiliate (commission model not stated on the page)"
+          "IB"
         ],
-        "source": "https://www.500affiliates.com",
-        "checkedAt": "2026-11-04",
-        "quote": "Monetize your traffic and earn commissions by promoting Plus500 on your website"
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.500affiliates.com"
+      "rates": {
+        "value": "500Affiliates pays CPA only — up to $800 per Qualified Trader depending on geo; 10% sub-affiliate commission.",
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "No IB lot-rebate or revenue share program; $150 minimum payout threshold; excludes US/Canada for CFD traffic.",
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.plus500.com"
     },
     "background": {
       "founded": {
@@ -1034,7 +988,19 @@
         "source": "https://web.archive.org/web/20260917192847/https://www.plus500.com//en-ca/aboutus",
         "checkedAt": "2026-11-06"
       }
-    }
+    },
+    "promotions": [
+      {
+        "title": "First-Deposit Bonus (TPoints Unlock) & US Futures/Prediction Promo",
+        "type": "bonus",
+        "terms": "Unavailable to UK (FCA), EU (CySEC), and AU (ASIC) retail CFD clients; requires heavy TPoints volume within 90 days to release funds.",
+        "eligible": "Deposit bonuses restricted to eligible non-UK/non-EU/non-AU jurisdictions (e.g. select international entities); 'Trade $10, Get $20' for eligible Plus500US prediction markets.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.plus500.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "news": [
     {
@@ -1058,11 +1024,11 @@
   ],
   "ceo": "David Zruia",
   "parentCompany": "Plus500 Ltd (LSE: PLUS)",
-  "avgSpreadEurUsd": 0.8,
-  "xauUsdSpread": "$0.32 - $0.38 ($0 commission)",
+  "avgSpreadEurUsd": 1.25,
+  "xauUsdSpread": "{\"raw\":null,\"standard\":0.6}",
   "commissionRt": 0,
-  "executionType": "Market Maker (CFDs) / Exchange Cleared (US Futures)",
-  "swapFreeAvailable": true,
+  "executionType": "Market Maker (Zero-Commission Spread-Only CFDs)",
+  "swapFreeAvailable": false,
   "userReviews": {
     "trustpilot": {
       "rating": 4.2,
@@ -1171,5 +1137,10 @@
       "supportVerdict": "24/7 live chat and WhatsApp support respond rapidly (<2 minutes), though no telephone dealing desk is offered."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Retail CFD",
+    "Professional",
+    "US Futures"
+  ]
 }

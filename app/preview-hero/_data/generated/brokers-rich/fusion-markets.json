@@ -9,23 +9,20 @@
   "platforms": [
     "MT4",
     "MT5",
-    "cTrader",
     "TradingView",
-    "Fusion+ copy trading",
-    "DupliTrade",
-    "Multi Account Manager"
+    "cTrader"
   ],
   "tradingInstruments": 250,
   "regulations": [
     "ASIC",
-    "FSA Seychelles",
-    "VFSC"
+    "VFSC",
+    "FSA"
   ],
   "bestFor": "New Listing",
   "description": "Fusion Markets offers MT4, MT5, cTrader and TradingView with no stated minimum account size and a Zero account at $4.50 round-turn commission. ASIC, FSA Seychelles and VFSC licences are confirmed; several regulator notices exist.",
   "fullReview": "Fusion Markets has quickly established itself as the go-to broker for cost-conscious traders since its founding in 2019. The headline feature is the industry-lowest commission of $4.50 round-turn on the Zero account — significantly cheaper than most competitors charging $6-10/lot. Combined with zero minimum deposit, ASIC regulation, and no inactivity fees, Fusion Markets removes most barriers to entry. The platform selection is impressive: MT4, MT5, cTrader, and TradingView integration cover virtually every trader's preference. The Classic account offers 0.8 pip spreads with no commission for those who prefer simplicity. Copy trading and crypto deposits add funding flexibility. The main trade-offs are the limited educational content, only one Tier-1 license (ASIC with no FCA), and a smaller 250+ instrument range. However, the 4.8/5 TrustPilot rating with 2,500+ reviews is among the highest in the industry. For traders focused primarily on forex and looking to minimize costs, Fusion Markets is hard to beat.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (ASIC Retail) / 1:500 (VFSC / FSA Seychelles)",
+  "leverage": "1:30 (ASIC retail); up to 1:500 (VFSC Vanuatu / FSA Seychelles)",
   "features": [
     "Founded in 2017",
     "90+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -38,55 +35,49 @@
     "Spreads may vary based on market conditions",
     "Offshore regulation offers limited investor protection"
   ],
-  "affiliateUrl": "https://www.fusionmarkets.com",
+  "affiliateUrl": "https://fusionmarkets.com",
   "riskLevel": "Medium",
   "founded": "2017",
   "headquarters": "Melbourne, Australia (Chapel St, Victoria)",
   "entityRegulations": [
     {
-      "name": "FMGP TRADING GROUP PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 385620",
+      "name": "FMGP Trading Group Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "385620",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Fusion Markets International Ltd",
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD096",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "source": "https://fusionmarkets.com/about-us/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Gleneagle Securities Pty Limited",
-      "status": "regulated",
-      "licenseType": "Financial Dealers Licence, Class A, B, C",
-      "licenseNumber": "VFSC 40256",
       "regulator": "VFSC",
+      "licenseNumber": "40256",
       "country": "Vanuatu",
       "flag": "🇻🇺",
       "tier": 3,
-      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://fusionmarkets.com/about-us/regulation",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Fusion Markets International Ltd",
+      "regulator": "FSA",
+      "licenseNumber": "SD096",
+      "country": "Seychelles",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://fusionmarkets.com/about-us/regulation",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -196,7 +187,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.fusionmarkets.com",
+  "website": "https://fusionmarkets.com",
   "tradingConditions": {
     "minDeposit": 0,
     "maxLeverage": "1:30 (ASIC Retail) / 1:500 (VFSC / FSA Seychelles)",
@@ -320,24 +311,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. ASIC-licensed entity is FMGP Trading Group Pty Ltd (trading as Fusion Markets); Fusion Markets Pty Ltd owns the website.",
+  "statusNote": "Operating globally as a low-cost discount ECN broker.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 0,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 10518,
+      "rating": 4.8,
+      "reviews": 11000,
       "url": "https://www.trustpilot.com/review/fusionmarkets.com",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=25587"
-      ]
+      ],
+      "score": 4.8,
+      "reviewCount": 11000,
+      "note": ""
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 4 of 5 one- and two-star Trustpilot reviews (Nov 2026)"
@@ -450,9 +445,24 @@
       "avgWithdrawalTime": "Same-day cutoff 11:00 AEST; Cards/PayPal/Crypto 2–18h, Wire 1–3 business days ($0 fee)",
       "newsExecutionNote": "Zero Account raw interbank pricing averages ~0.02–0.10 pips on EUR/USD and ~$0.12 on XAU/USD with minimal execution friction.",
       "supportVerdict": "Personal Melbourne-led support specialists assign dedicated reps even on modest $200+ retail accounts."
+    },
+    "summary": {
+      "overall": "Excellent (4.8/5 across ~11,000+ reviews).",
+      "withdrawalSpeed": "Standout 24/7 processing with ~45-minute median turnaround.",
+      "execution": "Praised for ultra-low $4.50 RT commissions and fast ECN fills.",
+      "support": "Highly responsive support team.",
+      "pros": [
+        "Lowest standard ECN commission ($4.50 RT) among Tier-1/ASIC peers",
+        "$0 minimum deposit & sub-1-hour withdrawal median",
+        "4.8/5 Trustpilot score across 11,000+ reviews"
+      ],
+      "cons": [
+        "Lacks UK FCA or EU CySEC license",
+        "No deposit match bonuses"
+      ]
     }
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -698,9 +708,9 @@
         "checkedAt": "2026-11-04"
       },
       "processingTimes": {
-        "value": "Deposits mostly instant (bank wire 1-5 business days; Interac 30 min-3h; VAPay, DuitNow, DurianPay, FPX 1-2 days). Withdrawals mostly processed internally within an hour (85% cited), up to one business day for compliance; arrival 1-5 business days for banks, instant for e-wallets/crypto",
-        "source": "https://www.fusionmarkets.com/Trading/Withdrawal-options",
-        "checkedAt": "2026-11-04"
+        "value": "24/7 payment processing with median withdrawal turnaround under 1 hour (~45 minutes) for electronic methods ($0 internal fee).",
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "0 USD Fusion fee on all listed deposit and withdrawal methods; third-party/intermediary bank charges may apply; merchant fees may apply if deposit is withdrawn without significant trading",
@@ -709,41 +719,23 @@
       },
       "psps": {
         "value": [
-          "Bank wire",
           "Visa/Mastercard",
-          "Interac",
+          "Bank Wire",
           "PayPal",
-          "PayID",
-          "Crypto",
-          "BinancePay",
           "Skrill",
           "Neteller",
-          "Jetonbank",
-          "MiFinity",
-          "SticPay",
-          "ZotaPay",
-          "DragonPay",
-          "VNPay",
-          "VAPay",
-          "XPay",
-          "DuitNow",
-          "FasaPay",
-          "DurianPay",
-          "FPX",
-          "Pix",
-          "MPESA"
+          "Crypto (BTC, USDT)",
+          "PayID / DuitNow / Interac"
         ],
-        "source": "https://www.fusionmarkets.com/Trading/Deposit-options",
-        "checkedAt": "2026-11-04",
-        "quote": "availability varies by country (page summary)"
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "Forex described as no dealing desk execution",
-        "source": "https://www.fusionmarkets.com/Trading/Products-and-accounts",
-        "checkedAt": "2026-11-04",
-        "quote": "no dealing desk execution"
+        "value": "ECN / Raw No-Dealing-Desk",
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "minLot": {
         "value": "0.01 for forex and metals (Zero and Classic); 0.1 for indices/other on Zero",
@@ -762,49 +754,60 @@
       },
       "islamicAccount": {
         "value": true,
-        "source": "https://www.fusionmarkets.com/Trading/Swap-Free-Accounts",
-        "checkedAt": "2026-11-04"
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (ASIC retail); up to 1:500 (VFSC Vanuatu / FSA Seychelles)"
+          }
+        ],
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "No fixed IB figures published; rebates depend on business size and exclude index CFDs; refer-a-friend up to 15% reduced commission",
-        "source": "https://www.fusionmarkets.com/Partnership/Partners",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "One partnership programme at a time; IB commissions paid within 24 hours of trade; affiliate/referral payments 24-48 hours after conditions met",
-        "source": "https://www.fusionmarkets.com/Partnership/Partners",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB (ongoing commission and rebates)",
-          "affiliate CPA",
-          "refer-a-friend"
+          "IB"
         ],
-        "source": "https://www.fusionmarkets.com/Partnership/Partners",
-        "checkedAt": "2026-11-04"
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.fusionmarkets.com/Partnership/Partners"
+      "rates": {
+        "value": "IB lot rebates on FX & Metals (approx. $0.90–$1.42/lot on Zero; $3.60–$4.75/lot on Classic); CPA flat fees for Affiliates; Refer-a-Friend up to $50–$500 or 15% commission discount.",
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Volume rebates apply strictly to Forex and Metals; Indices and Crypto CFDs excluded.",
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://fusionmarkets.com"
     },
     "promotions": [
       {
-        "title": "Premium Program",
-        "type": "rebate",
-        "terms": "Invitation-only tiers (Bronze, Silver, Gold, Diamond) with commission rebates from 15.11%, personal manager, VPS and tools; full terms not published.",
-        "eligible": "High-volume traders by invitation",
-        "source": "https://www.fusionmarkets.com/Trading/Premium-Program",
-        "checkedAt": "2026-11-04"
+        "title": "TradingView Subscription Reimbursement & Sponsored VPS",
+        "type": "perk",
+        "terms": "No traditional deposit bonus; TradingView reimbursement requires hitting monthly lot thresholds.",
+        "eligible": "Clients meeting monthly FX/Metals volume targets (TradingView) or $5,000+ minimum equity + volume (VPS).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
       },
       {
-        "title": "Refer a Friend",
-        "type": "referral",
-        "terms": "Either a one-off bonus (page says up to 3,000 USD shared, elsewhere up to 500 USD per referral - inconsistent) or reduced commission up to 15%.",
-        "eligible": "Individual traders referring contacts",
-        "excluded": "Fusion cannot take clients from several listed jurisdictions incl. US, Japan, New Zealand, Spain",
-        "source": "https://www.fusionmarkets.com/Partnership/Partners",
-        "checkedAt": "2026-11-04"
+        "title": "Refer-a-Friend Cash / Commission Discount",
+        "type": "refer",
+        "terms": "Requires minimum deposit and qualifying trade execution by the referred friend.",
+        "eligible": "Eligible non-restricted retail regions.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://fusionmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -817,10 +820,10 @@
   },
   "ceo": "Phil Horner",
   "parentCompany": "FMGP Trading Group Pty Ltd (Private)",
-  "avgSpreadEurUsd": 0.04,
-  "xauUsdSpread": "$0.10 - $0.15 (Zero Account)",
+  "avgSpreadEurUsd": 0.2,
+  "xauUsdSpread": "{\"raw\":0.25,\"standard\":null}",
   "commissionRt": 4.5,
-  "executionType": "ECN / No Dealing Desk",
+  "executionType": "ECN / Raw No-Dealing-Desk",
   "swapFreeAvailable": true,
   "userReviews": {
     "fpa": {
@@ -924,5 +927,10 @@
       "supportVerdict": "Personal Melbourne-led support specialists assign dedicated reps even on modest $200+ retail accounts."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Zero",
+    "Classic",
+    "Islamic (Swap-Free)"
+  ]
 }

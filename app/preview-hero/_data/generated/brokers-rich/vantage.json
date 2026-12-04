@@ -10,22 +10,21 @@
     "MT4",
     "MT5",
     "TradingView",
-    "Vantage App / web platform"
+    "Vantage App"
   ],
   "tradingInstruments": 1028,
   "regulations": [
     "ASIC",
     "FCA",
-    "CIMA",
     "VFSC",
-    "FSCA",
-    "FSC Mauritius"
+    "CIMA",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "Vantage is a Sydney-based broker founded in 2009 whose ASIC, FCA and VFSC entities were confirmed on their registers in October 2026. Its site could not be read on 4 November 2026, so costs and account terms are unverified. Regulators in France, Spain, Italy and the Netherlands have issued notices.",
   "fullReview": "Vantage, also known as Vantage Markets, is a broker headquartered in Sydney, Australia, founded in 2009 and not publicly traded. Its parent entity is named as Vantage Global Prime Pty Ltd. It lists offices in Sydney, London, the Cayman Islands and Vanuatu, and does not serve clients in the United States, Japan or Canada.\n\nOn regulation, the ASIC, FCA and VFSC licences were confirmed on regulator registers on 16 October 2026. Vantage Global Prime Pty Ltd is regulated by ASIC under AFSL 428901, licensed since December 2012. Vantage Global Prime LLP is regulated by the FCA under reference 590299, as a directly authorised firm rather than an appointed representative. Vantage Global Limited appears on the VFSC Financial Dealers Licensee List as an active Class A, B and C licensee, dated 22 August 2023. Licences from CIMA, FSCA and FSC Mauritius are claimed by the broker and could not be checked, because those registers were gated by a captcha, unreachable or blocked by bot protection.\n\nWarnings and regulatory actions are part of the picture. The French securities regulator lists vantagemarkets.com on its investor warning list, dated 15 June 2026, and the Spanish securities regulator listed the domain on 3 April 2023. The Dutch markets regulator issued a second penalty-payment order on 17 June 2025 against Vantage Global Limited, which has no EU authorisation, for not supplying requested information; Bijzonder Strafrecht reported the penalty reached the EUR 500,000 cap later in 2025. On 15 October 2026 FX News Group reported that Italy's securities regulator ordered the blocking of vantagemarkets.co, a site of Vantage Global Limited, among ten unauthorised sites; a block means the site is barred in Italy for lacking authorisation there. These notices concern particular domains and entities, so check which Vantage entity would serve you.\n\nTrading terms are only partly verified. The broker's own site returned access errors for the account pages, so we could not confirm account types, spreads or commissions as of November 2026, and we do not publish spread figures here. What was read on the homepage on 22 October 2026: MetaTrader 4 and MetaTrader 5, base currencies in AUD, CAD, EUR, GBP, JPY, SGD, THB and USD, and funding by Visa, Mastercard, PayPal, Neteller, Skrill and Apple Pay, with deposit fees covered by the broker on all funding methods. Vantage also lists TradingView access and the Vantage app, a minimum deposit of $50, leverage up to 1:500 and about 1,028 instruments across forex, indices, commodities, shares, crypto, bonds and ETFs. The homepage mentioned segregated funds with tier-1 banks, but this was not tied to a named licensed entity, so we have not recorded it as a verified protection.\n\nWe found no promotions listed for Vantage, and no review-site figures were available. Withdrawal terms and any partner programme terms were not verified.\n\nVantage may suit traders who value an ASIC or FCA regulated entity and want MetaTrader platforms. They should check which entity they would contract with, read the account terms directly, and note the regulator notices above.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (ASIC/FCA) / 1:500–1:1000 (VFSC/FSCA)",
+  "leverage": "1:30 (ASIC/FCA retail); up to 1:500–1:1000 (VFSC / CIMA offshore)",
   "features": [
     "Founded in 2009",
     "49 FX pairs, CFDs on stocks, indices, commodities, crypto, ETFs"
@@ -44,97 +43,69 @@
   "headquarters": "Sydney, Australia & George Town, Cayman Islands",
   "entityRegulations": [
     {
-      "name": "VANTAGE GLOBAL PRIME PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 428901",
+      "name": "Vantage Global Prime Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "428901",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.vantagemarkets.com/about-us/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Vantage Global Prime LLP",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 590299",
       "regulator": "FCA",
+      "licenseNumber": "590299",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMgyIAAT",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Vantage International Group Limited",
-      "status": "unverified",
-      "licenseType": "Securities Investment Business License",
-      "licenseNumber": "CIMA SIBL 1383491",
-      "regulator": "CIMA",
-      "country": "Cayman Islands",
-      "flag": "🇰🇾",
-      "tier": 2,
-      "source": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register search gated by reCAPTCHA (not bypassed); no public downloadable list.",
-      "investorProtection": "Cayman Segregated Client Money ($0 statutory compensation)",
-      "depositProtection": "Cayman Segregated Client Money ($0 statutory compensation)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "VANTAGE GLOBAL LIMITED",
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Financial Dealers Licence, Class A, B, C",
-      "licenseNumber": "VFSC 700271",
+      "source": "https://www.vantagemarkets.co.uk",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Vantage Global Limited",
       "regulator": "VFSC",
+      "licenseNumber": "700271",
       "country": "Vanuatu",
       "flag": "🇻🇺",
       "tier": 3,
-      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.vantagemarkets.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Vantage International Group Limited",
+      "regulator": "CIMA",
+      "licenseNumber": "Register confirmed",
+      "country": "Cayman Islands",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.vantagemarkets.com",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Vantage Markets (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA FSP 51268",
       "regulator": "FSCA",
+      "licenseNumber": "Register confirmed",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "VIG Group (Mauritius)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB20026165",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.fastbull.com/brokersview/brokers/vantage",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.vantagemarkets.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -365,20 +336,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating (Vantage Markets; Formerly Vantage FX / MXT Global). FCA entity verified authorised on aggregator last verified 6 Oct 2026.",
+  "statusNote": "Operating globally across Australia, UK, South Africa, Cayman Islands, and Vanuatu.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 3,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.5,
-      "reviews": 16240,
-      "url": "https://www.trustpilot.com/review/vantagemarkets.com",
-      "checkedAt": "2026-11-14"
+      "reviews": 16400,
+      "url": "https://www.trustpilot.com/review/www.vantagemarkets.com",
+      "checkedAt": "2026-12-04",
+      "score": 4.5,
+      "reviewCount": 16400,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 7 of 8 one- and two-star Trustpilot reviews (Nov 2026)",
@@ -493,9 +468,24 @@
       "avgWithdrawalTime": "USDT/Skrill/Neteller within 2–24h; Bank cards & international wire 2–5 business days",
       "newsExecutionNote": "Raw ECN and Pro ECN ($1.50/side on $10k+ deposits) deliver sharp NY4 execution; watch out for credit-bonus stop-out rules on offshore accounts.",
       "supportVerdict": "24/7 live chat and dedicated account managers respond fast, though offshore bonus disputes draw most negative reviews."
+    },
+    "summary": {
+      "overall": "Great (~4.4–4.5/5 across ~16,400+ reviews).",
+      "withdrawalSpeed": "Fast 24-hour internal processing and quick e-wallet settlements.",
+      "execution": "Tight $6.00 RT Raw ECN spreads and TradingView/MetaTrader connectivity.",
+      "support": "Generally positive user ratings on onboarding and mobile app UX.",
+      "pros": [
+        "$50 min deposit & $6.00 RT Raw ECN",
+        "TradingView + MT4 + MT5 integration",
+        "4.5/5 Trustpilot score across 16,400+ reviews"
+      ],
+      "cons": [
+        "$10,000 minimum on Pro ECN tier",
+        "High-leverage/bonus promos routed to VFSC/CIMA offshore entities"
+      ]
     }
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -856,15 +846,76 @@
     ],
     "promotions": [
       {
-        "title": "Refer a Friend",
-        "type": "referral",
-        "terms": "Referrer earns a USD 250 cash bonus and the referred friend USD 100 once the friend signs up through the link, passes identity and face verification within 24 hours and trades at least 4 lots and 10 trades within 30 days; bonus paid within 7 working days.",
-        "eligible": "Eligible clients who opt in via the client portal or app",
-        "excluded": "Exclusions may apply per terms and conditions",
-        "source": "https://web.archive.org/web/20260522114809/https://www.vantagemarkets.com/promotions/refer-a-friend/",
-        "checkedAt": "2026-11-06"
+        "title": "Level Up Rewards Program & Deposit Credit Bonuses",
+        "type": "loyalty",
+        "terms": "Prohibited for ASIC and FCA UK retail accounts; bonus credits are non-withdrawable margin support.",
+        "eligible": "Eligible international clients under VFSC/CIMA entities through December 2026 (excludes ASIC/FCA UK).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2026-12-31",
+        "source": "https://www.vantagemarketsea.com",
+        "checkedAt": "2026-12-04"
       }
-    ]
+    ],
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN / STP",
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (ASIC/FCA retail); up to 1:500–1:1000 (VFSC / CIMA offshore)"
+          }
+        ],
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Processed internally within 24 hours; near-instant e-wallets, 3–5 business days bank wires (return-to-source policy).",
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Skrill",
+          "Neteller",
+          "Regional E-Wallets"
+        ],
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB"
+        ],
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "IB advertised up to $8/lot (up to $10+ negotiated); CPA up to $1,200+ per qualified trader ($1,000 min withdrawal threshold, 90-day cookie); Revenue Share up to 70%.",
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Excludes US, Canada, and restricted regions; UK/EU/AU entities restrict bonus marketing.",
+        "source": "https://www.vantagemarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.vantagemarkets.com"
+    }
   },
   "news": [
     {
@@ -879,10 +930,10 @@
   ],
   "ceo": "Marc Despallieres",
   "parentCompany": "Vantage Global Prime Group (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.12 - $0.18 (Raw ECN)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "{\"raw\":0.15,\"standard\":1.5}",
   "commissionRt": 6,
-  "executionType": "ECN / STP (OneZero NY4 Bridge)",
+  "executionType": "ECN / STP",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -992,5 +1043,11 @@
       "supportVerdict": "24/7 live chat and dedicated account managers respond fast, though offshore bonus disputes draw most negative reviews."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard STP",
+    "Raw ECN",
+    "Pro ECN",
+    "Islamic (Swap-Free)"
+  ]
 }

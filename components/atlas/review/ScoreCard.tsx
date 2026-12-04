@@ -22,6 +22,7 @@ export type ScoreCardProps = {
   costPerLot: number | null;
   spreadPips: number | null;
   cashbackPerLot: number | null;
+  cashbackAccount?: string | null;
   /** True when the page has a spread or fee table even without an all-in figure. */
   hasFeeTable?: boolean;
   checkedOn?: string | null;
@@ -82,7 +83,7 @@ export default function ScoreCard(p: ScoreCardProps) {
         <Tile
           label="Cashback"
           value={p.cashbackPerLot !== null ? `$${p.cashbackPerLot.toFixed(2)}` : 'None'}
-          sub={p.cashbackPerLot !== null ? 'Per lot, indicative' : 'Not offered here'}
+          sub={p.cashbackPerLot !== null ? `${p.cashbackAccount ? `${p.cashbackAccount} · ` : ''}Per lot, indicative` : 'Not offered here'}
         />
       </dl>
     </section>

@@ -5,20 +5,20 @@
   "logo": "/logos/blackwell-global.png",
   "rating": 7.5,
   "reviews": "New",
-  "minDeposit": 100,
+  "minDeposit": 0,
   "platforms": [
+    "MT4",
     "MT5"
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "SCB",
     "FCA",
-    "FSC Mauritius"
+    "SCB"
   ],
   "bestFor": "New Listing",
   "description": "Blackwell Global is a broker. Its licence from SCB is confirmed on the regulator's register. It also states licences from FCA and FSC Mauritius, which we have not confirmed on a register. It offers MetaTrader 5, WebTrader and Blackwell Invest (social trading app).",
   "spreads": "From 1.0 pips",
-  "leverage": "200:1",
+  "leverage": "1:30 retail (UK FCA); up to 1:200-1:400 (Bahamas SCB)",
   "features": [
     "Founded in 2010",
     "50+ FX pairs, CFDs on indices, commodities"
@@ -31,7 +31,7 @@
   "cons": [
     "Spreads may vary based on market conditions"
   ],
-  "affiliateUrl": "https://www.blackwellglobal.com",
+  "affiliateUrl": "https://www.blackwellglobal.com/en",
   "riskLevel": "Medium",
   "founded": "2010",
   "headquarters": "Bahamas",
@@ -180,14 +180,17 @@
     "regulators": "SCB, FCA, FSC Mauritius"
   },
   "operationalStatus": "operating",
-  "statusNote": "Operating multi-regulated forex/CFD broker site. The Bahamas entity Blackwell Global Investments Limited holds SCB certificate SIA-F215.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Operating. UK FCA-regulated entity (687576) and Bahamas SCB international entity (SIA-F215). Note: Legacy Cyprus CySEC 159/11 was voluntarily surrendered.",
+  "lastVerified": "2026-12-04",
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.2,
-      "reviews": 41,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/blackwellglobal.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4.2,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -296,7 +299,8 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "4.2/5 across 41 reviews. Positive reviews highlight attentive account managers and 24-48h withdrawals; occasional complaints cite KYC delays and FCA vs offshore entity confusion."
   },
   "companyRecords": [
     {
@@ -333,11 +337,75 @@
         "source": "https://www.blackwellglobal.com/en",
         "checkedAt": "2026-11-04"
       }
-    }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (UK FCA); up to 1:200-1:400 (Bahamas SCB)"
+          }
+        ],
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Processed internally within 24 hours; 1-5 business days total ($5 min withdrawal, $0 internal fee)",
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Visa/Mastercard",
+          "Bank Wire",
+          "Skrill",
+          "Neteller"
+        ],
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate",
+          "MAM/PAMM",
+          "Multi-tier"
+        ],
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Custom multi-tier volume rebates (no public fixed rate table)",
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Dedicated IB managers and back-office tracking portal; FCA UK retail restrictions apply to UK branch",
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.blackwellglobal.com/en"
+    },
+    "promotions": [
+      {
+        "title": "$100 Welcome Bonus (Offshore SCB Entity Periodic Campaigns)",
+        "type": "promotion",
+        "terms": "Periodic welcome/deposit bonus campaigns available exclusively via Bahamas SCB international entity",
+        "eligible": "Non-UK international clients onboarded under SCB (SIA-F215); prohibited for UK FCA clients",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.blackwellglobal.com/en",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 1,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "avgSpreadEurUsd": 1.2,
+  "xauUsdSpread": "From 0.0-0.2 pips (ECN/Raw); ~0.8-1.2 pips (Standard)",
   "commissionRt": 0,
   "executionType": "Market Maker / STP",
   "swapFreeAvailable": false,
@@ -443,5 +511,57 @@
       "Unhelpful or unresponsive support: 3 of 6 one- and two-star Trustpilot reviews (Jan 2021 – May 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "accountTypes": [
+    "Standard",
+    "ECN / Raw",
+    "MAM/PAMM",
+    "Islamic Swap-Free"
+  ],
+  "entityRegulations": [
+    {
+      "name": "Blackwell Global Investments (UK) Limited",
+      "regulator": "FCA",
+      "licenseNumber": "687576",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.blackwellglobal.com/en",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Blackwell Global Investments Limited",
+      "regulator": "SCB",
+      "licenseNumber": "SIA-F215",
+      "country": "The Bahamas (International)",
+      "flag": "🇧🇸",
+      "tier": 2,
+      "depositProtection": "SCB Client Asset Segregation",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.blackwellglobal.com/en",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Blackwell Global (Cyprus)",
+      "regulator": "CySEC",
+      "licenseNumber": "159/11",
+      "country": "Cyprus",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "lapsed",
+      "source": "https://www.blackwellglobal.com/en",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Voluntarily surrendered"
+    }
+  ]
 }

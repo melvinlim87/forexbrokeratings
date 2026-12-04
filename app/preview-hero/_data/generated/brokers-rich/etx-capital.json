@@ -47,7 +47,7 @@
     "mergedAt": "2026-04-15T12:42:16.520Z",
     "mergeOpCount": 1
   },
-  "operationalStatus": "ceased",
+  "operationalStatus": "defunct",
   "disclaimer": "DEFUNCT: Ceased operations in March 2023. Brand rebranded to OvalX (also defunct). Accounts transferred to Capital.com.",
   "licenses": [
     {
@@ -102,7 +102,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
-  "website": "https://www.etxcapital.com",
+  "website": "https://etxcapital.com",
   "tradingConditions": {
     "minDeposit": 100,
     "maxLeverage": "Up to 1:200",
@@ -178,21 +178,29 @@
     }
   ],
   "licenseNumbers": [],
-  "regulatoryWarnings": [],
+  "regulatoryWarnings": [
+    {
+      "issuer": "FCA (UK) / Companies House",
+      "date": "2026-05-09",
+      "summary": "Monecor (London) Limited (FCA FRN 124721, Companies House 00851820), operator of ETX Capital and OvalX, entered MVL in Sep 2023 after transferring clients to Capital.com and was officially dissolved on 9 May 2026. FCA register shows No longer authorised.",
+      "source": null
+    }
+  ],
   "stateStatus": "ceased",
-  "statusNote": "Rebranded OvalX (2022). OvalX agreed on 8 Feb 2023 for Capital.com to onboard its clients; Trading stopped about 17 Mar 2023 per FastBull. Etxcapital.com now 301-redirects to Capital.com's OvalX press release. Monecor (London) Limited (FCA 124721, Companies House 00851820) was dissolved on 9 May 2026.",
+  "statusNote": "Confirmed defunct: Monecor (London) Limited dissolved 2026-05-09 and no longer FCA authorised.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 0,
     "unverifiedLicences": 0,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "defunct"
   },
   "quickStats": {
     "platforms": "MT4, ETX TraderPro",
     "leverage": "1:30"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

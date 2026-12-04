@@ -1,0 +1,199 @@
+{
+  "name": "ZXCM (ZX Capital Markets)",
+  "slug": "zxcm",
+  "type": "broker",
+  "logo": "/logos/zxcm.png",
+  "rating": 7.3,
+  "reviews": "New 2024–2026",
+  "minDeposit": 100,
+  "platforms": [
+    "MT5",
+    "ZXCM Social Trader App"
+  ],
+  "accountTypes": [
+    "Pro",
+    "ECN",
+    "Islamic",
+    "VIP"
+  ],
+  "regulations": [
+    "FSA Seychelles",
+    "Saint Lucia IBC Registry"
+  ],
+  "entityRegulations": [
+    {
+      "name": "ZX Capital Markets Ltd",
+      "regulator": "FSA Seychelles",
+      "licenseNumber": "SD214",
+      "country": "Seychelles",
+      "flag": "🇸🇨",
+      "tier": 3,
+      "status": "regulated",
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": true,
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Reg. No: 8437654-1"
+    },
+    {
+      "name": "ZX Capital Markets Ltd",
+      "regulator": "Saint Lucia IBC Registry",
+      "licenseNumber": "2023-00378",
+      "country": "",
+      "flag": "🏛️",
+      "tier": 2,
+      "status": "regulated",
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "bestFor": "Traders evaluating newly FSA Seychelles licensed 2025 entrant with MT5 / ZXCM Social Trader App",
+  "description": "Seychelles FSA Securities Dealer licence SD214 (2025 sequential block between SD192 May 2024 and SD231 Oct 2025), paired with Saint Lucia entity 2023-00378.",
+  "spreads": "1.0 pip (Pro), 0.2 pips (ECN), 1.2 pips (Islamic), 0.0 pips (VIP)",
+  "leverage": "1:500",
+  "avgSpreadEurUsd": 1,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://zxcm.com",
+  "affiliateUrl": "https://zxcm.com",
+  "founded": "2025",
+  "newLicenceYear": "2025",
+  "headquarters": "Seychelles",
+  "operationalStatus": "operating",
+  "statusNote": "Seychelles FSA Securities Dealer licence SD214 (2025 sequential block between SD192 May 2024 and SD231 Oct 2025), paired with Saint Lucia entity 2023-00378.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 2
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2025 Licence (FSA Seychelles)",
+    "MT5",
+    "ZXCM Social Trader App",
+    "Min. Deposit $100"
+  ],
+  "pros": [
+    "Newly licensed in 2025 (FSA Seychelles, Saint Lucia IBC Registry)",
+    "Supports MT5, ZXCM Social Trader App",
+    "Accessible $100 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "ZXCM Social Trader App"
+        ],
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "Pro",
+          "ECN",
+          "Islamic",
+          "VIP"
+        ],
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$100",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Channels",
+          "Electronic Payment Options",
+          "Crypto Wallets (segregated client funds)"
+        ],
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "1 pips",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "$0 (Pro / Islamic), $7 per lot (ECN), negotiable (VIP)",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500"
+          }
+        ],
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Active IB and affiliate structures with regional IB contests; exact commission rates not publicly published",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://zxcm.com"
+    },
+    "background": {
+      "founded": {
+        "value": "2025",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "Seychelles",
+        "source": "https://zxcm.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": null,
+      "reviews": null,
+      "notes": "Active Trustpilot profile averaging around ~4.0/5 stars with positive comments on fast execution; aggregators like WikiFX note offshore regulatory risk.",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

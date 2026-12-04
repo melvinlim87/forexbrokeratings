@@ -135,7 +135,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.bdswiss.com",
+  "website": "https://dashboard.bdswiss.com/",
   "tradingConditions": {
     "minDeposit": 100,
     "maxLeverage": "Up to 1:500 (FSA); 1:30 (CySEC)",
@@ -252,6 +252,18 @@
       "issuer": "FinTelegram (not a regulator)",
       "summary": "Alleges CySEC-regulated BDSwiss onboards EU clients to offshore entities; also reports BDSwiss was 'banned by FCA in 2021' (FCA warning) - unverified.",
       "source": "https://fintelegram.com/attention-cysec-regulated-bdswiss-continues-its-illegal-offshore-onboarding-in-europe/"
+    },
+    {
+      "issuer": "CySEC (Cyprus)",
+      "date": "2025-05-09",
+      "summary": "Following a EUR 100,000 CySEC fine (2023), BDSwiss Holding Ltd renamed to Viverno Markets Ltd, was suspended in Oct 2024, had its CySEC CIF licence withdrawn on 9 May 2025 for 6+ months inactivity, and lost ICF membership in Sep 2025.",
+      "source": null
+    },
+    {
+      "issuer": "OSC (Ontario, Canada) / Bank of Russia",
+      "date": "2026-12-04",
+      "summary": "OSC issued an investor alert against km.bdswiss.com and Bank of Russia blacklisted the domain as an illegal market participant.",
+      "source": "https://www.securities-administrators.ca/investor-alerts/bds/"
     }
   ],
   "reviewFlag": {
@@ -270,14 +282,15 @@
     }
   ],
   "stateStatus": "active",
-  "operationalStatus": "operating",
-  "statusNote": "Appears to be operating, but regulatory footprint is disputed: bdswiss.com now redirects to km.bdswiss.com then dashboard.bdswiss.com (offshore/Comoros-style site). FinTelegram reports BDSwiss left the EU/CySEC and now relies on FSA Seychelles and FSC Mauritius; FXEmpire still lists CySEC. CySEC status unverified. Low confidence overall.",
+  "operationalStatus": "no-new-clients",
+  "statusNote": "CySEC licence (Viverno Markets Ltd) revoked May 2025; public onboarding halted in mid-2026 with bdswiss.com redirecting to dashboard.bdswiss.com; severe withdrawal complaints and OSC/Bank of Russia warnings.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 2,
     "corrections": 5,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "no-new-clients"
   },
   "userReviewsData": {
     "trustpilot": {
@@ -401,7 +414,7 @@
     "regulators": "FSA Seychelles, FSC Mauritius, FSCA",
     "leverage": "1:30 (CySEC, if still active)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

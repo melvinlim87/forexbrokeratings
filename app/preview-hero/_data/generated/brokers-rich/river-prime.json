@@ -1,0 +1,206 @@
+{
+  "name": "River Prime",
+  "slug": "river-prime",
+  "type": "broker",
+  "logo": "/logos/river-prime.png",
+  "rating": 7.6,
+  "reviews": "Single-digit",
+  "minDeposit": 20,
+  "platforms": [
+    "MT5"
+  ],
+  "accountTypes": [
+    "Pro",
+    "Prime",
+    "Premium",
+    "VIP"
+  ],
+  "regulations": [
+    "CySEC",
+    "FSC Mauritius",
+    "Labuan FSA"
+  ],
+  "entityRegulations": [
+    {
+      "name": "River Prime Europe Ltd",
+      "regulator": "CySEC",
+      "licenseNumber": "451/24",
+      "country": "Cyprus",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "status": "regulated",
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "source": "https://riverprime.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "CIF (STP Forex Execution)"
+    },
+    {
+      "name": "River Prime Ltd (Mauritius)",
+      "regulator": "FSC Mauritius",
+      "licenseNumber": "GB23201885",
+      "country": "Mauritius",
+      "flag": "🇲🇺",
+      "tier": 3,
+      "status": "regulated",
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "source": "https://riverprime.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Securities Trading License"
+    },
+    {
+      "name": "River Prime (Labuan)",
+      "regulator": "Labuan FSA",
+      "licenseNumber": "MB/19/0039",
+      "country": "Malaysia (Labuan)",
+      "flag": "🇲🇾",
+      "tier": 2,
+      "status": "regulated",
+      "depositProtection": "Segregated Accounts",
+      "negativeBalanceProtection": false,
+      "source": "https://riverprime.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Money Broking"
+    }
+  ],
+  "bestFor": "Traders evaluating newly CySEC licensed 2024 entrant with MT5",
+  "description": "River Prime is a 2024 newly licensed retail FX/CFD broker (CySEC, FSC Mauritius, Labuan FSA) operating on https://riverprime.com.",
+  "spreads": "From 0.0 pips (VIP) / 1.0 pip (Prime/Premium) / 1.2 pips (Pro)",
+  "leverage": "1:30 retail (CySEC EU); up to 1:400 (international)",
+  "avgSpreadEurUsd": 0,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://riverprime.com",
+  "affiliateUrl": "https://riverprime.com",
+  "founded": "2015",
+  "newLicenceYear": "2024",
+  "headquarters": "Cyprus",
+  "operationalStatus": "operating",
+  "statusNote": "Licensed in 2024 under CySEC, FSC Mauritius, Labuan FSA.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 3
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2024 Licence (CySEC)",
+    "MT5",
+    "Min. Deposit $20"
+  ],
+  "pros": [
+    "Newly licensed in 2024 (CySEC, FSC Mauritius, Labuan FSA)",
+    "Supports MT5",
+    "Accessible $20 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "Pro",
+          "Prime",
+          "Premium",
+          "VIP"
+        ],
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$20",
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Cards"
+        ],
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "0 pips",
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "$0 (Pro/VIP); $6/lot (Prime); $3/lot (Premium)",
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (CySEC EU); up to 1:400 (international)"
+          }
+        ],
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://riverprime.com/partnerships",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "IB rebates up to ~$32/lot max plus monthly bonuses; referral cashback via riverprime.com/referral",
+        "source": "https://riverprime.com/partnerships",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://riverprime.com/partnerships",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://riverprime.com/partnerships"
+    },
+    "background": {
+      "founded": {
+        "value": "2015",
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "Cyprus",
+        "source": "https://riverprime.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 3,
+      "reviews": null,
+      "notes": "Very sparse Trustpilot feedback; mixed compliance notes across offshore/multi-jurisdiction entities",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "name": "GVD Markets",
+  "slug": "gvd-markets",
+  "type": "broker",
+  "logo": "/logos/gvd-markets.png",
+  "rating": 6.4,
+  "reviews": "New 2024–2026",
+  "minDeposit": 25,
+  "platforms": [
+    "MT4",
+    "MT5"
+  ],
+  "accountTypes": [
+    "Cent",
+    "Standard",
+    "ECN",
+    "Pro"
+  ],
+  "regulations": [
+    "FSA Seychelles",
+    "MISA"
+  ],
+  "entityRegulations": [
+    {
+      "name": "GVD Prime Capital Limited",
+      "regulator": "FSA Seychelles",
+      "licenseNumber": "SD210",
+      "country": "Seychelles",
+      "flag": "🇸🇨",
+      "tier": 3,
+      "status": "regulated",
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": true,
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "GVD Markets offshore entity",
+      "regulator": "MISA",
+      "licenseNumber": "Claimed",
+      "country": "Comoros (Mwali)",
+      "flag": "🇰🇲",
+      "tier": 3,
+      "status": "claimed",
+      "depositProtection": "Unverified island authority (BCC dispute)",
+      "negativeBalanceProtection": false,
+      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "bestFor": "International traders checking new 2025 FSA Seychelles licensed broker conditions",
+  "description": "Seychelles FSA Securities Dealer licence SD210 granted to GVD Prime Capital Limited (2025 sequential block between SD192 in May 2024 and SD231 in Oct 2025); group also references gvdmarkets.sc, Mauritius FSC, MISA Comoros, and CySEC (GVD Korimcy Ltd) entities.",
+  "spreads": "From 0.0 pips (ECN/Pro)",
+  "leverage": "1:2000 (offshore accounts)",
+  "avgSpreadEurUsd": 0,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://www.gvdmarkets.com",
+  "affiliateUrl": "https://www.gvdmarkets.com",
+  "founded": "2025",
+  "newLicenceYear": "2025",
+  "headquarters": "Seychelles",
+  "operationalStatus": "operating",
+  "statusNote": "Seychelles FSA Securities Dealer licence SD210 granted to GVD Prime Capital Limited (2025 sequential block between SD192 in May 2024 and SD231 in Oct 2025); group also references gvdmarkets.sc, Mauritius FSC, MISA Comoros, and CySEC (GVD Korimcy Ltd) entities.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 1
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2025 Licence (FSA Seychelles)",
+    "MT4",
+    "MT5",
+    "Min. Deposit $25"
+  ],
+  "pros": [
+    "Newly licensed in 2025 (FSA Seychelles, MISA)",
+    "Supports MT4, MT5",
+    "Accessible $25 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant",
+    "Offshore Tier-3 regulatory oversight only — no FSCS/ICF statutory protection"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5"
+        ],
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "Cent",
+          "Standard",
+          "ECN",
+          "Pro"
+        ],
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$25",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire Transfers",
+          "Credit/Debit Cards (Visa/Mastercard)",
+          "Digital/Regional Payment Methods"
+        ],
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "0 pips",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "Zero commission on standard tiers; raw commission on ECN/Pro",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:2000 (offshore accounts)"
+          }
+        ],
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Multi-tier IB and regional partner rebate structures targeting APAC and MENA; specific rates not publicly standardized",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.gvdmarkets.com"
+    },
+    "background": {
+      "founded": {
+        "value": "2025",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "Seychelles",
+        "source": "https://www.gvdmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": null,
+      "reviews": null,
+      "notes": "Sparse/mixed Trustpilot presence across group variants; WikiFX and Myfxbook note mixed user execution feedback and offshore oversight caveats.",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

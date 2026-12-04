@@ -1,0 +1,197 @@
+{
+  "name": "TibiGlobe",
+  "slug": "tibiglobe",
+  "type": "broker",
+  "logo": "/logos/tibiglobe.png",
+  "rating": 7.3,
+  "reviews": "New 2024–2026",
+  "minDeposit": 50,
+  "platforms": [
+    "MT5"
+  ],
+  "accountTypes": [
+    "TiBi SPREAD",
+    "TiBi RAW",
+    "TiBi PRO",
+    "TiBi VIP"
+  ],
+  "regulations": [
+    "FSC Mauritius",
+    "FSCA"
+  ],
+  "entityRegulations": [
+    {
+      "name": "Tibiglobe MU",
+      "regulator": "FSC Mauritius",
+      "licenseNumber": "GB24203464",
+      "country": "Mauritius",
+      "flag": "🇲🇺",
+      "tier": 3,
+      "status": "regulated",
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "source": "https://www.fscmauritius.org/en/supervision/register-of-licensees-search-by-name",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Reg. No: 212409 GBC"
+    },
+    {
+      "name": "Tibiglobe (PTY) Ltd",
+      "regulator": "FSCA",
+      "licenseNumber": "FSP 50012",
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "status": "regulated",
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "source": "https://www.fscmauritius.org/en/supervision/register-of-licensees-search-by-name",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "bestFor": "Traders evaluating newly FSC Mauritius licensed 2024 entrant with MT5",
+  "description": "Mauritius FSC Investment Dealer licence GB24203464 acquired in late 2024 alongside South Africa FSCA FSP 50012; payment processing also uses Tibi Cashier Ltd (Cyprus).",
+  "spreads": "From 1.4 pips (TiBi SPREAD); from 0.0 pips (TiBi RAW / PRO / VIP)",
+  "leverage": "1:500",
+  "avgSpreadEurUsd": 1.4,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://www.tibiglobe.com",
+  "affiliateUrl": "https://www.tibiglobe.com",
+  "founded": "2024",
+  "newLicenceYear": "2024",
+  "headquarters": "Mauritius",
+  "operationalStatus": "operating",
+  "statusNote": "Mauritius FSC Investment Dealer licence GB24203464 acquired in late 2024 alongside South Africa FSCA FSP 50012; payment processing also uses Tibi Cashier Ltd (Cyprus).",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 2
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2024 Licence (FSC Mauritius)",
+    "MT5",
+    "Min. Deposit $50"
+  ],
+  "pros": [
+    "Newly licensed in 2024 (FSC Mauritius, FSCA)",
+    "Supports MT5",
+    "Accessible $50 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "TiBi SPREAD",
+          "TiBi RAW",
+          "TiBi PRO",
+          "TiBi VIP"
+        ],
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$50",
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Credit/Debit Cards",
+          "Electronic Payment Gateways",
+          "Multi-currency (USD, EUR, ZAR)"
+        ],
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "1.4 pips",
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "$0 on TiBi SPREAD; $3-$6 per side ($6-$12 round-turn) on TiBi RAW; $3/lot per side on TiBi VIP",
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500"
+          }
+        ],
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://www.tibiglobe.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Up to 40% revenue share",
+        "source": "https://www.tibiglobe.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://www.tibiglobe.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.tibiglobe.com/partners"
+    },
+    "background": {
+      "founded": {
+        "value": "2024",
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "Mauritius",
+        "source": "https://www.tibiglobe.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": null,
+      "reviews": null,
+      "notes": "Mixed-to-positive initial retail feedback on Trustpilot and Myfxbook praising fast MT5 execution, $50 entry, and multi-currency support; reviewers note absence of Tier-1 FCA/ASIC oversight.",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

@@ -451,7 +451,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.titanfx.com",
+  "website": "https://titanfx.com",
   "tradingConditions": {
     "minDeposit": 200,
     "maxLeverage": "Up to 1:2000",
@@ -477,16 +477,23 @@
       "kind": "unauthorised",
       "domain": "titanfx.com",
       "fromWarningList": true
+    },
+    {
+      "issuer": "VFSC / Mauritius FSC / FSA Seychelles / BVI FSC",
+      "date": "2026-12-04",
+      "summary": "Operates exclusively under offshore licences: Titan FX Limited (VFSC 40313), Titan Markets (Mauritius FSC GB20026097), Goliath Trading Limited (Seychelles FSA SD138), and Atlantic Markets Limited (BVI FSC SIBA/L/23/1124). No Tier-1 licence; historically noted on Japan FSA unlicensed offshore lists.",
+      "source": null
     }
   ],
   "operationalStatus": "operating",
-  "statusNote": "Operating offshore broker. Official legal page lists only Titan FX Limited (Vanuatu, company no. 40313, 'regulated by VFSC'). No ASIC licence exists/claimed.",
+  "statusNote": "Active multi-jurisdiction offshore broker (HTTP 200) without Tier-1 regulation.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 1,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "quickStats": {
     "regulators": "VFSC, FSC Mauritius",
@@ -494,7 +501,7 @@
     "instruments": "330+",
     "leverage": "1:2000 headline / 1:1000 (inconsistent on site)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

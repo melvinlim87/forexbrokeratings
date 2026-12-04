@@ -7,6 +7,7 @@ import { GuideView, faqJsonLd } from '../_components/GuideView';
 import { absoluteUrl } from '@/lib/site.mjs';
 import { ORG_ID, SITE_ID } from '@/lib/seo';
 import RelatedLinks from '@/components/seo/RelatedLinks';
+import ArticleReadingProgress from '@/components/atlas/ArticleReadingProgress';
 import { landingData } from '@/lib/landing.mjs';
 import { guideLinks } from '@/lib/seo-links';
 
@@ -45,6 +46,7 @@ export default function LearnGuidePage({ params }: { params: { slug: string } })
   };
   return (
     <>
+      <ArticleReadingProgress />
       <JsonLd data={faq ? [article, faq] : [article]} />
       <GuideView guide={g} />
       <RelatedLinks title="Put this into practice" groups={guideLinks(g.slug, g.topic, landingData())} />

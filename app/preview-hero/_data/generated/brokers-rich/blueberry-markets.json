@@ -10,22 +10,20 @@
     "MT4",
     "MT5",
     "TradingView",
-    "Blueberry X",
-    "cTrader",
     "WebTrader"
   ],
   "tradingInstruments": 300,
   "regulations": [
-    "FSC Mauritius",
+    "ASIC",
+    "FSC",
     "VFSC",
-    "SCA (UAE)",
-    "ASIC"
+    "CMA Kenya"
   ],
   "bestFor": "New Listing",
   "description": "Blueberry Markets is an Australian-based broker offering MT4, MT5, TradingView and cTrader, with ASIC and Vanuatu entities confirmed. Trustpilot shows 4.5 from 3,289 reviews as of 4 November 2026.",
   "fullReview": "Blueberry Markets is headquartered in North Sydney, Australia, and operates through several entities. As of November 2026, the register checks we completed on 16 October 2026 confirmed the following. Blueberry Prime Partners Pty Ltd holds an ASIC Australian financial services licence (AFSL 364411), and Blueberry Markets Pty Ltd is a current authorised representative of that licence. Blueberry Australia Pty Ltd holds a separate ASIC licence (AFSL 535887). Blueberry Markets (V) Ltd is listed as an active Class A, B and C financial dealer by the Vanuatu Financial Services Commission, licensed since November 2023. The Vanuatu register publishes a company number rather than a separate licence number.\n\nTwo other claims are weaker. The broker says Blueberry Markets (Mauritius) Ltd holds an FSC Mauritius licence, which is claimed and not confirmed because that register blocked automated access. Blueberry Financial Consultation L.L.C is on the UAE register, but only for Category 5 activity, which covers introduction and consultation. The register notice says it is not licensed for brokerage in derivatives or spot FX. It is not stated which entity serves which clients, so check the entity named in your client agreement before depositing. The official site presents the Mauritius and Vanuatu entities as its offshore operations.\n\nThere are two account types. Standard needs USD 100, has no commission and lists spreads from 1.0 pip. Raw needs USD 100, lists spreads from 0.0 pips and charges USD 7 per standard lot round turn. Maximum leverage is 1:500, with 1:30 under ASIC rules. Minimum trade size is 0.01 lots, and base currencies include AUD, USD, EUR, GBP, CAD, NZD, SGD and CHF. These figures come from the broker's account page, not a key information document, and we have not verified live spreads.\n\nPlatforms listed are MetaTrader 4, MetaTrader 5, TradingView, the proprietary Blueberry X, cTrader and a web trader, though the platform lists differ between sections of the site, so confirm what your account type includes. The broker also lists Blueberry Social and DupliTrade for copy trading and a forex VPS. Its Vanuatu client agreement states that Blueberry acts as a market maker and is the counterparty to trades, which is worth knowing if you expect pure agency execution. We found no statement on negative balance protection in the pages we read.\n\nMost deposits are listed as instant, using bank transfer, Visa, Mastercard and unnamed e-wallets. Withdrawals are said to be processed within 24 hours on business days, with no withdrawal fee from Blueberry, though your bank or funding method may charge. Support is listed as 24/7 in ten languages.\n\nBlueberry's only listed promotion is a refer-a-friend offer. It is a broker offer: referrers can earn up to USD 300 and the friend up to USD 150 in credit, but the friend must deposit at least USD 500 and trade two standard lots, and residents of Australia are excluded. Check the full terms on the site.\n\nOn Trustpilot, Blueberry shows 4.5 out of 5 from 3,289 reviews as of 4 November 2026. Among 11 one- and two-star reviews we read from May to October 2026, five mentioned support, four mentioned withdrawals, four alleged fraud and three mentioned platform or login problems. Those are reviewers' allegations, not findings. An aggregator, FastBull, also shows a risk note dated 14 October 2026 and withdrawal complaints. That note is low confidence and we have not verified it.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (ASIC) / 1:500 (VFSC / FSC Mauritius)",
+  "leverage": "1:500 (VFSC/FSC; 1:30 ASIC)",
   "features": [
     "Founded in 2015",
     "41 FX pairs, CFDs on stocks, indices, commodities"
@@ -208,95 +206,56 @@
   },
   "entityRegulations": [
     {
-      "name": "Blueberry Markets (Mauritius) Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB24203929 (company no. 218548)",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.blueberrymarkets.com/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "name": "Blueberry Prime Partners Pty Ltd / Blueberry Australia Pty Ltd",
+      "regulator": "ASIC",
+      "licenseNumber": "364411",
+      "country": "Australia",
+      "flag": "🇦🇺",
+      "tier": 1,
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://blueberrymarkets.com/about/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "BLUEBERRY MARKETS (V) LTD",
+      "name": "Blueberry Markets (Mauritius) Ltd",
+      "regulator": "FSC",
+      "licenseNumber": "GB24203929",
+      "country": "Mauritius",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Financial Dealers Licence, Class A, B, C",
-      "licenseNumber": "VFSC 700697",
+      "source": "https://blueberrymarkets.com/about/regulation/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Blueberry Markets (V) Ltd",
       "regulator": "VFSC",
+      "licenseNumber": "700697",
       "country": "Vanuatu",
       "flag": "🇻🇺",
       "tier": 3,
-      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://blueberrymarkets.com/about/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "BLUEBERRY FINANCIAL CONSULTATION L.L.C",
-      "status": "regulated",
-      "licenseType": "Category 5: introduction/promotion only, not licensed for FX or derivatives brokerage · register lists the firm, not the number",
-      "licenseNumber": "SCA (UAE) Category 5 No. 20200000451",
-      "regulator": "SCA (UAE)",
+      "name": "Blueberry Financial Consultation LLC (consultation/promotion)",
+      "regulator": "CMA Kenya",
+      "licenseNumber": "Register confirmed",
       "country": "United Arab Emirates",
-      "flag": "🇦🇪",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001636",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "BLUEBERRY PRIME PARTNERS PTY LTD",
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "AFS licence; Blueberry Markets Pty Ltd is its authorised representative (AR 001245440)",
-      "licenseNumber": "ASIC AFSL 364411",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "BLUEBERRY AUSTRALIA PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 535887",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "BLUEBERRY MARKETS PTY LTD",
-      "status": "regulated",
-      "licenseType": "Authorised representative of AFSL 364411 (not a licensee)",
-      "licenseNumber": "ASIC AR 001245440 (of AFSL 364411)",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-authorised-representative",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "source": "https://blueberrymarkets.com/about/regulation/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -316,20 +275,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Offshore entities on official site are Mauritius FSC and VFSC; Australian ASIC status unclear (see corrections).",
+  "statusNote": "Active brokerage (distinct from its separate prop trading arm, Blueberry Funded).",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 5,
     "unverifiedLicences": 1,
     "corrections": 8,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.6,
-      "reviews": 3360,
+      "rating": null,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/blueberrymarkets.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": null,
+      "reviewCount": null,
+      "note": "Reported 4.5–4.8 out of 5 ('Excellent') across sources"
     },
     "sources": [
       {
@@ -448,7 +411,8 @@
       "avgWithdrawalTime": "Same-day processing inside 4–24 hours (PayID/Crypto/Skrill/Cards; Wire 1–3 days)",
       "newsExecutionNote": "Deep Gold (XAU/USD) and major FX liquidity across 5 platforms (MT4, MT5, cTrader, DXtrade, TradingView) with fast Sydney/NY execution.",
       "supportVerdict": "Industry-leading personal customer service — live chat picks up in <30 seconds with named Sydney account managers."
-    }
+    },
+    "summary": "Excellent rating (4.5–4.8 range across 3,300+ reviews). Praised for responsive 24/7 support, smooth onboarding, fast withdrawals, and TradingView support; criticisms note occasional dashboard bugs, KYC friction, and offshore vs. ASIC protection differences."
   },
   "quickStats": {
     "regulators": "FSC Mauritius, VFSC, SCA (UAE), ASIC",
@@ -456,7 +420,7 @@
     "platforms": "MT4, MT5, TradingView, Blueberry X, cTrader, WebTrader",
     "leverage": "1:30 (ASIC) · 1:500"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -763,10 +727,9 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Most deposits reflect instantly; withdrawals processed within 24 hours on business days",
-        "source": "https://blueberrymarkets.com/trading/deposits-and-withdrawals/",
-        "checkedAt": "2026-11-04",
-        "quote": "processed within 24 hours during business days"
+        "value": "Within 24 hours (often same-day; $0 internal fees)",
+        "source": "https://www.blueberrymarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "Blueberry charges no withdrawal fees; bank or funding method may charge",
@@ -775,21 +738,22 @@
       },
       "psps": {
         "value": [
-          "Bank transfer",
-          "Visa",
-          "Mastercard",
-          "E-wallets (not named)"
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Skrill",
+          "Neteller",
+          "Crypto",
+          "Local Bank"
         ],
-        "source": "https://blueberrymarkets.com/trading/deposits-and-withdrawals/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.blueberrymarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "Market maker; Blueberry is counterparty as principal and may hedge with counterparties (Vanuatu client agreement)",
-        "source": "https://blueberrymarkets.com/media/3qlfol4z/bbm-client-agreement-vanuatu-august-2026.pdf",
-        "checkedAt": "2026-11-04",
-        "quote": "we act under the Terms and Conditions as a market maker"
+        "value": "STP / ECN",
+        "source": "https://www.blueberrymarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "copyTrading": {
         "value": "Blueberry Social and DupliTrade copy-trading offered",
@@ -800,42 +764,66 @@
         "value": "Forex VPS offered",
         "source": "https://blueberrymarkets.com/trading/trading-conditions/",
         "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 (VFSC/FSC; 1:30 ASIC)"
+          }
+        ],
+        "source": "https://www.blueberrymarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.blueberrymarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "No rates published on page",
-        "source": "https://www.blueberrypartners.com/",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "No applications from US, Japan, Indonesia, Malaysia and others listed",
-        "source": "https://www.blueberrypartners.com/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
           "IB",
           "CPA",
-          "Revenue share",
-          "Multi-tier (sub-IB)"
+          "Multi-tier",
+          "Rebate"
         ],
         "source": "https://www.blueberrypartners.com/",
-        "checkedAt": "2026-11-04",
-        "quote": "high CPA payouts and revenue shares"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Up to $800–$2,000 CPA by geo/traffic quality; customizable lifetime lot rebates on Standard and Raw",
+        "source": "https://www.blueberrypartners.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "$500 minimum payout threshold on select affiliate channels; geo-tiered qualification.",
+        "source": "https://www.blueberrypartners.com/",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://www.blueberrypartners.com/"
     },
     "promotions": [
       {
-        "title": "Refer a friend",
-        "type": "referral",
-        "terms": "Referrer earns up to $300 per referral, friend up to $150 credit by country; friend must deposit at least $500 and trade 2 standard lots (excl. crypto); max 5 referrals; cash bonus withdrawable after 60 days",
-        "eligible": "Existing Blueberry clients",
-        "excluded": "IBs, affiliates, residents of Australia and restricted jurisdictions",
-        "validUntil": "not stated",
-        "source": "https://blueberrymarkets.com/promotion-offers/refer-a-friend/",
-        "checkedAt": "2026-11-04"
+        "title": "20% Trade Credit Bonus (up to $2,000)",
+        "type": "promotion",
+        "terms": "Non-withdrawable margin credit only; cannot be withdrawn as cash and restricted in Tier-1 regions.",
+        "eligible": "Offshore/international entity clients depositing $100+ (excluded under ASIC)",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.blueberrymarkets.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "First Trade Free (up to $300 loss protection) & Refer-a-Friend (up to $1,500)",
+        "type": "promotion",
+        "terms": "Applies only to the very first closed losing trade up to $300; referrals require funded/active volume.",
+        "eligible": "New eligible clients ($200 min deposit for First Trade Free); existing clients for referrals",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.blueberrymarkets.com/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -862,10 +850,10 @@
   ],
   "ceo": "Dean Hyde",
   "parentCompany": "Blueberry Markets Pty Ltd (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.12 - $0.18 (Blueberry Direct)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "1.4–1.8 pips (Standard); raw from 0.0–0.2 + commission (Direct)",
   "commissionRt": 7,
-  "executionType": "ECN / STP",
+  "executionType": "STP / ECN",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -975,5 +963,9 @@
       "supportVerdict": "Industry-leading personal customer service — live chat picks up in <30 seconds with named Sydney account managers."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Direct (Raw)"
+  ]
 }

@@ -9,19 +9,20 @@
   "platforms": [
     "MT4",
     "MT5",
-    "WebTrader"
+    "XM App"
   ],
   "tradingInstruments": 1000,
   "regulations": [
     "CySEC",
     "ASIC",
-    "FSC Belize"
+    "DFSA",
+    "FSC"
   ],
   "bestFor": "Best Low Minimum Deposit",
   "description": "XM is run by Trading Point Holdings, with entities regulated in Cyprus, Australia and Belize as of November 2026. Minimum deposit is listed at $5, with MT4 and MT5. Spreads were not verified, and regulators in other countries have issued warnings.",
   "fullReview": "XM, run by Trading Point Holdings Ltd, was founded in 2009 and is headquartered in Limassol, Cyprus, with offices in Sydney and Belize City. It offers forex, indices, commodities, stocks, crypto, metals and energies. This review is based on information verified as of November 2026.\n\nOn regulation, the picture depends on which entity a client signs with. Trading Point Of Financial Instruments Ltd is listed on the ESMA register as an active Cypriot investment firm regulated by CySEC, authorised in August 2010. The register lists the firm rather than the licence number, and CySEC's own register blocks automated access, so we could not match the claimed number 120/10 to it. TRADING.COM MARKETS PTY LTD holds Australian Financial Services Licence 443670 with ASIC, and the register shows it as a current licensee. That register lists the licence under the Trading.com name, not under xm.com, so the link to the XM brand rests on the broker's own statement. XM Global Limited holds Belize FSC licence 8557558, which the public register shows as active. Belize is an offshore jurisdiction. Most global clients are reported to be onboarded to the Belize entity, which means no deposit protection scheme applies to them. Which entity you are served by matters, so check your client agreement.\n\nOn protection, the CySEC and ASIC entities sit under European and Australian rules. An investor compensation fund of 20,000 euros is mentioned for the Cyprus entity and an AFCA limit of AU$100,000 for Australia, but these were not verified against the scheme operators. Segregation of client funds is claimed for the Cyprus entity and could not be verified for the Belize one. We found no verified statement on negative balance protection.\n\nThere are several cautions. In November 2025 Manila Bulletin reported that the Philippine SEC ordered Trading Point, XM Global and XM Philippines to stop soliciting investments because the group was not registered in the Philippines. In June 2025 Finance Magnates reported that Singapore planned to block access to XM and Octa for unlicensed operations. A 2019 IOSCO record lists XM Global Limited as not authorised by Brazil's CVM to offer investments there. Third-party review sites also note impostor sites using the XM name, so use only the official domain.\n\nOn user feedback, Trustpilot lists 3,083 reviews as of 4 November 2026, but the star rating is hidden and the page carries a consumer alert saying fake or fabricated reviews were found. Among 51 one and two-star reviews dated from September to November 2026, 22 mention unhelpful support, 21 withdrawal delays or refusals, 20 allege a scam or fraud, and 13 describe blocked accounts or cancelled profits. These are reviewer claims, not findings.\n\nOn trading terms, the listed minimum deposit is $5. Platforms listed are MT4, MT5, a web platform and a mobile app, with TradingView also mentioned. Instrument counts differ between sources, from about 1,000 to over 1,200. Maximum leverage is listed as 1:1000 for XM Global and 1:30 for the CySEC and ASIC entities. Account base currencies include USD, EUR, GBP, AUD, CHF and JPY. The execution model is described inconsistently, as market maker in one source and STP or DMA in another.\n\nCosts are the weak point. Spreads are listed from 0.6 pips, along with a Zero account with commission and some non-trading fees, but none of these figures comes from a key information document or other official document, so we treat spreads and fees as not verified. Check the current fee schedule before funding. No active promotions were found.\n\nIn short, XM offers a low entry deposit and broad instruments, and two of its three entities are regulated at tier 1 level. Weigh that against the offshore entity, the regulatory notices in other countries and the complaint themes on Trustpilot.",
   "spreads": "From 0.6 pips",
-  "leverage": "1:30 (CySEC/ASIC/DFSA) / 1:1000 (FSC Belize)",
+  "leverage": "1:1000 (FSC Belize global); 1:30 (CySEC/ASIC retail)",
   "features": [
     "1000+ Trading Instruments",
     "Spreads from 0.6 pips",
@@ -52,61 +53,68 @@
   "riskLevel": "Low",
   "founded": "2009",
   "stateStatus": "active",
-  "avgSpreadEurUsd": 0.7,
+  "avgSpreadEurUsd": 0.1,
   "commissionRt": 0,
   "licenseNumbers": [
     "CySEC 120/10",
     "ASIC AFSL 443670",
     "FSC Belize 8557558"
   ],
-  "executionType": "No-Requote Market Maker / STP",
+  "executionType": "Market Maker / No-Requote Execution",
   "parentCompany": "Trading Point of Financial Instruments Holding Ltd (Private)",
   "phone": "+357 25 029 910",
   "entityRegulations": [
     {
-      "name": "Trading Point Of Financial Instruments Ltd",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 120/10",
+      "name": "Trading Point of Financial Instruments Ltd",
       "regulator": "CySEC",
+      "licenseNumber": "120/10",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae5629",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.xm.com/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "TRADING.COM MARKETS PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 443670",
+      "name": "Trading.com Markets Pty Ltd (sister group entity)",
       "regulator": "ASIC",
+      "licenseNumber": "443670",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.xm.com/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "XM GLOBAL LIMITED",
+      "name": "Trading Point MENA Limited",
+      "regulator": "DFSA",
+      "licenseNumber": "F003484",
+      "country": "UAE (Dubai)",
+      "flag": "🇦🇪",
+      "tier": 1,
+      "depositProtection": "DFSA Client Money Rules",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Trading in Securities as Principal",
-      "licenseNumber": "FSC Belize 8557558",
-      "regulator": "FSC Belize",
+      "source": "https://www.xm.com/regulation",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "XM Global Limited",
+      "regulator": "FSC",
+      "licenseNumber": "000261/4",
       "country": "Belize",
-      "flag": "🇧🇿",
-      "tier": 3,
-      "source": "https://licensys.belizefsc.org.bz/#/publicSearch?__meta__formId=6928049e24c807681185b908&Page=1&PageSize=10&IsCurrent=true&RegistrationObjectInfo.RegistrationObjectNumber=8557558",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.xm.com/regulation",
+      "checkedAt": "2026-12-04"
     }
   ],
   "companyProfileData": {
@@ -193,14 +201,17 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 3086,
-      "url": "https://www.trustpilot.com/review/xm.com",
-      "checkedAt": "2026-11-14",
+      "rating": 1.2,
+      "reviews": 530,
+      "url": "https://www.trustpilot.com/review/www.xmglobal.com",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      ],
+      "score": 1.2,
+      "reviewCount": 530,
+      "note": "xmglobal.com Trustpilot profile shows ~1.2/5 across ~530+ reviews; separate xm.com profile shows ~3,100+ reviews with mixed sentiment."
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 25 of 51 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
@@ -319,6 +330,21 @@
       "avgWithdrawalTime": "Same-day e-wallets (1–6h); Visa/Mastercard & local bank transfers 1–3 business days",
       "newsExecutionNote": "Strict no-requote policy across 99%+ of market orders; spread-only Ultra Low accounts widen moderately during NFP/FOMC.",
       "supportVerdict": "24/7 multilingual support in 30 languages plus daily live education rooms."
+    },
+    "summary": {
+      "overall": "Poor on xmglobal.com Trustpilot (1.2/5 across ~530+ reviews); mixed across broader ~3,100+ xm.com reviews.",
+      "withdrawalSpeed": "Frequent complaints regarding extra verification requests (bank statements/source of wealth) and delayed/rejected payouts.",
+      "execution": "Fast no-requote execution praised by regular users, though arbitrage/EA disputes appear in negative reviews.",
+      "support": "24/5–24/7 live chat generally responsive on onboarding, criticized during bonus/withdrawal disputes.",
+      "pros": [
+        "$5 minimum deposit & Micro/Ultra Low accounts",
+        "Active December 2026 100% bonus ($500) & $30 no-deposit promo (non-EU/AU)",
+        "Strong daily IB payout infrastructure"
+      ],
+      "cons": [
+        "Very low Trustpilot rating on global profile (1.2/5) driven by withdrawal & bonus disputes",
+        "Wide Standard spreads (1.6 pips EUR/USD)"
+      ]
     }
   },
   "faqData": [
@@ -467,7 +493,7 @@
     "mergedAt": "2026-04-15T12:42:16.929Z",
     "mergeOpCount": 1
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "website": "https://www.xm.com",
   "headquarters": "Limassol, Cyprus",
   "founder": {
@@ -615,13 +641,14 @@
     }
   ],
   "operationalStatus": "operating",
-  "statusNote": "No closure evidence. Trading Point of Financial Instruments Ltd (CySEC 120/10) is on CySEC's CIF list of 04 May 2026 (licensed 05/08/2010, no status flag). Xm.com returned 403 / decompression errors, so the official legal page could not be read.",
+  "statusNote": "Operating globally under Trading Point Group; offshore global clients served via XM Global Limited (FSC Belize).",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 0,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "companyRecords": [
     {
@@ -823,10 +850,9 @@
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "Market execution at best available price; no re-quotes and no virtual dealer plug-in",
-        "source": "https://web.archive.org/web/20261019083841/https://www.xm.com/execution-policy",
-        "checkedAt": "2026-11-06",
-        "quote": "Strictly No Re-quotes and No Virtual Dealer Plug-in"
+        "value": "Market Maker / No-Requote Execution",
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
       },
       "hedging": {
         "value": true,
@@ -842,20 +868,18 @@
       },
       "islamicAccount": {
         "value": true,
-        "source": "https://web.archive.org/web/20261013040541/https://www.xm.com/account-types",
-        "checkedAt": "2026-11-06",
-        "quote": "Islamic option as standard"
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
       },
       "maxLeverage": {
         "value": [
           {
-            "entity": "Trading Point of Financial Instruments Limited (EEA, site operator)",
-            "retail": "Up to 30:1 depending on instrument"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:1000 (FSC Belize global); 1:30 (CySEC/ASIC retail)"
           }
         ],
-        "source": "https://web.archive.org/web/20261024222731/https://www.xm.com/margin-and-leverage",
-        "checkedAt": "2026-11-06",
-        "quote": "Up to 30:1 leverage available dependent on instrument"
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "background": {
@@ -879,7 +903,68 @@
           "checkedAt": "2026-11-06"
         }
       ]
-    }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Back-office processing within 24 hours; same-day e-wallets, 2–5 business days cards/bank wires ($0 broker fee; covers wire fees over $200).",
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Visa/Mastercard",
+          "Bank Wire",
+          "Skrill",
+          "Neteller",
+          "Local Online Banking",
+          "Crypto-Fiat Gateways (Binance Pay)"
+        ],
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB"
+        ],
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "CPA up to $1,000 per qualified active client; lot rebates / spread share scaling up to $80–$90/lot across exotic/high-spread tiers; 10% sub-affiliate commission + Partners Rewards cash milestones.",
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Minimum $5 payout threshold; EU/AU entities restricted on bonus-led marketing.",
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.xm.com"
+    },
+    "promotions": [
+      {
+        "title": "End-of-Year 100% Deposit Bonus (up to $500)",
+        "type": "bonus",
+        "terms": "Excluded for EU/CySEC and ASIC retail entities; bonus credit itself is non-withdrawable and removes proportionally upon withdrawal.",
+        "eligible": "New global clients under eligible non-EU/non-AU entities (Dec 1, 2026 – Jan 4, 2027).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2027-01-04",
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "$30 No Deposit Trading Bonus",
+        "type": "bonus",
+        "terms": "Only profits above the $30 credit can be withdrawn subject to minimum volume and lot rules.",
+        "eligible": "Newly verified clients in eligible global jurisdictions (excludes EU/UK/AU).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.xm.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "news": [
     {
@@ -902,7 +987,7 @@
     }
   ],
   "ceo": "Constantinos Cleanthous",
-  "xauUsdSpread": "$0.18 (Ultra Low, $0 comm) / $0.32 (Standard)",
+  "xauUsdSpread": "{\"raw\":null,\"ultraLow\":0.3,\"standard\":0.5}",
   "swapFreeAvailable": true,
   "userReviews": {
     "fpa": {
@@ -1006,5 +1091,12 @@
       "supportVerdict": "24/7 multilingual support in 30 languages plus daily live education rooms."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Micro",
+    "XM Ultra Low",
+    "XM Zero",
+    "Shares"
+  ]
 }

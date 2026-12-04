@@ -87,7 +87,10 @@ const pricedProps = props
     return { ...p, size, price: p.pricing[String(size)] };
   });
 
-const warnings = brokers.filter((b) => b.operationalStatus === 'flagged_scam').length;
+const warnings = new Set([
+  ...brokers.filter((b) => b.operationalStatus === 'flagged_scam').map((b) => b.slug),
+  ...Array.from(flagged),
+]).size;
 const pricedCount = props.filter((p) => p.pricingVerified && !p.operationalStatus).length;
 // "Up to" figure in How cashback works: the best indicative rebate per lot among operating brokers we
 // don't rate avoid or high-risk (the same pool the cashback calculator offers).

@@ -14,7 +14,7 @@ const CRM_ROOTS = [
   'C:\\Users\\melvi\\Downloads\\AI Saas CRM\\project',
 ];
 
-const CHECKED_AT = '2026-11-14';
+const CHECKED_AT = '2026-12-04';
 
 const brokersList = JSON.parse(fs.readFileSync(BROKERS_INDEX, 'utf8')).brokers || [];
 const rawProps = JSON.parse(fs.readFileSync(PROPS_INDEX, 'utf8'));

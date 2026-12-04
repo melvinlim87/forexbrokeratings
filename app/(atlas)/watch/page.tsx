@@ -6,11 +6,13 @@
 import { buildMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { AlertTriangle, ArrowLeft, ArrowUpRight, Ban, Building2, HelpCircle, FileWarning, ShieldAlert, Sparkles } from 'lucide-react';
+import { AlertTriangle, ArrowUpRight, Ban, Building2, HelpCircle, FileWarning, ShieldAlert, Sparkles } from 'lucide-react';
 import brokersData from '@/lib/brokers-data.json';
+import riskReport from '@/lib/risk-report.json';
 import siteStats from '@/lib/site-stats.json';
 import propFirmsJson from '@/app/preview-hero/_data/generated/prop-firms.json';
 import { brokerPath, firmPath } from '@/lib/routes';
+import { BrokerLogo } from '@/app/preview-hero/_components/BrokerLogo';
 
 export const metadata: Metadata = buildMetadata({
   path: '/watch/',
@@ -28,9 +30,22 @@ type P = { name: string; slug: string; operationalStatus?: string; lastVerified?
 
 const brokers = brokersData as unknown as B[];
 const props = (Object.values(propFirmsJson as Record<string, unknown>)[0] as P[]) ?? [];
+const riskBrokers = ((riskReport as unknown as { brokers: Array<{ slug: string; name: string; severity: string; one: string }> }).brokers ?? []);
+const highRiskRiskMap = new Map(
+  riskBrokers.filter((r) => r.severity === 'avoid' || r.severity === 'high-risk').map((r) => [r.slug, r]),
+);
 
 const closed = brokers.filter((b) => b.operationalStatus === 'ceased' || b.operationalStatus === 'not-found');
-const flagged = brokers.filter((b) => b.operationalStatus === 'flagged_scam');
+const flaggedMap = new Map<string, { slug: string; name: string; statusNote?: string; label: string }>();
+for (const b of brokers.filter((x) => x.operationalStatus === 'flagged_scam')) {
+  flaggedMap.set(b.slug, { slug: b.slug, name: b.name, statusNote: b.statusNote, label: 'Regulator warning' });
+}
+for (const [slug, r] of Array.from(highRiskRiskMap.entries())) {
+  if (!flaggedMap.has(slug)) {
+    flaggedMap.set(slug, { slug, name: r.name, statusNote: r.one, label: r.severity === 'avoid' ? 'Avoid' : 'High risk' });
+  }
+}
+const flagged = Array.from(flaggedMap.values());
 const changing = brokers.filter((b) => b.operationalStatus === 'acquired' || b.operationalStatus === 'rebranded' || b.notOnboarding);
 const unconfirmed = brokers.filter((b) => b.operationalStatus === 'unknown');
 const closedProps = props.filter((p) => p.operationalStatus === 'defunct' || p.operationalStatus === 'suspended');
@@ -74,17 +89,20 @@ function NameLink({ slug, name }: { slug: string; name: string }) {
   return <Link href={href} className="font-semibold hover:underline" style={{ color: 'var(--ph-text-1)' }}>{name}</Link>;
 }
 
-function FirmCard({ name, href, tone, label, note }: { name: string; href?: string; tone: string; label: string; note?: string }) {
+function FirmCard({ slug, name, href, tone, label, note }: { slug?: string; name: string; href?: string; tone: string; label: string; note?: string }) {
   const body = (
-    <div className="group h-full rounded-2xl p-4 ph-glass transition-colors hover:border-white/20" style={{ borderLeft: `3px solid ${tone}` }}>
-      <div className="mb-1 flex items-center justify-between gap-2">
-        <span className="font-semibold" style={{ color: 'var(--ph-text-1)' }}>{name}</span>
-        <span className="shrink-0 rounded-full px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider" style={{ background: `${tone}1f`, color: tone }}>{label}</span>
+    <div className="group h-full rounded-2xl p-4 ph-glass transition-all hover:border-white/25 hover:-translate-y-0.5" style={{ borderLeft: `3px solid ${tone}` }}>
+      <div className="mb-2 flex items-center justify-between gap-2.5">
+        <div className="flex min-w-0 items-center gap-2.5">
+          {slug && <BrokerLogo logo={`/logos/${slug}.png`} name={name} logoColor={tone} size={32} lazy />}
+          <span className="truncate font-semibold" style={{ color: 'var(--ph-text-1)' }}>{name}</span>
+        </div>
+        <span className="shrink-0 rounded-full px-2.5 py-0.5 text-[13px] font-semibold uppercase tracking-wider" style={{ background: `${tone}1f`, color: tone }}>{label}</span>
       </div>
-      {note && <p className="text-[13.5px] leading-relaxed" style={{ color: 'var(--ph-text-2)' }}>{note.length > 260 ? `${note.slice(0, 257)}…` : note}</p>}
+      {note && <p className="text-[13.5px] leading-relaxed" style={{ color: 'var(--ph-text-2)' }}>{note.length > 240 ? `${note.slice(0, 237)}…` : note}</p>}
       {href && (
         <span className="mt-2 inline-flex items-center gap-1 text-[13px] font-medium transition-transform group-hover:translate-x-0.5" style={{ color: 'var(--ph-cyan)' }}>
-          Read review <ArrowUpRight className="h-3.5 w-3.5" />
+          Read review &amp; evidence <ArrowUpRight className="h-3.5 w-3.5" />
         </span>
       )}
     </div>
@@ -97,10 +115,7 @@ export default function BrokerWatchPage() {
   return (
     <div className="relative isolate min-h-screen overflow-hidden">
       <div className="ph-mesh-bg" />
-      <div className="relative z-10 mx-auto max-w-[1150px] px-5 pb-24 pt-6 md:px-8">
-        <Link href="/" className="ph-focus-ring mb-8 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] ph-glass" style={{ color: 'var(--ph-text-3)' }}>
-          <ArrowLeft className="h-3.5 w-3.5" /> Home
-        </Link>
+      <div className="relative z-10 mx-auto max-w-[1150px] px-5 pb-24 pt-8 md:px-8">
 
         <header className="mb-12 max-w-3xl">
           <p className="mb-2 text-[14px]" style={{ color: 'var(--ph-text-2)' }}>
@@ -129,17 +144,17 @@ export default function BrokerWatchPage() {
         </header>
 
         <div className="flex flex-col gap-14">
-          <Section id="warnings" icon={ShieldAlert} tone={RED} title="Regulator warnings" blurb="A regulator says the firm is not authorised, or has issued a scam alert. Do not deposit." count={flagged.length}>
+          <Section id="warnings" icon={ShieldAlert} tone={RED} title="Regulator warnings & high-risk alerts" blurb="Firms flagged on a regulator warning list, unlicensed offshore warnings, or high-risk audit verdicts. Do not deposit." count={flagged.length}>
             <div className="grid gap-3 md:grid-cols-2">
-              {flagged.map((b) => <FirmCard key={b.slug} name={b.name} href={brokerPath(b.slug) ?? undefined} tone={RED} label="Warning" note={b.statusNote} />)}
+              {flagged.map((b) => <FirmCard key={b.slug} slug={b.slug} name={b.name} href={brokerPath(b.slug) ?? `/safety/#risk-${b.slug}`} tone={RED} label={b.label} note={b.statusNote} />)}
             </div>
           </Section>
 
           <Section id="closed" icon={Ban} tone={RED} title="Closed or wound down" blurb="No longer accepting or serving clients. Beware of sites still using these names." count={closed.length + closedProps.length}>
             <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
-              {closed.map((b) => <FirmCard key={b.slug} name={b.name} href={brokerPath(b.slug) ?? undefined} tone={RED} label="Closed" note={b.statusNote} />)}
+              {closed.map((b) => <FirmCard key={b.slug} slug={b.slug} name={b.name} href={brokerPath(b.slug) ?? undefined} tone={RED} label="Closed" note={b.statusNote} />)}
               {closedProps.map((p) => (
-                <FirmCard key={p.slug} name={`${p.name} (prop firm)`} href={firmPath(p.slug) ?? undefined} tone={RED} label={p.operationalStatus === 'suspended' ? 'Offline' : 'Closed'}
+                <FirmCard key={p.slug} slug={p.slug} name={`${p.name} (prop firm)`} href={firmPath(p.slug) ?? undefined} tone={RED} label={p.operationalStatus === 'suspended' ? 'Offline' : 'Closed'}
                   note={p.operationalStatus === 'suspended' ? 'Website offline and payouts unconfirmed: treat as closed until proven otherwise.' : 'This prop firm has stopped selling challenges.'} />
               ))}
             </div>
@@ -148,7 +163,7 @@ export default function BrokerWatchPage() {
           <Section id="changing" icon={Building2} tone={AMBER} title="Sold, merging, rebranded or closed to new clients" blurb="Still operating, but the company you would contract with is changing." count={changing.length}>
             <div className="grid gap-3 md:grid-cols-2">
               {changing.map((b) => (
-                <FirmCard key={b.slug} name={b.name} href={brokerPath(b.slug) ?? undefined} tone={AMBER}
+                <FirmCard key={b.slug} slug={b.slug} name={b.name} href={brokerPath(b.slug) ?? undefined} tone={AMBER}
                   label={b.notOnboarding ? 'No new clients' : b.operationalStatus === 'acquired' ? 'Acquired' : 'Rebranded'} note={b.statusNote} />
               ))}
             </div>

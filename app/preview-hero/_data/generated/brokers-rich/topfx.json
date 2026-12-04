@@ -138,7 +138,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.topfx.com",
+  "website": "https://topfx.com",
   "tradingConditions": {
     "minDeposit": 50,
     "maxLeverage": "500:1",
@@ -186,8 +186,8 @@
     "regulators": "CySEC, FSA Seychelles, FSC BVI"
   },
   "operationalStatus": "operating",
-  "statusNote": "TopFX is still operating through a CySEC-licensed Cyprus entity and TopFX Global under the Seychelles FSA, though Malaysia's SC and Japan's FSA reportedly issued warnings against it in 2026.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Operating with dual CySEC + offshore (BVI/Seychelles) footprint; flagged on SC Malaysia Investor Alert List for unlicensed local solicitation.",
+  "lastVerified": "2026-12-04",
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.4,
@@ -446,5 +446,41 @@
     },
     "commonComplaints": [],
     "checkedAt": "2026-11-14"
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "regulatoryWarnings": [
+    {
+      "issuer": "CySEC / FSA Seychelles / BVI FSC / SC Malaysia",
+      "date": "2026-12-04",
+      "summary": "EU entity TopFX Ltd holds CySEC CIF 138/11 (topfx.eu), while global/retail traffic is routed to offshore BVI/Seychelles entities (topfx.com/bvi/en, topfx.com.sc). TopFX has appeared on the Securities Commission Malaysia Investor Alert List for unlicensed local capital market activity.",
+      "source": null
+    }
+  ],
+  "enrichment": {
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "CPA",
+          "Rebate"
+        ],
+        "source": "https://topfxpartners.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "CPA Affiliate up to USD 800 per referral; IB instrument rebates published on specific products (e.g. StepX from USD 0.45/lot, VolX from USD 0.10/lot, BoomX from USD 0.20/lot) plus custom VIP tiers",
+        "source": "https://topfxpartners.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Separate CPA and volume-based IB tracks managed through topfxpartners.com and topfx.com; EU CySEC and Seychelles FSA entities apply.",
+        "source": "https://topfxpartners.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://topfxpartners.com"
+    }
   }
 }

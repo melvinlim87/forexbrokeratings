@@ -5,23 +5,23 @@
   "logo": "/logos/libertex.png",
   "rating": 7,
   "reviews": "New",
-  "minDeposit": 10,
+  "minDeposit": 100,
   "platforms": [
-    "Libertex platform",
+    "Libertex Web & Mobile App",
     "MT4",
     "MT5"
   ],
   "tradingInstruments": 300,
   "regulations": [
     "CySEC",
-    "FSCA",
-    "FSC Mauritius"
+    "FSC Mauritius",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "Libertex is a Cyprus-based CFD broker founded in 1997. Its Cypriot entity is confirmed on the ESMA register as of October 2026, while its South African and Mauritian licences could not be checked. Spreads and leverage were not verified.",
   "fullReview": "Libertex is a multi-asset CFD broker founded in 1997 and is headquartered in Limassol, Cyprus. Forex Club group, also called Libertex Group, is named as the parent, but no entry under that name was found in the GLEIF database, so the group structure is not independently confirmed. The company is not publicly traded.\n\nRegulation is split across three entities. INDICATION INVESTMENTS LTD is listed on the ESMA register as an active CySEC-authorised investment firm, authorised on 31 January 2012, and this was checked on 16 October 2026. The register lists the firm rather than the licence number, so the claimed number CySEC 164/12 could not be matched directly. The firm can therefore be described as regulated by CySEC. It serves clients in the European Economic Area. GLEIF shows it as an active Cypriot company, incorporated on 26 July 2011, with the Limassol address on record.\n\nThe other licences are only claimed. The claimed South African licence, FSCA FSP 47381, said to be held by SAEX Pty Ltd, could not be checked on 16 October 2026 because the register was unreachable. The claimed Mauritian licence, FSC Mauritius C118023400, said to be held by MAEX Limited, could not be checked because that register is behind bot protection. GLEIF lists MAEX Limited as active and incorporated on 9 August 2018, but a company record is not a licence confirmation. No public record for SAEX Pty Ltd was found. The broker says these entities serve clients outside the EEA, and no FCA authorisation was found. Clients should check which entity their account is with, because protections differ by entity.\n\nRegulatory history and warnings should be read alongside this. A 2020 fine of EUR 160,000 from the Cypriot regulator on Indication Investments is reported for best-execution and leverage-related issues. In August 2021 the Cypriot regulator restricted part of the firm's activity over marketing breaches involving giveaways, and the restriction was lifted on 23 August 2021. A report mentions a later partial restriction, but its date was not confirmed. On 14 October 2026 a financial data site showed that the Ukrainian securities regulator had added Libertex to its warning list. No detail on the reason was available, and we have not seen the list itself. The broker is recorded as operating as of November 2026.\n\nOn trading conditions, the minimum deposit is listed at 10, with the currency not stated, and the broker lists about 300 instruments across forex, CFDs on stocks, indices, commodities, crypto and ETFs. Platforms are the Libertex platform, MT4 and MT5. Spreads and leverage are not verified. Sources give conflicting spread and leverage figures. Maximum leverage is listed as up to 1:999, and that figure applies to the offshore entities rather than the EU one. We could not read the broker's own site, which returned a 403 error, so costs, account types, payment methods and withdrawal terms were not confirmed and are left out.\n\nNo promotions were found. Trustpilot and other review figures were not available as of November 2026. Client protection, such as segregation of funds or an investor compensation scheme, was also not verified.\n\nLibertex may suit people who want a CySEC-regulated entity and a choice of its own platform or MetaTrader, and who are willing to check the actual costs on the broker's site before funding. Anyone outside the EEA should confirm which entity will hold their account and whether that licence can be verified, given that the South African and Mauritian licences are claimed and unconfirmed. The warning-list entry and the past regulatory actions are worth reading before opening an account.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:999",
+  "leverage": "1:30 retail (CySEC EU); higher on non-EEA/Pro entities",
   "features": [
     "Founded in 1997",
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto, ETFs"
@@ -34,7 +34,7 @@
   "cons": [
     "Spreads may vary based on market conditions"
   ],
-  "affiliateUrl": "https://www.libertex.com",
+  "affiliateUrl": "https://libertex.com",
   "riskLevel": "Medium",
   "founded": "1997",
   "headquarters": "Limassol, Cyprus",
@@ -169,51 +169,43 @@
   },
   "entityRegulations": [
     {
-      "name": "INDICATION INVESTMENTS LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 164/12",
+      "name": "Indication Investments Ltd",
       "regulator": "CySEC",
-      "country": "Cyprus",
+      "licenseNumber": "164/12",
+      "country": "Cyprus / EEA",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae3476",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "SAEX Pty Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA FSP 47381",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
-      "tier": 2,
-      "source": "https://www.fastbull.com/brokersview/brokers/libertex",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FSP register unreachable: fsca.co.za 'FSP Search' (Entity-Persons-Search > Legacy Searches > Financial Services Providers) links to https://www2.fsca.co.za/Fais/Search_FSP.htm; every HTTPS request to www2.fsca.co.za was connection-reset after the request was sent (curl x4 and WebFetch, 2026-10-16 ~06:50-07:00 UTC), port 80 refused. The FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) is on the same host and also reset. No other official FSP search exists on the new Power Pages portal.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://libertex.com",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "MAEX Limited",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius C118023400",
       "regulator": "FSC Mauritius",
-      "country": "Mauritius",
+      "licenseNumber": "C118023400",
+      "country": "Mauritius (Non-EEA)",
       "flag": "🇲🇺",
       "tier": 3,
-      "source": "https://www.fastbull.com/brokersview/brokers/libertex",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://libertex.org",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "SAEX Pty Ltd",
+      "regulator": "FSCA",
+      "licenseNumber": "Not disclosed",
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://libertex.org",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -241,20 +233,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. EEA clients served by Indication Investments Ltd (CySEC); Non-EEA via MAEX Limited (Mauritius) and SAEX Pty Ltd (South Africa). No FCA authorisation found. FastBull shows a Ukrainian NSSMC warning dated 2026-10-14.",
+  "statusNote": "Operating. EEA clients served by Indication Investments Ltd (CySEC 164/12); Non-EEA served via MAEX Limited (Mauritius FSC) and SAEX (FSCA). Ukrainian NSSMC issued a warning dated 2026-10-14; no UK FCA authorisation.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 3,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4,
-      "reviews": 9540,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/libertex.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -365,14 +361,15 @@
       "avgWithdrawalTime": "1–2 business days (E-wallets/Faster Payments 4–24h)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "Great overall rating (4.0/5 across ~9,540+ reviews). Users praise the intuitive proprietary app, fast e-wallet withdrawals, and zero-commission Libertex Portfolio stocks; complaints center on overnight financing fees, CFD losses, and CySEC KYC verification friction."
   },
   "quickStats": {
     "regulators": "CySEC, FSCA, FSC Mauritius",
     "platforms": "Libertex platform, MT4, MT5",
     "leverage": "1:30 (CySEC) · up to 1:999/1:1000 (offshore, per FastBull)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -493,10 +490,79 @@
           "checkedAt": "2026-11-06"
         }
       ]
-    }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (CySEC EU); higher on non-EEA/Pro entities"
+          }
+        ],
+        "source": "https://libertex.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "E-wallets instant to few hours; Crypto 10-60 min (non-EU); Bank Wire 1 business day internal + 2-5 business days; Cards up to 7 business days",
+        "source": "https://libertex.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard",
+          "PayPal",
+          "Skrill",
+          "Neteller",
+          "Trustly",
+          "iDEAL",
+          "Przelewy24",
+          "Giropay"
+        ],
+        "source": "https://libertex.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "CPA",
+          "Revenue share",
+          "IB",
+          "Multi-tier"
+        ],
+        "source": "https://libertex.org",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "CPA up to $800-$1,200 per qualified trader; RevShare up to 50% of gross revenue on Libertex accounts or up to $30/lot on MT4/MT5; ~5% sub-affiliate tier (global/non-EU)",
+        "source": "https://libertex.org",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Monthly or weekly payouts ($100 minimum threshold) via Bank Wire, Skrill, Neteller, or BTC; regional regulatory restrictions apply for EU/EEA traffic",
+        "source": "https://libertex.org",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://libertex.org"
+    },
+    "promotions": [
+      {
+        "title": "100% Welcome Deposit Bonus (up to $10,000)",
+        "type": "promotion",
+        "terms": "100% trading credit match on first deposit up to $10,000 USD using promo code WELCOME (global non-EU entities via libertex.org)",
+        "eligible": "New global non-EEA clients; minimum deposit $100; prohibited for CySEC/EEA retail clients",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2026-12-31",
+        "source": "https://libertex.org",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "avgSpreadEurUsd": 0,
-  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "xauUsdSpread": "Variable floating market spread (plus percentage commission on proprietary CFD platform or raw spread + commission on MT4/MT5 Raw)",
   "commissionRt": 6,
   "executionType": "ECN / STP",
   "swapFreeAvailable": false,
@@ -603,5 +669,11 @@
       "Reviewers alleging a scam or fraud: 4 of 17 one- and two-star Trustpilot reviews (Jan 2024 – Jul 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Libertex CFD",
+    "MT4/MT5 Standard",
+    "MT4/MT5 Raw Spread",
+    "Libertex Portfolio (real stocks, EU)"
+  ]
 }

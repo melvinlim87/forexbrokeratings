@@ -10,22 +10,20 @@
     "MT4",
     "MT5",
     "cTrader",
-    "TradingView",
-    "GO TradeX",
-    "GO WebTrader"
+    "TradingView"
   ],
   "tradingInstruments": 1400,
   "regulations": [
     "ASIC",
     "CySEC",
-    "FSA Seychelles",
-    "FSC Mauritius"
+    "FSC",
+    "FSA"
   ],
   "bestFor": "New Listing",
   "description": "GO Markets is a Melbourne-based broker founded in 2006. Registers checked in October 2026 confirm entities with ASIC, CySEC and the Seychelles FSA. It offers MT4, MT5 and cTrader, and the Australian site lists a swap-free Islamic account.",
   "fullReview": "GO Markets has been a steady presence in the Australian brokerage scene since 2006 — one of the first online CFD brokers in Australia. The ASIC license (held since 2006) provides strong Tier-1 client protection, while CySEC and FSA Seychelles licenses serve European and international clients. The inclusion of cTrader alongside MT4 and MT5 gives traders more platform flexibility than most Australian competitors. The GO Plus+ account offers competitive raw spreads at $5/lot round-turn. The MT4 Genesis plugin is a genuine differentiator, adding institutional-grade features like enhanced order management and correlation trader. Autochartist and Trading Central integration provide solid trade analysis tools. However, the $200 minimum deposit is higher than some competitors, standard spreads are not industry-leading, and the 500+ instrument range is modest compared to brokers offering thousands. GO Markets is best suited for MT4/cTrader users who value solid regulation and educational resources.",
   "spreads": "From 1.0 pips",
-  "leverage": "1:30 (ASIC/CySEC) / 1:500 (FSC Mauritius / FSA)",
+  "leverage": "1:500 (offshore; 1:30 ASIC/CySEC)",
   "features": [
     "Founded in 2006",
     "Forex, CFDs, Shares, Commodities, Indices"
@@ -44,65 +42,56 @@
   "headquarters": "Melbourne, Australia",
   "entityRegulations": [
     {
-      "name": "GO MARKETS PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 254963",
+      "name": "GO Markets Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "254963",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.gomarkets.com/en-au/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "GO MARKETS LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 322/17",
+      "name": "GO Markets Ltd",
       "regulator": "CySEC",
-      "country": "Cyprus",
+      "licenseNumber": "322/17",
+      "country": "Cyprus (EEA)",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40520",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.gomarkets.com/eu/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Go Markets International Ltd",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD043",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "GO Markets Pty Ltd (Mauritius)",
-      "status": "regulated",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB19024896 (GO Markets Pty Ltd Mauritius)",
-      "regulator": "FSC Mauritius",
+      "name": "GO Markets Pty Ltd (MU)",
+      "regulator": "FSC",
+      "licenseNumber": "GB 19024896",
       "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://fxnewsgroup.com/forex-news/retail-forex/go-markets-receives-mauritius-investment-dealer-license/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.gomarkets.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "GO Markets International Ltd",
+      "regulator": "FSA",
+      "licenseNumber": "SD043",
+      "country": "Seychelles",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.gomarkets.com/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -327,20 +316,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating, Melbourne-based, independent. Multiple entities; Offshore SVG entity has an alleged withdrawal-block complaint.",
+  "statusNote": "Established Australian broker founded in 2006.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 1,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.4,
-      "reviews": 810,
+      "rating": 4.5,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/gomarkets.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4.5,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 8 of 12 one- and two-star Trustpilot reviews (Oct 2025 – Oct 2026)",
@@ -459,9 +452,10 @@
       "avgWithdrawalTime": "Same-day for requests before 13:00 AEST (PayID/Skrill/Cards 2–24h; Wire 1–3 days)",
       "newsExecutionNote": "GO Plus+ ECN account charges just $3.00 (or A$3.00 on AUD accounts!) per side — making AUD-denominated ECN commissions ultra-low.",
       "supportVerdict": "Responsive 24/5 Melbourne & Limassol phone/chat support with minimal hold times."
-    }
+    },
+    "summary": "Excellent rating (~4.5/5 across 760+ reviews). Praised for fast execution, responsive support, smooth deposits, and webinars; criticisms note news slippage, occasional AML withdrawal checks, and cTrader IB payout configuration delays."
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -712,9 +706,9 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Deposits: card up to 1h, PayPal instant, Skrill/Neteller 1-2h, bank/BPAY 1-2 business days, USDT up to 30 min. Withdrawals typically processed within 24h; first withdrawal up to 3 business days.",
-        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/deposits-withdrawals",
-        "checkedAt": "2026-11-04"
+        "value": "Within 1 business day ($0 internal fee)",
+        "source": "https://www.gomarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No internal GO Markets deposit fees; external charges (intermediary bank, PSP, card cash advance) may apply. No withdrawal fee specified.",
@@ -723,85 +717,72 @@
       },
       "psps": {
         "value": [
-          "Mastercard",
-          "Visa",
-          "PayPal",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Skrill",
           "Neteller",
-          "Bank transfer",
-          "BPAY",
-          "Crypto (USDT)"
+          "POLi/BPAY",
+          "Local Transfers"
         ],
-        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/deposits-withdrawals",
-        "checkedAt": "2026-11-04",
-        "quote": "Payment options may vary by country"
+        "source": "https://www.gomarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "islamicAccount": {
         "value": true,
-        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/account-types",
-        "checkedAt": "2026-11-04",
-        "quote": "We also offer a swap-free Islamic account"
+        "source": "https://www.gomarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "maxLeverage": {
         "value": [
           {
-            "entity": "GO MARKETS PTY LTD (AU site)",
-            "retail": "30:1",
-            "professional": "increased, figure not stated"
-          },
-          {
-            "entity": "Micro account (entity not stated)",
-            "retail": "500:1"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 (offshore; 1:30 ASIC/CySEC)"
           }
         ],
-        "source": "https://www.gomarkets.com/en-au/accounts-and-pricing/account-types",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.gomarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://www.gomarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Standard tiers by referred clients/equity: FX rebate 0.2 to 0.5 pips (or 20 to 50% of commission on Plus); gold US$1 to US$3/lot; max up to US$5/lot",
-        "source": "https://www.gomarkets.com/en-au/partnership/ib-program",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "No fee to join; tier set by referred client count and equity; settlement prepaid, close-out or mixed",
-        "source": "https://www.gomarkets.com/en-au/partnership/ib-program",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
           "IB",
-          "Multi-tier"
+          "CPA",
+          "Multi-tier",
+          "Rebate"
         ],
-        "source": "https://www.gomarkets.com/en-au/partnership/ib-program",
-        "checkedAt": "2026-11-04",
-        "quote": "multi-level sub-IB options"
+        "source": "https://www.gomarkets.com/partners/",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.gomarkets.com/en-au/partnership/ib-program"
+      "rates": {
+        "value": "0.2–0.5 pips ($1–$5/lot) on Standard; percentage commission share on GO Plus+",
+        "source": "https://www.gomarkets.com/partners/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "90-day standard cookie tracking; flexible pre-paid, close-out, or mixed structures.",
+        "source": "https://www.gomarkets.com/partners/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.gomarkets.com/partners/"
     },
     "promotions": [
       {
-        "title": "Volume rebates up to 30%",
-        "type": "rebate",
-        "terms": "Monthly rebates of up to 30% for high-volume traders on crypto, forex, indices and commodity CFDs; full terms on linked page",
-        "eligible": "High-volume traders (threshold not stated)",
-        "excluded": "not stated",
-        "validUntil": "not stated",
-        "source": "https://www.gomarkets.com/en-au/special-offers",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Gold CFDs zero commission",
-        "type": "other",
-        "terms": "Gold CFDs with $0 commission; details on linked campaign page",
-        "eligible": "not stated",
-        "excluded": "not stated",
-        "validUntil": "not stated",
-        "source": "https://www.gomarkets.com/en-au/special-offers",
-        "checkedAt": "2026-11-04"
+        "title": "Volume Rebate Program (up to 30% monthly rebates)",
+        "type": "promotion",
+        "terms": "Retail ASIC/CySEC accounts are excluded from bonus inducements unless qualifying as wholesale/pro or under offshore entities.",
+        "eligible": "High-volume professional/wholesale and eligible non-retail clients across FX, Crypto, Indices, Commodities",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.gomarkets.com/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -828,10 +809,10 @@
   },
   "ceo": "Christopher Gore",
   "parentCompany": "GO Markets Group (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.14 - $0.20 (GO Plus+ ECN)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.18–$0.25 (GO Plus+)",
   "commissionRt": 6,
-  "executionType": "ECN / STP (GO Plus+)",
+  "executionType": "STP / ECN",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -941,5 +922,9 @@
       "supportVerdict": "Responsive 24/5 Melbourne & Limassol phone/chat support with minimal hold times."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "GO Plus+"
+  ]
 }

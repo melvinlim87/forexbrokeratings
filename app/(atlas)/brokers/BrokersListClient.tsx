@@ -30,14 +30,18 @@ type HeroBroker = {
   popularityRank: number;
   headquarters: string | null;
   founded: string | null;
+  newLicenceYear?: string | null;
   affiliateUrl: string | null;
+  avgSpreadEurUsd?: number | null;
+  executionType?: string | null;
 };
 
-type SortKey = 'rating' | 'rebate' | 'deposit' | 'name';
+type SortKey = 'rating' | 'rebate' | 'deposit' | 'spread' | 'name';
 
 const SORT_OPTIONS: { value: SortKey; label: string }[] = [
   { value: 'rating', label: 'Top rated' },
   { value: 'rebate', label: 'Highest cashback' },
+  { value: 'spread', label: 'Lowest spread' },
   { value: 'deposit', label: 'Lowest deposit' },
   { value: 'name', label: 'Name, A to Z' },
 ];
@@ -46,6 +50,7 @@ const FILTER_OPTIONS = [
   { value: 'all', label: 'All brokers' },
   { value: 'confirmed', label: 'Confirmed licence' },
   { value: 'top', label: 'Rated 8 or more' },
+  { value: 'new2024', label: 'New 2024–2026' },
   { value: 'ecn', label: 'cTrader' },
   { value: 'beginner', label: 'Deposit $50 or less' },
   { value: 'regulated', label: 'FCA or ASIC confirmed' },
@@ -87,12 +92,14 @@ export default function BrokersListClient({ brokers }: { brokers: HeroBroker[] }
 
     if (filter === 'confirmed') list = list.filter((b) => (b.confirmed ?? []).length > 0);
     if (filter === 'top') list = list.filter((b) => b.rating !== null && b.rating >= 8);
+    if (filter === 'new2024') list = list.filter((b) => Number(b.founded) >= 2024 || Number(b.newLicenceYear) >= 2024);
     if (filter === 'ecn') list = list.filter((b) => b.platforms.includes('cTrader'));
     if (filter === 'beginner') list = list.filter((b) => b.minDeposit !== null && b.minDeposit <= 50);
     if (filter === 'regulated') list = list.filter((b) => (b.confirmed ?? []).some((j) => /^(FCA|ASIC)$/i.test(j)));
 
     if (sort === 'rating') list = [...list].sort((a, b) => (b.rating ?? -1) - (a.rating ?? -1));
     if (sort === 'rebate') list = [...list].sort((a, b) => getBestRebate(b) - getBestRebate(a));
+    if (sort === 'spread') list = [...list].sort((a, b) => (a.avgSpreadEurUsd ?? Infinity) - (b.avgSpreadEurUsd ?? Infinity));
     // Brokers with no listed deposit go last, never first as if they had none.
     if (sort === 'deposit') list = [...list].sort((a, b) => (a.minDeposit ?? Infinity) - (b.minDeposit ?? Infinity));
     if (sort === 'name') list = [...list].sort((a, b) => a.name.localeCompare(b.name));
@@ -251,23 +258,32 @@ function BrokerCard({ broker }: { broker: HeroBroker }) {
   const confirmed = broker.confirmed ?? [];
   const claimed = broker.jurisdictions.filter((j) => !confirmed.includes(j));
   const country = broker.headquarters?.split(',').pop()?.trim();
+  const newYear = Number(broker.founded) >= 2024 ? broker.founded : Number(broker.newLicenceYear) >= 2024 ? broker.newLicenceYear : null;
+  const isNew = Boolean(newYear);
 
   return (
     <Link
       href={`/brokers/${broker.slug}/`}
-      className="atl-panel group flex h-full flex-col gap-3 p-4 transition-colors hover:border-atl-strong"
+      className="atl-panel group flex h-full flex-col gap-3 p-4 transition-all hover:-translate-y-0.5 hover:border-atl-strong"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
           <LogoMark logo={broker.logo} name={broker.name} logoColor={broker.logoColor} size={40} radius={8} />
           <div className="min-w-0">
-            <div className="truncate text-[15px] font-semibold text-atl-ice">{broker.name}</div>
+            <div className="flex items-center gap-1.5">
+              <div className="truncate text-[15px] font-semibold text-atl-ice">{broker.name}</div>
+              {isNew && (
+                <span className="shrink-0 rounded border border-emerald-400/40 bg-emerald-500/15 px-1.5 py-0.5 text-[13px] font-semibold leading-none text-emerald-300">
+                  {newYear}
+                </span>
+              )}
+            </div>
             {country && <div className="truncate text-[13px] text-atl-steel">{country}</div>}
           </div>
         </div>
         <div className="shrink-0 text-right">
           {rating === null ? (
-            <span className="text-[13px] text-atl-steel">Not rated</span>
+            <span className="inline-block rounded border border-atl-line bg-white/[0.04] px-2 py-0.5 text-[13px] text-atl-steel">Unrated</span>
           ) : (
             <span className="tnum font-display text-[22px] font-semibold leading-none text-atl-ice">
               {rating.toFixed(1)}<span className="text-[13px] font-normal text-atl-steel">/10</span>
@@ -279,7 +295,7 @@ function BrokerCard({ broker }: { broker: HeroBroker }) {
       <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-atl-line bg-[rgba(120,190,255,0.14)] text-[13px]">
         <div className="bg-[#060C16] px-3 py-2">
           <dt className="text-atl-steel">Min. deposit</dt>
-          <dd className={`tnum mt-0.5 font-semibold ${broker.minDeposit === null ? 'text-atl-steel' : 'text-atl-ice'}`}>{broker.minDeposit === null ? 'Not listed' : broker.minDeposit === 0 ? 'None' : `$${broker.minDeposit.toLocaleString('en-US')}`}</dd>
+          <dd className={`tnum mt-0.5 font-semibold ${broker.minDeposit === null ? 'text-atl-steel' : 'text-atl-ice'}`}>{broker.minDeposit === null ? 'Not listed' : broker.minDeposit === 0 ? '$0' : `$${broker.minDeposit.toLocaleString('en-US')}`}</dd>
         </div>
         <div className="bg-[#060C16] px-3 py-2">
           <dt className="text-atl-steel">IB Cashback</dt>
@@ -289,9 +305,21 @@ function BrokerCard({ broker }: { broker: HeroBroker }) {
         </div>
       </dl>
 
-      {broker.platforms.length > 0 && (
-        <p className="line-clamp-1 text-[13px] text-[#B3C3D6]">{broker.platforms.slice(0, 3).join(', ')}</p>
-      )}
+      <div className="flex flex-wrap items-center gap-2 text-[13px] text-[#B3C3D6]">
+        {typeof broker.avgSpreadEurUsd === 'number' && (
+          <span className="tnum rounded border border-white/10 bg-white/[0.03] px-2 py-0.5">
+            EUR/USD {broker.avgSpreadEurUsd.toFixed(1)}p
+          </span>
+        )}
+        {broker.executionType && (
+          <span className="truncate rounded border border-white/10 bg-white/[0.03] px-2 py-0.5 text-atl-steel">
+            {broker.executionType}
+          </span>
+        )}
+        {broker.platforms.length > 0 && (
+          <span className="line-clamp-1">{broker.platforms.slice(0, 3).join(', ')}</span>
+        )}
+      </div>
 
       <div className="mt-auto flex items-end justify-between gap-2 border-t border-atl-line pb-1 pr-24 pt-3">
         <div className="flex min-w-0 flex-wrap gap-1.5 text-[13px]">

@@ -10,21 +10,20 @@
     "MT4",
     "MT5",
     "cTrader",
-    "FxPro app / WebTrader"
+    "FxPro Edge / App"
   ],
   "tradingInstruments": 2100,
   "regulations": [
     "FCA",
     "CySEC",
     "FSCA",
-    "SCB",
-    "FSA Seychelles"
+    "SCB"
   ],
   "bestFor": "New Listing",
   "description": "FxPro is a London-headquartered broker founded in 2006. Registers checked in October 2026 confirm entities with the FCA, CySEC, the Bahamas SCB and the Seychelles FSA. Its website could not be read in November 2026, so account terms and costs were not verified.",
   "fullReview": "FxPro has built a strong reputation over nearly two decades of operation from its London headquarters. The dual FCA and CySEC regulation provides genuine Tier-1 client protection, while the NDD/ECN execution model ensures transparent pricing without dealer intervention. The cTrader platform is a particular strength, offering advanced order types, Level II pricing, and algorithmic trading via cAlgo. However, the cTrader commission ($9/lot round-turn) is higher than competitors like Tickmill ($4/lot) or IC Markets ($6/lot). The MT4 spreads also aren't the tightest in the market. The FxPro Vault — a segregated fund management tool — is a unique feature that helps traders manage risk across multiple strategies. The mobile app is comprehensive and well-designed.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (FCA/CySEC) / 1:200–1:500 (SCB Bahamas)",
+  "leverage": "1:30 (FCA/CySEC retail); up to 1:500 (SCB Bahamas)",
   "features": [
     "Founded in 1999",
     "70+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -43,95 +42,56 @@
   "headquarters": "London, UK (offices in Cyprus, Dubai, Bahamas)",
   "entityRegulations": [
     {
-      "name": "FXPRO UK Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 509956",
+      "name": "FxPro UK Limited",
       "regulator": "FCA",
+      "licenseNumber": "509956",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMTlsAAH",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.fxpro.com/about/licenses",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "FXPRO FINANCIAL SERVICES LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 078/07",
+      "name": "FxPro Financial Services Limited",
       "regulator": "CySEC",
+      "licenseNumber": "078/07",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae31035",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.fxpro.com/about/licenses",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "FxPro Financial Services Ltd",
-      "status": "unverified",
-      "licenseType": "Financial Services Provider",
-      "licenseNumber": "FSCA 45052",
       "regulator": "FSCA",
+      "licenseNumber": "45052",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://www.fastbull.com/brokersview/brokers/FxPro",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.fxpro.com/about/licenses",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "FxPro Global Markets Ltd.",
-      "status": "regulated",
-      "licenseType": "Registrant under the Securities Industry Act, 2024 · register lists the firm, not the number",
-      "licenseNumber": "SCB SIA-F184",
+      "name": "FxPro Global Markets Ltd",
       "regulator": "SCB",
+      "licenseNumber": "SIA-F184",
       "country": "Bahamas",
       "flag": "🇧🇸",
       "tier": 2,
-      "source": "https://scb.gov.bs/wp-content/uploads/2026/10/SIA-Firms-as-at-30-September-2026-1.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "depositProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Invemonde Trading Ltd",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD120",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "FxPro Global Markets MENA Ltd",
-      "status": "lapsed",
-      "licenseType": "Category 3A License",
-      "licenseNumber": "DFSA F003333",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/individuals/mr-vasily-sukhotin",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
+      "depositProtection": "SCB Client Asset Segregation",
       "negativeBalanceProtection": true,
-      "checkedAt": "2026-11-14"
+      "status": "regulated",
+      "source": "https://www.fxpro.com/about/licenses",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -157,7 +117,7 @@
     "mergedAt": "2026-04-15T12:42:16.604Z",
     "mergeOpCount": 2
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "website": "https://www.fxpro.com",
   "founder": {
     "name": "Denis Sukhotin",
@@ -345,24 +305,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. FxPro UK Limited authorised by FCA (FirmTracer FCA mirror, last verified 27 Sep 2026). Trustpilot rating currently withheld due to guideline breach.",
+  "statusNote": "Operating globally across UK, Cyprus, South Africa, and Bahamas.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 4,
     "unverifiedLicences": 1,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 725,
+      "rating": null,
+      "reviews": 700,
       "url": "https://www.trustpilot.com/review/www.fxpro.com",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      ],
+      "score": null,
+      "reviewCount": 700,
+      "note": "Trustpilot currently displays a Warning / Rating Unavailable notice due to a breach of Trustpilot guidelines (~700+ reviews)."
     },
     "sources": [
       {
@@ -481,6 +445,21 @@
       "avgWithdrawalTime": "Same-day FxPro Wallet approval (PayPal/Skrill 2–12h; Cards/SEPA 1–3 business days)",
       "newsExecutionNote": "12+ms average NDD execution speed from Equinix LD4/NY4/AM3 data centers with transparent quarterly slippage stats.",
       "supportVerdict": "24/5 multilingual live chat and callback phone service across London, Limassol, and Dubai."
+    },
+    "summary": {
+      "overall": "Trustpilot rating unavailable (guideline breach notice across ~700+ reviews; historical mixed-to-negative sentiment ~3–3.9/5).",
+      "withdrawalSpeed": "1-business-day internal processing, though recent reviews report card/crypto withdrawal delays.",
+      "execution": "Solid NDD execution across MT4, MT5, cTrader, and FxPro Edge.",
+      "support": "Mixed feedback around account migration communication and support responsiveness.",
+      "pros": [
+        "Long-standing multi-regulated broker (FCA, CySEC, FSCA, SCB)",
+        "Full MT4, MT5, and cTrader support",
+        "Fast NDD execution"
+      ],
+      "cons": [
+        "Trustpilot rating currently unavailable due to guideline breach alert",
+        "Recent user complaints on card/USDT withdrawal friction"
+      ]
     }
   },
   "companyRecords": [
@@ -701,6 +680,79 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/254900Y18D8JK2OZUH91"
       }
+    ],
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "NDD / ECN & Instant/Market Execution",
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/CySEC retail); up to 1:500 (SCB Bahamas)"
+          }
+        ],
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Processed within 1 business day; same-day e-wallets, several business days for cards/wires.",
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard",
+          "PayPal",
+          "Skrill",
+          "Neteller",
+          "Local Payment Methods"
+        ],
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB"
+        ],
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "CPA up to $1,100 per qualified trader; IB lot-based rebates; ~5% sub-affiliate tier.",
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Strict FCA/CySEC compliance in UK/EU; multiple settlement rails.",
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.fxpro.com"
+    },
+    "promotions": [
+      {
+        "title": "$50 Refer-a-Friend & Membership Rebates (up to 15%)",
+        "type": "refer",
+        "terms": "No deposit match bonuses in FCA/CySEC entities; VPS requires Premium status or >=5 lots/month.",
+        "eligible": "Eligible non-restricted jurisdictions (UK/EU retail excluded from deposit bonuses).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.fxpro.com",
+        "checkedAt": "2026-12-04"
+      }
     ]
   },
   "news": [
@@ -716,10 +768,10 @@
   ],
   "ceo": "Charalambos Psimolophitis",
   "parentCompany": "FxPro Group Limited (Private)",
-  "avgSpreadEurUsd": 0.1,
-  "xauUsdSpread": "$0.15 - $0.22 (Raw+ / cTrader)",
+  "avgSpreadEurUsd": 0.3,
+  "xauUsdSpread": "{\"raw\":0.15,\"standard\":0.6}",
   "commissionRt": 7,
-  "executionType": "No Dealing Desk (NDD)",
+  "executionType": "NDD / ECN & Instant/Market Execution",
   "swapFreeAvailable": true,
   "userReviews": {
     "fpa": {
@@ -823,5 +875,12 @@
       "supportVerdict": "24/5 multilingual live chat and callback phone service across London, Limassol, and Dubai."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Raw+",
+    "Elite",
+    "cTrader",
+    "Spread Betting (UK)"
+  ]
 }

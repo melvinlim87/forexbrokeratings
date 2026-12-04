@@ -3,7 +3,7 @@
   "name": "ThreeTrader",
   "type": "broker",
   "logo": "/logos/threetrader.png",
-  "website": "https://threetrader.com",
+  "website": "https://www.threetrader.com",
   "headquarters": null,
   "founded": null,
   "platforms": [
@@ -24,14 +24,15 @@
     }
   ],
   "newListing": "2026-11-04",
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "rating": null,
   "quickStats": {
     "regulators": "VFSC"
   },
   "pros": [],
   "regulations": [
-    "VFSC"
+    "VFSC",
+    "FSC"
   ],
   "auditStatus": "verified_2026_10",
   "operationalStatus": "operating",
@@ -116,19 +117,26 @@
     "payments": {
       "psps": {
         "value": [
-          "Credit card",
-          "Bank transfer"
+          "Local Bank Transfers",
+          "Bank Wire",
+          "Visa/Mastercard/JCB/Amex",
+          "bitwallet",
+          "Crypto (USDT/USDC)"
         ],
-        "source": "https://threetrader.com/faq",
-        "checkedAt": "2026-11-04",
-        "quote": "credit card and bank transfer mentioned as deposit examples; full list not given"
+        "source": "https://www.threetrader.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "1–3 business days ($0 internal fees)",
+        "source": "https://www.threetrader.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "ECN",
-        "source": "https://threetrader.com",
-        "checkedAt": "2026-11-04"
+        "value": "ECN / STP (NY4 servers)",
+        "source": "https://www.threetrader.com",
+        "checkedAt": "2026-12-04"
       },
       "minLot": {
         "value": "0.01 lot",
@@ -140,15 +148,64 @@
         "value": true,
         "source": "https://threetrader.com",
         "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 (up to 1:1000 entity/account-dependent)"
+          }
+        ],
+        "source": "https://www.threetrader.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": false,
+        "source": "https://www.threetrader.com",
+        "checkedAt": "2026-12-04"
       }
-    }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Multi-tier",
+          "Rebate"
+        ],
+        "source": "https://www.threetrader.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Volume-based per-lot rewards (e.g. from 50 JPY/lot upward depending on tier & account)",
+        "source": "https://www.threetrader.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Credited automatically to partner trading/withdrawal wallet.",
+        "source": "https://www.threetrader.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.threetrader.com/"
+    },
+    "promotions": [
+      {
+        "title": "ThreeTrader Rewards Loyalty Program",
+        "type": "promotion",
+        "terms": "No upfront deposit bonus; offshore VFSC/FSC oversight only and swap-free accounts are unsupported.",
+        "eligible": "All live trading accounts automatically accrue points per traded lot",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.threetrader.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "description": "ThreeTrader is a broker. Its licence from VFSC is confirmed on the regulator's register. It offers MT4 and MT5 (desktop, mobile, web). Payment methods named on its site include Credit card and Bank transfer.",
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 1,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
-  "commissionRt": 0,
-  "executionType": "Market Maker / STP",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "From 0.0–0.1 pips + commission (Raw Zero)",
+  "commissionRt": 4,
+  "executionType": "ECN / STP (NY4 servers)",
   "swapFreeAvailable": false,
   "tradingConditions": {
     "avgSpreadEurUsd": 1,
@@ -343,7 +400,57 @@
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
     },
     "commonComplaints": [],
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-11-14",
+    "trustpilot": {
+      "rating": null,
+      "score": null,
+      "reviews": null,
+      "reviewCount": null,
+      "url": "",
+      "note": "No primary verified official Trustpilot profile found (do not confuse with unrelated 'Truetrader' listings)",
+      "checkedAt": "2026-12-04"
+    },
+    "summary": "Absent primary Trustpilot presence. Community reviews praise ultra-tight Raw Zero spreads, NY4 execution, and $0 deposit/withdrawal fees; cautions focus on Tier-3 offshore regulation and limited beginner education."
   },
-  "lastAudited": "2026-11-14T00:00:00.000Z"
+  "lastAudited": "2026-11-14T00:00:00.000Z",
+  "statusNote": "Low-cost offshore broker (founded ~2021) popular for ultra-low $4 RT Raw Zero pricing and NY4 execution.",
+  "affiliateUrl": "https://www.threetrader.com",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "minDeposit": 100,
+  "leverage": "1:500 (up to 1:1000 entity/account-dependent)",
+  "accountTypes": [
+    "Pure Spread",
+    "Raw Zero"
+  ],
+  "entityRegulations": [
+    {
+      "name": "ThreeTrader Global Limited",
+      "regulator": "VFSC",
+      "licenseNumber": "40430",
+      "country": "Vanuatu",
+      "flag": "🇻🇺",
+      "tier": 3,
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.threetrader.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "ThreeTrader Global (MU) Pty Ltd",
+      "regulator": "FSC",
+      "licenseNumber": "GB24203958",
+      "country": "Mauritius",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.threetrader.com/",
+      "checkedAt": "2026-12-04"
+    }
+  ]
 }

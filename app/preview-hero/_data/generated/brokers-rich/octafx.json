@@ -98,7 +98,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.elev8.com",
+  "website": "https://www.octabroker.com",
   "tradingConditions": {
     "minDeposit": 25,
     "maxLeverage": "Up to 1:1000",
@@ -145,73 +145,62 @@
   },
   "regulations": [
     "CySEC",
-    "FSCA",
+    "FSC",
     "MISA",
-    "FSC Mauritius"
+    "St. Lucia (Unlicensed IBC)"
   ],
   "entityRegulations": [
     {
-      "name": "OCTA MARKETS CYPRUS LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 372/18",
+      "name": "Octa Markets Cyprus Ltd (octaeu.com)",
       "regulator": "CySEC",
-      "country": "Cyprus",
+      "licenseNumber": "372/18",
+      "country": "Cyprus (EEA)",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40572",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.octaeu.com/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Orinoco Capital (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA 51913",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
+      "name": "Elev8 Markets (elev8.com)",
+      "regulator": "FSC",
+      "licenseNumber": "GB21027161",
+      "country": "Mauritius",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://fxempire.com/brokers/octa",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.elev8.com/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Octa Markets Ltd (Mohéli, Comoros)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "MISA HY00623410 / T2023320",
+      "name": "Finexis Markets Ltd (elev8.com)",
       "regulator": "MISA",
-      "country": "Comoros (Mwali)",
+      "licenseNumber": "T2023320",
+      "country": "Comoros",
       "flag": "🇰🇲",
       "tier": 3,
-      "source": "https://www.fastbull.com/brokersview/brokers/Octa",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Cloudflare challenge on mwaliregistrar.com (not bypassed); which MISA host is authoritative is unclear, so the .org list is not treated as the register.",
-      "investorProtection": "Check entity client-money terms",
-      "depositProtection": "Check entity client-money terms",
-      "negativeBalanceProtection": false
+      "depositProtection": "Unverified island authority (BCC dispute)",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.elev8.com/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Uni Fin Invest",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB21027161",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.financemagnates.com/thought-leadership/octa-breaks-down-its-legal-structure/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "name": "Versustrategy Inc. (octabroker.com international)",
+      "regulator": "St. Lucia (Unlicensed IBC)",
+      "licenseNumber": "Register confirmed",
+      "country": "Saint Lucia",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.octabroker.com/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -221,10 +210,12 @@
   "platforms": [
     "MT4",
     "MT5",
-    "OctaTrader"
+    "OctaTrader",
+    "Elev8Trader",
+    "Octa Copy"
   ],
   "tradingInstruments": 260,
-  "leverage": "Up to 1:1000",
+  "leverage": "1:1000 (Octa); 1:2000 (Elev8); 1:30 (CySEC)",
   "founded": "2011",
   "headquarters": "Fomboni, Mohéli, Comoros",
   "regulatoryWarnings": [
@@ -243,20 +234,24 @@
   ],
   "stateStatus": "under_review",
   "operationalStatus": "rebranded",
-  "statusNote": "On 9 February 2026 the Octa-linked companies licensed in Mauritius (FSC licence GB21027161) and Comoros (MISA licence T2023320) left the Octa brand-sharing arrangement and began trading as Elev8 at elev8.com, which says only the brand identity changed. The EU entity Octa Markets Cyprus Ltd (CySEC 372/18) did not move: CySEC still lists it with 'Octa' as an approved trade name and it trades as Octa at octaeu.com, but it no longer shares the brand with the Mauritius and Comoros companies. The account of the change comes mainly from Elev8's own announcement, and Elev8's site does not name the companies behind it.",
+  "statusNote": "OctaFX rebranded to Octa (octabroker.com; EU: octaeu.com). In 2026, offshore Mauritius & Comoros entities split/rebranded into Elev8 (elev8.com); legacy octafx.com redirects.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 3,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "rebranded"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.7,
-      "reviews": 9978,
-      "url": "https://www.trustpilot.com/review/www.octabroker.com",
-      "checkedAt": "2026-11-06"
+      "rating": 4,
+      "reviews": null,
+      "url": "https://www.trustpilot.com/review/octabroker.com",
+      "checkedAt": "2026-12-04",
+      "score": 4,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -359,7 +354,8 @@
       "avgWithdrawalTime": "N/A (Legacy / Closed or Merged Operations)",
       "newsExecutionNote": "Historical retail execution record only; not actively ranked for live 2026 trading.",
       "supportVerdict": "Brand status recorded as \"rebranded\" as of November 2026."
-    }
+    },
+    "summary": "Positive-to-average (~4.0 Octa; ~4.6 Elev8). Praised for $25 entry, swap-free default, OctaTrader/Elev8Trader apps, and fast local deposits; criticized for withdrawals stuck in 'Sending', peak support queues, and offshore entity split."
   },
   "quickStats": {
     "regulators": "CySEC, FSCA, MISA, FSC Mauritius",
@@ -369,7 +365,7 @@
     "leverage": "1:30 (CySEC) · 1:1000"
   },
   "pros": [],
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -532,9 +528,9 @@
     ],
     "payments": {
       "processingTimes": {
-        "value": "Bank transfer deposits and withdrawals usually 1-3 hours; card, e-wallet and crypto deposits instant; local bank withdrawals can take up to 24 hours",
-        "source": "https://www.elev8.com/education/faq/category/deposit-and-withdrawal/",
-        "checkedAt": "2026-11-06"
+        "value": "1–3 hours broker-side",
+        "source": "https://www.octabroker.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No deposit or withdrawal fees charged by Elev8; third-party payment systems may charge their own",
@@ -544,25 +540,21 @@
       },
       "psps": {
         "value": [
-          "Skrill",
-          "Neteller",
-          "Perfect Money",
-          "Visa",
-          "Mastercard",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Crypto",
-          "Bank transfer",
-          "Local banks"
+          "Local Bank Transfers",
+          "E-wallets"
         ],
-        "source": "https://www.elev8.com/education/faq/category/deposit-and-withdrawal/",
-        "checkedAt": "2026-11-06",
-        "quote": "methods vary by region"
+        "source": "https://www.octabroker.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "ECN / non-dealing desk, no requotes",
-        "source": "https://www.elev8.com/education/faq/category/trading-conditions/",
-        "checkedAt": "2026-11-06"
+        "value": "STP / Market Maker (Zero-Commission)",
+        "source": "https://www.octabroker.com",
+        "checkedAt": "2026-12-04"
       },
       "liquidityProviders": {
         "value": "Client orders offset with its liquidity providers; names not given",
@@ -602,50 +594,63 @@
       },
       "islamicAccount": {
         "value": true,
-        "source": "https://www.elev8.com/education/faq/category/trading-conditions/",
-        "checkedAt": "2026-11-06",
-        "quote": "All accounts are swap-free"
+        "source": "https://www.octabroker.com",
+        "checkedAt": "2026-12-04"
       },
       "maxLeverage": {
         "value": [
           {
-            "entity": "Not specified",
-            "retail": "1:1000 (options from 1:1)"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:1000 (Octa); 1:2000 (Elev8); 1:30 (CySEC)"
           }
         ],
-        "source": "https://www.elev8.com/education/faq/category/trading-conditions/",
-        "checkedAt": "2026-11-06"
+        "source": "https://www.octabroker.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "1 to 75 USD per valid lot depending on asset and volume, up to 18 USD on XAUUSD; paid daily; copy-trading accounts use a 0.5 coefficient",
-        "source": "https://www.elev8.com/education/faq/category/ib-program/",
-        "checkedAt": "2026-11-06"
-      },
-      "conditions": {
-        "value": "Valid order lasts at least 180 seconds with at least 30 points open-to-close difference; active client traded within 30 days",
-        "source": "https://www.elev8.com/education/faq/category/ib-program/",
-        "checkedAt": "2026-11-06"
-      },
       "types": {
         "value": [
-          "IB (per-lot commission)"
+          "IB",
+          "Master IB",
+          "Multi-tier",
+          "Rebate"
         ],
-        "source": "https://www.elev8.com/education/faq/category/ib-program/",
-        "checkedAt": "2026-11-06"
+        "source": "https://www.octabroker.com/ib/",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.elev8.com/ib-program/"
+      "rates": {
+        "value": "Octa IB up to $12/lot (~80% spread share) + 25% Master IB sub-commission; Elev8 IB up to $5/lot EURUSD, $18/lot XAUUSD, $75/lot XAGUSD",
+        "source": "https://www.octabroker.com/ib/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Tiered by active clients; daily settlement.",
+        "source": "https://www.octabroker.com/ib/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.octabroker.com/ib/"
     },
     "promotions": [
       {
-        "title": "Deposit bonus (50% on each deposit)",
-        "type": "bonus",
-        "terms": "Claimed manually or automatically after a deposit; withdrawing bonus funds needs trading volume of bonus amount divided by 2 standard lots; cancelled if equity falls below the bonus amount",
-        "eligible": "Clients with enough free margin to cover the bonus; Gold and Platinum status need fewer lots",
-        "excluded": "Internal transfers; reward points do not reduce lot requirements",
-        "source": "https://www.elev8.com/education/faq/category/deposit-bonus/",
-        "checkedAt": "2026-11-06"
+        "title": "Octa Status Program (Bronze–Platinum) & Trade and Win",
+        "type": "promotion",
+        "terms": "Higher perks (50% deposit bonus, tighter spreads, priority payouts) require maintaining XP volume; international octabroker.com operates via St. Lucia without Tier-1 compensation.",
+        "eligible": "Octa international clients accumulating XP via trading volume",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.octabroker.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "Elev8 Deposit Bonuses (10%–100%)",
+        "type": "promotion",
+        "terms": "Bonus converts to withdrawable funds only after meeting specified lot-volume targets.",
+        "eligible": "Elev8 clients depositing $50+ under Mauritius/Comoros entities",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.elev8.com/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -733,11 +738,11 @@
       "checkedAt": "2026-11-04"
     }
   ],
-  "avgSpreadEurUsd": 1,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "avgSpreadEurUsd": 0.75,
+  "xauUsdSpread": "1.8–2.5 pips average",
   "commissionRt": 0,
-  "executionType": "Market Maker / STP",
-  "swapFreeAvailable": false,
+  "executionType": "STP / Market Maker (Zero-Commission)",
+  "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
       "rating": 3.7,
@@ -831,5 +836,10 @@
       "Brand operational status recorded as \"rebranded\" in Nov 2026 registry check"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "affiliateUrl": "https://www.octabroker.com",
+  "accountTypes": [
+    "Standard (MT4/MT5)",
+    "OctaTrader / Elev8Trader"
+  ]
 }

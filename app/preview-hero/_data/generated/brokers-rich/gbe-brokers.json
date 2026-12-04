@@ -9,7 +9,8 @@
   "platforms": [
     "MT4",
     "MT5",
-    "TradingView"
+    "TradingView",
+    "FIX API (GBE Prime)"
   ],
   "tradingInstruments": 1000,
   "regulations": [
@@ -21,7 +22,7 @@
   "description": "GBE Brokers is a Cyprus-based CFD broker with a Hamburg branch and a separate Seychelles entity. Its CySEC entity is confirmed on the ESMA register; minimum deposit starts at 1,000.",
   "fullReview": "GBE Brokers has operated since 2014 and is headquartered in Limassol, Cyprus, with a branch in Hamburg and a representative office in Dubai. Which entity serves you matters. EU clients deal with GBE Brokers Ltd, which the ESMA register lists as an active CySEC-authorised investment firm since 27 June 2014. The Hamburg branch, GBE Brokers Ltd., Zweigniederlassung Hamburg, appears on the same register as a branch of the Cypriot firm, authorised from 27 July 2016. The German branch operates under the Cyprus firm's licence. We checked both on 16 October 2026; the register shows the firms but not licence numbers, and CySEC's own register blocks automated access, so we could not match the claimed numbers. International clients are served by GBE Global Ltd, which appears on the Seychelles FSA securities dealer list under the trade names GBE Brokers and GBE Prime. That is an offshore authorisation, not an EU one, and the claimed number SD176 is not shown on the list. We found no regulatory warnings.\n\nThe account structure is based on deposit size. GBE Classic needs 1,000 EUR, USD or CHF, GBE Pro needs 10,000 and GBE VIP needs 100,000. This is a high entry point compared with many brokers. According to the broker's account comparison page, EUR/USD is quoted from 0.8 spread with no commission, while the commission-based EURUSDc starts from 0.00 with a commission of 6.50 EUR per lot on Classic, falling to 5.50 EUR on VIP. Indices such as DAX start from 1.2 on Classic. These come from the broker's own page, not from a key information document, so we have not verified live spreads. An inactivity fee of 20 EUR per month applies after three months without trading, waived when the balance is above 500 EUR.\n\nPlatforms are MetaTrader 4, MetaTrader 5, TradingView, a volume app and a web trader. The broker states more than 1,000 CFDs on MT5 and TradingView. Retail leverage on the EU entity is 1:30 on major forex pairs, in line with EU rules, while the Seychelles entity lists higher leverage for professional clients. Minimum lot is 0.01 for forex, with a margin call at 200% and stop-out at 50%. Hedging and expert advisors are allowed. Note that the client agreement lists scalping among behaviour it treats as abusive trading, which matters for short-term traders. GBE also states that it acts as the sole execution venue as principal and may hedge elsewhere, so it is a market maker, not an agency broker.\n\nFor protection, the client agreement states that client funds are segregated and that retail accounts operate on a negative balance protection basis. We did not verify an investor compensation scheme amount from an official document.\n\nPayments: bank transfer deposits are free, card deposits cost 1.49% and PayPal 3.5% for EU clients. Withdrawals by SEPA in EUR are free, cards cost 2 EUR or 2.5 USD, and withdrawals must go back to the deposit method. Bank transfers take one to four bank working days. Support is by phone and WhatsApp, in German and English.\n\nTrustpilot showed 4.9 out of 5 from 755 reviews on 4 November 2026. Of 35 reviews we read, 4 were critical, and one from September 2026 concerned a refund delay. In April 2026 GBE announced an asset deal for nearly all JFD Group clients. The broker also reports a partnership with Hertha BSC and a customer trust study mention, both its own claims.\n\nAs of November 2026, GBE suits well-funded European traders who value a Cypriot-regulated entity, and less so small accounts or scalpers.",
   "spreads": "From 1.0 pips",
-  "leverage": "Up to 1:30 (EU) / 1:200 (FSA)",
+  "leverage": "1:30 retail (CySEC/BaFin); up to 1:500 (Pro / Seychelles FSA)",
   "features": [
     "Founded in 2013",
     "1000+ (Forex, CFDs, Indices, Shares, Commodities, Crypto)"
@@ -212,49 +213,43 @@
   },
   "entityRegulations": [
     {
-      "name": "GBE Brokers Ltd",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 240/14",
+      "name": "GBE brokers Ltd",
       "regulator": "CySEC",
-      "country": "Cyprus",
+      "licenseNumber": "240/14",
+      "country": "Cyprus / EEA",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae24392",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.gbebrokers.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "GBE Brokers Ltd., Zweigniederlassung Hamburg",
-      "status": "regulated",
-      "licenseType": "EU branch of CySEC-licensed GBE Brokers Ltd; BaFin is host supervisor, not the licensing authority · register lists the firm, not the number",
-      "licenseNumber": "BaFin -ID 10148129",
+      "name": "GBE brokers Ltd (Hamburg Branch)",
       "regulator": "BaFin",
+      "licenseNumber": "BaFin-ID 10148129",
       "country": "Germany",
       "flag": "🇩🇪",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae22648",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "depositProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "EdW up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.gbebrokers.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "GBE GLOBAL LTD",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD176",
+      "name": "GBE Global Ltd",
       "regulator": "FSA Seychelles",
-      "country": "Seychelles",
+      "licenseNumber": "SD176",
+      "country": "Seychelles (Non-EU)",
       "flag": "🇸🇨",
       "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://gbebrokers.global",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -265,20 +260,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. CySEC-authorised since 2014 with a Hamburg branch (BaFin). Headquartered in Limassol, not Hamburg.",
+  "statusNote": "Operating. CySEC-regulated since 2014 (Limassol HQ) with BaFin-registered Hamburg branch and Seychelles FSA offshore arm (gbebrokers.global).",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 0,
     "corrections": 8,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.9,
-      "reviews": 755,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/www.gbebrokers.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4.9,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [],
     "sources": [
@@ -381,7 +380,8 @@
       "avgWithdrawalTime": "1–2 business days (E-wallets/Faster Payments 4–24h)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "4.9/5 across ~755 reviews. Strong praise from DACH/European active traders for tight spreads, low swaps, fast STP execution, and German-speaking support; main criticism is the EUR 1,000 minimum deposit and 0.15% non-SEPA withdrawal fee."
   },
   "quickStats": {
     "regulators": "CySEC, BaFin, FSA Seychelles",
@@ -389,7 +389,7 @@
     "platforms": "MT4, MT5, TradingView",
     "leverage": "1:30 (CySEC)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -687,9 +687,9 @@
         "checkedAt": "2026-11-04"
       },
       "processingTimes": {
-        "value": "Bank transfers 1-4 bank working days; card and PayPal intraday in business hours; Global site BMO 3-5 days",
-        "source": "https://gbebrokers.com/en/account/deposit-and-withdrawal-methods",
-        "checkedAt": "2026-11-04"
+        "value": "Same-day internal processing if before 18:00 GMT+2; SEPA 1-2 business days; non-SEPA withdrawals incur 0.15% fee (min EUR 15 / USD 20)",
+        "source": "https://www.gbebrokers.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "EU: bank deposit none; card deposit 1.49%; PayPal deposit 3.5%; payout SEPA EUR free, card 2 EUR/2.5 USD, PayPal 2% max 5 EUR; footnote says non-SEPA withdrawals 0.15% (min 15 EUR/20 USD). Global: payout 0.15% (min 15 EUR/20 USD)",
@@ -698,15 +698,14 @@
       },
       "psps": {
         "value": [
-          "Raiffeisen Bank (SEPA/SWIFT)",
-          "Sutor Bank (SEPA)",
-          "Commerzbank (SEPA real-time/SWIFT)",
-          "Paysafe (credit card)",
-          "PayPal (EU only)",
-          "Global site: BMO Bank N.A., Absa Bank, payabl., Visa, Mastercard"
+          "Bank Wire (SEPA)",
+          "Visa/Mastercard",
+          "PayPal",
+          "Paysafe",
+          "payabl."
         ],
-        "source": "https://gbebrokers.com/en/account/deposit-and-withdrawal-methods",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.gbebrokers.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -754,32 +753,32 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "GBE brokers Ltd (CySEC)",
-            "retail": "Forex majors 1:30; minors/exotics 1:20; gold 1:20; indices u",
-            "professional": "not stated on page"
-          },
-          {
-            "entity": "GBE Global Ltd (FSA Seychelles)",
-            "retail": "not stated",
-            "professional": "up to 1:400"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (CySEC/BaFin); up to 1:500 (Pro / Seychelles FSA)"
           }
         ],
-        "source": "https://gbebrokers.com/en/account/cfd-leverage",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.gbebrokers.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Partnerships with regulated brokers and tied agents; no-poaching policy; dedicated consultant, CRM, MetaTrader Manager access; rates by request",
-        "source": "https://gbebrokers.com/en/company/partner-program",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB / tied-agent partnership (rates not public)"
+          "IB",
+          "Tied Agent"
         ],
         "source": "https://gbebrokers.com/en/company/partner-program",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Rates not public; bespoke IB and tied-agent remuneration by request",
+        "source": "https://gbebrokers.com/en/company/partner-program",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Targets regulated brokers, IBs, and tied agents; strict no-poaching policy; dedicated consultant, CRM, MetaTrader Manager access",
+        "source": "https://gbebrokers.com/en/company/partner-program",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://gbebrokers.com/en/company/partner-program"
     },
@@ -822,8 +821,8 @@
       ]
     }
   },
-  "avgSpreadEurUsd": 1,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "avgSpreadEurUsd": 0,
+  "xauUsdSpread": "~0.35-0.36 average (from ~$0.15 on tight tiers; generally commission-free on metals CFDs)",
   "commissionRt": 0,
   "executionType": "Market Maker / STP",
   "swapFreeAvailable": false,
@@ -926,5 +925,11 @@
     },
     "commonComplaints": [],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Classic (EUR 1k)",
+    "Plus (EUR 10k)",
+    "VIP/Raw",
+    "GBE Prime Institutional"
+  ]
 }

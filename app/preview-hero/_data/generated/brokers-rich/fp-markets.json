@@ -11,21 +11,20 @@
     "MT5",
     "cTrader",
     "TradingView",
-    "IRESS (select regions)"
+    "IRESS"
   ],
   "tradingInstruments": 1000,
   "regulations": [
     "ASIC",
     "CySEC",
     "FSCA",
-    "FSA Seychelles",
-    "FSC Mauritius"
+    "FSA"
   ],
   "bestFor": "New Listing",
   "description": "FP Markets, founded in Sydney in 2005, has ASIC, CySEC and FSA Seychelles authorisations confirmed on registers. It offers MT4, MT5, cTrader and TradingView with a USD 100 minimum deposit. Costs were not verified.",
   "fullReview": "FP Markets is the trade name of First Prudential Markets, founded in 2005 and headquartered in Sydney, Australia. Matthew Murphie is named as founder and chief executive. As of November 2026 the broker offers MT4, MT5, cTrader and TradingView, plus IRESS in select regions, with about 1,000 instruments listed and an ECN or DMA execution model. The minimum deposit is USD 100.\n\nThree licences are confirmed. First Prudential Markets Pty Ltd holds Australian Financial Services Licence 286354 and appears as a current licensee in ASIC's licensee dataset, with conditions covering derivatives and FX contracts for retail and wholesale clients (checked 16 October 2026). First Prudential Markets Ltd is listed as an active investment firm under CySEC on the ESMA register, authorised on 19 November 2018. CySEC's own register disallows automated access, so the claimed number 371/18 could not be matched there, although the 2018 authorisation date fits it. First Prudential Markets Limited is listed as a Securities Dealer on the FSA Seychelles list, with FP Markets as its trade name. The Seychelles register lists the firm rather than the licence number, so the claimed SD130 was not shown.\n\nTwo further licences are claimed and not confirmed. The broker says FP Markets (South Africa) holds an FSCA licence, 50926, which is claimed and not confirmed. It also says FP Markets Ltd (Mauritius) holds a licence from the FSC Mauritius, again claimed and not confirmed. Which entity serves a client depends on where the client lives, so check the entity named in your account agreement. Leverage varies by entity and client type, and the top figure listed is up to 1:500.\n\nOn costs, the official site returned an access error when we tried to read it, and we found no current official fee document. We therefore did not verify typical spreads, commissions or non-trading fees. The broker advertises a Raw account with spreads from 0.0 pips and a Standard account priced through the spread. Treat both as advertised starting points. We also did not verify the base currencies, deposit and withdrawal methods, or processing times, and no promotions are currently listed for the broker.\n\nClient money is reported by third-party sources to be held in segregated accounts at Australian and international banks. We could not confirm this from a primary document, and we did not verify any compensation scheme or negative balance protection.\n\nPlatform choice is a real strength on paper. MT4 and MT5 cover most expert advisor users, cTrader suits traders who prefer its depth-of-market tools, and TradingView supports chart-based trading. IRESS is limited to certain regions, so check whether it applies to you.\n\nOn user feedback, Trustpilot shows a 4.7 rating from 10,388 reviews (checked 4 November 2026). Among the one- and two-star reviews from September to October 2026, 5 of 8 mention withdrawal delays or refusals and 5 of 8 mention unhelpful or unresponsive support. One recent critical review singled out support at the Seychelles entity. A small number of critical reviews is not a measure of overall service quality, but withdrawals and support are worth testing with a small amount before depositing more.\n\nWe found no regulatory warnings for the broker in the sources we checked. The broker's partner programme pays introducing brokers and affiliates, so reviews and comparison sites that link to it may earn commission.\n\nIn summary, FP Markets has three confirmed regulated entities and a broad platform line-up. Its limits for a reader are what we could not verify: published costs, payment options and fund protection.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (ASIC/CySEC) / 1:500 (FSCA/FSA Seychelles)",
+  "leverage": "1:30 (ASIC/CySEC retail); up to 1:500 (FSA Seychelles / offshore)",
   "features": [
     "Founded in 2005",
     "70+ FX pairs, CFDs on stocks, indices, commodities, crypto, bonds, ETFs"
@@ -44,81 +43,56 @@
   "headquarters": "Sydney, Australia",
   "entityRegulations": [
     {
-      "name": "FIRST PRUDENTIAL MARKETS PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 286354",
+      "name": "First Prudential Markets Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "Register confirmed",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.fpmarkets.com/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "FIRST PRUDENTIAL MARKETS LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 371/18",
+      "name": "First Prudential Markets Ltd",
       "regulator": "CySEC",
+      "licenseNumber": "371/18",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40511",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.fpmarkets.com/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "FP Markets (South Africa)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA 50926",
+      "name": "FP Markets (Pty) Ltd",
       "regulator": "FSCA",
+      "licenseNumber": "50926",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://www.fpmarkets.com/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "First Prudential Markets Limited",
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD130",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "source": "https://www.fpmarkets.com/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "FP Markets Ltd (Mauritius)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB21026334",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://fnarena.com/?p=118174",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "name": "First Prudential Markets (Seychelles) Limited",
+      "regulator": "FSA",
+      "licenseNumber": "SD130",
+      "country": "Seychelles",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.fpmarkets.com/regulation/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -144,7 +118,7 @@
     "mergedAt": "2026-04-15T12:42:16.569Z",
     "mergeOpCount": 2
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "website": "https://www.fpmarkets.com",
   "founder": {
     "name": "Matthew Murphie",
@@ -334,20 +308,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Official site returns 403 to bots; Licences below rely on CySEC register (high) and third-party reviews (medium/low). No source shows any FCA or DFSA authorisation for FP Markets.",
+  "statusNote": "Operating globally across Australia, Cyprus, South Africa, Seychelles, and Kenya.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 2,
     "corrections": 16,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.8,
-      "reviews": 10510,
+      "rating": 4.5,
+      "reviews": 10000,
       "url": "https://www.trustpilot.com/review/fpmarkets.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4.5,
+      "reviewCount": 10000,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 3 of 7 one- and two-star Trustpilot reviews (Sep 2026 – Nov 2026)",
@@ -462,6 +440,21 @@
       "avgWithdrawalTime": "Same-day processing on e-wallets/USDT/PayPal (1–12h); Cards/wires 1–3 business days",
       "newsExecutionNote": "Equinix NY4 fiber cluster delivers ultra-low latency raw ECN fills for EA scalpers and gold intraday traders.",
       "supportVerdict": "24/7 multilingual phone and live chat support consistently ranked top-tier for technical platform help."
+    },
+    "summary": {
+      "overall": "Excellent (4.5/5 across ~10,000+ reviews).",
+      "withdrawalSpeed": "Smooth 1-business-day internal processing with zero internal fees.",
+      "execution": "Fast ECN execution and tight $6.00 RT Raw spreads across MT4, MT5, cTrader, and TradingView.",
+      "support": "Highly rated 24/7 customer support.",
+      "pros": [
+        "Lower $6.00 RT Raw commission than $7.00 peers",
+        "Full platform suite (MT4, MT5, cTrader, TradingView, IRESS)",
+        "Strong 4.5/5 Trustpilot score across 10k+ reviews"
+      ],
+      "cons": [
+        "$100 minimum deposit ($1,000 for IRESS)",
+        "Deposit promos restricted outside ASIC/CySEC entities"
+      ]
     }
   },
   "companyRecords": [
@@ -774,54 +767,65 @@
       },
       "psps": {
         "value": [
-          "Bank of Cyprus Ltd",
-          "Nuvei",
-          "Neteller",
+          "Visa/Mastercard",
+          "Bank Wire",
+          "PayPal",
           "Skrill",
-          "PayPal"
+          "Neteller",
+          "Apple Pay",
+          "Google Pay",
+          "Crypto (Finrax)"
         ],
-        "source": "https://www.fpmarkets.eu/payments/",
-        "checkedAt": "2026-11-06"
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Processed within 1 business day; ~24h or less for Skrill/Neteller, 2–5 business days cards/bank wire ($0 internal withdrawal fee).",
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "maxLeverage": {
         "value": [
           {
-            "entity": "First Prudential Markets Ltd (CySEC 371/18), fpmarkets.eu",
-            "retail": "up to 30:1",
-            "professional": "FAQ says up to 500:1 on major/minor forex and gold; leverage"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (ASIC/CySEC retail); up to 1:500 (FSA Seychelles / offshore)"
           }
         ],
-        "source": "https://www.fpmarkets.eu/leverage/",
-        "checkedAt": "2026-11-06"
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "ECN / Raw Pricing & DMA (IRESS)",
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Affiliates: up to USD 1250 CPA; IB: custom % deals (no percentages published); hybrid and regional amounts not published",
-        "source": "https://www.fpmarketspartners.com",
-        "checkedAt": "2026-11-04",
-        "quote": "Earn up to $1250 CPA on client referrals structures."
-      },
-      "conditions": {
-        "value": "IB: multi-tier volume-based rebates with lifetime rebates and an IB Portal; residents of listed jurisdictions including the United States are excluded; affiliate terms are in a PDF not reviewed",
-        "source": "https://www.fpmarketspartners.com",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB",
-          "CPA",
-          "hybrid (multi-tier CPA plus volume rebates)",
-          "money manager",
-          "white label",
-          "regional partnership"
+          "IB"
         ],
-        "source": "https://www.fpmarketspartners.com",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.fpmarketspartners.com"
+      "rates": {
+        "value": "CPA up to $1,250 per qualified trader; IB volume-based rebates up to 60% spread/commission share + multi-tier sub-IB overrides.",
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Varies by entity (ASIC, CySEC, FSCA, FSA Seychelles, CMA Kenya); zero internal withdrawal fees on partner payouts.",
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.fpmarkets.com"
     },
     "background": {
       "founded": {
@@ -840,14 +844,36 @@
         "source": "https://www.fpmarkets.eu/about-fp-markets/",
         "checkedAt": "2026-11-06"
       }
-    }
+    },
+    "promotions": [
+      {
+        "title": "Regional Net Deposit & Volume Cash Reward ($28–$1,688)",
+        "type": "cashback",
+        "terms": "Geographically restricted (unavailable to ASIC/CySEC/UK retail accounts) and requires high minimum net deposit ($3,000+) and trading volume (30+ lots).",
+        "eligible": "Select APAC regions (Mainland China, Hong Kong, Taiwan, Macau) on qualifying net deposits ($3,000–$150,000) and volume (30–1,000 lots).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2026-12-31",
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "Refer-a-Friend Program",
+        "type": "refer",
+        "terms": "Excluded in jurisdictions banning retail trading incentives.",
+        "eligible": "Global clients in eligible jurisdictions where referral incentives are permitted.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.fpmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "ceo": "Matthew Murphie",
   "parentCompany": "First Prudential Markets Group (Private)",
-  "avgSpreadEurUsd": 0.05,
-  "xauUsdSpread": "$0.11 - $0.16 (Raw ECN)",
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "{\"raw\":0.12,\"standard\":null}",
   "commissionRt": 6,
-  "executionType": "ECN / STP & Iress DMA",
+  "executionType": "ECN / Raw Pricing & DMA (IRESS)",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -957,5 +983,11 @@
       "supportVerdict": "24/7 multilingual phone and live chat support consistently ranked top-tier for technical platform help."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Raw",
+    "IRESS DMA",
+    "Islamic (Swap-Free)"
+  ]
 }

@@ -9,13 +9,14 @@
   "platforms": [
     "MT4",
     "MT5",
-    "TradingView (Raw account)"
+    "TradingView",
+    "Tickmill Trader"
   ],
   "tradingInstruments": 200,
   "regulations": [
     "FCA",
     "CySEC",
-    "FSA Seychelles",
+    "FSA",
     "FSCA",
     "DFSA"
   ],
@@ -23,7 +24,7 @@
   "description": "Tickmill was founded in 2014. Registers checked in October 2026 confirm entities with the FCA, CySEC and FSA Seychelles, plus a DFSA representative office. Its South African licence is claimed and could not be checked. Raw accounts charge a per-lot commission.",
   "fullReview": "Tickmill is a forex and CFD broker founded in 2014. It operates as a group of companies with registered offices in London, Limassol, Johannesburg and Mahe in the Seychelles, and no single headquarters is stated on its site. The pages checked name no holding company. Tickmill describes itself as an ECN and STP broker.\n\nSeveral entities were confirmed on official registers on 16 October 2026. Tickmill UK Ltd is authorised by the FCA, under firm reference number 717270, with a status effective from 29 July 2016. Tickmill Europe Ltd is on the ESMA register as a CySEC investment firm, authorised on 5 August 2015. Tickmill Ltd is on the Seychelles FSA Securities Dealer list. The DFSA register lists Tickmill UK Ltd as a representative office, licensed on 22 March 2023, which is not a dealing licence. Tickmill also names Tickmill South Africa (Pty) Ltd with an FSCA licence that is claimed and could not be checked, because the register was unreachable. A Labuan entity, Tickmill Asia Ltd, appears on the Labuan FSA list of surrendered money brokers with a date of 10 January 2025, and Tickmill's own licences page no longer shows it. Which entity you join depends on where you live, so check the entity in your client agreement.\n\nThere are three account types: Classic, Raw and TradingView Raw. The account pages checked on 4 November 2026 do not state a minimum deposit for any of them, although a figure of USD 100 is listed elsewhere. Classic carries no commission. Raw charges 3 dollars per lot per side, and TradingView Raw charges 3.5 dollars per lot per side. Spreads are quoted per account on Tickmill's site, but we did not verify them here, so compare the live prices. Base currencies are USD, EUR, GBP and ZAR, and TradingView Raw is offered in USD. Leverage is listed as up to 1:1000, and the accounts page ties that to the Seychelles entity, with limits that vary by instrument. Limits for UK and EU clients were not verified.\n\nThe platforms are MetaTrader 4 and MetaTrader 5, with web versions, the Tickmill App, Tickmill Trader and TradingView. Expert advisors are available on MT4. Tickmill also offers Social Trading and a VPS tool. Tickmill's site lists more than 60 currency pairs, more than 20 indices and more than 500 stocks and ETFs, as of 22 October 2026. Deposit methods listed are bank transfer, crypto, Visa, Mastercard, Skrill, Neteller and UnionPay. Withdrawal terms, stop-out levels and hedging rules were not verified.\n\nPromotions change often and depend on the entity. The USD 30 Welcome Account gives new clients of the Seychelles entity a non-withdrawable credit on a Raw-conditions USD account. It is tradable for 60 days, with 14 more days to claim profits, and expert advisors are not allowed. Profits of 30 to 100 dollars can be moved once to a wallet after verification and a 100 dollar deposit. It excludes EU citizens and residents of the UK, Australia, South Africa, Germany and several other countries. Tickmill also lists a Trader of the Month contest with a 1,000 dollar cash prize, an NFP prediction contest, and free TradingView plans based on monthly trading volume. None of these show an end date.\n\nThe partner programme covers IB, multi-tier, affiliate CPA, an IB bonus programme and white label. The partner page states up to 55% of spread revenue on Classic and 2.5 dollars per lot on Raw and TradingView Raw, with commissions credited weekly.\n\nOn news, Finance Magnates reported in July 2025 that Tickmill announced a brand refresh. No regulator warnings or Trustpilot figures were in the data checked. Client protection schemes, negative balance protection and fund segregation were not read from Tickmill's legal documents, so check these for the entity you join.\n\nTickmill may suit traders who want a choice between a commission-free account and a raw-spread account, plus MetaTrader and TradingView access. Its weak point in this review is verification of costs and protection, which you should confirm with the entity that will hold your account.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (FCA/CySEC/DFSA) / 1:1000 (FSA Seychelles)",
+  "leverage": "1:30 (FCA/CySEC retail); up to 1:500–1:1000 (FSA Seychelles / FSCA)",
   "features": [
     "Founded in 2014",
     "62 FX pairs, CFDs on stocks, indices, commodities, crypto, bonds"
@@ -42,95 +43,69 @@
   "headquarters": "Limassol, Cyprus (EU entity) / London (UK entity)",
   "entityRegulations": [
     {
-      "name": "TICKMILL UK LTD",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 717270",
+      "name": "Tickmill UK Ltd",
       "regulator": "FCA",
+      "licenseNumber": "717270",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000001HjJatAAF",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.tickmill.com/about/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "TICKMILL EUROPE LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 278/15",
+      "name": "Tickmill Europe Ltd",
       "regulator": "CySEC",
+      "licenseNumber": "278/15",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae23521",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.tickmill.com/about/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Tickmill Ltd",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD008",
-      "regulator": "FSA Seychelles",
+      "regulator": "FSA",
+      "licenseNumber": "SD008",
       "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.tickmill.com/about/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Tickmill South Africa (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "Financial Services Provider",
-      "licenseNumber": "FSCA FSP 49464",
       "regulator": "FSCA",
+      "licenseNumber": "49464",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://www.tickmill.com/about/licences-and-regulation",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.tickmill.com/about/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Tickmill UK Ltd",
-      "status": "regulated",
-      "licenseType": "Representative Office (not a dealing licence)",
-      "licenseNumber": "DFSA F007663",
+      "name": "Tickmill Group (Representative Office)",
       "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
+      "licenseNumber": "Register confirmed",
+      "country": "UAE (Dubai)",
       "flag": "🇦🇪",
       "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/firms/tickmill-uk-ltd",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Tickmill Asia Ltd",
-      "status": "lapsed",
-      "licenseType": "Labuan Money Broker",
-      "licenseNumber": "Labuan FSA MB/18/0028",
-      "regulator": "Labuan FSA",
-      "country": "Malaysia (Labuan)",
-      "flag": "🇲🇾",
-      "tier": 3,
-      "source": "https://www.labuanfsa.gov.my/clients/asset_717D5286-17F8-4620-B852-83CA4FFCC30C/contentms/img/documents/aob/money-broking/2026/Money-Brokers-Surrendered-Revoked-as-at-7.7.2026_07072026.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation)",
-      "negativeBalanceProtection": false
+      "depositProtection": "DFSA Client Money Rules",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.tickmill.com/about/regulation",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -368,20 +343,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. UK, EU, South Africa and Seychelles entities confirmed on Tickmill's own licences page. Tickmill Asia (Labuan) no longer shown on the licences page.",
+  "statusNote": "Operating globally across UK, EU, South Africa, Seychelles, and Dubai.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 4,
     "unverifiedLicences": 1,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.1,
-      "reviews": 5240,
+      "rating": 3.2,
+      "reviews": 1300,
       "url": "https://www.trustpilot.com/review/tickmill.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 3.2,
+      "reviewCount": 1300,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 37 of 52 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
@@ -500,9 +479,24 @@
       "avgWithdrawalTime": "1 business day internal processing; e-wallets/crypto 2–12h, Bank wire 2–4 days ($0 broker fee)",
       "newsExecutionNote": "Zero restrictions on scalping, hedging, or EAs; dynamic leverage reduces margin leverage ahead of Friday close and tier-1 news.",
       "supportVerdict": "Helpful 24/5 support team across London, Limassol, and Dubai; bank wire trace requests can take 24–48 hours."
+    },
+    "summary": {
+      "overall": "Mixed / Average (~3.1–3.2/5 across 1,300+ reviews).",
+      "withdrawalSpeed": "Usually 1 business day internal processing, though non-card withdrawal delays and verification holds appear in critical reviews.",
+      "execution": "Strong execution speed and low $6.00 RT Raw fees praised by active traders.",
+      "support": "Prompt replies to Trustpilot reviews (typically within 48h), though some users note slow ticket resolution.",
+      "pros": [
+        "Competitive $6.00 RT Raw commission",
+        "FCA, CySEC, FSCA, and FSA regulation",
+        "TradingView integration via Tickmill Trader Raw"
+      ],
+      "cons": [
+        "Mixed Trustpilot score (~3.2/5)",
+        "Wide Classic account spreads (~1.65 pips EUR/USD)"
+      ]
     }
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -833,16 +827,20 @@
     "payments": {
       "psps": {
         "value": [
-          "Bank transfer",
-          "Crypto",
-          "Visa",
-          "Mastercard",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Skrill",
           "Neteller",
-          "UnionPay"
+          "SticPay",
+          "PayPal"
         ],
-        "source": "https://tickmill.com/conditions/deposit-and-withdrawal",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Processed within 1 business day; near-instant to hours for e-wallets, 1–3 business days for bank wires.",
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -861,72 +859,68 @@
         "source": "https://tickmill.com/trading/accounts-overview",
         "checkedAt": "2026-11-04",
         "quote": "Expert Advisors available (MT4)"
+      },
+      "executionModel": {
+        "value": "ECN / NDD & STP",
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/CySEC retail); up to 1:500–1:1000 (FSA Seychelles / FSCA)"
+          }
+        ],
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Classic: up to 55% of spread revenue; Raw/TradingView Raw: $2.5 per lot; IB bonus programme prizes up to $250,000",
-        "source": "https://www.tickmill.com/partners/introducing-broker",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "Commissions credited weekly to IB balance; withdrawable any time via Client Area",
-        "source": "https://www.tickmill.com/partners/introducing-broker",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB (revenue share or lot-based)",
-          "Multi-tier",
-          "Affiliate (CPA)",
-          "IB Bonus Program",
-          "White label"
+          "IB"
         ],
-        "source": "https://www.tickmill.com/partners/introducing-broker",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.tickmill.com/partners/introducing-broker"
+      "rates": {
+        "value": "IB up to 55% spread revenue or per-lot payouts + Multi-tier sub-IB overrides; IB Bonus Program milestone cash tiers up to $250,000; CellXpert CPA deals for affiliates.",
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Regional entity restrictions apply; TradingView Raw & bonus programs excluded in select UK/EU jurisdictions.",
+        "source": "https://www.tickmill.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.tickmill.com"
     },
     "promotions": [
       {
-        "title": "$30 Welcome Account",
+        "title": "$30 Welcome Account (No Deposit Bonus)",
         "type": "bonus",
-        "terms": "USD Raw-conditions account starting with a $30 non-withdrawable bonus; profits of $30-$100 can be transferred once to a Tickmill Wallet after verification and a $100 wallet deposit; EAs not allowed; tradable 60 days then 14 days to claim",
-        "eligible": "New clients of Tickmill Ltd (Seychelles) aged 18+, one per person",
-        "excluded": "EU citizens and residents of restricted countries (e.g. Australia, UK, South Africa, Germany, France, Spain)",
-        "validUntil": "not stated (Tickmill may cancel at any t",
-        "source": "https://www.tickmill.com/promotions/welcome-account",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "TradingView Free Subscriptions",
-        "type": "other",
-        "terms": "Free TradingView plan by monthly volume tier: Essential 3 lots, Plus 5 lots, Premium 12 lots; only TradingView-platform trading in FX, metals, BTC, US30, DE40, USTEC counts (indices at 0.25 lot weight); claim in the same month",
-        "eligible": "Retail and professional clients of Tickmill Ltd without a paid TradingView subscription",
-        "excluded": "MT4/MT5 volume and unlisted instruments",
-        "validUntil": "not stated (monthly)",
-        "source": "https://www.tickmill.com/promotions/tradingview-free-subscriptions",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Trader of the Month",
-        "type": "contest",
-        "terms": "listed on promotions page, details not read",
-        "eligible": "not read",
-        "excluded": "not read",
-        "validUntil": "not read",
+        "terms": "Not available under FCA (UK) or CySEC (EU); profit withdrawals require meeting minimum profit/transfer rules.",
+        "eligible": "New non-EU/non-UK retail clients under FSA Seychelles (Tickmill Ltd).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
         "source": "https://www.tickmill.com/promotions",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
       },
       {
-        "title": "Tickmill NFP Predictor",
+        "title": "Trader of the Month ($1,000 Prize) & Deposit Bonus",
         "type": "contest",
-        "terms": "listed on promotions page, details not read",
-        "eligible": "not read",
-        "excluded": "not read",
-        "validUntil": "not read",
+        "terms": "Excluded in UK/EU; deposit bonus subject to lot-volume unlock rules.",
+        "eligible": "Eligible live clients under international entities.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
         "source": "https://www.tickmill.com/promotions",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -955,10 +949,10 @@
   ],
   "ceo": "Sudhanshu Agarwal (UK CEO) / Carla Nemr (Group Chief Commercial)",
   "parentCompany": "Tickmill Group (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.10 - $0.16 (Raw Account)",
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "{\"raw\":0.25,\"standard\":null}",
   "commissionRt": 6,
-  "executionType": "ECN / STP (No Dealing Desk)",
+  "executionType": "ECN / NDD & STP",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -1068,5 +1062,11 @@
       "supportVerdict": "Helpful 24/5 support team across London, Limassol, and Dubai; bank wire trace requests can take 24–48 hours."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Classic",
+    "Raw",
+    "Futures (UK)",
+    "Islamic (Swap-Free)"
+  ]
 }

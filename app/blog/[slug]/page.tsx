@@ -8,6 +8,7 @@ import { getArticleBySlug, getArticleSlugs } from '@/lib/articles';
 import { getRelatedArticles } from '@/lib/articles-meta';
 import BlogSchema from '@/components/seo/blog-schema';
 import BlogInteractiveWidgets, { type BlogTopicFocus } from '@/components/blog/BlogInteractiveWidgets';
+import ArticleReadingProgress from '@/components/atlas/ArticleReadingProgress';
 import { buildMetadata } from '@/lib/seo';
 import siteStats from '@/lib/site-stats.json';
 
@@ -122,6 +123,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
   return (
     <div className="atlas-root font-atlas">
+      <ArticleReadingProgress />
       <BlogSchema
         title={article.title}
         excerpt={article.excerpt}

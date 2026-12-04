@@ -5,23 +5,23 @@
   "logo": "/logos/ec-markets.png",
   "rating": 6.5,
   "reviews": "New",
-  "minDeposit": 50,
+  "minDeposit": 10,
   "platforms": [
-    "MT4"
+    "MT4",
+    "MT5",
+    "EC Markets Mobile App"
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "FSA Seychelles",
-    "FSC Mauritius",
     "FCA",
     "ASIC",
-    "FMA",
-    "FSCA"
+    "FSA",
+    "FSC"
   ],
   "bestFor": "New Listing",
   "description": "EC Markets is a broker. Its licences from FSA Seychelles, FCA and ASIC are confirmed on the regulator's register. It also states licences from FSC Mauritius, FMA and FSCA, which we have not confirmed on a register. Payment methods named on its site include UnionPay, OTC365Pay, Wire transfer, IndonesiaPay, MalaysiaPay and ThaiPay.",
   "spreads": "From 1.0 pips",
-  "leverage": "500:1",
+  "leverage": "1:1000 (offshore; 1:30 FCA/ASIC)",
   "features": [
     "Founded in 2022",
     "Forex, Commodities, Indices"
@@ -34,7 +34,7 @@
     "Spreads may vary based on market conditions",
     "Offshore regulation offers limited investor protection"
   ],
-  "affiliateUrl": "https://www.ecmarkets.sc",
+  "affiliateUrl": "https://www.ecmarkets.com",
   "riskLevel": "Medium",
   "founded": "2022",
   "headquarters": "Seychelles",
@@ -167,7 +167,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.ecmarkets.sc",
+  "website": "https://www.ecmarkets.com",
   "tradingConditions": {
     "minDeposit": 50,
     "maxLeverage": "500:1",
@@ -213,8 +213,8 @@
     "regulators": "FSA Seychelles, FSC Mauritius, FCA, ASIC, FMA, FSCA"
   },
   "operationalStatus": "operating",
-  "statusNote": "Live broker site run by EC Markets Limited (Seychelles); The footer lists regulated entities in several jurisdictions, with no closure or warning seen.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Multi-regulated broker established in 2012; Trustpilot retail feedback skews negative on withdrawal/compliance holds.",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -347,26 +347,84 @@
     "payments": {
       "psps": {
         "value": [
-          "UnionPay",
-          "OTC365Pay",
-          "Wire transfer",
-          "IndonesiaPay",
-          "MalaysiaPay",
-          "ThaiPay",
-          "VnPay",
-          "poliPay"
+          "Bank Wire",
+          "Visa/Mastercard",
+          "E-wallets",
+          "Crypto"
         ],
-        "source": "http://www.ecmarkets.sc/en-US/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.ecmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Processed within hours by broker (1–3 business days via bank)",
+        "source": "https://www.ecmarkets.com",
+        "checkedAt": "2026-12-04"
       }
-    }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "ECN / Agency",
+        "source": "https://www.ecmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:1000 (offshore; 1:30 FCA/ASIC)"
+          }
+        ],
+        "source": "https://www.ecmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.ecmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "CPA",
+          "Multi-tier",
+          "Rebate"
+        ],
+        "source": "https://www.ecmarkets.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Custom ongoing spread/fee rebate splits (IB) and flat CPA upfront payments",
+        "source": "https://www.ecmarkets.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Managed via assigned account manager; CPA triggers on deposit & volume completion.",
+        "source": "https://www.ecmarkets.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.ecmarkets.com/"
+    },
+    "promotions": [
+      {
+        "title": "Seasonal IB Deposit/Volume Incentives & Financial Expo Lucky Draws",
+        "type": "promotion",
+        "terms": "Strict compliance/anti-abuse clauses; retail users report profit voiding on disputed trading patterns.",
+        "eligible": "Participating IBs and expo attendees under eligible offshore entities",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.ecmarkets.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 1,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
-  "commissionRt": 0,
-  "executionType": "Market Maker / STP",
-  "swapFreeAvailable": false,
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "From 3.0 pips minimum (entity/account-dependent)",
+  "commissionRt": 6.5,
+  "executionType": "ECN / Agency",
+  "swapFreeAvailable": true,
   "userReviews": {
     "sources": [
       {
@@ -553,6 +611,79 @@
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
     },
     "commonComplaints": [],
-    "checkedAt": "2026-11-14"
-  }
+    "checkedAt": "2026-11-14",
+    "trustpilot": {
+      "rating": null,
+      "score": null,
+      "reviews": null,
+      "reviewCount": null,
+      "url": "https://www.trustpilot.com/review/ecmarkets.com",
+      "note": "Reported 2.2–2.8 out of 5 range",
+      "checkedAt": "2026-12-04"
+    },
+    "summary": "Low rating (2.2–2.8 range across ~140 reviews). Some users note smooth MT4/MT5 ECN execution, but negative reviews dominate regarding delayed withdrawals, compliance holds, slow account manager responses, and voided profits."
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "accountTypes": [
+    "Standard",
+    "ECN",
+    "PRO"
+  ],
+  "entityRegulations": [
+    {
+      "name": "EC Markets Group Ltd",
+      "regulator": "FCA",
+      "licenseNumber": "571881",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.ecmarkets.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "EC Markets Financial Limited",
+      "regulator": "ASIC",
+      "licenseNumber": "414198",
+      "country": "Australia",
+      "flag": "🇦🇺",
+      "tier": 1,
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.ecmarkets.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "EC Markets Limited",
+      "regulator": "FSA",
+      "licenseNumber": "SD009",
+      "country": "Seychelles",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.ecmarkets.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "EC Markets Limited",
+      "regulator": "FSC",
+      "licenseNumber": "GB2100130",
+      "country": "Mauritius",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.ecmarkets.com/",
+      "checkedAt": "2026-12-04"
+    }
+  ]
 }

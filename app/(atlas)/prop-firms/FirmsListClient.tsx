@@ -61,8 +61,30 @@ function getLowestPrice(firm: HeroFirm): number | null {
 
 function parseSplit(split?: string): number {
   if (!split || typeof split !== 'string') return 0;
-  const match = split.match(/(\d+)/);
-  return match ? parseInt(match[1], 10) : 0;
+  const nums = Array.from(split.matchAll(/(\d{2,3})\s*%/g)).map((m) => parseInt(m[1], 10));
+  return nums.length ? Math.max(...nums) : 0;
+}
+
+function formatProfitSplit(split?: string): string {
+  if (!split || typeof split !== 'string') return 'Not listed';
+  const cleaned = split
+    .replace(/\(product page\)[^a-zA-Z0-9]*/gi, '')
+    .replace(/\s*;+\s*$/g, '')
+    .trim();
+  const arrow = cleaned.match(/(\d{2,3}%)\s*(?:→|->|to|scaling to)\s*(\d{2,3}%)/i);
+  if (arrow) {
+    return arrow[1] === arrow[2] ? arrow[1] : `${arrow[1]} → ${arrow[2]}`;
+  }
+  const pcts = Array.from(cleaned.matchAll(/(\d{2,3}%)/g)).map((m) => m[1]);
+  if (pcts.length >= 2) {
+    const first = pcts[0];
+    const last = pcts[pcts.length - 1];
+    return first === last ? first : `${first} → ${last}`;
+  }
+  if (pcts.length === 1) {
+    return /up to/i.test(cleaned) ? `Up to ${pcts[0]}` : pcts[0];
+  }
+  return cleaned.length > 36 ? `${cleaned.slice(0, 34).trim()}…` : cleaned;
 }
 
 function fmtAccountSize(sizes: number[]): string | null {
@@ -239,7 +261,7 @@ function FirmCard({ firm }: { firm: HeroFirm }) {
         <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-atl-line bg-[rgba(120,190,255,0.14)] text-[13px]">
           <div className="bg-[#060C16] px-3 py-2">
             <dt className="text-atl-steel">Profit split</dt>
-            <dd className="mt-0.5 line-clamp-2 font-semibold text-atl-ice">{firm.profitSplit || 'Not listed'}</dd>
+            <dd className="mt-0.5 font-semibold text-atl-ice">{formatProfitSplit(firm.profitSplit)}</dd>
           </div>
           <div className="bg-[#060C16] px-3 py-2">
             <dt className="text-atl-steel">From</dt>

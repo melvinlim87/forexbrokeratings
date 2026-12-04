@@ -195,7 +195,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://global.mytaurex.com",
+  "website": "https://www.tradetaurex.com/",
   "tradingConditions": {
     "minDeposit": 100,
     "maxLeverage": "Up to 1:500",
@@ -242,6 +242,12 @@
       "issuer": "FCA",
       "summary": "tradetaurexfx.com flagged as clone of FCA-authorised firm (date not read)",
       "source": "https://www.fca.org.uk/news/warnings/tradetaurexfxcom-clone-fca-authorised-firm"
+    },
+    {
+      "issuer": "FCA (UK) / FSA Seychelles / SC Malaysia",
+      "date": "2026-12-04",
+      "summary": "Taurex Limited (FRN 816055) is FCA-authorised in the UK (institutional/UK arm), while retail international clients are onboarded via offshore Taurex Global Limited (Seychelles FSA SD092). Watchlist mentions reported on regional lists such as SC Malaysia for unauthorized/offshore solicitation.",
+      "source": null
     }
   ],
   "reviewFlag": {
@@ -260,13 +266,14 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Rebranded from Zenfinex to Taurex on 12 Sep 2023. Retail business is run by Taurex Global Limited (Seychelles, FSA licence SD092). The FCA-authorised Taurex Limited (FRN 816055) is the UK entity behind the institutional/professional-only Taurex Prime brand, NOT the retail offshore broker. Taurex.com no longer appears to be controlled by the firm (TLS cert belongs to another host).",
+  "statusNote": "Operating via tradetaurex.com (taurex.com has TLS cert mismatch). Retail business sits offshore in Seychelles rather than under UK FCA FRN 816055; Trustpilot flagged profile for fake review removal.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 2,
     "unverifiedLicences": 1,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
@@ -395,7 +402,7 @@
   "quickStats": {
     "regulators": "FSA Seychelles, FCA, Central Bank of Sierra Leone"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

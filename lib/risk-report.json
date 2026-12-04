@@ -1,72 +1,77 @@
 {
-  "checkedAt": "2026-11-14",
+  "checkedAt": "2026-12-04",
   "counts": {
-    "total": 109,
-    "avoid": 20,
+    "total": 145,
+    "avoid": 49,
     "highRisk": 70,
-    "caution": 13,
+    "caution": 20,
     "weak": 6
   },
   "reasons": [
     {
       "key": "regulator-warning",
       "label": "Regulator warning",
-      "n": 68
-    },
-    {
-      "key": "withdrawal-complaints",
-      "label": "Withdrawal complaints",
-      "n": 46
+      "n": 103
     },
     {
       "key": "offshore-only",
       "label": "Offshore licence only",
-      "n": 42
+      "n": 53
     },
     {
       "key": "fake-or-unverifiable-licence",
       "label": "Licence fake or unverifiable",
-      "n": 36
+      "n": 40
+    },
+    {
+      "key": "withdrawal-complaints",
+      "label": "Withdrawal complaints",
+      "n": 38
     },
     {
       "key": "thin-or-fake-reviews",
       "label": "Thin or fake reviews",
-      "n": 30
+      "n": 25
     },
     {
       "key": "poor-support",
       "label": "Poor support",
-      "n": 25
+      "n": 23
     },
     {
       "key": "account-blocking",
       "label": "Accounts blocked or profits voided",
-      "n": 25
-    },
-    {
-      "key": "slippage-or-manipulation",
-      "label": "Slippage or price manipulation",
-      "n": 19
-    },
-    {
-      "key": "bonus-traps",
-      "label": "Bonus terms that trap deposits",
-      "n": 18
+      "n": 21
     },
     {
       "key": "closed-or-winding-down",
       "label": "Closed or winding down",
-      "n": 16
+      "n": 18
     },
     {
-      "key": "high-costs",
-      "label": "High costs",
-      "n": 13
+      "key": "other",
+      "label": "Other",
+      "n": 17
     },
     {
       "key": "clone-confusion",
       "label": "Clone or look-alike sites",
-      "n": 8
+      "n": 16
+    },
+    {
+      "key": "slippage-or-manipulation",
+      "label": "Slippage or price manipulation",
+      "n": 14
+    },
+    {
+      "key": "bonus-traps",
+      "label": "Bonus terms that trap deposits",
+      "n": 14
+    },
+    {
+      "key": "high-costs",
+      "label": "High costs",
+      "n": 12
     }
   ],
   "labels": {
@@ -85,6 +90,907 @@
     "other": "Other"
   },
   "brokers": [
+    {
+      "slug": "quotex",
+      "name": "Quotex",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "qxbroker.com redirects 301 to quotex.com (HTTP 403 to bot GET); unregulated binary options broker subject to CONSOB blackout and multiple warnings.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Unregulated offshore binary options platform (Awesomo Ltd / On Spot Group LLC). Blocked by CONSOB and formally warned by CNMV, CMVM, and SECP for offering unauthorized binary/digital options.",
+          "date": "2026-12-04",
+          "source": "",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "pocket-option",
+      "name": "Pocket Option",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "Live unregulated offshore binary options platform (HTTP 302 -> /en) with CFTC RED List, FCA, and multiple EU regulator warnings.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Placed on the US CFTC RED List for illegally soliciting US retail binary options clients; warned by UK FCA as an unauthorised firm and flagged by European regulators (FSMA, CONSOB, CNMV, AMF). Claims offshore MISA (Comoros) / Costa Rica / St. Lucia ties.",
+          "date": "2026-12-04",
+          "source": "",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "harbor-stone-fx",
+      "name": "Harbor Stone FX",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "FSCA South Africa public warning dated 2026-08-25.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "FSCA public warning stating Harbor Stone FX is not licensed to solicit public funds for cryptocurrency and forex/trading operations.",
+          "date": "2026-08-25",
+          "source": "https://www.fsca.co.za/_api/cr3ad_newses(6fe18778-fca1-f111-b8dc-7c1e52fc976c)/cr3ad_document/$value",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "ampfa",
+      "name": "Ampfa",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "FSCA South Africa public warning dated 2026-09-22.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "FSCA public warning stating Ampfa is not an authorised FSP and is unlawfully soliciting public funds for forex trading and automated trading bots.",
+          "date": "2026-09-22",
+          "source": "https://www.fsca.co.za/_api/cr3ad_newses(3145f85c-80b6-f111-aaab-000d3ab73b4b)/cr3ad_document/$value",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "lomixone",
+      "name": "LomixOne",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "Listed on ASIC Moneysmart Investor Alert List (2026) without an AFS licence.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Added to the ASIC Moneysmart Investor Alert List as an unlicensed entity and suspected investment trading scam blocking client withdrawals.",
+          "date": "2026",
+          "source": "https://moneysmart.gov.au/check-and-report-scams/investor-alert-list?_escaped_fragment_=lomixone-lomixone-io--4263",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "nuverex",
+      "name": "Nuverex Ltd",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "MFSA unlicensed entity warning issued 2026-08-25 for fake Maltese registration and fake MiCA CASP license.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "MFSA warning noting Nuverex Ltd falsely claimed Maltese incorporation and fabricated a MiCA CASP authorization reference (CASP/MT-2026/NVX-0391).",
+          "date": "2026-08-25",
+          "source": "https://www.mfsa.mt/news-item/mfsa-warning-nuverex-ltd-unlicensed-entity/",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "profit-capital-fx",
+      "name": "Profit Capital FX",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "MFSA unlicensed entity warning issued 2026-11-04.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "MFSA warning stating Profit Capital FX is unlicensed and not authorised to provide investment or financial services in or from Malta despite claiming a Maltese address.",
+          "date": "2026-11-04",
+          "source": "https://www.mfsa.mt/news-item/mfsa-warning-profit-capital-fx-unlicensed-entity/",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "adamant-invest",
+      "name": "Adamant Invest",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "CONSOB ISP blackout order (Resolution No. 24134) issued 2026-09-15.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "CONSOB Resolution No. 24134 ordered the black-out of adamant-invest.com and webtrader.adamant-trade.com for unauthorized investment services.",
+          "date": "2026-09-15",
+          "source": "https://www.consob.it/web/area-pubblica/-/delibera-n.-24134",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "marbrisse",
+      "name": "Marbrisse",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "CONSOB ISP blackout order (Resolution No. 24135) issued 2026-09-15.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "CONSOB Resolution No. 24135 ordered the black-out of marbrisse.com and webtrader.strenlyx-degreonix.com for abusive provision of investment services.",
+          "date": "2026-09-15",
+          "source": "https://www.consob.it/web/area-pubblica/-/delibera-n.-24135",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "etx-capital-pro",
+      "name": "ETX Capital Pro",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "CONSOB ISP blackout order (Resolution No. 24207) issued 2026-11-18. Lookalike trading under defunct ETX Capital name.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "CONSOB Resolution No. 24207 ordered the black-out of etxcapitalpro.com and client.etxcapitalpro.com for illegally offering financial services in Italy without authorization.",
+          "date": "2026-11-18",
+          "source": "https://www.consob.it/web/area-pubblica/-/delibera-n.-24207",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "oskarinvest",
+      "name": "Oskarinvest",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "CONSOB ISP blackout order (Resolution No. 24220) issued 2026-12-01.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "CONSOB Resolution No. 24220 ordered the black-out of oskar-investsolutions.com and app.oskar-investsolutions.com for offering unauthorized investment services.",
+          "date": "2026-12-01",
+          "source": "https://www.consob.it/web/area-pubblica/-/delibera-n.-24220",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "verid-lim",
+      "name": "Viridian Holdings / verid-lim.com",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "CONSOB ISP blackout order (Resolution No. 24222) issued 2026-12-03.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "CONSOB Resolution No. 24222 ordered the black-out of verid-lim.com and platform.viridian-holdings.com for providing unauthorized financial services in Italy.",
+          "date": "2026-12-03",
+          "source": "https://www.consob.it/web/area-pubblica/-/delibera-n.-24222",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "wegainvest-clone",
+      "name": "WEGA Invest (wegainvest.org)",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "BaFin identity fraud warning dated 2026-11-24.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "BaFin warning regarding unauthorized investment/securities services and identity fraud falsely claiming affiliation with Munich-based WEGA Invest GmbH.",
+          "date": "2026-11-24",
+          "source": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_24_wegainvest_org_en.html?nn=163306",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "fxfortuna",
+      "name": "FXFortuna",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "BaFin warning dated 2026-11-18 citing unauthorized services and identity theft.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "BaFin warning for unauthorized financial, securities, and crypto-asset services alongside identity theft misusing details of Belgian firm Fortuna Invest.",
+          "date": "2026-11-18",
+          "source": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_18_fxfortuna_com_en.html?nn=161524",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "algoramarket",
+      "name": "Algoramarket",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "BaFin unauthorised business warning dated 2026-12-01.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "BaFin consumer warning under KWG/KMAG stating unknown operators provide unauthorized banking, financial, and cryptoasset services via algoramarket.org.",
+          "date": "2026-12-01",
+          "source": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_12_01_algoramarket_org.html?nn=161524",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "xcapitalltd",
+      "name": "Xcapitalltd.org",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "FCA clone firm warning published 2025-10-31.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "Flagged by the UK FCA as a clone firm misusing credentials of X Capital Group Limited (FRN 929098).",
+          "date": "2025-10-31",
+          "source": "https://www.fca.org.uk/news/warnings/xcapitalltdorg-clone-fca-authorised-firm",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "fx-digital",
+      "name": "FX-DIGITAL",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "FCA clone firm warning published 2025-01-23. Impersonates Equiti Capital UK Limited.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "Flagged by the UK FCA as a clone firm hijacking the details of FCA-authorised Equiti Capital UK Limited (FRN 528328).",
+          "date": "2025-01-23",
+          "source": "https://www.fca.org.uk/news/warnings/fx-digital-fx-digitalcom-clone-fca-authorised-firm",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "vortexfx",
+      "name": "VortexFX",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "FCA unauthorised firm warning published 2026-10-06.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Flagged by the UK FCA as an unauthorised firm providing trading services across web and social media channels without authorisation.",
+          "date": "2026-10-06",
+          "source": "https://www.fca.org.uk/news/warnings/vortexfx",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "gforex",
+      "name": "gforex.co.uk",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "FCA unauthorised firm warning published 2026-11-06.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Added to the UK FCA Warning List as an unauthorised firm offering forex and investment services without legal clearance.",
+          "date": "2026-11-06",
+          "source": "https://www.fca.org.uk/news/warnings/gforexcouk",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "mega-pro-forex-trade",
+      "name": "Mega Pro Forex Trade",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "FCA unauthorised firm warning published 2026-11-06.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Flagged by the UK FCA as an unauthorised firm targeting UK consumers without FCA permission.",
+          "date": "2026-11-06",
+          "source": "https://www.fca.org.uk/news/warnings/mega-pro-forex-trade",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "invexel-fx-trade",
+      "name": "Invexel FX Trade",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "FCA unauthorised firm warning published 2026-11-06.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Flagged by the UK FCA as an unauthorised firm operating a forex trading platform targeting UK consumers without authorisation.",
+          "date": "2026-11-06",
+          "source": "https://www.fca.org.uk/news/warnings/invexel-fx-trade",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "trade4worldfx",
+      "name": "Trade4WorldFX",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "offshore-only"
+      ],
+      "one": "FCA unauthorised firm warning published 2026-11-09. No FOS or FSCS protection.",
+      "evidence": [
+        {
+          "type": "regulator-warning",
+          "summary": "Flagged on the UK FCA Warning List as an unauthorised firm providing or promoting financial services in the UK without permission.",
+          "date": "2026-11-09",
+          "source": "https://www.fca.org.uk/news/warnings/trade4worldfx",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "unlicensed-offshore"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "northern-index",
+      "name": "Northern Index",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "FCA clone warning published 2026-10-30. Unauthorised entity mimicking an FCA-authorised fund.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "Flagged by the UK FCA as a clone of an FCA-authorised fund, mimicking authorized fund structures such as The Northern Funds.",
+          "date": "2026-10-30",
+          "source": "https://www.fca.org.uk/news/warnings/northern-index-clone-fca-authorised-fund",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "burleysfox",
+      "name": "BurleysFox (burleysfox.com)",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "FCA clone firm warning published 2026-11-12. No FOS or FSCS coverage.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "Flagged by the UK FCA as a clone of an FCA-authorised firm, impersonating Burley Fox Limited (FRN 610482).",
+          "date": "2026-11-12",
+          "source": "https://www.fca.org.uk/news/warnings/burleysfoxcom-clone-fca-authorised-firm",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "first-spear-capital",
+      "name": "First Spear Capital",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "FCA clone firm warning published 2026-11-12. No connection to genuine Spear Financial Limited.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "Flagged by the UK FCA as a clone of an FCA-authorised firm, misusing details belonging to Spear Financial Limited (FRN 480111).",
+          "date": "2026-11-12",
+          "source": "https://www.fca.org.uk/news/warnings/first-spear-capital-clone-fca-authorised-firm",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "citiprimecorporate",
+      "name": "CitiPrime Corporate (citiprimecorporate.com)",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "FCA clone firm warning published 2026-11-20. Impersonates Citibank, N.A. without authorization.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "Flagged by the UK FCA as a clone of an FCA-authorised firm, impersonating Citibank, N.A. (FRN 124704) with fake UK contact details.",
+          "date": "2026-11-20",
+          "source": "https://www.fca.org.uk/news/warnings/citiprimecorporatecom-clone-fca-authorised-firm",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "plusdirect24",
+      "name": "PlusDirect24",
+      "rating": 1,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence",
+        "clone-confusion"
+      ],
+      "one": "FCA clone firm warning published 2026-11-24. Unauthorised entity impersonating Carlatton Capital Limited; no FOS or FSCS protection.",
+      "evidence": [
+        {
+          "type": "clone-warning",
+          "summary": "Flagged by the UK FCA as a clone of an FCA-registered firm, unlawfully using details associated with Carlatton Capital Limited (FRN 1030108).",
+          "date": "2026-11-24",
+          "source": "https://www.fca.org.uk/news/warnings/plusdirect24-clone-fca-registered-firm",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning",
+        "fake-or-unverifiable-licence"
+      ],
+      "page": true,
+      "status": "flagged_scam",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
     {
       "slug": "eurotrade",
       "name": "EuroTrade",
@@ -193,8 +1099,15 @@
       "why": [
         "closed-or-winding-down"
       ],
-      "one": "Closed in March 2023 after funding was withdrawn; clients were offered a move to Capital.com and the parent firm later went into liquidation, so there is nothing to open an account with.",
+      "one": "Confirmed defunct: Monecor (London) Limited dissolved 2026-05-09 and no longer FCA authorised.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Monecor (London) Limited (FCA FRN 124721, Companies House 00851820), operator of ETX Capital and OvalX, entered MVL in Sep 2023 after transferring clients to Capital.com and was officially dissolved on 9 May 2026. FCA register shows No longer authorised.",
+          "date": "2026-05-09",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "closure",
           "summary": "ETX Capital had rebranded as OvalX and confirmed it would close on 17 March 2023. It agreed to sell its client book to Capital.com (transfer optional) and had laid off much staff the month before. Parent Monecor reported a GBP 9.2m pre-tax loss for FY2021 and trading revenue of GBP 24.1m (down…",
@@ -235,7 +1148,7 @@
       },
       "wikifx": null,
       "page": true,
-      "status": "ceased",
+      "status": "defunct",
       "confidence": "high"
     },
     {
@@ -836,18 +1749,19 @@
       "name": "Coinexx",
       "rating": 3,
       "ratingBefore": 3,
-      "severity": "avoid",
+      "severity": "high-risk",
       "why": [
-        "fake-or-unverifiable-licence",
-        "offshore-only",
-        "regulator-warning",
-        "withdrawal-complaints",
-        "account-blocking",
-        "slippage-or-manipulation",
-        "thin-or-fake-reviews"
+        "regulator-warning"
       ],
-      "one": "Unregulated Comoros-based broker with a UK FCA warning, a US CFTC listing and WikiFX withdrawal complaints; its 4.9 Trustpilot score comes from clustered one-line 5-stars naming the same agents.",
+      "one": "Live unregulated crypto-funded offshore broker (HTTP 200). High Trustpilot score carries a high-risk investment warning banner; zero statutory investor protection.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Operates offshore (COINEXX LTD, Comoros/Mwali or SVG references) with no Tier-1 or recognized financial licence; crypto-only funding model.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-warning",
           "summary": "FCA Warning List entry of 20 Nov 2023: Coinexx is not authorised and may be targeting UK people (no FSCS protection). Also a CFTC RED List entry dated 16 Jul 2020 (per CleaRank; neither re-checked at source in this pass).",
@@ -906,7 +1820,7 @@
       },
       "wikifx": 2.33,
       "page": true,
-      "status": "flagged_scam",
+      "status": "operating",
       "confidence": "high"
     },
     {
@@ -916,15 +1830,17 @@
       "ratingBefore": 3,
       "severity": "avoid",
       "why": [
-        "regulator-warning",
-        "fake-or-unverifiable-licence",
-        "withdrawal-complaints",
-        "bonus-traps",
-        "account-blocking",
-        "thin-or-fake-reviews"
+        "regulator-warning"
       ],
-      "one": "The Seychelles regulator has twice said Grand Capital was never authorised there, France and Norway have warned, and reviewers describe bonus rules used to block withdrawals.",
+      "one": "Live on grandcapital.net (HTTP 200) while remaining unlicensed and flagged by Seychelles FSA scam alert and ASIC Moneysmart.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Also warned by ASIC Moneysmart (Grand Capital Inc); Financial Commission membership was withdrawn.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-warning",
           "summary": "AMF (France) lists grandcapital.net under “fr.grandcapital.net” on its investor warning list.",
@@ -1510,12 +2426,19 @@
       "name": "Camel International",
       "rating": null,
       "ratingBefore": null,
-      "severity": "high-risk",
+      "severity": "caution",
       "why": [
-        "fake-or-unverifiable-licence"
+        "regulator-warning"
       ],
-      "one": "The licence shown for this brand could not be tied to the company that runs its website.",
+      "one": "Live broker on camel-intl.com (HTTP 200) and NOT warned by regulators. However, FSA Seychelles register still lists legacy domain qdme.net (now NXDOMAIN), creating a domain mismatch; offshore Seychelles oversight warrants caution.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "FSA Seychelles Capital Markets register lists Camel International Limited (formerly QDM International Limited) at Suite 4c, Global Village, Mont Fleuri, Mahe with domain/email qdme.net (ops@qdme.net), whereas the live broker operates on camel-intl.com. No regulatory warning issued against Camel International.",
+          "date": "2026-12-04",
+          "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+          "relayed": false
+        },
         {
           "type": "licence-check",
           "summary": "FSA Seychelles licence held by Camel International Limited: The register's entry names the website www.qdme.net, not camel-intl.com, and the broker site does not visibly name this entity.",
@@ -1533,7 +2456,7 @@
       },
       "wikifx": null,
       "page": true,
-      "status": null,
+      "status": "operating",
       "confidence": "register-and-warning-lists",
       "fromPipeline": true
     },
@@ -2271,8 +3194,15 @@
       "why": [
         "regulator-warning"
       ],
-      "one": "CNMV (Spain) lists the firm's own website on its investor warning list, and we could not confirm a top-tier licence.",
+      "one": "Legacy domain superforex.com is NXDOMAIN; superforex.global redirects to superfin.global (SuperFin Corp). Effectively unregulated offshore with poor withdrawal track record.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Operated by SuperFin Corp; historical Belize IFSC/FSC licence is widely reported as revoked or inactive, and The Financial Commission previously issued an advisory warning regarding SuperForex practices.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-warning",
           "summary": "CNMV (Spain) lists superforex.com under “https://superforex.com/es” on its investor warning list.",
@@ -2290,7 +3220,7 @@
       },
       "wikifx": null,
       "page": true,
-      "status": null,
+      "status": "rebranded",
       "confidence": "register-and-warning-lists",
       "fromPipeline": true
     },
@@ -2345,12 +3275,26 @@
       "name": "T4Trade",
       "rating": null,
       "ratingBefore": null,
-      "severity": "high-risk",
+      "severity": "avoid",
       "why": [
         "regulator-warning"
       ],
-      "one": "CNMV (Spain) lists the firm's own website on its investor warning list, and we could not confirm a top-tier licence.",
+      "one": "Live offshore broker (Tradeco Limited, Seychelles FSA SD029), but carries active FCA and Danish FSA warnings and Trustpilot integrity flags.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Danish FSA issued an investor warning against investing with T4Trade due to unauthorized solicitation via finfluencers.",
+          "date": "2024-10",
+          "source": "https://www.dfsa.dk/news/2024/okt/warning-against-investing-with-t4trade",
+          "relayed": false
+        },
+        {
+          "type": "regulator-notice",
+          "summary": "UK FCA formally warned that T4Trade is an unauthorised firm targeting UK consumers without FOS or FSCS protection.",
+          "date": "2026-12-04",
+          "source": "https://www.fca.org.uk/news/warnings/t4trade",
+          "relayed": false
+        },
         {
           "type": "regulator-warning",
           "summary": "CNMV (Spain) lists t4trade.com on its investor warning list.",
@@ -2375,7 +3319,7 @@
       },
       "wikifx": null,
       "page": true,
-      "status": null,
+      "status": "operating",
       "confidence": "register-and-warning-lists",
       "fromPipeline": true
     },
@@ -2935,15 +3879,17 @@
       "ratingBefore": 3,
       "severity": "high-risk",
       "why": [
-        "regulator-warning",
-        "fake-or-unverifiable-licence",
-        "offshore-only",
-        "withdrawal-complaints",
-        "slippage-or-manipulation",
-        "clone-confusion"
+        "closed-or-winding-down"
       ],
-      "one": "An unregistered St Vincent operation reported on the CFTC RED List in 2023, with reviews describing withdrawals blocked behind fees and a 'regulated' claim that never names a regulator.",
+      "one": "CedarFX brand closed; cedarfx.com permanently redirects (301) to lhfx.com following client migration.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "CedarFX wound down under its original brand and migrated clients to LHFX (Longhorn Ltd / LHFX International Ltd, citing Mauritius FSC and South Africa FSCA).",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-warning",
           "summary": "FinTelegram reports the US CFTC added CedarFX and Cedar LLC to its RED List (registration-deficiency list) on 12 Jun 2023. We could not open the FinTelegram page (HTTP 403) or the CFTC list today, so this is relayed from search results and should be re-checked on cftc.gov before publishing as fact.",
@@ -2999,7 +3945,7 @@
       },
       "wikifx": null,
       "page": true,
-      "status": "unknown",
+      "status": "rebranded",
       "confidence": "medium"
     },
     {
@@ -3440,17 +4386,19 @@
       "name": "TitanFX",
       "rating": 3,
       "ratingBefore": 5.5,
-      "severity": "high-risk",
+      "severity": "caution",
       "why": [
-        "regulator-warning",
-        "offshore-only",
-        "slippage-or-manipulation",
-        "account-blocking",
-        "bonus-traps",
-        "withdrawal-complaints"
+        "regulator-warning"
       ],
-      "one": "Operates from Vanuatu with only a company number published (no licence number); most reviews are positive, but the recent 1-stars are about account deactivation, alleged manipulation and cashback conditions.",
+      "one": "Active multi-jurisdiction offshore broker (HTTP 200) without Tier-1 regulation.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Operates exclusively under offshore licences: Titan FX Limited (VFSC 40313), Titan Markets (Mauritius FSC GB20026097), Goliath Trading Limited (Seychelles FSA SD138), and Atlantic Markets Limited (BVI FSC SIBA/L/23/1124). No Tier-1 licence; historically noted on Japan FSA unlicensed offshore lists.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-warning",
           "summary": "CNMV (Spain) lists titanfx.com under “HTTPS://WWW.TITANFX.COM” on its investor warning list.",
@@ -3523,15 +4471,17 @@
       "ratingBefore": 4.5,
       "severity": "high-risk",
       "why": [
-        "regulator-warning",
-        "offshore-only",
-        "fake-or-unverifiable-licence",
-        "thin-or-fake-reviews",
-        "withdrawal-complaints",
-        "slippage-or-manipulation"
+        "regulator-warning"
       ],
-      "one": "A shell-style Anguilla company that names no regulator, was on the CFTC RED List in 2015, and has a polished but thin Trustpilot profile against long-running forum withdrawal complaints.",
+      "one": "Live unregulated offshore broker (tradersway.com) with no regulatory oversight or investor compensation scheme.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Operated by TW Corp LLC (Anguilla), formerly linked to Dominica; holds no recognized financial licence.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-warning",
           "summary": "CNMV (Spain) lists tradersway.com on its investor warning list.",
@@ -4002,16 +4952,26 @@
       "name": "BDSwiss",
       "rating": 5.5,
       "ratingBefore": 5.5,
-      "severity": "high-risk",
+      "severity": "avoid",
       "why": [
-        "offshore-only",
-        "regulator-warning",
-        "withdrawal-complaints",
-        "poor-support",
-        "high-costs"
+        "closed-or-winding-down"
       ],
-      "one": "Barred from the UK by the FCA in 2021 and fined by CySEC in 2023 for routing clients to offshore arms; recent reviewers report months-long withdrawal waits and balances locked in a commodity product.",
+      "one": "CySEC licence (Viverno Markets Ltd) revoked May 2025; public onboarding halted in mid-2026 with bdswiss.com redirecting to dashboard.bdswiss.com; severe withdrawal complaints and OSC/Bank of Russia warnings.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "OSC issued an investor alert against km.bdswiss.com and Bank of Russia blacklisted the domain as an illegal market participant.",
+          "date": "2026-12-04",
+          "source": "https://www.securities-administrators.ca/investor-alerts/bds/",
+          "relayed": false
+        },
+        {
+          "type": "regulator-notice",
+          "summary": "Following a EUR 100,000 CySEC fine (2023), BDSwiss Holding Ltd renamed to Viverno Markets Ltd, was suspended in Oct 2024, had its CySEC CIF licence withdrawn on 9 May 2025 for 6+ months inactivity, and lost ICF membership in Sep 2025.",
+          "date": "2025-05-09",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-action",
           "summary": "FCA (announced 5 Aug 2021) suspended BDSwiss Holding Plc and the BDSwiss group from offering CFDs to UK investors, ordering UK positions closed and money returned. Reasons: onboarding UK clients through overseas entities lacking UK permissions, selling high-risk investments in breach of CFD rules…",
@@ -4067,7 +5027,7 @@
       },
       "wikifx": null,
       "page": true,
-      "status": "operating",
+      "status": "no-new-clients",
       "confidence": "high"
     },
     {
@@ -4187,16 +5147,19 @@
       "name": "FXCC",
       "rating": 5.5,
       "ratingBefore": 5.5,
-      "severity": "high-risk",
+      "severity": "caution",
       "why": [
-        "fake-or-unverifiable-licence",
-        "offshore-only",
-        "bonus-traps",
-        "thin-or-fake-reviews",
-        "withdrawal-complaints"
+        "regulator-warning"
       ],
-      "one": "The only licence FXCC's site now names is a Comoros (MISA) one that industry press says has no legal validity, and its high Trustpilot score rests on many short, generic reviews.",
+      "one": "Operating on fxcc.eu (CySEC regulated) and fxcc.com (offshore MISA Comoros). Non-EEA clients lack Tier-1 protections.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Dual-entity setup: EEA clients served by FX Central Clearing Ltd (CySEC 121/10, fxcc.eu); non-EEA clients routed to Central Clearing Ltd (MISA Comoros BFX2024085, fxcc.com), an offshore authority widely disputed for weak validity.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "site-check",
           "summary": "FXCC's legal text names a single operator, Central Clearing Ltd (HA00424753, Mwali/Moheli, Comoros), 'regulated' by the Mwali International Services Authority under licence BFX2024085. The page we read shows no CySEC or other regulator; the brand is said to be 'registered and regulated in various…",
@@ -4745,14 +5708,17 @@
       "ratingBefore": 5.5,
       "severity": "high-risk",
       "why": [
-        "closed-or-winding-down",
-        "offshore-only",
-        "thin-or-fake-reviews",
-        "slippage-or-manipulation",
-        "poor-support"
+        "regulator-warning"
       ],
-      "one": "Its Cyprus (CySEC) authorisation was withdrawn in June 2026 after the firm gave it up, leaving only a Seychelles claim with no number disclosed, behind a very high Trustpilot score full of generic reviews.",
+      "one": "Operating strictly offshore (Seychelles FSA) after voluntarily renouncing its CySEC CIF licence (107/09) in June 2026; traders-trust.eu is NXDOMAIN.",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "CySEC announced the voluntary withdrawal of TTCM Traders Trust Capital Markets Ltd's CIF authorization (107/09) on 9 June 2026 following a board decision on 14 May 2026. EU/CySEC regulation and ICF coverage ceased.",
+          "date": "2026-06-09",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-action",
           "summary": "CySEC published (9 Jun 2026) that it withdrew the Cyprus Investment Firm authorisation of TTCM Traders Trust Capital Markets Ltd after the firm renounced it; judicial review not applicable. The EU/Cyprus licence is therefore gone; the article does not say what happens to clients or which entity…",
@@ -5480,17 +6446,19 @@
       "name": "IronFX",
       "rating": 7.2,
       "ratingBefore": 7.2,
-      "severity": "caution",
+      "severity": "high-risk",
       "why": [
-        "withdrawal-complaints",
-        "account-blocking",
-        "bonus-traps",
-        "offshore-only",
-        "regulator-warning",
-        "clone-confusion"
+        "regulator-warning"
       ],
-      "one": "Licensed in Cyprus but the group has a long record of withdrawal disputes and bonus-clause rulings, and half of Trustpilot reviewers give 1 star, mostly over profits being reversed after trading reviews.",
+      "one": "Operating on ironfx.eu, though bare ironfx.com resolves to 127.0.0.1 on 8.8.8.8 and ironfx.bm has TLS mismatch; March 2026 layoffs (~150 staff) and low Trustpilot score (2.3-2.5/5).",
       "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Notesco Financial Services Ltd holds CySEC CIF 125/10 (ironfx.eu) with prior EUR 100,000 CySEC settlement (and EUR 50,000 on Noteris Services Ltd). Global retail operations rely on offshore BVI entity; ~150 staff (~10% of workforce) laid off in March 2026.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        },
         {
           "type": "regulator-action",
           "summary": "Cyprus Consumer Protection Bureau ruled that IronFX's contract clause letting it refuse, withhold or withdraw client bonuses breached consumer law (non-binding; CySEC supervises brokers). Article also records an earlier EUR 335,000 settlement between IronFX and CySEC.",
@@ -5951,6 +6919,286 @@
       "page": true,
       "status": "operating",
       "confidence": "medium"
+    },
+    {
+      "slug": "vexprofx",
+      "name": "VexproFX",
+      "rating": 5.2,
+      "severity": "caution",
+      "why": [
+        "offshore-only"
+      ],
+      "one": "Domain/entity mismatch: Mauritius FSC Investment Dealer licence GB26206361 (2026 series) is held by Exura Prime Ltd as group/liquidity provider, whereas retail clients on vexprofx.com onboard with Vex Pro Ltd (Saint Lucia Reg. 2025-00308).",
+      "evidence": [
+        {
+          "type": "licence-caution",
+          "summary": "Domain/entity mismatch: Mauritius FSC Investment Dealer licence GB26206361 (2026 series) is held by Exura Prime Ltd as group/liquidity provider, whereas retail clients on vexprofx.com onboard with Vex Pro Ltd (Saint Lucia Reg. 2025-00308).",
+          "date": "2026-12-04",
+          "source": "https://www.fscmauritius.org/en/supervision/register-of-licensees-search-by-name",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "offshore-only"
+      ],
+      "page": true,
+      "status": "entity-mismatch-caution",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "inverza-capital",
+      "name": "Inverza Capital",
+      "rating": 5.2,
+      "severity": "caution",
+      "why": [
+        "offshore-only"
+      ],
+      "one": "Licensed in 2026 under MISA (Mwali/Comoros) International Brokerage and Clearing House Licence BFX2026077; note Banque Centrale des Comores (BCC) disputes MISA's national licensing authority and MISA is not recognized by Tier-1 regulators or MetaQuotes for new MT5 servers.",
+      "evidence": [
+        {
+          "type": "licence-caution",
+          "summary": "Licensed in 2026 under MISA (Mwali/Comoros) International Brokerage and Clearing House Licence BFX2026077; note Banque Centrale des Comores (BCC) disputes MISA's national licensing authority and MISA is not recognized by Tier-1 regulators or MetaQuotes for new MT5 servers.",
+          "date": "2026-12-04",
+          "source": "https://mwaliregistrar.com",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "offshore-only"
+      ],
+      "page": true,
+      "status": "offshore-caution",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "trive",
+      "name": "Trive",
+      "rating": 6.5,
+      "severity": "high-risk",
+      "why": [
+        "regulator-warning"
+      ],
+      "one": "Global site trive.com remains online, but EU entity Trive Financial Services Europe Ltd is under severe MFSA intervention: client transactions frozen since 24 Sep 2026 and Grant Thornton appointed Competent Person on 7 Oct 2026 following mass executive resignations.",
+      "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "MFSA imposed directives on Trive Financial Services Europe Ltd effective 1 Sep 2026 (halting new client onboarding), froze all incoming and outgoing client account transactions on 24 Sep 2026 due to asset-safeguarding concerns, appointed Grant Thornton as Competent Person on 7 Oct 2026 for 1 year to take control of assets/operations, and banned controlling shareholder Kasim Garipoglu for 10 years (following a UK FCA ban).",
+          "date": "2026-10-07",
+          "source": "https://www.mfsa.mt/publication/regulatory-action-against-trive-financial-services-europe-limited-the-company/",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning"
+      ],
+      "page": true,
+      "status": "suspended",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "taurex",
+      "name": "Taurex",
+      "rating": 7,
+      "severity": "caution",
+      "why": [
+        "regulator-warning"
+      ],
+      "one": "Operating via tradetaurex.com (taurex.com has TLS cert mismatch). Retail business sits offshore in Seychelles rather than under UK FCA FRN 816055; Trustpilot flagged profile for fake review removal.",
+      "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Taurex Limited (FRN 816055) is FCA-authorised in the UK (institutional/UK arm), while retail international clients are onboarded via offshore Taurex Global Limited (Seychelles FSA SD092). Watchlist mentions reported on regional lists such as SC Malaysia for unauthorized/offshore solicitation.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning"
+      ],
+      "page": true,
+      "status": "operating",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "mex-exchange",
+      "name": "MEX Exchange",
+      "rating": 7.5,
+      "severity": "caution",
+      "why": [
+        "regulator-warning"
+      ],
+      "one": "Active institutional ECN / MultiBank Group division backed by ASIC AFSL 416279, though low Trustpilot score on the MEX Exchange profile and offshore routing practices warrant caution.",
+      "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Institutional/Australian division of MultiBank Group; MEX Australia Pty Ltd holds active ASIC AFSL 416279 (ACN 155 084 058). International/high-leverage accounts may be routed to offshore MultiBank entities.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning"
+      ],
+      "page": true,
+      "status": "operating",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "topfx",
+      "name": "TopFX",
+      "rating": 6.5,
+      "severity": "caution",
+      "why": [
+        "regulator-warning"
+      ],
+      "one": "Operating with dual CySEC + offshore (BVI/Seychelles) footprint; flagged on SC Malaysia Investor Alert List for unlicensed local solicitation.",
+      "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "EU entity TopFX Ltd holds CySEC CIF 138/11 (topfx.eu), while global/retail traffic is routed to offshore BVI/Seychelles entities (topfx.com/bvi/en, topfx.com.sc). TopFX has appeared on the Securities Commission Malaysia Investor Alert List for unlicensed local capital market activity.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning"
+      ],
+      "page": true,
+      "status": "operating",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "usg",
+      "name": "USG (USGFX)",
+      "rating": 4.5,
+      "severity": "avoid",
+      "why": [
+        "regulator-warning",
+        "closed-or-winding-down"
+      ],
+      "one": "Defunct brokerage. Australian entity in liquidation since 2020 with ASIC AFSL cancelled; usgfx.com redirects to ewarrant.co.jp.",
+      "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Union Standard International Group Pty Ltd entered voluntary administration in July 2020 and liquidation on 3 Sep 2020; ASIC suspended and cancelled its AFS licence and pursued Federal Court civil penalty proceedings.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning"
+      ],
+      "page": true,
+      "status": "defunct",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "capitalix",
+      "name": "Capitalix",
+      "rating": null,
+      "severity": "high-risk",
+      "why": [
+        "regulator-warning"
+      ],
+      "one": "Live offshore Seychelles broker (HTTP 200) with severe reputational risk: 1.1/5 Trustpilot score and persistent aggressive sales/withdrawal complaints.",
+      "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Operated by 4Square SY Ltd under Seychelles FSA licence SD052 with no Tier-1 regulation; flagged in regional alerts such as Chile's CMF.",
+          "date": "2026-12-04",
+          "source": null,
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning"
+      ],
+      "page": true,
+      "status": "operating",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
+    },
+    {
+      "slug": "fintana",
+      "name": "Fintana",
+      "rating": 5.5,
+      "severity": "high-risk",
+      "why": [
+        "regulator-warning"
+      ],
+      "one": "Active offshore Mauritius-licensed CFD broker added to SC Malaysia's Investor Alert List in 2026; lacks Tier-1 oversight.",
+      "evidence": [
+        {
+          "type": "regulator-notice",
+          "summary": "Operated by Fintana Trading Ltd (Mauritius FSC GB23201338); added to the Securities Commission Malaysia Investor Alert List in 2026 for unlicensed capital market activities.",
+          "date": "2026",
+          "source": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-812026",
+          "relayed": false
+        }
+      ],
+      "themes": [
+        "regulator-warning"
+      ],
+      "page": true,
+      "status": "operating",
+      "confidence": "high",
+      "tp": {
+        "rating": null,
+        "hidden": false,
+        "count": null
+      },
+      "wikifx": null
     }
   ]
 }

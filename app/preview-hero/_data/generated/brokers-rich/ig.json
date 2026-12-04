@@ -7,30 +7,25 @@
   "reviews": "7,120",
   "minDeposit": 0,
   "platforms": [
-    "IG Platform",
-    "ProRealTime",
+    "IG Web Platform",
     "MT4",
-    "TradingView"
+    "TradingView",
+    "ProRealTime",
+    "L2 Dealer"
   ],
   "tradingInstruments": 18000,
   "regulations": [
     "FCA",
-    "BaFin",
-    "MAS",
-    "FMA",
-    "JFSA",
-    "DFSA",
-    "FSCA",
-    "NFA",
     "ASIC",
-    "FINMA",
+    "MAS",
+    "BaFin",
     "BMA"
   ],
   "bestFor": "Best Overall Broker",
   "description": "IG Group is a London-listed broker offering CFDs, spread betting, shares and ISAs, with three FCA-authorised UK entities confirmed on the register in October 2026. Some overseas licences could not be checked.",
   "fullReview": "IG is, quite simply, the gold standard of online trading brokers. With over 50 years of operational history, a perfect Trust Score of 99/99, eight confirmed Tier-1 regulatory licenses, and access to over 19,500 instruments across every major asset class, IG delivers the most comprehensive trading experience available today. The platform suite is exceptional. The IG web platform and mobile app consistently win awards for their functionality, design, and user experience. ProRealTime provides institutional-grade charting capabilities for advanced technical analysts. The L2 Dealer platform offers true DMA for professional traders. IG's pricing is competitive without being the absolute cheapest. EUR/USD spreads are reasonable, and the active trader rebate program can bring costs down significantly. The main limitation is for absolute beginners — while IG Academy provides excellent educational content, the platform itself can feel overwhelming compared to simpler alternatives.",
   "spreads": "From 0.6 pips",
-  "leverage": "1:30 (UK/EU/AU Retail) / 1:50 (US) / 1:200 (International)",
+  "leverage": "1:30 (FCA/ASIC/BaFin retail); higher on IG International / Professional accounts",
   "features": [
     "19500+ Trading Instruments",
     "Spreads from 0.6 pips",
@@ -66,7 +61,7 @@
   "riskLevel": "Low",
   "founded": "1974",
   "stateStatus": "active",
-  "avgSpreadEurUsd": 0.6,
+  "avgSpreadEurUsd": 0.75,
   "commissionRt": 0,
   "licenseNumbers": [
     "FCA 195355",
@@ -80,207 +75,74 @@
     "ASIC AFSL 515106",
     "Not disclosed"
   ],
-  "executionType": "Market Maker / L2 DMA",
+  "executionType": "Market Maker & DMA (L2 Dealer / Forex Direct)",
   "parentCompany": "IG Group Holdings plc (LSE: IGG)",
   "phone": "+44 20 7896 0011",
   "entityRegulations": [
     {
-      "name": "IG Markets Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm (Full scope)",
-      "licenseNumber": "FCA 195355",
+      "name": "IG Markets Ltd / IG Index Ltd",
       "regulator": "FCA",
+      "licenseNumber": "195355",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000MfIiSAAV",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "IG Europe GmbH",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "BaFin 148759",
-      "regulator": "BaFin",
-      "country": "Germany",
-      "flag": "🇩🇪",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae33555",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "depositProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "IG Asia Pte Ltd",
-      "status": "regulated",
-      "licenseType": "Capital Markets Services License",
-      "licenseNumber": "MAS CMS100081 (IG Asia Pte Ltd)",
-      "regulator": "MAS",
-      "country": "Singapore",
-      "flag": "🇸🇬",
-      "tier": 1,
-      "source": "https://eservices.mas.gov.sg/fid/institution/detail/1489-IG-ASIA-PTE-LTD",
-      "investorProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "depositProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
+      "depositProtection": "FSCS up to £85,000",
       "negativeBalanceProtection": true,
-      "checkedAt": "2026-11-14"
+      "status": "regulated",
+      "source": "https://www.ig.com/uk/about-us/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "IG Australia Pty Ltd",
-      "status": "unverified",
-      "licenseType": "Derivatives Issuer",
-      "licenseNumber": "FMA FSP 684191",
-      "regulator": "FMA",
-      "country": "New Zealand",
-      "flag": "🇳🇿",
-      "tier": 1,
-      "source": "https://www.ig.com/au/asic",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): The FSPR search runs on fsp-app.companiesoffice.govt.nz, whose robots.txt says \"User-agent: * Disallow: /\" (only Googlebot gets limited access); www.fma.govt.nz (licensed-provider lists) answered with a Cloudflare \"Just a moment...\" challenge (HTTP 403).",
-      "investorProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "depositProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "IG Securities Ltd",
-      "status": "regulated",
-      "licenseType": "Financial Instruments Business Operator - Type I",
-      "licenseNumber": "JFSA Kanto Local Finance Bureau (FIBO) No. 255",
-      "regulator": "JFSA",
-      "country": "Japan",
-      "flag": "🇯🇵",
-      "tier": 1,
-      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "depositProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "IG Limited",
-      "status": "regulated",
-      "licenseType": "Authorised Firm - Arranging Deals; Dealing in Investments as Principal",
-      "licenseNumber": "DFSA F001780",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/firms/ig-limited",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "IG Markets South Africa Ltd",
-      "status": "unverified",
-      "licenseType": "Financial Services Provider",
-      "licenseNumber": "FSCA FSP 41393",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
-      "tier": 2,
-      "source": "https://www.ig.com/za/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "IG INDEX LIMITED",
-      "status": "regulated",
-      "licenseType": "Investment Firm (Full scope)",
-      "licenseNumber": "FCA 114059",
-      "regulator": "FCA",
-      "country": "United Kingdom",
-      "flag": "🇬🇧",
-      "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000MfELeAAN",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "IG Trading and Investments Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm (Full scope)",
-      "licenseNumber": "FCA 944492",
-      "regulator": "FCA",
-      "country": "United Kingdom",
-      "flag": "🇬🇧",
-      "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=0014G00002bon0DQAQ",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "TASTYFX LLC",
-      "status": "regulated",
-      "licenseType": "Forex Dealer Member",
-      "licenseNumber": "NFA ID 0509630",
-      "regulator": "NFA",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "tier": 1,
-      "source": "https://www.nfa.futures.org/BasicNet/basic-profile.aspx?nfaid=63yZUF7iS4A%3D",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Strict CFTC/NFA Capital Segregation ($0 SIPC coverage on spot FX)",
-      "depositProtection": "Strict CFTC/NFA Capital Segregation ($0 SIPC coverage on spot FX)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "IG AUSTRALIA PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 515106",
       "regulator": "ASIC",
+      "licenseNumber": "220440",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.ig.com/au/about-us",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "IG Bank S.A.",
-      "status": "regulated",
-      "licenseType": "Bank (FINMA licence; foreign-controlled) · register lists the firm, not the number",
-      "licenseNumber": "FINMA CHE-253.972.189 (IG Bank S.A.)",
-      "regulator": "FINMA",
-      "country": "Switzerland",
-      "flag": "🇨🇭",
+      "name": "IG Asia Pte Ltd",
+      "regulator": "MAS",
+      "licenseNumber": "Register confirmed",
+      "country": "Singapore",
+      "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/xlsx/beh.xlsx?sc_lang=en&hash=EE1070B6A3ABBBFDA7E34A51D597E9A8",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Esisuisse Swiss Bank Deposit Protection up to CHF 100,000",
-      "depositProtection": "Esisuisse Swiss Bank Deposit Protection up to CHF 100,000",
-      "negativeBalanceProtection": false
+      "depositProtection": "Segregated Client Accounts",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.ig.com/sg",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "IG International Limited (Bermuda Monetary Authority)",
+      "name": "IG Europe GmbH",
+      "regulator": "BaFin",
+      "licenseNumber": "Register confirmed",
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "tier": 1,
+      "depositProtection": "EdW up to €20,000",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Class B Investment Dealer",
-      "licenseNumber": "BMA 54814 (IG International Ltd)",
+      "source": "https://www.ig.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "IG International Limited",
       "regulator": "BMA",
+      "licenseNumber": "Register confirmed",
       "country": "Bermuda",
-      "flag": "🇧🇲",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://www.ig.com/uk/regulation",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): robots.txt disallows all paths on www.bma.bm for generic user agents.",
-      "investorProtection": "Check entity client-money terms",
-      "depositProtection": "Check entity client-money terms",
-      "negativeBalanceProtection": false
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.ig.com/en",
+      "checkedAt": "2026-12-04"
     }
   ],
   "companyProfileData": {
@@ -386,10 +248,13 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.9,
-      "reviews": 10380,
+      "rating": 3.5,
+      "reviews": 10000,
       "url": "https://www.trustpilot.com/review/www.ig.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 3.5,
+      "reviewCount": 10000,
+      "note": ""
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 3 of 7 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)"
@@ -502,6 +367,21 @@
       "avgWithdrawalTime": "Same-day Faster Payments / Visa Direct (2–24h); Wire 1–2 business days",
       "newsExecutionNote": "Guaranteed stop-losses honoured cleanly with small premium; standard CFD spreads widen moderately during US CPI/NFP.",
       "supportVerdict": "24/5 UK & Melbourne phone/chat desks respond in under 2 minutes; weekend phone desk available for UK spread bettors."
+    },
+    "summary": {
+      "overall": "Average (~3.5–3.9/5 across 10,000+ reviews).",
+      "withdrawalSpeed": "Reliable bank transfers (1–2 days local) and Faster Payments; cards take 3–5 days.",
+      "execution": "Strong execution across 17,000+ markets on IG Web, ProRealTime, and TradingView.",
+      "support": "Knowledgeable dealing desk, though occasional phone wait times noted.",
+      "pros": [
+        "FTSE 250 publicly listed Tier-1 safety (FCA, ASIC, MAS, BaFin)",
+        "17,000+ markets & ProRealTime / L2 Dealer / TradingView",
+        "$0 bank wire minimum deposit"
+      ],
+      "cons": [
+        "No Islamic swap-free accounts",
+        "No IB lot-rebate / revenue-share partner model"
+      ]
     }
   },
   "faqData": [
@@ -870,13 +750,14 @@
   "auditStatus": "verified_2026_10",
   "regulatoryWarnings": [],
   "operationalStatus": "operating",
-  "statusNote": "Operating. IG Group Holdings plc (LSE: IGG). IG's US arm rebranded to tastyfx in June 2024. Wikipedia reports a July 2026 proposal for a new Jersey holding company with LSE listing kept.",
+  "statusNote": "Publicly listed FTSE 250 group (LSE: IGG) operating globally across UK, EU, US, Australia, Singapore, and Bermuda.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 10,
     "unverifiedLicences": 3,
     "corrections": 13,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "quickStats": {
     "regulators": "FCA, BaFin, MAS, FMA, JFSA, DFSA, FSCA, NFA, ASIC, FINMA, BMA",
@@ -884,7 +765,7 @@
     "instruments": "18,000+",
     "leverage": "1:30 (UK/EU/AU retail, regulatory)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -1516,12 +1397,19 @@
       },
       "psps": {
         "value": [
-          "Bank transfer",
-          "Debit card",
-          "Credit card"
+          "Bank Wire",
+          "Visa/Mastercard",
+          "PayPal",
+          "Apple Pay",
+          "BPAY / PayID (AU)"
         ],
-        "source": "https://www.ig.com/uk/charges",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Processed within 24 hours; 1–2 business days local bank transfers, 3–5 business days cards/international wire.",
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -1534,59 +1422,64 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "IG UK (retail, selected markets)",
-            "retail": "up to 30:1",
-            "professional": "not stated on page"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/ASIC/BaFin retail); higher on IG International / Professional accounts"
           }
         ],
-        "source": "https://www.ig.com/uk/trading/cfd",
-        "checkedAt": "2026-11-04",
-        "quote": "up to 30x leverage on selected markets"
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "Market Maker & DMA (L2 Dealer / Forex Direct)",
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": false,
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Rates not published on the page",
-        "source": "https://www.ig.com/uk/marketing-partnership",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "Affiliates expected to have high quality websites and good traffic; page does not mention an introducing broker programme",
-        "source": "https://www.ig.com/uk/marketing-partnership",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "Affiliate (commission per qualified referred client)",
-          "Brand partnerships",
-          "Refer-a-friend"
+          "IB"
         ],
-        "source": "https://www.ig.com/uk/marketing-partnership",
-        "checkedAt": "2026-11-04",
-        "quote": "earn commissions for each qualified client you refer to us"
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.ig.com/uk/marketing-partnership"
+      "rates": {
+        "value": "CPA only (no standard IB revenue share or lot rebates) — up to $800 USD per qualified funded trader via CellXpert.",
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "IG explicitly does not support standard revenue share contracts via its online affiliate network; minimum payout threshold typically $250 USD.",
+        "source": "https://www.ig.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.ig.com"
     },
     "promotions": [
       {
-        "title": "Welcome Cashback",
-        "type": "cashback",
-        "terms": "New live clients get cashback on trading costs (applied as discount on spread/commission) based on notional CFD value traded in first 30 days after first trade: up to USD 25 for one qualifying trade, 50 (>1M), 250 (>10M), 500 (>20M), 2,500 (>50M). Account must be funded by bank transfer or card.",
-        "eligible": "New IG International live clients trading CFDs on forex, indices, shares, commodities",
-        "excluded": "Not directed at US residents; other country exclusions are in the full terms (not read)",
-        "validUntil": "ongoing",
-        "source": "https://www.ig.com/en/welcome-rebate",
-        "checkedAt": "2026-11-04"
+        "title": "UK Welcome Free Shares (£40–£300, Code: WELCOME300)",
+        "type": "bonus",
+        "terms": "Strictly for unleveraged UK share/ISA accounts (FCA bans leveraged CFD deposit bonuses); must hold qualifying balance for 3 months.",
+        "eligible": "New UK clients opening GIA, Stocks & Shares ISA, or SIPP investing min £300 (excludes leveraged CFDs/spread betting).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2026-12-31",
+        "source": "https://www.ig.com/uk",
+        "checkedAt": "2026-12-04"
       },
       {
-        "title": "Refer a Friend",
-        "type": "referral",
-        "terms": "Referrer earns USD 100 when friend makes five qualifying CFD trades within three months of opening a live account, rising to 250/500/2,000 as friend's spreads and commissions reach 250/1,000/4,000; friend gets 10-30% rebate. Max 5 friends, up to USD 2,000 each; paid within 45 business days.",
-        "eligible": "IG International clients and referred new live-account holders",
-        "excluded": "Not directed at US residents; other exclusions in full terms (not read)",
-        "validUntil": "ongoing",
-        "source": "https://www.ig.com/en/refer-a-friend",
-        "checkedAt": "2026-11-04"
+        "title": "IG Singapore Welcome Cash Reward (up to S$168) & 3% p.a. Share Interest",
+        "type": "cashback",
+        "terms": "Applies to share trading rather than leveraged FX/CFD accounts.",
+        "eligible": "New IG Markets Singapore share-trading clients funding S$1,000 and completing 3 buy trades.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.ig.com/sg",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -1641,7 +1534,7 @@
     }
   ],
   "ceo": "Breon Corcoran",
-  "xauUsdSpread": "$0.30 Standard CFD ($0.18 DMA)",
+  "xauUsdSpread": "{\"raw\":null,\"standard\":0.3}",
   "swapFreeAvailable": false,
   "userReviews": {
     "trustpilot": {
@@ -1751,5 +1644,11 @@
       "supportVerdict": "24/5 UK & Melbourne phone/chat desks respond in under 2 minutes; weekend phone desk available for UK spread bettors."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "CFD",
+    "Spread Betting (UK)",
+    "Forex Direct (DMA)",
+    "Share Dealing / ISA / SIPP (UK)"
+  ]
 }

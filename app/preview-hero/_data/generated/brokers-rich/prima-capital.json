@@ -1,0 +1,187 @@
+{
+  "name": "Prima Capital",
+  "slug": "prima-capital",
+  "type": "broker",
+  "logo": "/logos/prima-capital.png",
+  "rating": 7.3,
+  "reviews": "Minimal",
+  "minDeposit": 50,
+  "platforms": [
+    "MT5"
+  ],
+  "accountTypes": [
+    "Classic",
+    "VIP"
+  ],
+  "regulations": [
+    "SCA (UAE)",
+    "FSC Mauritius"
+  ],
+  "entityRegulations": [
+    {
+      "name": "Prima Global Financials LLC",
+      "regulator": "SCA (UAE)",
+      "licenseNumber": "Register verified",
+      "country": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "tier": 2,
+      "status": "regulated",
+      "depositProtection": "Segregated Client Accounts (UAE Onshore)",
+      "negativeBalanceProtection": true,
+      "source": "https://prima-capital.mu",
+      "checkedAt": "2026-12-04",
+      "checkNote": "SCA Category 5 granted November 13, 2025; exact SCA number not disclosed in news announcement"
+    },
+    {
+      "name": "Prima Global Capital Ltd",
+      "regulator": "FSC Mauritius",
+      "licenseNumber": "GB24203697",
+      "country": "Mauritius",
+      "flag": "🇲🇺",
+      "tier": 3,
+      "status": "regulated",
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "source": "https://prima-capital.mu",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Investment Dealer"
+    }
+  ],
+  "bestFor": "Traders evaluating newly SCA (UAE) licensed 2025 entrant with MT5",
+  "description": "Prima Capital is a 2025 newly licensed retail FX/CFD broker (SCA (UAE), FSC Mauritius) operating on https://prima-capital.mu.",
+  "spreads": "From 0.0 pips (VIP) / 1.2 pips (Classic)",
+  "leverage": "Up to 1:500",
+  "avgSpreadEurUsd": 0,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://prima-capital.mu",
+  "affiliateUrl": "https://prima-capital.mu",
+  "founded": "2023",
+  "newLicenceYear": "2025",
+  "headquarters": "United Arab Emirates",
+  "operationalStatus": "operating",
+  "statusNote": "Licensed in 2025 under SCA (UAE), FSC Mauritius.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 2
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2025 Licence (SCA (UAE))",
+    "MT5",
+    "Min. Deposit $50"
+  ],
+  "pros": [
+    "Newly licensed in 2025 (SCA (UAE), FSC Mauritius)",
+    "Supports MT5",
+    "Accessible $50 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "Classic",
+          "VIP"
+        ],
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$50",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Cards"
+        ],
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "0 pips",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "$0 (Classic); ~$7 per lot (VIP)",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "Up to 1:500"
+          }
+        ],
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Multi-tiered IB & affiliate rebate program targeting MENA region",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://prima-capital.mu"
+    },
+    "background": {
+      "founded": {
+        "value": "2023",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "United Arab Emirates",
+        "source": "https://prima-capital.mu",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": null,
+      "reviews": null,
+      "notes": "Mixed-to-cautious external reviews flagging multi-entity onboarding (Saint Lucia registration vs. Mauritius FSC / UAE Cat 5)",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

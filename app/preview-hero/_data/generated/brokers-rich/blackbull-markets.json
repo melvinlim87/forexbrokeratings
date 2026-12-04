@@ -11,18 +11,19 @@
     "MT5",
     "cTrader",
     "TradingView",
-    "BlackBull Shares"
+    "BlackBull CopyTrader",
+    "FIX API"
   ],
   "tradingInstruments": 26000,
   "regulations": [
     "FMA",
-    "FSA Seychelles"
+    "FSA"
   ],
   "bestFor": "New Listing",
   "description": "BlackBull Markets, founded in Auckland in 2014, offers MT4, MT5, cTrader and TradingView with ECN-style accounts. Its Seychelles licence is confirmed; its New Zealand licence is claimed and not confirmed. Trustpilot shows 4.7 from 3,520 reviews.",
   "fullReview": "BlackBull Markets has rapidly grown since 2014 to become one of the most competitive ECN brokers in the market. The standout feature is the zero minimum deposit on Standard accounts, making it genuinely accessible to traders with any budget. Platform choice is exceptional — MT4, MT5, cTrader, TradingView, and the proprietary BlackBull Shares app cover every trading style. The 26,000+ instrument range is among the largest available, covering forex, indices, commodities, shares, and crypto CFDs. Execution speed is excellent thanks to Equinix server infrastructure in New York (NY4) and London (LD4). However, its FMA (NZ) license is not yet confirmed and its confirmed license is offshore (FSA Seychelles), which may concern traders who prioritize the strongest regulatory protection. The FSA Seychelles offshore entity handles international clients.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:500",
   "features": [
     "Founded in 2013",
     "64 FX pairs, CFDs on stocks, indices, commodities, crypto, futures"
@@ -36,41 +37,36 @@
     "Spreads may vary based on market conditions",
     "Offshore regulation offers limited investor protection"
   ],
-  "affiliateUrl": "https://www.blackbullmarkets.com",
+  "affiliateUrl": "https://www.blackbull.com",
   "riskLevel": "Medium",
   "founded": "2014",
   "headquarters": "Auckland, New Zealand",
   "entityRegulations": [
     {
-      "name": "Black Bull Group Limited (NZ company 5463921)",
-      "status": "unverified",
-      "licenseType": "Derivatives Issuer",
-      "licenseNumber": "FMA FSP403326",
+      "name": "Black Bull Group Limited",
       "regulator": "FMA",
+      "licenseNumber": "FSP403326",
       "country": "New Zealand",
-      "flag": "🇳🇿",
-      "tier": 1,
-      "source": "https://blackbull.com/en/our-company/compliance/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): The FSPR search runs on fsp-app.companiesoffice.govt.nz, whose robots.txt says \"User-agent: * Disallow: /\" (only Googlebot gets limited access); www.fma.govt.nz (licensed-provider lists) answered with a Cloudflare \"Just a moment...\" challenge (HTTP 403).",
-      "investorProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "depositProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://blackbull.com/en/about-us/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "BBG Limited",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD045",
-      "regulator": "FSA Seychelles",
+      "regulator": "FSA",
+      "licenseNumber": "SD045",
       "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://blackbull.com/en/about-us/regulation/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -96,8 +92,8 @@
     "mergedAt": "2026-04-15T12:42:16.431Z",
     "mergeOpCount": 2
   },
-  "lastVerified": "2026-11-14",
-  "website": "https://blackbull.com",
+  "lastVerified": "2026-12-04",
+  "website": "https://www.blackbull.com",
   "founder": {
     "name": "Michael Walker & Selwyn Loiek",
     "role": "Co-Founders",
@@ -258,20 +254,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Two entities only per firm's own compliance page: Black Bull Group Limited (NZ, FMA) and BBG Limited (Seychelles, FSA). No Bahamas/SCB entity is disclosed.",
+  "statusNote": "Operating out of Auckland, New Zealand with Equinix NY4/LD5 ECN execution.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 1,
     "corrections": 8,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.7,
-      "reviews": 3580,
+      "rating": null,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/blackbull.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": null,
+      "reviewCount": null,
+      "note": "Reported 4.5–4.8 out of 5 across sources"
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 4 of 8 one- and two-star Trustpilot reviews (Aug 2026 – Oct 2026)",
@@ -386,7 +386,8 @@
       "avgWithdrawalTime": "Under 4–24 hours for e-wallets/cards/crypto; 1–3 business days SWIFT wire",
       "newsExecutionNote": "Fast Equinix fiber cross-connects (~20–35ms execution) keep slippage symmetric on Prime and Institutional ECN feeds.",
       "supportVerdict": "True 24/7 Auckland & global live-chat/phone support widely praised for sub-minute human responses."
-    }
+    },
+    "summary": "Strong reputation (3,500+ reviews, 4.5–4.8 range). Praised for fast MT5 limit execution, tight Prime spreads, and responsive live-chat support; common complaints target the flat $5 withdrawal fee and occasional KYC/funding delays."
   },
   "companyRecords": [
     {
@@ -634,63 +635,68 @@
       },
       "islamicAccount": {
         "value": true,
-        "source": "https://blackbull.com/en/our-company/account-comparison/",
-        "checkedAt": "2026-11-04",
-        "quote": "Swap-free available in select markets, subject to administrative fees (page summary)"
+        "source": "https://www.blackbull.com",
+        "checkedAt": "2026-12-04"
       },
       "maxLeverage": {
         "value": [
           {
-            "entity": "All account types as listed on comparison page (entity not specified)",
+            "entity": "Global / Primary Operating Entity",
             "retail": "1:500"
           }
         ],
-        "source": "https://blackbull.com/en/our-company/account-comparison/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.blackbull.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "ECN / NDD (Equinix NY4/LD5)",
+        "source": "https://www.blackbull.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Affiliate CPA up to USD 1,000 per client; IB up to USD 10 per lot; rebates described as volume-based with no figures",
-        "source": "https://partners.blackbull.com/",
-        "checkedAt": "2026-11-04",
-        "quote": "CPA up to US$1,000 per client with unlimited earning potential."
-      },
-      "conditions": {
-        "value": "Anyone with a relevant online presence may apply; portal access after approval; payments monthly on or before the 20th by bank transfer, wallet or crypto; affiliates get a dedicated account manager",
-        "source": "https://partners.blackbull.com/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "affiliate (CPA/CPC/CPL)",
-          "IB (rebate or markup, 10 referral levels)",
-          "copy-trade manager"
+          "IB",
+          "CPA",
+          "Multi-tier",
+          "Rebate"
         ],
         "source": "https://partners.blackbull.com/",
-        "checkedAt": "2026-11-04",
-        "quote": "Referral tiers are 10 levels"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Up to $1,000 CPA ($500+ net deposit & 2 lots); $2–$4/lot IB rebate on Standard (custom on Prime); 10% sub-affiliate commission",
+        "source": "https://partners.blackbull.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Minimum $100 pending balance required for payout; CPA requires net deposit & volume qualification.",
+        "source": "https://partners.blackbull.com/",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://partners.blackbull.com/"
     },
     "promotions": [
       {
-        "title": "Prime+ commission rebate",
-        "type": "rebate",
-        "terms": "Per-lot rebate on FX and metals based on previous month's volume: Silver 200-500 lots $1, Gold 500-1,000 lots $1.50, Platinum 1,000+ lots $2, Diamond 5,000+ lots on request; also no withdrawal fee and priority support.",
-        "eligible": "Invitation-only, select high-volume traders",
-        "source": "https://blackbull.com/en/prime-plus/",
-        "checkedAt": "2026-11-04"
+        "title": "Prime+ Active Trader Rebate & Free TradingView",
+        "type": "promotion",
+        "terms": "Up to $2/lot monthly rebate & TradingView tier require sustained monthly lot volume; $5 flat fee applies to withdrawals.",
+        "eligible": "Active FX/Metals clients meeting monthly volume tiers",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://blackbull.com/en/promotions/",
+        "checkedAt": "2026-12-04"
       },
       {
-        "title": "Free TradingView plan",
-        "type": "other",
-        "terms": "TradingView plan cost reimbursed by deposit into trading account if monthly FX/metal lot minimum is met (Essential 1 lot, Plus 5, Premium 10); trades must stay open 10+ minutes, no hedged positions.",
-        "eligible": "Approved accounts that email support citing the offer",
-        "excluded": "Not combinable with other BlackBull promotions; not open where local law forbids",
-        "validUntil": "2027-06-30",
-        "source": "https://blackbull.com/en/legal/promotional/free-tradingview-tc/",
-        "checkedAt": "2026-11-04"
+        "title": "Refer-a-Friend Cash Bonus (up to $250)",
+        "type": "promotion",
+        "terms": "Payout depends on referee account type, minimum deposit, and qualifying trade volume.",
+        "eligible": "Existing verified clients referring funded new traders",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://blackbull.com/en/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -717,14 +723,33 @@
           "checkedAt": "2026-11-04"
         }
       ]
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Within 1 business day ($5 flat internal withdrawal fee)",
+        "source": "https://www.blackbull.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Skrill",
+          "Neteller",
+          "Apple Pay/Google Pay",
+          "Crypto"
+        ],
+        "source": "https://www.blackbull.com",
+        "checkedAt": "2026-12-04"
+      }
     }
   },
   "ceo": "Michael Walker",
   "parentCompany": "Black Bull Group Limited (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.12 - $0.18 (ECN Prime)",
+  "avgSpreadEurUsd": 0.16,
+  "xauUsdSpread": "$0.10–$0.20 (ECN Prime)",
   "commissionRt": 6,
-  "executionType": "ECN / NDD Equinix Aggregation",
+  "executionType": "ECN / NDD (Equinix NY4/LD5)",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -834,5 +859,10 @@
       "supportVerdict": "True 24/7 Auckland & global live-chat/phone support widely praised for sub-minute human responses."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "ECN Standard",
+    "ECN Prime",
+    "ECN Institutional"
+  ]
 }

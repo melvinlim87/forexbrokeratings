@@ -42,27 +42,45 @@ type HeroBroker = {
   popularityRank: number;
   headquarters: string | null;
   founded: string | null;
+  newLicenceYear?: string | null;
   affiliateUrl: string | null;
+  avgSpreadEurUsd?: number | null;
+  executionType?: string | null;
 };
 
 // Regulators whose register we matched the licence on (curated entityRegulations + register-verified atlas-index lc).
-const CONFIRMED = (() => {
-  const m = new Map<string, Set<string>>();
-  for (const b of brokersDataJson as unknown as { slug: string; entityRegulations?: { regulator: string; status: string }[] }[]) {
-    const set = m.get(b.slug) ?? new Set<string>();
+const META_MAP = (() => {
+  const conf = new Map<string, Set<string>>();
+  const spreads = new Map<string, number>();
+  const execs = new Map<string, string>();
+  for (const b of brokersDataJson as unknown as {
+    slug: string;
+    entityRegulations?: { regulator: string; status: string }[];
+    avgSpreadEurUsd?: number;
+    executionType?: string;
+  }[]) {
+    const set = conf.get(b.slug) ?? new Set<string>();
     for (const e of b.entityRegulations ?? []) {
       if (e.status === 'regulated' && e.regulator) set.add(e.regulator);
     }
-    m.set(b.slug, set);
+    conf.set(b.slug, set);
+    if (typeof b.avgSpreadEurUsd === 'number') spreads.set(b.slug, b.avgSpreadEurUsd);
+    if (typeof b.executionType === 'string' && b.executionType.trim()) execs.set(b.slug, b.executionType.trim());
   }
-  for (const ab of (atlasIndexJson as unknown as { brokers?: { s: string; lc?: [string, string][] }[] }).brokers ?? []) {
-    const set = m.get(ab.s) ?? new Set<string>();
+  for (const ab of (atlasIndexJson as unknown as { brokers?: { s: string; lc?: [string, string][]; sp?: number | null; ex?: string | null }[] }).brokers ?? []) {
+    const set = conf.get(ab.s) ?? new Set<string>();
     for (const pair of ab.lc ?? []) {
       if (Array.isArray(pair) && pair[0]) set.add(pair[0]);
     }
-    m.set(ab.s, set);
+    conf.set(ab.s, set);
+    if (!spreads.has(ab.s) && typeof ab.sp === 'number') spreads.set(ab.s, ab.sp);
+    if (!execs.has(ab.s) && typeof ab.ex === 'string' && ab.ex.trim()) execs.set(ab.s, ab.ex.trim());
   }
-  return new Map(Array.from(m.entries()).map(([k, v]) => [k, Array.from(v)]));
+  return {
+    confirmed: new Map(Array.from(conf.entries()).map(([k, v]) => [k, Array.from(v)])),
+    spreads,
+    execs,
+  };
 })();
 
 // Closed, flagged, duplicate and unconfirmed brokers are not listed (their review pages remain). A duplicate whose
@@ -71,7 +89,13 @@ const HIDDEN = new Set(['defunct', 'flagged_scam', 'suspended', 'duplicate', 'un
 const ALL_BROKERS = (generatedBrokersJson as unknown as { brokers: (HeroBroker & { operationalStatus?: string; notForex?: boolean })[] }).brokers
   .filter((b) => !HIDDEN.has(b.operationalStatus ?? '') && !b.notForex && brokerPath(b.slug) === `/brokers/${b.slug}/`)
   // No rating in the data (null, or the pipeline's 0): the list says "Not rated" and sorts the broker after the rated ones.
-  .map((b) => ({ ...b, rating: ratingOrNull(b.rating), confirmed: CONFIRMED.get(b.slug) ?? [] }));
+  .map((b) => ({
+    ...b,
+    rating: ratingOrNull(b.rating),
+    confirmed: META_MAP.confirmed.get(b.slug) ?? [],
+    avgSpreadEurUsd: b.avgSpreadEurUsd ?? META_MAP.spreads.get(b.slug) ?? null,
+    executionType: b.executionType ?? META_MAP.execs.get(b.slug) ?? null,
+  }));
 
 export default function BrokersPage() {
   // The 20 highest-rated operating, licence-confirmed brokers, as an ItemList of review pages.

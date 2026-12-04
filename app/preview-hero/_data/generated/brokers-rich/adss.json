@@ -8,19 +8,16 @@
   "minDeposit": 100,
   "platforms": [
     "MT4",
-    "ADS Securities Platform",
-    "MT5"
+    "ADSS Proprietary Web & Mobile App (no MT5/cTrader)"
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "SCA (UAE)",
-    "SFC",
-    "FSRA (ADGM)"
+    "SCA (UAE)"
   ],
   "bestFor": "New Listing",
   "description": "ADSS is a broker. Its licences from SCA (UAE) and FSRA (ADGM) are confirmed on the regulator's register. It also states licences from SFC, which we have not confirmed on a register.",
   "spreads": "From 0.8 pips",
-  "leverage": "500:1",
+  "leverage": "1:500 on FX & Gold (SCA professional/regional); lower on oil (1:200) and silver (1:100)",
   "features": [
     "Founded in 2011",
     "56+ FX pairs, CFDs on stocks, indices, commodities"
@@ -184,14 +181,17 @@
     "regulators": "SCA (UAE), SFC, FSRA (ADGM)"
   },
   "operationalStatus": "operating",
-  "statusNote": "ADSS still offers CFD trading from Abu Dhabi, but it left the UK market in July 2023, and its UK subsidiary was dissolved in August 2025.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Operating. Abu Dhabi-headquartered MENA broker (ADS Securities LLC) regulated by UAE SCA (Category 1 & 5). Consolidated away from UK retail toward UAE/MENA.",
+  "lastVerified": "2026-12-04",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.9,
-      "reviews": 25,
+      "rating": 3.4,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/adss.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 3.4,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -298,7 +298,8 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "Mixed ~3.0-3.9/5 across a small sample (~25 reviews). Users praise UAEPGS/local UAE funding and ADSS Insights app; criticisms cite margin calls, withdrawal handling times, and lack of MT5."
   },
   "companyRecords": [
     {
@@ -357,8 +358,8 @@
     }
   ],
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 0.8,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "avgSpreadEurUsd": 0.7,
+  "xauUsdSpread": "Competitive variable market spread (spread-only)",
   "commissionRt": 0,
   "executionType": "Market Maker / STP",
   "swapFreeAvailable": false,
@@ -463,5 +464,96 @@
       "Spreads, fees or hidden charges: 3 of 7 one- and two-star Trustpilot reviews (Jul 2023 – Mar 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "accountTypes": [
+    "Classic ($100)",
+    "Elite / Pro ($25k-$100k)",
+    "Islamic Swap-Free ($500)"
+  ],
+  "enrichment": {
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 on FX & Gold (SCA professional/regional); lower on oil (1:200) and silver (1:100)"
+          }
+        ],
+        "source": "https://www.adss.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "1-5 business days (typically 2-5 business days via bank wire/card return-to-source; $0 internal fee)",
+        "source": "https://www.adss.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Visa/Mastercard",
+          "Apple Pay",
+          "Samsung Pay",
+          "Bank Wire",
+          "UAEPGS (UAE local)"
+        ],
+        "source": "https://www.adss.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate (CPA/Hybrid)",
+          "Multi-tier",
+          "Refer-a-friend"
+        ],
+        "source": "https://www.adss.com/en/trade/partnerships",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "IB rebate schedule cited up to ~$1.20/lot RT on FX scaling with volume; Recommend-a-Friend cash payouts $75-$11,790 by deposit/volume",
+        "source": "https://www.adss.com/en/trade/partnerships",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Strict MENA/SCA compliance; sub-IB hierarchy and dedicated Senior Partnership Managers",
+        "source": "https://www.adss.com/en/trade/partnerships",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.adss.com/en/trade/partnerships"
+    },
+    "promotions": [
+      {
+        "title": "Recommend a Friend Cash Payout ($75 to $11,790)",
+        "type": "promotion",
+        "terms": "Cash rewards tiered by referred friend's initial net deposit and traded lot volume",
+        "eligible": "Existing verified ADSS clients referring qualifying new accounts",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.adss.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  "entityRegulations": [
+    {
+      "name": "ADS Securities LLC",
+      "regulator": "SCA (UAE)",
+      "licenseNumber": "Cat 1: 305027; Cat 5: 20200000217 (Commercial: 1190047)",
+      "country": "UAE (Abu Dhabi)",
+      "flag": "🇦🇪",
+      "tier": 2,
+      "depositProtection": "Segregated Client Accounts (UAE Onshore)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.adss.com",
+      "checkedAt": "2026-12-04"
+    }
+  ]
 }

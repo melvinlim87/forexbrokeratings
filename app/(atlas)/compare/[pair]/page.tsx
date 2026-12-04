@@ -23,6 +23,10 @@ type B = {
   accountTypes: string[];
   founded: string | null;
   headquarters: string | null;
+  avgSpreadEurUsd?: number | null;
+  commissionRt?: number | null;
+  executionType?: string | null;
+  maxRebate?: number | null;
   licences: Array<{ regulator: string; entity: string | null; number: string | null; source: string }>;
 };
 type Pair = { slug: string; a: B; b: B; thin: boolean };
@@ -97,12 +101,14 @@ function CompareBrokerCard({ broker }: { broker: B }) {
             Read {broker.name} review
           </Link>
         )}
-        <Link
-          href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
-          className="inline-flex items-center rounded-xl border border-emerald-500/35 bg-emerald-500/15 px-3.5 py-2 text-[13.5px] font-semibold text-emerald-300 transition hover:bg-emerald-500/25"
-        >
-          + Activate FX Cashback
-        </Link>
+        {typeof broker.maxRebate === 'number' && broker.maxRebate > 0 && (
+          <Link
+            href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
+            className="inline-flex items-center rounded-xl border border-emerald-500/35 bg-emerald-500/15 px-3.5 py-2 text-[13.5px] font-semibold text-emerald-300 transition hover:bg-emerald-500/25"
+          >
+            + Activate FX Cashback
+          </Link>
+        )}
       </div>
     </div>
   );
@@ -113,15 +119,26 @@ export default function PairPage({ params }: { params: { pair: string } }) {
   if (!p) notFound();
   const { a, b } = p;
   const path = `/compare/${p.slug}/`;
-  const rows: Array<[string, string, string]> = [
-    ['Our rating', a.rating !== null ? `${a.rating.toFixed(1)}/10` : 'Not rated', b.rating !== null ? `${b.rating.toFixed(1)}/10` : 'Not rated'],
-    ['Regulators (register-confirmed)', regs(a), regs(b)],
-    ['Licensed entities confirmed', String(a.licences.length), String(b.licences.length)],
-    ['Minimum deposit', a.minDeposit !== null ? `$${a.minDeposit}` : NS, b.minDeposit !== null ? `$${b.minDeposit}` : NS],
-    ['Platforms', a.platforms.join(', ') || NS, b.platforms.join(', ') || NS],
-    ['Account types', a.accountTypes.join(', ') || NS, b.accountTypes.join(', ') || NS],
-    ['Founded', a.founded ?? NS, b.founded ?? NS],
-    ['Headquarters', a.headquarters ?? NS, b.headquarters ?? NS],
+  const fmtDep = (d: number | null) => (d === null ? NS : d === 0 ? '$0 (No minimum)' : `$${d.toLocaleString('en-US')}`);
+  const fmtSpread = (s: number | null | undefined) => (typeof s === 'number' ? `${s.toFixed(2)} pips` : NS);
+  const fmtComm = (c: number | null | undefined) => (typeof c === 'number' ? (c === 0 ? '$0 (Spread-only)' : `$${c.toFixed(2)}/lot RT`) : NS);
+  const win = (va: number | null | undefined, vb: number | null | undefined, lowerBetter = false): 'a' | 'b' | null => {
+    if (va == null || vb == null || va === vb) return null;
+    return lowerBetter ? (va < vb ? 'a' : 'b') : (va > vb ? 'a' : 'b');
+  };
+  const rows: Array<[string, string, string, 'a' | 'b' | null]> = [
+    ['Our rating', a.rating !== null ? `${a.rating.toFixed(1)}/10` : 'Not rated', b.rating !== null ? `${b.rating.toFixed(1)}/10` : 'Not rated', win(a.rating, b.rating)],
+    ['Regulators (register-confirmed)', regs(a), regs(b), win(a.licences.length, b.licences.length)],
+    ['Licensed entities confirmed', String(a.licences.length), String(b.licences.length), win(a.licences.length, b.licences.length)],
+    ['Minimum deposit', fmtDep(a.minDeposit), fmtDep(b.minDeposit), win(a.minDeposit, b.minDeposit, true)],
+    ['EUR/USD avg spread', fmtSpread(a.avgSpreadEurUsd), fmtSpread(b.avgSpreadEurUsd), win(a.avgSpreadEurUsd, b.avgSpreadEurUsd, true)],
+    ['Round-turn commission', fmtComm(a.commissionRt), fmtComm(b.commissionRt), win(a.commissionRt, b.commissionRt, true)],
+    ['Execution model', a.executionType || NS, b.executionType || NS, null],
+    ['Max IB Cashback', a.maxRebate && a.maxRebate > 0 ? `Up to $${a.maxRebate.toFixed(2)}/lot` : 'None', b.maxRebate && b.maxRebate > 0 ? `Up to $${b.maxRebate.toFixed(2)}/lot` : 'None', win(a.maxRebate, b.maxRebate)],
+    ['Platforms', a.platforms.join(', ') || NS, b.platforms.join(', ') || NS, win(a.platforms.length, b.platforms.length)],
+    ['Account types', a.accountTypes.join(', ') || NS, b.accountTypes.join(', ') || NS, null],
+    ['Founded', a.founded ?? NS, b.founded ?? NS, null],
+    ['Headquarters', a.headquarters ?? NS, b.headquarters ?? NS, null],
   ];
   const title = `${a.name} vs ${b.name}`;
   const others = (comparePairs().pairs as Pair[])
@@ -208,13 +225,19 @@ export default function PairPage({ params }: { params: { pair: string } }) {
                 </tr>
               </thead>
               <tbody>
-                {rows.map(([label, x, y]) => (
+                {rows.map(([label, x, y, winner]) => (
                   <tr key={label} className="border-t border-white/10 align-top">
                     <th scope="row" className="px-4 py-3.5 font-medium" style={muted}>
                       {label}
                     </th>
-                    <td className="px-4 py-3.5 text-slate-100">{x}</td>
-                    <td className="px-4 py-3.5 text-slate-100">{y}</td>
+                    <td className={`px-4 py-3.5 ${winner === 'a' ? 'font-semibold text-emerald-300' : 'text-slate-100'}`}>
+                      {x}
+                      {winner === 'a' && <span className="ml-2 inline-block rounded border border-emerald-500/40 bg-emerald-500/15 px-1.5 py-0.5 text-[13px] font-medium text-emerald-300">Edge</span>}
+                    </td>
+                    <td className={`px-4 py-3.5 ${winner === 'b' ? 'font-semibold text-emerald-300' : 'text-slate-100'}`}>
+                      {y}
+                      {winner === 'b' && <span className="ml-2 inline-block rounded border border-emerald-500/40 bg-emerald-500/15 px-1.5 py-0.5 text-[13px] font-medium text-emerald-300">Edge</span>}
+                    </td>
                   </tr>
                 ))}
                 <tr className="border-t border-white/10 align-top bg-emerald-950/15">

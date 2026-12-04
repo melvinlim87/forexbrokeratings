@@ -136,7 +136,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.ironfx.com",
+  "website": "https://www.ironfx.eu/",
   "tradingConditions": {
     "minDeposit": 100,
     "maxLeverage": "Up to 1:500",
@@ -291,6 +291,12 @@
       "issuer": "CNMV (Spain), BCSC (Canada), CVM (Brazil), BNM (Malaysia)",
       "summary": "FastBull risk notice (dated 2026-10-14) says IronFX has been warned by CNMV, BCSC, CVM and BNM for unauthorized operations. Not verified at the regulators' own sites.",
       "source": "https://www.fastbull.com/brokersview/brokers/ironfx"
+    },
+    {
+      "issuer": "CySEC (Cyprus) / FCA / BVI FSC",
+      "date": "2026-12-04",
+      "summary": "Notesco Financial Services Ltd holds CySEC CIF 125/10 (ironfx.eu) with prior EUR 100,000 CySEC settlement (and EUR 50,000 on Noteris Services Ltd). Global retail operations rely on offshore BVI entity; ~150 staff (~10% of workforce) laid off in March 2026.",
+      "source": null
     }
   ],
   "regulatorNotices": [
@@ -306,13 +312,14 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Third-party aggregator (FastBull, page 'last updated June 2026') shows IronFX still operating; CySEC entity Notesco Financial Services Ltd (125/10) is on CySEC's CIF list of 04 May 2026 with no suspension flag. Official site could not be fetched (connection refused). FastBull reports ~150 staff (10%) laid off, 16 Mar 2026. Status 'operating' is medium confidence; Official site/FCA/ASIC registers not checked directly.",
+  "statusNote": "Operating on ironfx.eu, though bare ironfx.com resolves to 127.0.0.1 on 8.8.8.8 and ironfx.bm has TLS mismatch; March 2026 layoffs (~150 staff) and low Trustpilot score (2.3-2.5/5).",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 1,
     "corrections": 4,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
@@ -441,7 +448,7 @@
   "quickStats": {
     "regulators": "CySEC, FCA, FSCA, FSC BVI"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -646,7 +653,31 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/2138003ZWAWHHWY84451"
       }
-    ]
+    ],
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "CPA",
+          "Revenue share",
+          "Multi-tier",
+          "Rebate"
+        ],
+        "source": "https://affiliates.ironfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Affiliate CPA USD 600 to USD 1,500 by campaign/geo; Revenue Share up to 50%; Sub-affiliate 10%; IB per-lot rebates by asset class",
+        "source": "https://affiliates.ironfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "90-day tracking cookie historically; custom rates and tier thresholds negotiated with assigned IronFX partner manager.",
+        "source": "https://affiliates.ironfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://affiliates.ironfx.com"
+    }
   },
   "avgSpreadEurUsd": 0.7,
   "xauUsdSpread": "$0.30 - $0.40 (Standard)",

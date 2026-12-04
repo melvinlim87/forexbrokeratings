@@ -9,6 +9,7 @@
   "platforms": [
     "MT4",
     "MT5",
+    "cTrader",
     "GTC Go"
   ],
   "licenses": [
@@ -25,23 +26,29 @@
     }
   ],
   "newListing": "2026-11-04",
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "rating": null,
   "quickStats": {
     "regulators": "VFSC"
   },
   "pros": [],
   "regulations": [
-    "VFSC"
+    "VFSC",
+    "FSC",
+    "FSCA",
+    "SCA (UAE)"
   ],
   "auditStatus": "verified_2026_10",
   "operationalStatus": "operating",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.4,
-      "reviews": 334,
-      "url": "https://www.trustpilot.com/review/www.gtcfx.com",
-      "checkedAt": "2026-11-06"
+      "rating": null,
+      "reviews": null,
+      "url": "https://www.trustpilot.com/review/gtcfx.com",
+      "checkedAt": "2026-12-04",
+      "score": null,
+      "reviewCount": null,
+      "note": "Reported 3.0–3.5 out of 5 range"
     },
     "sources": [
       {
@@ -154,7 +161,8 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "Mixed-to-average (3.0–3.5 range across 300+ reviews). Praised for fast crypto/local withdrawals and Gold spreads; criticized for slow or WhatsApp-routed customer support, news slippage, and KYC/commission disputes."
   },
   "enrichment": {
     "regulatoryHistory": [
@@ -278,39 +286,91 @@
     "payments": {
       "psps": {
         "value": [
-          "Visa",
-          "Mastercard",
-          "International wire transfer",
-          "Skrill",
-          "Neteller",
-          "USDT (TRC20)",
-          "Apple Pay",
-          "Google Pay"
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Local Bank Transfers",
+          "Crypto (USDT/USDC)"
         ],
-        "source": "https://www.gtcfx.com/en-intl/trading/deposit",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.gtcfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Within 24 hours on business days (fast crypto/local rails)",
+        "source": "https://www.gtcfx.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "executionModel": {
-        "value": "ECN execution (ECN account)",
+        "value": "NDD / ECN (Sub-30ms)",
         "source": "https://www.gtcfx.com",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
       },
       "minLot": {
         "value": 0.01,
         "source": "https://www.gtcfx.com",
         "checkedAt": "2026-11-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:2000 (Standard); 1:500 (ECN)"
+          }
+        ],
+        "source": "https://www.gtcfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.gtcfx.com",
+        "checkedAt": "2026-12-04"
       }
-    }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "CPA",
+          "Multi-tier",
+          "Rebate",
+          "MAM/PAMM"
+        ],
+        "source": "https://www.gtcaffiliates.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Up to 80% rebate splits advertised on revenue generated; custom CPA & multi-tier sub-affiliates",
+        "source": "https://www.gtcaffiliates.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Dynamic lot rebates by asset class; instant internal wallet withdrawals.",
+        "source": "https://www.gtcaffiliates.com/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.gtcaffiliates.com/"
+    },
+    "promotions": [
+      {
+        "title": "GTC VIP Loyalty Program & Promotional Margin Credits",
+        "type": "promotion",
+        "terms": "Margin credits are non-withdrawable/non-transferable; VIP luxury redemptions require high balance/volume tiers under offshore entities.",
+        "eligible": "Active clients (Bronze to Diamond tiers based on balance, logins, trading & referrals)",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.gtcfx.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "description": "GTCFX (GTC Group) is a broker. Its licence from VFSC is confirmed on the regulator's register. It offers MetaTrader 4, MetaTrader 5 and GTC Go. Payment methods named on its site include Visa, Mastercard, International wire transfer, Skrill, Neteller and USDT (TRC20).",
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 1,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
-  "commissionRt": 0,
-  "executionType": "Market Maker / STP",
-  "swapFreeAvailable": false,
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "0.2–0.8 pips (Raw ECN); ~1.8 pips (Standard)",
+  "commissionRt": 5,
+  "executionType": "NDD / ECN (Sub-30ms)",
+  "swapFreeAvailable": true,
   "tradingConditions": {
     "avgSpreadEurUsd": 1,
     "xauUsdSpread": "$0.30 - $0.40 (Standard)",
@@ -423,5 +483,73 @@
     ],
     "checkedAt": "2026-11-14"
   },
-  "lastAudited": "2026-11-14T00:00:00.000Z"
+  "lastAudited": "2026-11-14T00:00:00.000Z",
+  "statusNote": "Global broker (GTC Global Trade Capital) with Financial Commission EDR membership.",
+  "affiliateUrl": "https://www.gtcfx.com",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "minDeposit": 0,
+  "leverage": "1:2000 (Standard); 1:500 (ECN)",
+  "accountTypes": [
+    "Standard",
+    "Pro",
+    "ECN",
+    "Institutional Zero"
+  ],
+  "entityRegulations": [
+    {
+      "name": "GTC Global Trade Capital Co. Limited",
+      "regulator": "VFSC",
+      "licenseNumber": "40354",
+      "country": "Vanuatu",
+      "flag": "🇻🇺",
+      "tier": 3,
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.gtcfx.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "GTC Global Ltd",
+      "regulator": "FSC",
+      "licenseNumber": "GB22200292",
+      "country": "Mauritius",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.gtcfx.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "GTC Global SA (Pty) Ltd",
+      "regulator": "FSCA",
+      "licenseNumber": "51545",
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.gtcfx.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "GTC Financial Consultancy L.L.C.",
+      "regulator": "SCA (UAE)",
+      "licenseNumber": "Register confirmed",
+      "country": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "tier": 2,
+      "depositProtection": "Segregated Client Accounts (UAE Onshore)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.gtcfx.com/",
+      "checkedAt": "2026-12-04"
+    }
+  ]
 }

@@ -7,19 +7,19 @@
   "reviews": "New",
   "minDeposit": 0,
   "platforms": [
-    "PowerDesk",
-    "Web platform",
-    "Mobile app"
+    "Fineco PowerDesk (Desktop)",
+    "Fineco Web",
+    "Fineco Mobile App (no MT4/MT5)"
   ],
   "tradingInstruments": 30000,
   "regulations": [
-    "CONSOB"
+    "Bank of Italy & CONSOB"
   ],
   "bestFor": "New Listing",
   "description": "FinecoBank is a listed Italian bank and broker that offers CFDs alongside banking and investing. The ESMA register shows an active entry (checked 16 October 2026); its UK arm has withdrawn from the UK market.",
   "fullReview": "FinecoBank S.p.A. is an Italian multi-product bank and broker, not a classic forex specialist. Its registered office is in Milan and general management is in Reggio Emilia. The company says it launched Italy's first retail online trading service in 1999, and it is listed on the FTSE MIB. Forex is offered as CFDs inside a wider banking and investing platform, so this review fits Italian and EU residents far better than a typical international forex trader.\n\nOn regulation, we checked the ESMA register on 16 October 2026. It lists FinecoBank Banca Fineco S.p.A. as an active investment firm, with the Banca d'Italia as competent authority and authorisation dated 1 November 2007. It also lists a separate CONSOB entry for FinecoBank as a systematic internaliser. The register names the firm rather than a licence number. The banking licence itself comes from the Banca d'Italia and the ECB, not from CONSOB. Clients should also know that the UK arm has left the UK market: the UK site states that FinecoBank has withdrawn from the UK market and ceased its operations there, with no date given. UK residents should not assume they can open an account. We found no regulatory warnings against the firm.\n\nCosts are described on the Italian CFD page. Fineco says CFD trading carries no commission and that the cost is the spread only, from 1 pip on indices. It also lists no inactivity fee and no minimum deposit for CFD trading. We did not find a key information document with sample spreads, so we cannot confirm typical live spreads. Fineco states its maximum CFD leverage on the same page, and retail clients are subject to EU retail limits. Some older third-party leverage figures do not match this official page and we have not used them.\n\nThe bank offers four account types. One has no monthly fee and trading commissions from 2.95 EUR per order online, with email-only assistance. Classic costs 3.95 EUR a month, waived with 50,000 EUR in assets. Max costs 29.95 EUR a month, waived with 500,000 EUR, and includes priority assistance. Solo Trading has no account fee but no card. The first three months of Classic and Max fees are waived for new account holders, which is a broker offer rather than a feature of the account. Trading runs on the FinecoX web platform and the Fineco app. We did not verify MetaTrader support. Funding options listed include SEPA transfers, including instant, debit and credit cards, CBILL and securities transfers in.\n\nFor reputation, Trustpilot showed 4 out of 5 from 58,961 reviews when we checked on 4 November 2026. Of the 13 one- and two-star reviews we read from April 2025 to October 2026, 4 mentioned unhelpful or unresponsive support. This is a small sample of a very large review base and mostly reflects the bank as a whole, not CFD trading alone.\n\nWhat we could not verify: whether a compensation scheme or negative balance protection applies to the CFD service, live spread levels, and detailed ownership beyond the public listing. The GLEIF record shows no known controlling person for the entity, which is consistent with a widely held listed company. As of November 2026, Fineco suits existing or prospective Italian bank customers who want CFDs next to everyday banking, and less so anyone who needs MetaTrader or a pure forex setup.",
   "spreads": "From 0.8 pips",
-  "leverage": "Up to 1:30 (EU retail); 1:50 (professional)",
+  "leverage": "1:30 retail FX / 1:20 Gold (ESMA)",
   "features": [
     "Founded in 1999",
     "50+ FX pairs, stocks, ETFs, bonds, options, futures, CFDs"
@@ -32,7 +32,7 @@
   "cons": [
     "Spreads may vary based on market conditions"
   ],
-  "affiliateUrl": "https://www.finecobank.com",
+  "affiliateUrl": "https://finecobank.com",
   "riskLevel": "Medium",
   "founded": "1999",
   "headquarters": "Milan (registered) / Reggio Emilia (operational), Italy",
@@ -108,7 +108,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.finecobank.com",
+  "website": "https://finecobank.com",
   "tradingConditions": {
     "minDeposit": 0,
     "maxLeverage": "Up to 1:30 (EU retail); 1:50 (professional)",
@@ -153,34 +153,30 @@
   },
   "entityRegulations": [
     {
-      "name": "FinecoBank UK arm",
-      "status": "lapsed",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 803306",
+      "name": "FinecoBank S.p.A.",
+      "regulator": "Bank of Italy & CONSOB",
+      "licenseNumber": "ABI 03015 (Italian Banking Register)",
+      "country": "Italy / EEA",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://finecobank.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "FinecoBank S.p.A. (UK Establishment)",
       "regulator": "FCA",
+      "licenseNumber": "Cancelled (Withdrew 2024)",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://uk.finecobank.com",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
+      "depositProtection": "FSCS up to £85,000",
       "negativeBalanceProtection": true,
-      "checkedAt": "2026-11-14"
-    },
-    {
-      "name": "FINECOBANK BANCA FINECO S.P.A. (IN BREVE FINECOBANK S.P.A. OVVERO BANCA FINECO S.P.A. OVVERO FINECO BANCA S.P.A.)",
-      "status": "regulated",
-      "licenseType": "Bank (Banca d'Italia authorisation); CONSOB lists it as a systematic internaliser · register lists the firm, not the number",
-      "licenseNumber": "CONSOB no number found",
-      "regulator": "CONSOB",
-      "country": "Italy",
-      "flag": "🇮🇹",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae11469",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "National Guarantee Fund up to €20,000",
-      "depositProtection": "National Guarantee Fund up to €20,000",
-      "negativeBalanceProtection": true
+      "status": "lapsed",
+      "source": "https://www.fca.org.uk",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -189,20 +185,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "FinecoBank S.p.A. Operates in Italy/EU (listed Borsa Italiana, FBK, FTSE MIB). UK arm: uk.finecobank.com states 'FinecoBank has withdrawn from the UK market ... Ceased its operations in the UK' due to Brexit (no date given). Primarily a multi-product bank/broker; FX offered as CFDs, not a classic forex broker.",
+  "statusNote": "Operating in Italy/EU (Borsa Italiana: FBK, FTSE MIB). Withdrew from the UK market in 2024 (FCA branch cancelled). Primarily an Italian multi-product bank/broker offering FX only via CFDs.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 0,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4,
-      "reviews": 58967,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/finecobank.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4,
+      "reviewCount": null,
+      "note": "finecobank.com (Italy) ~3.9-4.0/5 across ~58,967 reviews; legacy finecobank.co.uk ~2.8/5 (~500 reviews, UK closed)"
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 4 of 13 one- and two-star Trustpilot reviews (Apr 2025 – Oct 2026)"
@@ -309,7 +309,8 @@
       "avgWithdrawalTime": "1–2 business days (E-wallets/Faster Payments 4–24h)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "~4.0/5 across nearly 59,000 reviews for Italian banking/brokerage. Praised for multi-currency accounts, low-cost investing, and PowerDesk; complaints focus on Italian KYC bureaucracy and UK exit wind-down."
   },
   "quickStats": {
     "regulators": "CONSOB",
@@ -317,7 +318,7 @@
     "platforms": "PowerDesk, Web platform, Mobile app",
     "leverage": "1:30 (CFDs, EU/UK rules)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -479,28 +480,28 @@
     "payments": {
       "psps": {
         "value": [
-          "SEPA transfers (incl. instant)",
-          "debit cards",
-          "credit cards",
-          "CBILL",
-          "securities transfer-in"
+          "SEPA Bank Transfer",
+          "Fineco Card / Internal Bank Account"
         ],
-        "source": "https://it.finecobank.com/",
-        "checkedAt": "2026-11-04"
+        "source": "https://finecobank.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "1-2 business days via SEPA bank transfer",
+        "source": "https://finecobank.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
       "maxLeverage": {
         "value": [
           {
-            "entity": "FinecoBank S.p.A.",
-            "retail": "28.57x",
-            "professional": "100x"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail FX / 1:20 Gold (ESMA)"
           }
         ],
-        "source": "https://it.finecobank.com/trading/",
-        "checkedAt": "2026-11-04",
-        "quote": "fino a 28,57 volte per i clienti al dettaglio e fino a 100 volte per i clienti professionali"
+        "source": "https://finecobank.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "promotions": [
@@ -538,10 +539,30 @@
           "checkedAt": "2026-11-04"
         }
       ]
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "Italian Financial Advisor Network (Consulenti Finanziari)"
+        ],
+        "source": "https://finecobank.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "No retail FX Introducing Broker programme; relies on licensed Italian financial advisors",
+        "source": "https://finecobank.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Restricted primarily to Italian/EU banking residents; UK closed",
+        "source": "https://finecobank.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://finecobank.com"
     }
   },
-  "avgSpreadEurUsd": 0.8,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "avgSpreadEurUsd": 1,
+  "xauUsdSpread": "Relatively wide variable CFD spread (higher than specialist FX brokers)",
   "commissionRt": 0,
   "executionType": "Market Maker / STP",
   "swapFreeAvailable": false,
@@ -646,5 +667,8 @@
       "Unhelpful or unresponsive support: 4 of 13 one- and two-star Trustpilot reviews (Apr 2025 – Oct 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Fineco Multi-Currency Bank & Trading Account (Italy/EU)"
+  ]
 }

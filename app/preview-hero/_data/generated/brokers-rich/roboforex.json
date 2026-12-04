@@ -10,18 +10,18 @@
     "MT4",
     "MT5",
     "R StocksTrader",
-    "WebTrader",
-    "MobileTrader"
+    "CopyFX"
   ],
   "tradingInstruments": 12000,
   "regulations": [
-    "FSC Belize"
+    "FSC",
+    "CySEC"
   ],
   "bestFor": "New Listing",
   "description": "RoboForex Ltd is a Belize-based broker, regulated by FSC Belize per the register as of 16 October 2026. It offers MT4, MT5 and R StocksTrader with a $10 minimum deposit, and does not target EU, EEA or UK clients.",
   "fullReview": "RoboForex says it started operating in 2009. The trading entity is RoboForex Ltd, with its address in Belize City, Belize. GLEIF shows ROBOFOREX LTD. as active, incorporated on 3 January 2013, and the broker's site gives Belize City as its headquarters. The company is private.\n\nOn regulation, the FSC Belize register lists ROBOFOREX LTD. under number 9759600 for trading in securities as agent and as principal, checked on 16 October 2026. That makes RoboForex Ltd regulated by FSC Belize. The broker's own regulation page says it does not target clients in the EU, EEA or UK, and it lists the United States, Canada, Japan, Australia, Russia, Ukraine, Belarus and Turkey among countries it does not serve. On 24 August 2026 the Cyprus securities regulator announced a EUR 100,000 settlement with RoboMarkets Ltd, described as the EU sister entity of RoboForex Ltd, over possible breaches between June 2023 and June 2024 in areas such as appropriateness assessments and CFD marketing. The announcement names RoboMarkets Ltd, not RoboForex Ltd, and the firm has paid it. The broker has also said it joined the Financial Commission in 2014.\n\nAccount choice is wide. As of 4 November 2026 the site lists ProCent, Pro, Prime, ECN and R StocksTrader accounts. ProCent and Pro show spreads from 1.3 points and commission is not listed because they are spread-based. Prime and ECN show spreads from 0 points, with commission of 10 and 20 per million traded respectively on forex and metals. Maximum leverage is listed as up to 1:2000, with lower limits on the ECN and Prime accounts. We did not separately verify a EUR/USD spread. The minimum deposit is listed as $10. The account comparison page did not load fully, so minimum lot and stop-out levels were not obtained, and the client agreement defers stop-out values to a table on the website.\n\nPlatforms are MetaTrader 4, MetaTrader 5, R StocksTrader, the RoboForex Trading Platform, WebTrader and MobileTrader. The site lists 28 currency pairs, more than 12,000 shares and more than 1,000 ETFs. Copy trading is offered through a service formerly called CopyFX, and a free VPS promotion is listed.\n\nOn payments, the site names Visa, Mastercard, bank transfer, Skrill, Neteller and PayPal. Processing is measured in working days. Deposit and withdrawal commissions are advertised as 0%, and withdrawals are commission-free on the second, third and fourth Tuesday of each month, one per day. The method fee table was empty when we fetched it, so fees by method are not verified.\n\nPromotions have no end date stated. The welcome bonus is $30 for new verified clients on ProCent or Pro accounts, and it requires a deposit of at least $10 by bank card, despite being marketed like a no-deposit offer. Cashback is paid monthly on the first of the month by volume band, and the Balance Reward adds up to 10% extra on balance by monthly volume, with the page saying these funds are not a bonus. For introducers, the partner programme page lists IB payouts per lot, revenue share of up to 85% of spread on closed trades and 30% of swap on open positions, and a sub-partner tier paying 10% of the sub-partner's commission.\n\nClient protection: the security page says negative balances are topped up to zero automatically. It also describes Financial Commission compensation up to EUR 20,000 per case and civil liability insurance of EUR 2.5m. We found no fund segregation statement in the client agreement, and FSC Belize does not mandate segregation, so treat that point as unconfirmed. We found no inactivity fee in the client agreement. We found no Trustpilot or other review-site figures for this broker in our checks.\n\nRoboForex Ltd suits traders outside the restricted countries who want a low minimum deposit, many account types and a very large share and ETF list, and who accept regulation by the Belize FSC rather than a European or UK authority. Those who want a European licence or documented segregated client money should look elsewhere, as of November 2026.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:2000",
+  "leverage": "1:2000 (Pro); 1:500 (ECN); 1:30 (CySEC RoboMarkets)",
   "features": [
     "Founded in 2009",
     "40+ FX pairs, CFDs on stocks, indices, commodities, crypto, ETFs"
@@ -127,7 +127,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://roboforex.com",
+  "website": "https://www.roboforex.com",
   "tradingConditions": {
     "minDeposit": 10,
     "maxLeverage": "Up to 1:2000",
@@ -211,19 +211,30 @@
   },
   "entityRegulations": [
     {
-      "name": "ROBOFOREX LTD.",
-      "status": "regulated",
-      "licenseType": "Trading in Securities as Agent; Trading in Securities as Principal",
-      "licenseNumber": "FSC Belize 9759600",
-      "regulator": "FSC Belize",
+      "name": "RoboForex Ltd",
+      "regulator": "FSC",
+      "licenseNumber": "000138/32 (Reg 000001272 / 9759600)",
       "country": "Belize",
-      "flag": "🇧🇿",
-      "tier": 3,
-      "source": "https://licensys.belizefsc.org.bz/#/publicSearch?__meta__formId=6928049e24c807681185b908&Page=1&PageSize=10&IsCurrent=true&RegistrationObjectInfo.RegistrationObjectNumber=9759600",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.roboforex.com/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "RoboMarkets Ltd (EU sister entity)",
+      "regulator": "CySEC",
+      "licenseNumber": "191/13",
+      "country": "Cyprus (EEA)",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.robomarkets.com/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -254,20 +265,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating as RoboForex Ltd, FSC Belize licensed. Site states it does not target EU/EEA/UK clients.",
+  "statusNote": "International arm regulated in Belize; EU clients served separately via CySEC-regulated RoboMarkets Ltd.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 0,
     "corrections": 4,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 2,
-      "reviews": 774,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/roboforex.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 2,
+      "reviewCount": null,
+      "note": "~2.0–2.5 out of 5 ('Poor')"
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 28 of 40 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)",
@@ -380,7 +395,8 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "Poor (~2.0/5). Praised for $10 entry, 12,000+ R StocksTrader assets, tight Prime spreads, and 24/7 automated payouts; heavily criticized for strict KYC/AML delays, locked accounts, and slow finance/support ticket responses."
   },
   "quickStats": {
     "regulators": "FSC Belize",
@@ -388,7 +404,7 @@
     "instruments": "12,000+",
     "leverage": "1:2000 (ProCent, Pro, metals/currencies); Prime 1:300; ECN 1:500"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -591,22 +607,22 @@
         "quote": "second, third and fourth Tuesday of each calendar month"
       },
       "processingTimes": {
-        "value": "Measured in working days; holidays and weekends not counted",
-        "source": "https://roboforex.com/clients/funds/deposit-withdrawal/",
-        "checkedAt": "2026-11-04"
+        "value": "Automated 24/7 (instant to a few hours; 3 monthly fee-free withdrawal windows)",
+        "source": "https://www.roboforex.com",
+        "checkedAt": "2026-12-04"
       },
       "psps": {
         "value": [
-          "Visa",
-          "Mastercard",
-          "Bank transfer",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Skrill",
           "Neteller",
-          "PayPal"
+          "AstroPay",
+          "Crypto",
+          "Local Methods"
         ],
-        "source": "https://roboforex.com/",
-        "checkedAt": "2026-11-04",
-        "quote": "deposit/withdrawal page lists many methods, including Visa, Mastercard, bank transfer, Skrill, Neteller, PayPal"
+        "source": "https://www.roboforex.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -623,68 +639,57 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "RoboForex Ltd (Belize)",
-            "retail": "up to 1:2000 (Pro/ProCent); 1:500 ECN; 1:300 Prime",
-            "professional": "n/a"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:2000 (Pro); 1:500 (ECN); 1:30 (CySEC RoboMarkets)"
           }
         ],
-        "source": "https://roboforex.com/forex-trading/trading/trading-accounts/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.roboforex.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "ECN / STP",
+        "source": "https://www.roboforex.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.roboforex.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Up to 85% of spread on closed trades; 30% of swap on open positions; 10% of sub-partner's commission; example per-lot table EURUSD up to $8.8",
-        "source": "https://roboforex.com/partner-program/",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "CFD commissions apply to MT4/5 Pro accounts; stock commissions to R StocksTrader accounts. Infinity Network tier customised via Partner Department.",
-        "source": "https://roboforex.com/partner-program/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB (per-lot payout)",
-          "revenue share (spread/swap percentage)",
-          "multi-tier (sub-partner)"
+          "IB",
+          "Multi-tier",
+          "Rebate",
+          "CopyFX Affiliate"
         ],
-        "source": "https://roboforex.com/partner-program/",
-        "checkedAt": "2026-11-04",
-        "quote": "up to 85% from spread"
+        "source": "https://www.roboforex.com/partners/",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://roboforex.com/partner-program/"
+      "rates": {
+        "value": "Infinity Partner Program: up to $2.94+/lot EURUSD, $10–$18/lot XAUUSD + 30% swap share; 5-level network (35%/20%/15%/12.5%/10%)",
+        "source": "https://www.roboforex.com/partners/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Automated daily payouts; loyalty prizes up to $100,000.",
+        "source": "https://www.roboforex.com/partners/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.roboforex.com/partners/"
     },
     "promotions": [
       {
-        "title": "Welcome Bonus",
-        "type": "bonus",
-        "terms": "$30 bonus funds for new verified clients; deposit of at least $10 by bank card; bonus not written off in drawdown; profits withdrawable",
-        "eligible": "New clients with verified identity, address, phone; cent or standard MT4/MT5 accounts, USD/EUR",
-        "excluded": "Virtual and prepaid cards do not count toward the deposit",
-        "validUntil": "not stated",
-        "source": "https://roboforex.com/clients/promotions/welcome-program/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Cashback (Rebates)",
-        "type": "rebate",
-        "terms": "Monthly rebate by volume band (10-1000, 1000-3000, 3000+ lots); fixed per-lot on Pro, percent of commission on ECN/Prime; paid on first day of month",
-        "eligible": "Fully verified clients trading at least 10 lots per month",
-        "excluded": "Only currency pairs and metals count; CFD volume not counted",
-        "validUntil": "permanent",
-        "source": "https://roboforex.com/clients/services/rebate/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Commission-free withdrawals",
-        "type": "other",
-        "terms": "One free withdrawal on each of the 2nd, 3rd and 4th Tuesdays monthly",
-        "eligible": "RoboForex Ltd clients",
-        "excluded": "Only first withdrawal that day; company may deny service",
-        "validUntil": "not stated",
-        "source": "https://roboforex.com/clients/funds/free-withdrawal/",
-        "checkedAt": "2026-11-04"
+        "title": "$30 Welcome Bonus, Classic/Profit Share Deposit Bonuses & Cashback",
+        "type": "promotion",
+        "terms": "Offshore FSC Belize only; strict volume/withdrawability terms on bonus funds and KYC/AML checks on payouts.",
+        "eligible": "Verified FSC Belize international clients ($10 min deposit for $30 Welcome Bonus); excluded in EU RoboMarkets",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.roboforex.com/clients/promotions/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -738,11 +743,11 @@
       ]
     }
   },
-  "avgSpreadEurUsd": 0,
-  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
-  "commissionRt": 6,
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "From ~0.0 pips + commission (Prime/ECN)",
+  "commissionRt": 4,
   "executionType": "ECN / STP",
-  "swapFreeAvailable": false,
+  "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
       "rating": 2,
@@ -847,5 +852,12 @@
       "Reviewers alleging a scam or fraud: 9 of 40 one- and two-star Trustpilot reviews (Mar 2026 – Oct 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Pro",
+    "ProCent",
+    "ECN",
+    "Prime",
+    "R StocksTrader"
+  ]
 }

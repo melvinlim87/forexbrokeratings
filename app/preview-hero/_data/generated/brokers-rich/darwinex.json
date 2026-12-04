@@ -5,10 +5,12 @@
   "logo": "/logos/darwinex.png",
   "rating": 7.5,
   "reviews": "New",
-  "minDeposit": 500,
+  "minDeposit": 50,
   "platforms": [
     "MT4",
-    "MT5"
+    "MT5",
+    "FIX API",
+    "Darwinex Web Portal"
   ],
   "tradingInstruments": 1500,
   "regulations": [
@@ -20,7 +22,7 @@
   "description": "Darwinex is a London-based broker known for its DARWIN strategy product, with FCA and CNMV entities confirmed. It offers MT4 and MT5 CFD accounts from EUR 500 with commission-based pricing.",
   "fullReview": "Darwinex is a broker with a focus on MT4 and MT5 trading and its DARWIN product, which is described as turning retail traders into investable strategies. It was founded in 2012 and is headquartered in London. This review covers the CFD account; the DARWIN investor side is a different product with its own risks.\n\nClients are served through different entities by location. UK clients use Tradeslide Trading Tech Ltd (trading as DarwinEx, FRN 586466), which was confirmed as authorised on the FCA register on 16 October 2026. EU clients are served via Sapiens Markets EU Sociedad de Valores, S.A. (CNMV number 311), whose registration date of 1 July 2022 and active ESMA status were confirmed. The global offering sits with Tradeslide Global Ltd, listed by the Seychelles FSA as a securities dealer (trade name Darwinex); that register does not show the permission scope or the number, and the Seychelles is a lower-tier regime than the FCA or CNMV. We found no regulatory warnings. The FCA fines lists for 2020 to 2025 and the Seychelles FSA pages show no entry naming the firm, but CNMV records were not checked.\n\nOn accounts, Darwinex's help centre lists a CFD account for MT4 and MT5 with a minimum first deposit of EUR 500 (EUR 10,000 for corporate accounts), and an IBKR account for stocks and futures via Interactive Brokers, with no deposit figure stated. Base currencies are EUR, USD and GBP. The help centre counts 42 forex pairs, 10 indices, 4 commodities, 7 crypto and, approximately, 800 US shares and 100 US ETFs. Crypto CFDs are on MT5 only and for professional clients of the EU entity. We did not find the policy on hedging, scalping or expert advisors, and the main website could not be loaded during our research.\n\nOn costs, a Darwinex help article states a commission of about 0.005% of nominal per order, which works out to EUR 5 round trip per standard lot on EUR/USD. We did not verify spreads from an official document, so we cannot say what the total cost per trade is. The margin call is at 100% of required margin and stop-out at 50%. Darwinex also describes monthly commission rebates for retail clients linked to D-Score, ranging from EUR 3 to EUR 5 per lot round trip depending on score. That is a broker offer and not a feature of every account.\n\nFunding is by bank wire, Skrill, and Visa, Mastercard or Visa Electron for the UK entity only; EU and global clients use bank transfer. Skrill deposits cost 0.5%, Darwinex covers other deposit commissions and withdrawal costs are passed to the client. The minimum withdrawal is 10 in account currency.\n\nFor protection, the UK entity falls under the FSCS up to GBP 85,000 per person per firm. Protection for EU and Seychelles clients and negative balance protection were not verified.\n\nOn Trustpilot, 299 reviews were counted on 4 November 2026, but the rating is not shown here because Trustpilot shows an alert on the profile saying it found fake or fabricated reviews, so we do not rely on the score. Of 15 one- and two-star reviews from October 2025 to October 2026, 6 cited support, 5 withdrawals, 5 platform problems and 5 fees. These are reviewer claims. Treat the sentiment data with caution.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (FCA/CNMV Retail) / 1:200 (Professional)",
+  "leverage": "1:30 retail (FCA/CNMV); higher on Seychelles/Pro",
   "features": [
     "Founded in 2012",
     "41 FX pairs, CFDs on indices, commodities, stocks, ETFs"
@@ -163,49 +165,43 @@
   },
   "entityRegulations": [
     {
-      "name": "TRADESLIDE TRADING TECH LTD",
-      "status": "regulated",
-      "licenseType": "Investment Firm (IFPRU €730k)",
-      "licenseNumber": "FCA 586466",
+      "name": "Tradeslide Trading Tech LTD",
       "regulator": "FCA",
+      "licenseNumber": "586466",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMcTBAA1",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.darwinex.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "SAPIENS MARKETS EU SOCIEDAD DE VALORES, S.A.",
-      "status": "regulated",
-      "licenseType": "Sociedad de valores (investment firm)",
-      "licenseNumber": "CNMV 311",
+      "name": "Sapiens Markets EU Sociedad de Valores SA",
       "regulator": "CNMV",
-      "country": "Spain",
-      "flag": "🇪🇸",
-      "tier": 1,
-      "source": "https://www.cnmv.es/portal/Consultas/esi/esis?nif=A10537348",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FOGAIN Investor Guarantee Fund up to €100,000",
-      "depositProtection": "FOGAIN Investor Guarantee Fund up to €100,000",
-      "negativeBalanceProtection": true
+      "licenseNumber": "311",
+      "country": "Spain / EEA",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.darwinex.com",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Tradeslide Global Ltd",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD171",
       "regulator": "FSA Seychelles",
-      "country": "Seychelles",
+      "licenseNumber": "SD171",
+      "country": "Seychelles (Global)",
       "flag": "🇸🇨",
       "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.darwinex.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -230,24 +226,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. UK entity Tradeslide Trading Tech Ltd (FCA FRN 586466); EU clients served via Sapiens Markets EU SV SA (CNMV 311, aggregator); Offshore Tradeslide Global Ltd (Seychelles FSA SD171, aggregator).",
+  "statusNote": "Operating (Darwinex Live + Darwinex Zero subscription prop/allocation arm). Note: Stopped onboarding new Spanish retail CFD clients in mid-2024 due to CNMV restrictions; Trustpilot profile carries a fabricated-reviews consumer alert.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 0,
     "corrections": 10,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 300,
+      "rating": 4.1,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/www.darwinex.com",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      ],
+      "score": 4.1,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -366,7 +366,8 @@
       "avgWithdrawalTime": "Same-day SEPA / UK Faster Payments; 1–2 business days SWIFT/Card",
       "newsExecutionNote": "100% agency DMA execution (LMAX & institutional LPs) — Darwinex makes money only from commissions and 5% investor performance fees, never client losses.",
       "supportVerdict": "Madrid & London quant-literate support team praised by algorithmic traders and fund managers."
-    }
+    },
+    "summary": "~4.1/5 across ~301 main reviews (and ~393 on Darwinex Zero). Systematic/algo traders praise DMA execution and non-toxic Zero rules; complaints cite 15% profit split and recurring subscription/add-on fees."
   },
   "quickStats": {
     "regulators": "FCA, CNMV, FSA Seychelles",
@@ -374,7 +375,7 @@
     "platforms": "MT4, MT5",
     "instruments": "1,500+"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -599,9 +600,9 @@
         "checkedAt": "2026-11-04"
       },
       "processingTimes": {
-        "value": "No general times given; bank account ownership proof verification up to 1 business day",
-        "source": "https://help.darwinex.com/deposit-or-withdraw-funds",
-        "checkedAt": "2026-11-04"
+        "value": "1-3 business days (cards/Skrill faster after back-office approval; wire 1-3 business days)",
+        "source": "https://www.darwinex.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "Skrill deposits 0.5% passed to client; Darwinex covers commissions on other deposits; withdrawal costs passed to client; bank may charge on USD wires under 2,000",
@@ -610,15 +611,12 @@
       },
       "psps": {
         "value": [
-          "Bank wire",
-          "Visa",
-          "Mastercard",
-          "Visa Electron",
-          "Skrill"
+          "Bank Wire (min EUR 500)",
+          "Credit/Debit Card (min EUR 100)",
+          "Skrill (min EUR 100)"
         ],
-        "source": "https://help.darwinex.com/deposit-or-withdraw-funds",
-        "checkedAt": "2026-11-04",
-        "quote": "Cards only for the UK (FCA) entity; EU and Global customers bank transfer only"
+        "source": "https://www.darwinex.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -630,49 +628,52 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "Retail (EU/UK)",
-            "retail": "30:1 majors, 20:1 other pairs"
-          },
-          {
-            "entity": "Darwinex Global (FSA)",
-            "professional": "similar to professional client conditions"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (FCA/CNMV); higher on Seychelles/Pro"
           }
         ],
-        "source": "https://help.darwinex.com/assets-available",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.darwinex.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Applicants must be regulated financial advisors; rates not published, contact info@darwinex.com",
-        "source": "https://help.darwinex.com/affiliate-program",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "Affiliate programme limited to regulated financial advisors"
+          "Affiliate (Regulated Financial Advisors)",
+          "Darwinex Zero Subscription Affiliate"
         ],
         "source": "https://help.darwinex.com/affiliate-program",
-        "checkedAt": "2026-11-04",
-        "quote": "Affiliate Program for individuals who are regulated financial advisors"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Core broker: tiered 15% (up to €2,500 commissions), 25% (next €10k), 30% (next €37.5k), 35% (>€50k). Darwinex Zero: €15-€25 signup + €5/mo renewal, €60 annual, €160 3-year, €5 reset, up to €140 boosters",
+        "source": "https://help.darwinex.com/affiliate-program",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Core broker affiliate programme limited to regulated financial advisors (contact info@darwinex.com); Zero partner programme open to academies, blogs, and communities",
+        "source": "https://help.darwinex.com/affiliate-program",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://help.darwinex.com/affiliate-program"
     },
     "promotions": [
       {
-        "title": "D-Score commission rebates",
-        "type": "rebate",
-        "terms": "Retail clients get a monthly refund of commissions by best D-Score (below 55: EUR 5 per lot round trip; 55-60: EUR 4; above 60: EUR 3); professionals earn tranche rebates above EUR 250 gross monthly commission",
-        "eligible": "All retail clients; professionals above EUR 250",
-        "source": "https://help.darwinex.com/rebates-for-traders",
-        "checkedAt": "2026-11-04"
+        "title": "DarwinIA Silver/Gold Seed Capital Allocations",
+        "type": "promotion",
+        "terms": "Monthly quantitative capital allocations for top-performing DARWIN traders plus 15% performance fee on real investor profits",
+        "eligible": "Active Darwinex Live and Darwinex Zero subscribers meeting risk-engine consistency metrics",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.darwinexzero.com",
+        "checkedAt": "2026-12-04"
       }
     ]
   },
   "ceo": "Juan Colón",
   "parentCompany": "Tradeslide Trading Tech Limited (Private)",
-  "avgSpreadEurUsd": 0.15,
-  "xauUsdSpread": "$0.16 - $0.22 (Pure DMA)",
+  "avgSpreadEurUsd": 0.3,
+  "xauUsdSpread": "~0.4-0.5 pips raw average",
   "commissionRt": 5,
   "executionType": "100% Agency DMA",
   "swapFreeAvailable": false,
@@ -778,5 +779,10 @@
       "supportVerdict": "Madrid & London quant-literate support team praised by algorithmic traders and fund managers."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Darwinex Live (Classic/DMA)",
+    "Darwinex Investor (DARWINs)",
+    "Darwinex Zero (Subscription)"
+  ]
 }

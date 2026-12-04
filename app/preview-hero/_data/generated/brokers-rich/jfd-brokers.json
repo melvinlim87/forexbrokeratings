@@ -7,22 +7,20 @@
   "reviews": "450",
   "minDeposit": 500,
   "platforms": [
-    "MT4",
-    "MT5",
-    "Copy Trading",
-    "PAMM"
+    "MT4+",
+    "MT5+",
+    "Guidants / stock3"
   ],
   "tradingInstruments": 1500,
   "regulations": [
-    "VFSC",
     "CySEC",
-    "BaFin"
+    "VFSC"
   ],
   "bestFor": "Best for DMA Execution & Institutional Grade",
   "description": "JFD Brokers now serves retail clients mainly through JFD Overseas Ltd in Vanuatu. A CySEC entity and a BaFin-supervised bank exist in the group, but their current retail role is unclear.",
   "fullReview": "JFD Brokers was founded in 2011 and is part of the JFD Group. The group structure has changed, so it is important to check which entity serves you. The jfdbrokers.com website redirects to jfdoverseas.com. Retail CFD service there is provided by JFD Overseas Ltd, registered in Port Vila, Vanuatu. The Vanuatu Financial Services Commission dealers list shows JFD Overseas Ltd as active with Class A, B and C permissions, licensed on 17 January 2023. The list shows a company number of 17933, which matches the claim. This is an offshore authorisation and does not offer the protections of an EU licence.\n\nTwo other group firms are confirmed on the ESMA register as of 16 October 2026. JFD Group Ltd in Cyprus is an active CySEC investment firm authorised on 5 August 2011. Its Spanish branch was withdrawn on 2 October 2026. JFD Bank AG in Germany is an active BaFin-supervised investment firm authorised in 2006. The registers show the firms rather than licence numbers, and CySEC and BaFin databases block automated access, so we could not match claimed numbers. Importantly, the JFD Overseas site describes JFD Group Ltd only as a payment agent, and a company reply on Trustpilot says JFD Brokers is currently operating exclusively in Spain. Whether the CySEC licence is still used for retail is unverified. We found no regulatory warnings.\n\nIn April 2026 Liquidity Finder reported that GBE Brokers announced an asset deal for nearly all JFD Group clients and intermediary structures, with client funds said to be held in segregated accounts at Commerzbank. Existing JFD clients should check which entity now holds their account.\n\nOn the product side, JFD Overseas offers MetaTrader 4, MetaTrader 5, copy trading and PAMM. The broker says it offers more than 300 instruments across forex, indices, precious metals, shares and commodities, and leverage up to 1:1000 for the Vanuatu entity. Islamic swap-free accounts are available. Base currencies are EUR, USD, GBP and CHF. We did not find a key information document, so we have not verified spreads. Third-party figures, such as 0.1 pip EUR/USD spreads, are not backed by an official cost document and we have not used them. Equally, we did not verify negative balance protection or a compensation scheme for the Vanuatu entity.\n\nFees: the payment methods page states no JFD fee on deposits by card, bank or crypto, though intermediary charges may apply. Withdrawals cost 10 EUR by SEPA, 30 GBP internationally, 10 GBP in the UK, and up to 1% for online providers, capped at 12 EUR. Funding options include bank transfer, cards and crypto wallets. Minimum bank transfer amounts are listed but the page is unclear whether they apply to deposits or withdrawals.\n\nThe broker currently runs a 100% credit bonus of up to 100 USD per deposit and 500 USD in total, from 5 October 2026 with no end date. It is limited to clients in Malaysia, Brunei and Singapore and excludes MAM and PAMM accounts. This is a broker offer with conditions.\n\nTrustpilot shows 3.8 out of 5, but from only 2 reviews on the jfdoverseas.com profile as of 4 November 2026, so it says little. The one review we read was positive.\n\nAs of November 2026, JFD suits traders who accept an offshore entity and have confirmed who holds their account. Those wanting EU-level protection should confirm the contracting entity first.",
   "spreads": "From 0.1 pips (ECN Plus); 0.4 pips (ECN Standard)",
-  "leverage": "1:30 (CySEC EU) / 1:400 (VFSC)",
+  "leverage": "1:30 retail (CySEC); up to 1:400-1:500 (VFSC JFD Overseas / Pro)",
   "features": [
     "1,500+ Trading Instruments",
     "DMA Execution",
@@ -46,11 +44,11 @@
     "No US clients accepted",
     "€10/month inactivity fee after 12 months"
   ],
-  "affiliateUrl": "https://www.jfdbrokers.com",
+  "affiliateUrl": "https://www.jfdoverseas.com/en",
   "riskLevel": "Low",
   "founded": "2011",
   "stateStatus": "active",
-  "avgSpreadEurUsd": 0.12,
+  "avgSpreadEurUsd": 0,
   "commissionRt": 6.5,
   "licenseNumbers": [
     "VFSC 17933",
@@ -61,49 +59,30 @@
   "parentCompany": "JFD Group Ltd (Private)",
   "entityRegulations": [
     {
-      "name": "JFD Overseas Ltd",
-      "status": "regulated",
-      "licenseType": "Financial Dealers Licence, Class A, B, C",
-      "licenseNumber": "VFSC 17933",
-      "regulator": "VFSC",
-      "country": "Vanuatu",
-      "flag": "🇻🇺",
-      "tier": 3,
-      "source": "https://www.vfsc.vu/financial-dealers-licensee-list/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "JFD GROUP LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 150/11",
+      "name": "JFD Group Ltd",
       "regulator": "CySEC",
-      "country": "Cyprus",
+      "licenseNumber": "150/11",
+      "country": "Cyprus / EEA",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40551",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.jfdeurope.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "JFD Bank AG",
+      "name": "JFD Overseas Ltd",
+      "regulator": "VFSC",
+      "licenseNumber": "17933",
+      "country": "Vanuatu (International)",
+      "flag": "🇻🇺",
+      "tier": 3,
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Investment firm (bank)",
-      "licenseNumber": "Not disclosed",
-      "regulator": "BaFin",
-      "country": "Germany",
-      "flag": "🇩🇪",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg&keyword=JFD",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "depositProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "source": "https://www.jfdoverseas.com/en",
+      "checkedAt": "2026-12-04"
     }
   ],
   "companyProfileData": {
@@ -182,10 +161,13 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.1,
-      "reviews": 490,
-      "url": "https://www.trustpilot.com/review/jfdbank.com",
-      "checkedAt": "2026-11-14"
+      "rating": 3.5,
+      "reviews": null,
+      "url": "https://www.trustpilot.com/review/jfdbrokers.com",
+      "checkedAt": "2026-12-04",
+      "score": 3.5,
+      "reviewCount": null,
+      "note": "Split profiles: jfdbrokers.com ~3.5/5 (21 reviews); jfdoverseas.com ~3.5-3.8/5 (2-4 reviews)"
     },
     "commonComplaints": [
       "$500 minimum deposit on standard regulated EU accounts is higher than entry-level retail rivals.",
@@ -293,7 +275,8 @@
       "avgWithdrawalTime": "1–2 business days via SEPA; 2–4 business days international wire/cards",
       "newsExecutionNote": "Pure agency STP/DMA routing across 20+ tier-1 liquidity pools with on-demand post-trade MiFID II execution reports.",
       "supportVerdict": "Strong German, English, and French support desks in Limassol and Frankfurt."
-    }
+    },
+    "summary": "~3.5/5 across sparse reviews (21 on jfdbrokers.com, 2-4 on jfdoverseas.com). Positive reviews cite MT4+/MT5+ DMA transparency and stock offerings; complaints target KYC friction, $500 EU min deposit, and entity confusion."
   },
   "faqData": [
     {
@@ -491,20 +474,21 @@
   "headquarters": "Limassol, Cyprus (Kakos Premier Tower, Kyrillou Loukareos 70, 4156)",
   "regulatoryWarnings": [],
   "operationalStatus": "operating",
-  "statusNote": "Jfdbrokers.com 302-redirects to jfdoverseas.com/en. Retail CFD service is now provided by JFD Overseas Ltd (Vanuatu, VFSC 17933); JFD Group Limited (Cyprus HE282265) is described as only a 'payment agent for JFD Overseas Ltd'. A company reply on Trustpilot says JFD Brokers is 'currently operating exclusively in Spain'. Whether the CySEC licence 150/11 is still active/used for retail is unverified.",
+  "statusNote": "Operating with split structure. jfdbrokers.com 302-redirects to jfdoverseas.com/en (JFD Overseas Ltd, VFSC 17933); EU entity JFD Group Ltd holds CySEC 150/11 (jfdeurope.com) and also acts as payment agent for JFD Overseas. JFD Bank is separate.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 0,
     "corrections": 13,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "quickStats": {
     "regulators": "VFSC, CySEC, BaFin",
     "platforms": "MT4, MT5, Copy Trading, PAMM",
     "leverage": "1:1000 (JFD Overseas, VFSC)"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -672,14 +656,17 @@
       },
       "psps": {
         "value": [
-          "Bank transfer (SEPA/international)",
-          "Debit/credit card",
-          "LetKnow crypto wallet (BTC, ETH, XRP, USDT)",
-          "Bitolo online transfer",
-          "Equals Money PLC (bank transfers)"
+          "SEPA/SWIFT Bank Transfer",
+          "Visa/Mastercard/Maestro (Nuvei/Payabl)",
+          "Skrill"
         ],
-        "source": "https://www.jfdoverseas.com/en/payment-methods",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.jfdoverseas.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Processed via My JFD portal; e-wallets faster; SEPA/SWIFT bank wires 1-5 business days",
+        "source": "https://www.jfdoverseas.com/en",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -692,24 +679,24 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "JFD Overseas Ltd",
-            "retail": "up to 1:1000"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (CySEC); up to 1:400-1:500 (VFSC JFD Overseas / Pro)"
           }
         ],
-        "source": "https://www.jfdoverseas.com/en/trading-accounts",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.jfdoverseas.com/en",
+        "checkedAt": "2026-12-04"
       }
     },
     "promotions": [
       {
-        "title": "100% Deposit Bonus",
-        "type": "bonus",
-        "terms": "Bonus of 100% of each deposit, max USD 100 per deposit and USD 500 total; min deposit USD 20; bonus is credit only (not withdrawable), no volume requirement, deposits and net profits can be withdrawn but withdrawals reduce the bonus proportionally; max leverage 1:3000. JFD can amend or end it any time.",
-        "eligible": "Verified new and existing clients resident in Malaysia, Brunei or Singapore; standard MT4/MT5 accounts (not MAM/PAMM); 18+",
-        "excluded": "Residents outside Malaysia/Brunei/Singapore; related parties/intermediaries; MAM/PAMM accounts; multi-registration or abusive trading",
-        "validUntil": "ongoing",
-        "source": "https://jfdoverseas.com/credit-bonus/",
-        "checkedAt": "2026-11-04"
+        "title": "100% Deposit Credit Bonus (up to $500 Total)",
+        "type": "promotion",
+        "terms": "100% credit bonus per deposit (max $100 per deposit, $500 cumulative) on MT4/MT5 Standard accounts",
+        "eligible": "JFD Overseas Ltd (VFSC 17933) clients in eligible APAC regions (e.g. Malaysia, Brunei, Singapore); CySEC EU clients excluded",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.jfdoverseas.com/en/credit-bonus",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -731,6 +718,28 @@
           "checkedAt": "2026-11-04"
         }
       ]
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate",
+          "API Partners"
+        ],
+        "source": "https://www.jfdoverseas.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Rates not published publicly; custom DMA commission/spread-share tiers via JFD Partners",
+        "source": "https://www.jfdoverseas.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Multi-tier partner dashboard; EU CySEC retail restrictions vs JFD Overseas VFSC onboarding",
+        "source": "https://www.jfdoverseas.com/en",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.jfdoverseas.com/en"
     }
   },
   "news": [
@@ -745,7 +754,7 @@
     }
   ],
   "ceo": "Lars Gottwik",
-  "xauUsdSpread": "$0.18 - $0.24 (100% Agency STP/DMA)",
+  "xauUsdSpread": "~$0.15-$0.30 raw variable",
   "swapFreeAvailable": false,
   "userReviews": {
     "trustpilot": {
@@ -855,5 +864,10 @@
       "supportVerdict": "Strong German, English, and French support desks in Limassol and Frankfurt."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "MT4+/MT5+ Raw DMA",
+    "JFD Overseas Standard (APAC)",
+    "Physical Stocks/ETFs"
+  ]
 }

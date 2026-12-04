@@ -120,7 +120,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.fxcc.com",
+  "website": "https://www.fxcc.com/",
   "tradingConditions": {
     "minDeposit": 0,
     "maxLeverage": "Up to 1:1000",
@@ -201,17 +201,24 @@
       "issuer": "Finance Magnates (industry report, not a regulator)",
       "summary": "Comoros island-authority licences (AOFA, MISA) described as having no legal/practical validity; Comoros central bank reportedly calls them fictitious. Applies to FXCC's MISA licence by extension; FXCC not named in the article summary.",
       "source": "https://www.financemagnates.com/tag/comoros/"
+    },
+    {
+      "issuer": "CySEC / MISA (Comoros)",
+      "date": "2026-12-04",
+      "summary": "Dual-entity setup: EEA clients served by FX Central Clearing Ltd (CySEC 121/10, fxcc.eu); non-EEA clients routed to Central Clearing Ltd (MISA Comoros BFX2024085, fxcc.com), an offshore authority widely disputed for weak validity.",
+      "source": null
     }
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Non-EEA clients served by Central Clearing Ltd (MISA, Comoros); EEA clients by separate CySEC entity FX Central Clearing Ltd (fxcc.eu). MISA licences are widely disputed (Finance Magnates, 19 Mar 2026: AOFA/MISA 'licences' have no legal validity under the Comoros constitution) - treat as effectively unregulated offshore.",
+  "statusNote": "Operating on fxcc.eu (CySEC regulated) and fxcc.com (offshore MISA Comoros). Non-EEA clients lack Tier-1 protections.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 4,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
@@ -335,7 +342,7 @@
     "platforms": "MT4, MT5, Copy Trading",
     "leverage": "1:30 (CySEC entity, EEA only) · 1:1000"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

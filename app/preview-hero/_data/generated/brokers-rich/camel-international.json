@@ -3,7 +3,7 @@
   "name": "Camel International",
   "type": "broker",
   "logo": "/logos/camel-international.png",
-  "website": "https://www.camel-intl.com/",
+  "website": "https://camel-intl.com",
   "headquarters": "Suite 3, Global Village, Jivan's Complex, Mont Fleuri, Mahe, Seychelles",
   "founded": null,
   "platforms": [
@@ -32,7 +32,7 @@
     }
   ],
   "newListing": "2026-11-04",
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "rating": null,
   "quickStats": {
     "regulators": "FSA Seychelles"
@@ -42,7 +42,7 @@
     "FSA Seychelles"
   ],
   "auditStatus": "verified_2026_10",
-  "operationalStatus": "unknown",
+  "operationalStatus": "operating",
   "regulatoryWarnings": [],
   "enrichment": {
     "account": {
@@ -286,5 +286,10 @@
     "commonComplaints": [],
     "checkedAt": "2026-11-14"
   },
-  "lastAudited": "2026-11-14T00:00:00.000Z"
+  "lastAudited": "2026-11-14T00:00:00.000Z",
+  "statusNote": "Live broker on camel-intl.com (HTTP 200) and NOT warned by regulators. However, FSA Seychelles register still lists legacy domain qdme.net (now NXDOMAIN), creating a domain mismatch; offshore Seychelles oversight warrants caution.",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  }
 }

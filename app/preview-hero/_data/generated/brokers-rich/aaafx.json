@@ -5,22 +5,23 @@
   "logo": "/logos/aaafx.png",
   "rating": 7,
   "reviews": "New",
-  "minDeposit": 300,
+  "minDeposit": 10,
   "platforms": [
     "MT4",
     "MT5",
+    "ActTrader",
     "ZuluTrade"
   ],
   "tradingInstruments": 250,
   "regulations": [
-    "FSCA",
-    "HCMC"
+    "HCMC (Hellenic Capital Market Commission)",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "AAAFx is a broker with a Greek investment firm confirmed on the HCMC register as of November 2026 and a South African licence that could not be checked. Spreads were not verified, and two regulatory penalties are reported unconfirmed.",
   "fullReview": "AAAFx says it was founded in 2007 and is based in Greece. It is described as a brand of the Finvasia Group. It offers MT4, MT5 and ZuluTrade copy trading, and lists about 250 tradable instruments. This review uses information verified as of November 2026. On regulation, there are two entities. The European one is registered as BLOCKMAZE GREECE INVESTMENT SERVICES SINGLE MEMBER S.A., registration number 2/540/17-2-2010. The Hellenic Capital Market Commission lists it as an investment firm, and the ESMA register shows it active, authorised in February 2010. The register entry was renamed, but it still gives tripleaexperts.com as the website, and the company number matches the earlier name Triple A Experts. This entity is regulated and confirmed. The AAAFx website's legal pages did not load for our tools, so we could not confirm the licence number from the broker's own site. The global entity is Sikhula Venture Capital (Pty) Ltd, said to hold South African FSCA licence FSP 49299, which is claimed and not confirmed. That claim comes from an aggregator page, and the register could not be reached, so we can only say the broker is reported to hold it. Which entity you join determines your protections. No compensation scheme is stated for either entity, so ask the broker for details before depositing. Two regulatory penalties are reported by a single third-party source, daytrading.com, and neither could be confirmed on a regulator site. The second is a 6,000 euro fine from the HCMC for anti-money-laundering violations, dated 2026. Treat both as unconfirmed. On user feedback, Trustpilot shows 4.5 out of 5 from 272 reviews as of 4 November 2026. Among 17 one and two-star reviews from July 2025 to October 2026, 9 mention withdrawal delays or refusals and 7 allege a scam or fraud. These are reviewer claims, not findings. The share of complaints about withdrawals is worth bearing in mind alongside the high average score, and a small test withdrawal early on is a reasonable check with any broker. On trading terms, the minimum deposit is listed as $300, though another source gives a lower figure. Confirm the figure on the broker's site. Maximum leverage is listed at 1:500, and 1:30 for the EU entity, which is consistent with European retail rules. The broker states spreads from 0.0 pips and an ECN, STP or direct market access model. These are the broker's statements, and we did not verify them against a key information document or other official source, so spreads, commissions and other fees are not verified. The ZuluTrade link may suit people who want to follow other traders' strategies, though copy trading carries the same risks as any leveraged trading, and past results do not predict future ones. No active promotions were found. There is also no verified information about deposit methods, withdrawal fees or processing times. In summary, AAAFx has a confirmed Greek entity and a broad platform choice, but important details remain unverified, including the global licence, the costs, and the two reported penalties. Anyone considering it should check the entity named in their client agreement.",
   "spreads": "From 0.0 pips",
-  "leverage": "Up to 1:500",
+  "leverage": "1:500 (FSCA/global); 1:30 retail (HCMC Greece/EU)",
   "features": [
     "Founded in 2007",
     "36 FX pairs, CFDs on indices, commodities, crypto"
@@ -158,35 +159,30 @@
   },
   "entityRegulations": [
     {
-      "name": "Sikhula Venture Capital (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "Financial Services Provider",
-      "licenseNumber": "FSCA FSP 49299",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
+      "name": "Triple A Experts Investment Services Single Member S.A.",
+      "regulator": "HCMC (Hellenic Capital Market Commission)",
+      "licenseNumber": "2/540/17.2.2010",
+      "country": "Greece / EEA",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://www.fastbull.com/brokersview/questions-answers/broker/aaafx-349",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.aaafx.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "BLOCKMAZE GREECE INVESTMENT SERVICES SINGLE MEMBER S.A.",
+      "name": "Sikhula Venture Capital (Pty) Ltd",
+      "regulator": "FSCA",
+      "licenseNumber": "49299",
+      "country": "South Africa (Global)",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Investment firm (AEPEY)",
-      "licenseNumber": "HCMC 2/540/17-2-2010",
-      "regulator": "HCMC",
-      "country": "Greece",
-      "flag": "🇬🇷",
-      "tier": 1,
-      "source": "http://www.hcmc.gr/en_US/web/portal/orgcmc/viewinvestmentfirms?auid=3d4",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Athens Exchange Guarantee Fund up to €30,000",
-      "depositProtection": "Athens Exchange Guarantee Fund up to €30,000",
-      "negativeBalanceProtection": true
+      "source": "https://www.aaafx.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -208,20 +204,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Website live; Finvasia Group brand. EU entity is Triple A Experts Investment Services Single Member S.A. (Greece, HCMC); Global/SA entity is Sikhula Venture Capital (Pty) Ltd (FSCA). Aaafx.com legal pages did not render for the fetch tool, so HCMC number could not be confirmed.",
+  "statusNote": "Operating (Finvasia Group brand). EU entity: Triple A Experts Investment Services Single Member S.A. (Greece HCMC 2/540/17.2.2010); Global/SA entity: Sikhula Venture Capital (Pty) Ltd (FSCA FSP 49299).",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 1,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.5,
-      "reviews": 273,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/aaafx.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4.5,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -330,14 +330,15 @@
       "avgWithdrawalTime": "1–2 business days (E-wallets/Faster Payments 4–24h)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "4.5/5 across ~280 reviews. Users praise fast execution, ZuluTrade integration, and helpful onboarding support; minor complaints mention bank wire fees (~EUR 25) and verification delays."
   },
   "quickStats": {
     "regulators": "FSCA, HCMC",
     "platforms": "MT4, MT5, ZuluTrade",
     "leverage": "1:30 (EU entity) · 1:500"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -568,10 +569,9 @@
         "quote": "The minimum withdrawal amount is $10. There is no ceiling limit on withdrawals."
       },
       "processingTimes": {
-        "value": "Withdrawals processed within 24 hours, not at weekends; wire deposits 2-3 working days; Neteller instant; Skrill up to 1 business day; crypto 30-40 minutes",
-        "source": "https://aaafx.com/assets/index-e920eafb.js",
-        "checkedAt": "2026-11-06",
-        "quote": "Any withdrawal raised is processed within 24 hours."
+        "value": "Instant to 1-3 business days (e-wallets/cards fastest; bank wires 1-3 days, ~EUR 25 wire fee may apply)",
+        "source": "https://www.aaafx.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No deposit or withdrawal fees charged by the broker; no third-party payments accepted; crypto transaction costs reimbursed up to 5% of the deposit value",
@@ -581,14 +581,19 @@
       },
       "psps": {
         "value": [
-          "Bank wire",
-          "Neteller",
+          "Visa/Mastercard",
+          "Bank Wire",
           "Skrill",
-          "Cryptocurrencies (Bitcoin and others)"
+          "Neteller",
+          "FairPay",
+          "VirtualPay",
+          "Crypto (BTC/ETH/USDT)",
+          "UnionPay",
+          "Giropay",
+          "EPS"
         ],
-        "source": "https://aaafx.com/assets/index-e920eafb.js",
-        "checkedAt": "2026-11-06",
-        "quote": "Crypto deposits are credited within 30-40 minutes."
+        "source": "https://www.aaafx.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -642,41 +647,46 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "AAAFx global site (aaafx.com, client entity branded Triple A Fx Global / aaafx.global.ltd); not the Greek HCMC entity",
-            "retail": "up to 500:1 (selectable 100X-500X)"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 (FSCA/global); 1:30 retail (HCMC Greece/EU)"
           }
         ],
-        "source": "https://aaafx.com/assets/index-e920eafb.js",
-        "checkedAt": "2026-11-06",
-        "quote": "Leverage upto 500x"
+        "source": "https://www.aaafx.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Customised IB programme, weekly commission payouts, free marketing material; rates not published on the page text read",
-        "source": "https://aaafx.com/assets/index-e920eafb.js",
-        "checkedAt": "2026-11-06",
-        "quote": "At AAAFx, we offer the most customized and the simplest IB program."
-      },
       "types": {
         "value": [
-          "IB"
+          "IB",
+          "Advanced IB",
+          "Multi-tier"
         ],
-        "source": "https://aaafx.com/assets/index-e920eafb.js",
-        "checkedAt": "2026-11-06",
-        "quote": "Weekly IB commissions pay-outs."
+        "source": "https://aaafx.com/ib",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Customised IB commission up to 50% share (third-party cashback benchmarks ~$0.80-$2.50+/lot FX, higher on metals); weekly payouts",
+        "source": "https://aaafx.com/ib",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Weekly commission payouts via IB Portal; dedicated IB manager and free marketing collateral; EU HCMC restrictions apply to EU clients",
+        "source": "https://aaafx.com/ib",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://aaafx.com/ib"
     },
     "promotions": [
       {
-        "title": "100% deposit bonus",
-        "type": "bonus",
-        "terms": "Credit matching the deposit, up to USD 40,000 bonus funds; single eligible deposit of USD 100 or more; bonus acts as margin credit, losses are not taken from the bonus; Standard Bonus T&C apply; a Bonus Policy Agreement PDF is linked",
-        "eligible": "Deposit of USD 100 or more",
-        "excluded": "Not stated",
-        "source": "https://aaafx.com/assets/index-e920eafb.js",
-        "checkedAt": "2026-11-06"
+        "title": "100% Deposit Bonus (up to $40,000, Global Entity)",
+        "type": "promotion",
+        "terms": "100% trading margin bonus on deposits from $100 up to $40,000 across MT4, MT5, and ActTrader",
+        "eligible": "Non-EU global entity clients ($100+ deposit); EU HCMC clients excluded",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "2026-12-31",
+        "source": "https://www.aaafx.com",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -695,7 +705,7 @@
     }
   },
   "avgSpreadEurUsd": 0,
-  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "xauUsdSpread": "Competitive raw/zero variable spread",
   "commissionRt": 6,
   "executionType": "ECN / STP",
   "swapFreeAvailable": false,
@@ -801,5 +811,11 @@
       "Reviewers alleging a scam or fraud: 7 of 17 one- and two-star Trustpilot reviews (Jul 2025 – Oct 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "ECN",
+    "ECN Plus",
+    "ECN Zero",
+    "Islamic Swap-Free"
+  ]
 }

@@ -5,21 +5,22 @@
   "logo": "/logos/advanced-markets.png",
   "rating": 7.5,
   "reviews": "New",
-  "minDeposit": 1000,
+  "minDeposit": 20000,
   "platforms": [
     "MT4",
     "MT5",
-    "Fortex",
-    "VertexFX"
+    "FIX API",
+    "Fortex"
   ],
   "tradingInstruments": 500,
   "regulations": [
-    "FCA"
+    "FCA",
+    "BMA (Bermuda Monetary Authority)"
   ],
   "bestFor": "New Listing",
   "description": "Advanced Markets is a broker. Its licence from FCA is confirmed on the regulator's register. It offers MetaTrader 4, MetaTrader 5 and Fortex 6.",
   "spreads": "From 0.2 pips",
-  "leverage": "50:1",
+  "leverage": "Institutional / Professional margin (varies by counterparty credit & entity)",
   "features": [
     "Founded in 2006",
     "60+ FX pairs, CFDs on commodities, metals"
@@ -125,7 +126,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://advancedmarkets.com",
+  "website": "https://www.advancedmarkets.com",
   "tradingConditions": {
     "minDeposit": 1000,
     "maxLeverage": "50:1",
@@ -174,14 +175,17 @@
     "regulators": "FCA"
   },
   "operationalStatus": "operating",
-  "statusNote": "Operating FX/CFD trading site. The UK entity names FCA authorisation; The US LLC states it does not provide regulated activities.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Operating as an institutional Prime-of-Prime (PoP) & DMA liquidity provider. UK FCA entity (777739) serves Professional/Eligible Counterparties only; Bermuda entity serves international wholesale/high-net-worth.",
+  "lastVerified": "2026-12-04",
   "userReviewsData": {
     "trustpilot": {
-      "rating": 2.1,
-      "reviews": 9,
+      "rating": 2.3,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/advancedmarkets.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 2.3,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -288,7 +292,8 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "2.0-2.5/5 across <10 reviews. Very sparse consumer footprint because core business is B2B Prime-of-Prime liquidity; negative retail reviews stem from $20k minimums and professional-only onboarding restrictions."
   },
   "companyRecords": [
     {
@@ -354,11 +359,60 @@
         "checkedAt": "2026-11-04",
         "quote": "counted from contract tables: 63 FX pairs, 13 cash index/oil CFDs, 3 commodity CFDs plus 6 spot metals, 5 crypto CFDs; futures also listed"
       }
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "Institutional / Professional margin (varies by counterparty credit & entity)"
+          }
+        ],
+        "source": "https://www.advancedmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "1-2 business days internal processing + bank wire clearing ($0 internal fee)",
+        "source": "https://www.advancedmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire Transfer",
+          "Select Electronic Gateways"
+        ],
+        "source": "https://www.advancedmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "Institutional IB",
+          "White label",
+          "Prime-of-Prime API"
+        ],
+        "source": "https://www.advancedmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Customised institutional per-lot rebates / spread-markup structures (no public retail rate card)",
+        "source": "https://www.advancedmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "B2B/institutional focus; UK FCA entity restricted to Professional/Eligible Counterparties",
+        "source": "https://www.advancedmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.advancedmarkets.com"
     }
   },
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "avgSpreadEurUsd": 0.2,
-  "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",
+  "avgSpreadEurUsd": 0,
+  "xauUsdSpread": "Institutional deep-pool raw spread (~$18/lot all-in RT benchmark)",
   "commissionRt": 6,
   "executionType": "ECN / STP",
   "swapFreeAvailable": false,
@@ -463,5 +517,43 @@
       "Slippage, price spikes or poor execution: 3 of 4 one- and two-star Trustpilot reviews (Oct 2023 – Jun 2024)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "accountTypes": [
+    "Institutional Prime-of-Prime",
+    "Professional DMA",
+    "White Label / Broker Liquidity"
+  ],
+  "entityRegulations": [
+    {
+      "name": "Advanced Markets (UK) Ltd",
+      "regulator": "FCA",
+      "licenseNumber": "777739",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.advancedmarkets.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Professional clients & Eligible Counterparties only"
+    },
+    {
+      "name": "Advanced Markets (Bermuda) Ltd",
+      "regulator": "BMA (Bermuda Monetary Authority)",
+      "licenseNumber": "Not disclosed",
+      "country": "Bermuda",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.advancedmarkets.com",
+      "checkedAt": "2026-12-04"
+    }
+  ]
 }

@@ -39,8 +39,8 @@ export default function NewsPage() {
     <div className="atlas-root font-atlas">
       <div className="atl-backdrop" aria-hidden="true" />
       <div className="relative z-10 mx-auto max-w-[1100px] px-4 pb-24 pt-10 md:px-8">
-        <header className="[&>p]:max-w-3xl">
-          <h1 className="font-display text-[clamp(2.4rem,6vw,4rem)] font-semibold leading-[1.02] text-atl-ice">Market news from official sources</h1>
+        <header className="min-h-[128px] [&>p]:max-w-3xl">
+          <h1 className="font-display text-[clamp(2.2rem,5.2vw,3.8rem)] font-semibold leading-[1.04] text-atl-ice">Market news from official sources</h1>
           <p className="mt-4 text-[17px] leading-relaxed text-[#C3D0DE]">
             Interest-rate decisions, inflation, jobs, growth and retail sales, straight from central banks and statistics agencies.
             Every item links to the publisher and shows the time it was published. Updated {updated}.

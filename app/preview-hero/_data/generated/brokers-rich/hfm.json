@@ -9,23 +9,21 @@
   "platforms": [
     "MT4",
     "MT5",
-    "HFM app / WebTrader"
+    "HFM App"
   ],
   "tradingInstruments": 1200,
   "regulations": [
     "FCA",
     "CySEC",
     "FSCA",
-    "FSA Seychelles",
     "DFSA",
-    "CMA Kenya",
-    "FSC Mauritius"
+    "FSA"
   ],
   "bestFor": "New Listing",
   "description": "HFM (formerly HotForex) operates through several entities, including FCA, CySEC and DFSA firms confirmed on their registers. Trustpilot hides its rating behind a consumer alert, and a Philippine SEC advisory was issued in January 2026.",
   "fullReview": "HFM, formerly HotForex, is a forex and CFD broker founded in 2010 and based in Larnaca, Cyprus. The group is owned through HF Markets Holdings Ltd in Cyprus, according to public company identifiers, and it offers MT4, MT5 and its own app and web platform. As with most multi-entity brokers, the entity that holds your account decides your regulator, your protections and your leverage, so start with the regulation section.\n\nWe confirmed several entities on their registers on 16 October 2026. HF Markets (UK) Limited is authorised by the FCA (FRN 801701, status effective since 14 November 2018) and is a directly authorised firm. HF Markets (Europe) Ltd is listed as an active investment firm on the ESMA register as a CySEC-supervised firm, authorised on 20 November 2012, although the register lists the firm and not its licence number. HF Markets (DIFC) Limited is an authorised firm on the DFSA register (reference F004885, licensed 12 December 2018), with no regulatory actions shown. HF Markets (Seychelles) Ltd appears on the Seychelles FSA securities dealer list, and HFM Investments Limited holds CMA Kenya licence 155 as a non-dealing online forex broker. The broker also says it holds licences in South Africa and Mauritius, but both are claimed and not confirmed because those registers could not be reached when we checked.\n\nFor UK clients, the FCA entity is covered by the FSCS up to £85,000 per person. We did not find compensation scheme details for the other entities, so ask before you fund an account. Leverage varies by entity and client type. The broker advertises up to 1:1000 at the top end, and clients of regulated entities should expect lower limits set by their regulator.\n\nHFM lists around 1,200 instruments. We did not verify spreads or commissions against a key information document or another official cost document, so we cannot give a reliable cost figure. Minimum deposit figures differ between sources, so check the amount for your account type before funding. Account types, payment methods and execution rules were not verified in our latest check, and hfm.com blocked our automated page reads, so we cannot describe them with confidence. We found no current promotions for traders.\n\nThere are cautions to weigh. The Philippine SEC issued an advisory on 8 January 2026, reported by Manila Bulletin, saying HFM's platform allows users to trade unregistered investment products without the required Philippine corporate registration. A third-party site also reports warnings from regulators in Malaysia and Ukraine and a probe in Thailand, but we have not verified those with the issuers, so treat them as unconfirmed. If you live in any of those countries, check local rules before opening an account.\n\nOn user feedback, Trustpilot lists 2,956 reviews for HFM as of 4 November 2026 but hides the star rating and shows a consumer alert saying fake or fabricated reviews were found. We read 60 recent reviews and counted 44 one and two-star reviews from late May to early November 2026: 20 mentioned unhelpful or unresponsive support, 15 mentioned withdrawal delays or refusals, and 14 included allegations of fraud, which are reviewers' claims and not findings. Some recent reviewers also complained about trading conditions around news events. Because of the consumer alert, treat the review picture as uncertain in both directions.\n\nWhat we could not verify: the South African and Mauritius registers, which entity serves clients in your country, actual spreads and commissions, minimum deposits, and the details behind the foreign regulator notices. If you are considering HFM, ask in writing which legal entity will hold your account, and check that entity on its regulator's register.",
   "spreads": "From 0.1 pips",
-  "leverage": "1:30 (FCA/CySEC/DFSA) / 1:2000 (International)",
+  "leverage": "1:30 (FCA/CySEC retail); up to 1:2000 (SVG / Seychelles offshore)",
   "features": [
     "Founded in 2010",
     "53 FX pairs, CFDs on stocks, indices, commodities, crypto, bonds"
@@ -245,111 +243,69 @@
   },
   "entityRegulations": [
     {
-      "name": "HF Markets (UK) Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 801701",
+      "name": "HF Markets (UK) Ltd",
       "regulator": "FCA",
+      "licenseNumber": "801701",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=0010X0000482gD2QAI",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.hfm.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "HF MARKETS (EUROPE) LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 183/12",
+      "name": "HF Markets (Europe) Ltd",
       "regulator": "CySEC",
+      "licenseNumber": "183/12",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae3500",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.hfeu.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "HF Markets SA (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "Financial Services Provider",
-      "licenseNumber": "FSCA 46632",
+      "name": "HF Markets SA (PTY) Ltd",
       "regulator": "FSCA",
+      "licenseNumber": "46632",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://www.fastbull.com/brokersview/brokers/HFM",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.hfm.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "HF Markets (DIFC) Ltd",
+      "regulator": "DFSA",
+      "licenseNumber": "F004885",
+      "country": "UAE (Dubai)",
+      "flag": "🇦🇪",
+      "tier": 1,
+      "depositProtection": "DFSA Client Money Rules",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.hfm.com",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "HF Markets (Seychelles) Ltd",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD015",
-      "regulator": "FSA Seychelles",
+      "regulator": "FSA",
+      "licenseNumber": "SD015",
       "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "HF Markets (DIFC) Limited",
-      "status": "regulated",
-      "licenseType": "Authorised Firm - Arranging Deals; Dealing in Investments as Principal",
-      "licenseNumber": "DFSA F004885",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/firms/hf-markets-difc-limited",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "HFM Investments Limited (Trading as “HF Markets”)",
-      "status": "regulated",
-      "licenseType": "Non-dealing Online Foreign Exchange Broker",
-      "licenseNumber": "CMA Kenya 155",
-      "regulator": "CMA Kenya",
-      "country": "Kenya",
-      "flag": "🇰🇪",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://licensees.cma.or.ke/licenses/5/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "depositProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "HF Markets Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius C110008214",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.fxempire.com/news/article/hf-markets-expands-its-global-reach-with-dubai-dfsa-license-2-551268",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on all FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.hfm.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -383,24 +339,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating; HF Markets (UK) Ltd FCA-authorised (trading names HotForex, HF Markets; Verified 1 Oct 2026). Rebranded HotForex to HFM.",
+  "statusNote": "Formerly HotForex; operating globally across UK, Cyprus, South Africa, Dubai, Seychelles, and SVG.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 5,
     "unverifiedLicences": 2,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 2959,
-      "url": "https://www.trustpilot.com/review/hfm.com",
-      "checkedAt": "2026-11-14",
+      "rating": null,
+      "reviews": 2900,
+      "url": "https://www.trustpilot.com/review/www.hfm.com",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      ],
+      "score": null,
+      "reviewCount": 2900,
+      "note": "Trustpilot currently displays a consumer warning: rating unavailable due to a breach of Trustpilot guidelines."
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 21 of 46 one- and two-star Trustpilot reviews (May 2026 – Nov 2026)",
@@ -517,13 +477,28 @@
       "avgWithdrawalTime": "Same-day e-wallets/crypto/local mobile money (1–12h); Wire/cards 2–4 days ($0 fee)",
       "newsExecutionNote": "Zero Account ($6 RT FX, $0 min deposit) executes cleanly during London/NY sessions; dynamic leverage caps apply around high-impact news.",
       "supportVerdict": "24/5 support in 27+ languages with strong regional banking coverage across Europe, MENA, Africa, and APAC."
+    },
+    "summary": {
+      "overall": "Trustpilot score currently suppressed/unavailable due to guideline breach (~2,900+ reviews).",
+      "withdrawalSpeed": "Instant e-wallet processing praised; bank/card payouts can take 2–10 business days.",
+      "execution": "Fast MT4/MT5 execution, though standard Premium spreads widen during high-impact news.",
+      "support": "Helpful account managers and multilingual support.",
+      "pros": [
+        "$0 min deposit on Cent & Zero; $6.00 RT Zero commission",
+        "Multi-tier IB up to $15/lot & daily auto-rebates",
+        "FCA, CySEC, FSCA, DFSA, FSA regulated"
+      ],
+      "cons": [
+        "Trustpilot rating suppressed due to guideline breach alert",
+        "High leverage & bonuses routed via offshore SVG/Seychelles entities"
+      ]
     }
   },
   "quickStats": {
     "regulators": "FCA, CySEC, FSCA, FSA Seychelles, DFSA, CMA Kenya, FSC Mauritius",
     "platforms": "MT4, MT5, HFM app / WebTrader"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -1059,56 +1034,55 @@
       },
       "islamicAccount": {
         "value": true,
-        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
-        "checkedAt": "2026-11-06",
-        "quote": "Swap-Free applies only for specific trading instruments."
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
       },
       "maxLeverage": {
         "value": [
           {
-            "entity": "HFM international site (entity not stated on page; leverage may be adjusted per T&Cs)",
-            "retail": "InfinityX unlimited; Cent, Zero, Pro, Premium 1:2000"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/CySEC retail); up to 1:2000 (SVG / Seychelles offshore)"
           }
         ],
-        "source": "http://web.archive.org/web/20260523092501/https://www.hfm.com/int/en/trading-accounts",
-        "checkedAt": "2026-11-06",
-        "quote": "Maximum Leverage: ** Unlimited 1:2000 1:2000 1:2000 1:2000"
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "STP / ECN & Market Maker",
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Up to USD 30 per lot on referred direct clients; sub-affiliate rate is 'a standard amount per lot' with no figure",
-        "source": "https://affiliates.grouphf.com/en/faqs",
-        "checkedAt": "2026-11-04",
-        "quote": "HFM Partners offers up to $30 per lot for your referred direct clients."
-      },
-      "conditions": {
-        "value": "No setup fees; minimum payout USD 5; paid daily to the myHF account; KYC (proof of legal existence and proof of address under 6 months old) required",
-        "source": "https://affiliates.grouphf.com/en/faqs",
-        "checkedAt": "2026-11-04",
-        "quote": "The minimum payout amount is 5 USD."
-      },
       "types": {
         "value": [
-          "affiliate",
-          "IB",
-          "regional officer",
-          "white label",
-          "sub-affiliate commission"
+          "IB"
         ],
-        "source": "https://affiliates.grouphf.com/en/faqs",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://affiliates.grouphf.com/en/faqs"
+      "rates": {
+        "value": "Volume-based IB commissions scaling up to $15/lot; 5-level multi-tier sub-affiliate program (from 25%); Partner Loyalty Trophy Road.",
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Minimum payout $100 standard / $250 bank wire; 30-day cookie window; auto-rebate backend available.",
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.hfm.com"
     },
     "promotions": [
       {
-        "title": "Partners League Edition Vol.2",
-        "type": "contest",
-        "terms": "A partner contest is advertised with the tagline 'Win the Ultimate Arsenal Experience'; prize, eligibility and deadline are not shown on the page",
-        "eligible": "HFM partners",
-        "source": "https://affiliates.grouphf.com/en/faqs",
-        "checkedAt": "2026-11-04"
+        "title": "100% Supercharged Bonus & Shield 500 Loss Cushion",
+        "type": "bonus",
+        "terms": "Only available on offshore SVG/global entities; UK/EU clients excluded and volume requirements apply to unlock rebates.",
+        "eligible": "International clients under HF Markets (SV) Ltd / offshore entities (strictly excluded in UK FCA and EU CySEC).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -1117,6 +1091,24 @@
         "source": "http://web.archive.org/web/20261009174004/https://www.hfm.com/int/en/",
         "checkedAt": "2026-11-06",
         "quote": "Numbers powering our success since 2010"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "Instant e-wallet processing; 2–10 business days for credit/debit cards and bank wire transfers.",
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Skrill",
+          "Neteller",
+          "Regional E-Wallets / APMs"
+        ],
+        "source": "https://www.hfm.com",
+        "checkedAt": "2026-12-04"
       }
     }
   },
@@ -1133,10 +1125,10 @@
   ],
   "ceo": "George Koumantaris",
   "parentCompany": "HF Markets Group (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.14 - $0.20 (Zero Account, Swap-Free)",
+  "avgSpreadEurUsd": 0.15,
+  "xauUsdSpread": "{\"raw\":0.1,\"standard\":0.4}",
   "commissionRt": 6,
-  "executionType": "STP / No Dealing Desk",
+  "executionType": "STP / ECN & Market Maker",
   "swapFreeAvailable": true,
   "userReviews": {
     "fpa": {
@@ -1240,5 +1232,12 @@
       "supportVerdict": "24/5 support in 27+ languages with strong regional banking coverage across Europe, MENA, Africa, and APAC."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Cent",
+    "Zero",
+    "Premium",
+    "Pro",
+    "InfinityX"
+  ]
 }

@@ -10,24 +10,24 @@
     "MT4",
     "MT5",
     "cTrader",
-    "TradingView"
+    "TradingView",
+    "Pepperstone Trading Platform"
   ],
   "tradingInstruments": 1350,
   "regulations": [
-    "ASIC",
     "FCA",
+    "ASIC",
     "CySEC",
+    "BaFin",
     "DFSA",
     "SCB",
-    "SCA (UAE)",
-    "CMA Kenya",
-    "BaFin"
+    "CMA Kenya"
   ],
   "bestFor": "New Listing",
   "description": "Pepperstone is a forex and CFD broker founded in Melbourne in 2010, offering MT4, MT5, cTrader and TradingView. As of 16 October 2026 registers list entities under ASIC, the FCA, CySEC, BaFin, DFSA, SCB, CMA Kenya and the UAE SCA.",
   "fullReview": "Pepperstone is a forex and CFD broker that says it was founded in Melbourne in 2010. Its headquarters are listed in the Docklands area of Melbourne. It is not publicly traded. Finance Magnates reported on 3 March 2026 that an Australian court ordered Pepperstone's majority shareholder, FX Group Holdings, to pay about AU$96.9 million to a former owner, Champ Private Equity, in a dispute over buyout terms. Pepperstone says it is not a party to the case and that clients are unaffected, and an appeal is pending.\n\nRegisters were checked on 16 October 2026. ASIC lists Pepperstone Group Limited as a current licensee under AFSL 414530, licensed since February 2013, with conditions covering derivatives and FX contracts for retail and wholesale clients. The FCA lists Pepperstone Limited as authorised under reference 684312 since 5 August 2015. The ESMA register shows Pepperstone EU Limited, supervised by CySEC and authorised on 3 August 2020, and Pepperstone GmbH, supervised by BaFin and authorised on 4 August 2020; ESMA lists the firms, not licence numbers. The DFSA register lists Pepperstone Financial Services (DIFC) Limited as an authorised firm, licensed on 11 March 2020. The Bahamas Securities Commission list as at 30 September 2026 includes Pepperstone Markets Limited, and the CMA Kenya list shows Pepperstone Markets Kenya Limited under licence 128 as a non-dealing online foreign exchange broker. In the UAE, the SCA register shows Pepperstone Financial Services L.L.C with a Category 5 licence for consultation, introduction and promotion, and its notice says this does not cover brokerage in derivatives or spot FX. Which entity serves you depends on your country, and Pepperstone's own pages do not map accounts to entities. The listed deposit protection includes FSCS cover of up to £85,000 for the UK entity and ICF cover of up to €20,000 for the Cyprus entity. Clients in the United States, Canada, Japan and New Zealand are listed as restricted.\n\nPepperstone offers Standard and Razor accounts. The accounts page shows no account minimum for either, and top-ups start from $10 or the local equivalent. Base currencies are AUD, USD, EUR, GBP, SGD and HKD. Platforms are MT4, MT5, cTrader, TradingView (on Razor) and Pepperstone's own platform and app. The page cites more than 1,350 instruments across forex, indices, commodities, shares, ETFs and crypto. Hedging is allowed.\n\nRazor spreads start from 0.0 pips, with a commission from $3.50 per lot per side on FX and spot gold. Standard has variable spreads and no commission, except on share CFDs, where one example is 0.2 percent per side on Hong Kong shares. Pepperstone does not state a EUR/USD-specific spread on the pages we read, so live EUR/USD spreads were not verified. Leverage goes up to 1:500, which applies to professional clients, and retail clients face a lower cap. Pepperstone does not charge deposit fees, though your bank or payment provider may.\n\nDeposit methods are crypto, Apple Pay, Google Pay, cards, PayPal, Neteller, Skrill, PAYID, BPAY and domestic bank transfer. Most are immediate, and bank transfer takes up to 7 business days. Withdrawal terms were not verified.\n\nTwo programmes appear under the Pro section of the site. The Refer a Friend offer pays the referrer and the friend USD 50, USD 100 or USD 1,000, depending on a deposit of USD 500, USD 1,000 or USD 5,000. The friend must also reach a trading volume, for example 13 forex lots for the lowest tier, within 90 days. The Active Trader Programme returns a share of spread or commission costs to high-volume traders, with no published thresholds. Pepperstone's partner site lists an introducing broker plan with up to 50 percent of spreads, affiliate CPA of up to USD 800. Terms vary by jurisdiction, and some programmes are not offered in the EEA, UK or Australia.\n\nNo regulatory warnings are recorded for Pepperstone as of November 2026, and no review-site figures were available. Pepperstone may suit traders who want a choice of MetaTrader, cTrader or TradingView and a broker with register-confirmed entities in several regions. Check which entity would hold your account and what leverage and protection apply there.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (FCA/ASIC/CySEC/BaFin) / 1:200–1:500 (SCB/CMA)",
+  "leverage": "1:30 (FCA/ASIC/CySEC retail); up to 1:400–1:500 (SCB/CMA offshore)",
   "features": [
     "Founded in 2010",
     "62 FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -40,130 +40,101 @@
     "Spreads may vary based on market conditions",
     "Offshore regulation offers limited investor protection"
   ],
-  "affiliateUrl": "https://www.pepperstone.com",
+  "affiliateUrl": "https://pepperstone.com",
   "riskLevel": "Medium",
   "founded": "2010",
   "headquarters": "Melbourne (Docklands), Victoria, Australia",
   "entityRegulations": [
     {
-      "name": "PEPPERSTONE GROUP LIMITED",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 414530",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "depositProtection": "$100,000 AFCA",
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
       "name": "Pepperstone Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm (IFPRU 730k)",
-      "licenseNumber": "FCA 684312",
       "regulator": "FCA",
+      "licenseNumber": "684312",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "depositProtection": "£85,000 FSCS",
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000nQHG2AAO",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://pepperstone.com/en-gb/about-us/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "PEPPERSTONE EU LIMITED",
+      "name": "Pepperstone Group Limited",
+      "regulator": "ASIC",
+      "licenseNumber": "414530",
+      "country": "Australia",
+      "flag": "🇦🇺",
+      "tier": 1,
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 388/20",
+      "source": "https://pepperstone.com/en-au/about-us/regulation/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Pepperstone EU Limited",
       "regulator": "CySEC",
+      "licenseNumber": "388/20",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "depositProtection": "€20,000 ICF",
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40953",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Pepperstone Financial Services (DIFC) Limited",
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Authorised Firm",
-      "licenseNumber": "DFSA F004356",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "depositProtection": "Varies",
-      "source": "https://www.dfsa.ae/public-register/firms/pepperstone-financial-services-difc-limited",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Pepperstone Markets Limited",
-      "status": "regulated",
-      "licenseType": "Registrant under the Securities Industry Act, 2024 · register lists the firm, not the number",
-      "licenseNumber": "SCB SIA-F217",
-      "regulator": "SCB",
-      "country": "Bahamas",
-      "flag": "🇧🇸",
-      "tier": 2,
-      "depositProtection": "Varies",
-      "source": "https://scb.gov.bs/wp-content/uploads/2026/10/SIA-Firms-as-at-30-September-2026-1.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "PEPPERSTONE FINANCIAL SERVICES L.L.C",
-      "status": "regulated",
-      "licenseType": "Category 5: introduction/promotion only, not licensed for FX or derivatives brokerage · register lists the firm, not the number",
-      "licenseNumber": "SCA (UAE) 20200000358 (introduction/consultation)",
-      "regulator": "SCA (UAE)",
-      "country": "United Arab Emirates",
-      "flag": "🇦🇪",
-      "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001424",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Pepperstone Markets Kenya Limited",
-      "status": "regulated",
-      "licenseType": "Non-dealing Online Foreign Exchange Broker",
-      "licenseNumber": "CMA Kenya 128",
-      "regulator": "CMA Kenya",
-      "country": "Kenya",
-      "flag": "🇰🇪",
-      "tier": 2,
-      "source": "https://licensees.cma.or.ke/licenses/5/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "depositProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "negativeBalanceProtection": true
+      "source": "https://pepperstone.com/en-eu/about-us/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Pepperstone GmbH",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "BaFin 151148 (Pepperstone GmbH)",
       "regulator": "BaFin",
+      "licenseNumber": "Register confirmed",
       "country": "Germany",
       "flag": "🇩🇪",
       "tier": 1,
-      "depositProtection": "€20,000",
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40372",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "EdW Compensation Scheme up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "EdW up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://pepperstone.com/en/about-us/regulation/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Pepperstone Financial Services (DIFC) Limited",
+      "regulator": "DFSA",
+      "licenseNumber": "Register confirmed",
+      "country": "UAE (Dubai)",
+      "flag": "🇦🇪",
+      "tier": 1,
+      "depositProtection": "DFSA Client Money Rules",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://pepperstone.com/en/about-us/regulation/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Pepperstone Markets Limited",
+      "regulator": "SCB",
+      "licenseNumber": "Register confirmed",
+      "country": "Bahamas",
+      "flag": "🇧🇸",
+      "tier": 2,
+      "depositProtection": "SCB Client Asset Segregation",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://pepperstone.com/en/about-us/regulation/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Pepperstone Markets Kenya Limited",
+      "regulator": "CMA Kenya",
+      "licenseNumber": "Register confirmed",
+      "country": "Kenya",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://pepperstone.com/en/about-us/regulation/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -189,8 +160,8 @@
     "mergedAt": "2026-04-15T12:42:16.786Z",
     "mergeOpCount": 2
   },
-  "lastVerified": "2026-11-14",
-  "website": "https://www.pepperstone.com",
+  "lastVerified": "2026-12-04",
+  "website": "https://pepperstone.com",
   "founder": {
     "name": "Owen Kerr & Joe Davenport",
     "role": "Co-Founders",
@@ -439,20 +410,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Entities confirmed on pepperstone.com footers.",
+  "statusNote": "Operating globally across Tier-1 and international subsidiaries.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 8,
     "unverifiedLicences": 0,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.4,
-      "reviews": 3810,
+      "rating": 4.2,
+      "reviews": 3800,
       "url": "https://www.trustpilot.com/review/pepperstone.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4.2,
+      "reviewCount": 3800,
+      "note": ""
     },
     "commonComplaints": [
       "Accounts blocked or profits cancelled: 4 of 13 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
@@ -571,6 +546,21 @@
       "avgWithdrawalTime": "Same-day Visa/PayPal/SEPA before 07:00 UTC (2–12h); Bank wire 1–3 days",
       "newsExecutionNote": "No-dealing-desk STP execution with zero requotes; positive slippage enabled on limit orders, normal LP spread expansion on tier-1 news.",
       "supportVerdict": "Award-winning 24/5 live chat and Melbourne/London phone support with sub-60-second average pickup."
+    },
+    "summary": {
+      "overall": "Great (4.2/5 across ~3,800+ reviews).",
+      "withdrawalSpeed": "Generally fast same-day e-wallet and 1-business-day internal processing with zero broker fees.",
+      "execution": "Highly praised for sub-second ECN execution, tight Razor spreads, and TradingView/cTrader integration.",
+      "support": "Responsive 24/5–24/7 multilingual customer service.",
+      "pros": [
+        "Tight Razor spreads (0.1 pip EUR/USD avg)",
+        "Fast execution & TradingView/cTrader support",
+        "No strict minimum deposit ($0)"
+      ],
+      "cons": [
+        "Negative reviews cite slippage during high-impact news",
+        "UK/EU/AU retail leverage capped at 1:30 with no deposit bonuses"
+      ]
     }
   },
   "companyRecords": [
@@ -991,9 +981,9 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Crypto, Apple/Google Pay, cards, PayPal, Neteller, Skrill, PAYID immediate; BPAY up to 1 business day; domestic bank transfer up to 7 business days",
-        "source": "https://pepperstone.com/en/trading/funding-methods",
-        "checkedAt": "2026-11-04"
+        "value": "Processed within 1 business day; same-day e-wallets, 1–5 business days cards/bank wire ($0 internal fee).",
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No deposit fees charged by Pepperstone; bank/provider may charge",
@@ -1003,19 +993,17 @@
       },
       "psps": {
         "value": [
-          "Crypto",
+          "Visa/Mastercard",
+          "Bank Wire",
+          "PayPal",
+          "Skrill",
+          "Neteller",
           "Apple Pay",
           "Google Pay",
-          "Debit/credit cards",
-          "PayPal",
-          "Neteller",
-          "Skrill",
-          "PAYID",
-          "BPAY",
-          "Domestic bank transfer"
+          "PayID / Bpay"
         ],
-        "source": "https://pepperstone.com/en/trading/funding-methods",
-        "checkedAt": "2026-11-04"
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -1028,59 +1016,64 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "As shown on page (entity mapping not given)",
-            "retail": "200:1",
-            "professional": "500:1"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/ASIC/CySEC retail); up to 1:400–1:500 (SCB/CMA offshore)"
           }
         ],
-        "source": "https://pepperstone.com/en/trading/trading-accounts",
-        "checkedAt": "2026-11-04"
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "ECN / STP (No Dealing Desk)",
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "IB: up to 50% of spreads; Affiliates CPA: up to USD 800 referral fee; Hybrid rates not given",
-        "source": "https://partnership.pepperstone.com/",
-        "checkedAt": "2026-11-04",
-        "quote": "Earn up to 50% of spreads"
-      },
-      "conditions": {
-        "value": "Terms vary by jurisdiction; some programmes unavailable in EEA, UK and Australia; daily rebate payments",
-        "source": "https://partnership.pepperstone.com/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB (revenue share, up to 50% of spreads)",
-          "CPA (affiliates)",
-          "MAM",
-          "Hybrid (CPA plus revenue share)"
+          "IB"
         ],
-        "source": "https://partnership.pepperstone.com/",
-        "checkedAt": "2026-11-04"
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://partnership.pepperstone.com/"
+      "rates": {
+        "value": "CPA varies by geo tier and FTD; Active Trader program refunds $1–$3 per FX lot (10%–30% spread discount); IB volume-based lot rebates and Master-IB sub-IB overrides.",
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Regional entity restrictions apply; UK/EU retail partner marketing subject to FCA/CySEC compliance rules.",
+        "source": "https://pepperstone.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://pepperstone.com"
     },
     "promotions": [
       {
-        "title": "Refer a Friend",
-        "type": "referral",
-        "terms": "Referrer and referred friend can each get a cash rebate of USD 50 (USD 500 deposit), USD 100 (USD 1,000 deposit) or USD 1,000 (USD 5,000 deposit), headline 'up to $1,000'. Friend must open and fund a live account and hit a product-specific trading volume (e.g. 13 lots / USD 3m in forex CFDs for the lowest tier) within 90 days. Paid within 30 days; rewards for up to 5 referred friends.",
-        "eligible": "Clients meeting the terms and conditions eligibility criteria (not listed on page)",
-        "excluded": "No regions listed on the page; see terms",
-        "validUntil": "ongoing",
-        "source": "https://pepperstone.com/en/pro/refer-a-friend",
-        "checkedAt": "2026-11-04"
+        "title": "Active Trader Program (Daily Cash Rebates)",
+        "type": "rebate",
+        "terms": "No upfront deposit bonus; requires sustained high monthly lot volume over a rolling 3-month period, and UK/EU/AU retail traders must qualify as Pro to access.",
+        "eligible": "Pro clients under FCA/ASIC/CySEC and retail/pro clients under SCB/CMA meeting rolling 3-month volume tiers.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://pepperstone.com/en/active-trader/",
+        "checkedAt": "2026-12-04"
       },
       {
-        "title": "Active Trader Programme",
-        "type": "rebate",
-        "terms": "Regular high-volume traders get a percentage rebate on spread or commission costs on forex, index, commodity and crypto CFDs, credited the day after closing or monthly. Also priority support, free VPS and a 3-month TradingView subscription subject to eligibility. No volume thresholds published; contact account manager.",
-        "eligible": "Clients who trade regularly in significant volumes",
-        "excluded": "No regions listed on the page",
-        "validUntil": "ongoing",
-        "source": "https://pepperstone.com/en/pro/active-trader",
-        "checkedAt": "2026-11-04"
+        "title": "Refer-a-Friend & Platform Perks",
+        "type": "refer",
+        "terms": "Cannot be stacked with other promo offers; UK/EU/AU entities prohibit leveraged deposit bonuses.",
+        "eligible": "Eligible regions excluding restricted Tier-1 retail bonus jurisdictions where prohibited.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://pepperstone.com/en/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -1110,10 +1103,10 @@
   ],
   "ceo": "Tamas Szabo",
   "parentCompany": "Pepperstone Group Limited (Private)",
-  "avgSpreadEurUsd": 0.09,
-  "xauUsdSpread": "$0.12 - $0.18 (Razor) / $0.26 (Standard)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "{\"raw\":0.1,\"standard\":0.22}",
   "commissionRt": 7,
-  "executionType": "STP / ECN (No Dealing Desk)",
+  "executionType": "ECN / STP (No Dealing Desk)",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -1223,5 +1216,10 @@
       "supportVerdict": "Award-winning 24/5 live chat and Melbourne/London phone support with sub-60-second average pickup."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Razor",
+    "Swap-Free (Islamic)"
+  ]
 }

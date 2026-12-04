@@ -879,7 +879,29 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/549300ZLJUL7DZR3D480"
       }
-    ]
+    ],
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Revenue share",
+          "CPA"
+        ],
+        "source": "https://multibankfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "IB Revenue Share from 53% of FX revenue scaling higher with volume; CPA tiers: $275 ($500-$999 + 15 lots/30d), $550 ($1k-$1,999 + 25 lots/30d), $900 ($2k-$4,999 + 50 lots/30d), $1,200 ($5k-$9,999 + 70 lots/60d), $1,500 ($10k+ + 100 lots/60d)",
+        "source": "https://multibankfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "CPA requires both minimum initial deposit AND minimum lot volume within 30-60 days; IB revenue share scales with active clients and volume.",
+        "source": "https://multibankfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://multibankfx.com"
+    }
   },
   "avgSpreadEurUsd": 0,
   "xauUsdSpread": "$0.18 - $0.26 (Raw/ECN)",

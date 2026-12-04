@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14",
+  "checkedAt": "2026-12-04",
   "brokers": [
     {
       "slug": "ig",
@@ -8,36 +8,25 @@
       "page": true,
       "promos": [
         {
-          "title": "UK Uninvested Cash Interest (up to 4.25% AER variable on GIA/ISA)",
-          "type": "loyalty",
-          "details": "Earn variable annualised interest paid monthly on uninvested GBP cash balances held up to GBP 100,000 inside an IG UK Share Dealing, Smart Portfolio, or Stocks & Shares ISA account.",
-          "eligibility": "IG Markets Ltd / IG Index Ltd UK retail clients holding an eligible GIA, ISA, or Smart Portfolio with at least one open investment position or qualifying funded balance.",
-          "minDeposit": "GBP 500 funded investment balance",
-          "until": null,
-          "terms": "Applies strictly to uninvested GBP cash in share-dealing/ISA accounts — leveraged CFD and spread-betting margin balances earn 0%. Rate is variable and tracks Bank of England base-rate adjustments; FCA rules prohibit leveraged deposit bonuses for UK retail CFD traders.",
+          "title": "UK December GIA/ISA Cashback (up to GBP 200, Code: CASHBACK200DEC) + Boosted Cash Interest (DOUBLEINTEREST)",
+          "type": "cashback",
+          "details": "New UK Share Dealing / Smart Portfolio / ISA clients opening Dec 1-31, 2026 with code CASHBACK200DEC earn up to GBP 200 cashback, or can use code DOUBLEINTEREST for boosted variable AER on uninvested GBP cash up to GBP 10,000.",
+          "eligibility": "New IG UK retail clients opening an unleveraged GIA, ISA, or Smart Portfolio (FCA regulated). Leveraged CFD and spread-betting accounts are strictly excluded under FCA retail rules.",
+          "minDeposit": "GBP 500 deposit & investment within 30 days",
+          "until": "2026-12-31",
+          "terms": "Strictly limited to unleveraged Share Dealing / ISA / Smart Portfolio accounts (0% interest and zero deposit bonuses on leveraged CFD/spread-betting margin balances); must maintain minimum average investment threshold for 90 days.",
           "source": "https://www.ig.com/uk/investments/interest-rates",
           "partial": false
         },
         {
-          "title": "Active Trader High-Volume Cash Rebates (FX, Indices & Shares)",
+          "title": "Active Trader High-Volume Cash Rebates & IG Australia Share Reward (up to A$200)",
           "type": "rebate",
-          "details": "Tiered monthly cash rebates credited directly to your trading account, cutting effective spreads by 10% to 20%+ once monthly notional volume exceeds Tier 1 thresholds.",
-          "eligibility": "High-volume and IG Professional clients under FCA (UK), ASIC (Australia), or IG International (Bermuda) meeting monthly notional turnover targets.",
-          "minDeposit": "None stated (monthly notional volume tiers start at GBP 25M FX or GBP 50M Indices)",
+          "details": "Tiered monthly cash rebates (10%-20%+ effective spread cut) for high-volume/Pro clients, plus up to A$200 cash for new IG Australia share-trading clients holding a qualifying ASX/US stock/ETF for 30 days.",
+          "eligibility": "High-volume & Pro clients (FCA/ASIC/Bermuda) for FX/Index rebates (GBP 25M+ FX/month); ASIC retail share-trading only for A$200 (CFD accounts excluded under ASIC retail rules).",
+          "minDeposit": "GBP 25M+ monthly FX notional (rebates) / Qualifying ASX/US share buy (AU)",
           "until": null,
-          "terms": "Not an upfront bonus — you must trade institutional-scale volume (typically GBP 25M+ FX per calendar month, roughly 250+ standard lots) before any rebate pays out. Reclassifying as an IG Pro client waives retail negative-balance protection under some entities.",
+          "terms": "Retail CFD traders cannot claim leveraged bonuses in UK/EU/AU; reclassifying as IG Pro waives retail negative-balance protection under certain entities.",
           "source": "https://www.ig.com/uk/professional-trading/rebates",
-          "partial": false
-        },
-        {
-          "title": "IG Australia Share Trading Cash Reward (up to A$200)",
-          "type": "cashback",
-          "details": "New IG Australia share-trading clients earn up to A$200 cash credited after opening an account, executing a qualifying share or ETF purchase, and holding the position for 30 consecutive days.",
-          "eligibility": "New IG Australia retail share-trading clients only (ASIC AFSL 515106). Leveraged FX and CFD accounts do not qualify.",
-          "minDeposit": "Qualifying ASX/US share purchase + 30-day hold",
-          "until": null,
-          "terms": "Strictly for unleveraged share/ETF investing — CFD trades are excluded under ASIC retail incentive rules. Selling the qualifying shares before the 30-day holding window ends forfeits the cash reward.",
-          "source": "https://www.ig.com/au/promotions",
           "partial": false
         }
       ]
@@ -45,7 +34,7 @@
     {
       "slug": "saxo-bank",
       "name": "Saxo Bank",
-      "rating": 9.0,
+      "rating": 9,
       "page": true,
       "promos": [
         {
@@ -79,25 +68,14 @@
       "page": true,
       "promos": [
         {
-          "title": "IC Markets Global Deposit Credit Bonus (100% First + 50% Reload up to USD 25,000)",
+          "title": "100% First + 50% Reload Deposit Bonus (up to USD 25,000) + Sponsored Equinix VPS",
           "type": "deposit-bonus",
-          "details": "100% trading credit match on your first deposit and 50% match on subsequent top-ups up to a cumulative USD 25,000 credit ceiling, activated inside the Client Area.",
-          "eligibility": "Raw Trading Ltd (Seychelles FSA SD018) international clients on live Standard or Raw Spread accounts only. Strictly unavailable under ASIC (Australia) or CySEC (EU); MAM/PAMM excluded.",
-          "minDeposit": "USD 200 standard account funding",
+          "details": "100% first-deposit + 50% reload credit bonus up to USD 25,000 cumulative credit, plus sponsored Equinix NY4/LD5 VPS (ForexVPS / NYC Servers) when trading 15+ FX/Metals lots/month.",
+          "eligibility": "Deposit bonus is strictly for Raw Trading Ltd (FSA Seychelles SD018) live Standard/Raw accounts (unavailable under ASIC Australia or CySEC EU); VPS applies to Raw/global accounts meeting 15 lots/month.",
+          "minDeposit": "USD 200 (Bonus) / 15 FX+Metals lots/mo (VPS)",
           "until": null,
-          "terms": "Credit is non-withdrawable margin only (profits earned above deposit are withdrawable cash). Withdrawing ANY portion of your real cash balance removes a proportional percentage of bonus credit immediately, and internal wallet transfers count as withdrawals. Bonus cannot be used for cross-account latency or swap hedging.",
+          "terms": "Bonus credit is non-withdrawable and removes proportionally on any withdrawal or internal wallet transfer; Indices, Crypto, and Share CFDs do not count toward the 15-lot VPS quota.",
           "source": "https://www.icmarkets.com/global/en/promotions",
-          "partial": false
-        },
-        {
-          "title": "Active Trader Free Forex VPS Sponsorship",
-          "type": "loyalty",
-          "details": "Sponsored monthly low-latency Equinix NY4/LD5 VPS subscription (ForexVPS / NYC Servers) for algorithmic EA traders meeting monthly lot volume.",
-          "eligibility": "Live IC Markets Global and regulated clients trading 15+ round-turn standard FX and Metals lots per calendar month.",
-          "until": null,
-          "minDeposit": "None (15 standard FX/Metals lots per calendar month)",
-          "terms": "Only closed FX and Metals volume counts (Indices, Crypto, and Shares CFDs are excluded). If your monthly closed volume drops below 15 lots, the standard VPS fee is billed or sponsorship pauses.",
-          "source": "https://www.icmarkets.com/global/en/forex-trading-tools/virtual-private-server",
           "partial": false
         }
       ]
@@ -109,36 +87,14 @@
       "page": true,
       "promos": [
         {
-          "title": "Active Trader Programme (Cash Spread Rebates up to 30%)",
+          "title": "Active Trader Daily Cash Rebates (up to 30%) + Free TradingView & VPS + Refer a Friend",
           "type": "rebate",
-          "details": "Daily cash rebates credited directly to your live account the day after positions close: USD 1, USD 2, or USD 3 per standard FX lot (10%–30% spread reduction) plus tiered rebates on Indices and Gold.",
-          "eligibility": "High-volume retail clients under SCB Bahamas / CMA Kenya / FSA Seychelles and qualified Pepperstone Pro clients under FCA (UK), ASIC (AU), CySEC (EU), and DFSA (UAE).",
-          "minDeposit": "None stated (entry tier starts around 150–200 standard FX lots/month over a 3-month review window)",
+          "details": "Daily withdrawable cash rebates of USD 1-3/FX lot (10%-30% spread cut), free TradingView Essential on Razor accounts, free VPS for high-volume EA traders, and USD 50-1,000 Refer-a-Friend split cash.",
+          "eligibility": "Active Trader rebates & Refer-a-Friend exclude UK/EU/AU retail clients (available to FCA/CySEC/ASIC Elective Pro clients and SCB Bahamas / CMA Kenya / FSA Seychelles clients).",
+          "minDeposit": "150-200+ FX lots/month (Active Trader) / USD 500+ (Referral)",
           "until": null,
-          "terms": "Rebates are real withdrawable cash paid daily, NOT trapped credit — the catch is purely scale (casual retail traders under ~150 lots/month won't qualify), and UK/EU/AU traders must pass 2 of 3 Professional Client criteria (€500k+ portfolio, pro finance role, or high quarterly trade frequency), waiving retail leverage caps.",
+          "terms": "UK/EU/AU traders must qualify as Professional Clients (waiving retail leverage caps and negative-balance protections in some entities) to receive rebates; Refer-a-Friend requires 13-216 closed lots within 90 days.",
           "source": "https://pepperstone.com/en/pro/active-trader",
-          "partial": false
-        },
-        {
-          "title": "Refer a Friend Cash Reward (USD 50 to USD 1,000 Each)",
-          "type": "refer",
-          "details": "Withdrawable cash paid to BOTH you and your friend once they deposit and meet 90-day volume tiers: USD 50 each ($500 deposit + 13 FX lots), USD 100 each ($1,000 deposit + 26 lots), or USD 1,000 each ($5,000 deposit + 216 lots).",
-          "eligibility": "Eligible Pepperstone International and Pepperstone Pro account holders using their Client Area referral link (excluded for UK/EU retail accounts).",
-          "minDeposit": "USD 500 / USD 1,000 / USD 5,000 (friend's initial deposit by tier)",
-          "until": null,
-          "terms": "Your referred friend must both deposit AND close the full lot requirement within 90 days of account opening — depositing alone pays $0. Capped at 5 qualifying referrals per client.",
-          "source": "https://pepperstone.com/en/pro/refer-a-friend",
-          "partial": false
-        },
-        {
-          "title": "Free TradingView Essential Subscription (3-Month Renewable)",
-          "type": "other",
-          "details": "Complimentary TradingView Essential subscription code sent monthly when holding an active TradingView-connected Razor account.",
-          "eligibility": "Eligible Pepperstone clients connecting a live Razor account directly to TradingView (regional availability applies).",
-          "minDeposit": "Standard live funding",
-          "until": null,
-          "terms": "Must request enrollment via your account manager and execute at least minimal monthly live trades on the linked TradingView Razor account to keep receiving monthly renewal codes.",
-          "source": "https://pepperstone.com/en/trading-platforms/tradingview/",
           "partial": false
         }
       ]
@@ -146,17 +102,17 @@
     {
       "slug": "exness",
       "name": "Exness",
-      "rating": 8.5,
+      "rating": 8.2,
       "page": true,
       "promos": [
         {
-          "title": "Exness Premier Loyalty Programme (Preferred, Elite & Signature)",
+          "title": "Exness Premier Loyalty Programme & Free Internal VPS",
           "type": "loyalty",
-          "details": "Annual and quarterly VIP status programme unlocking dedicated relationship managers, priority instant-withdrawal limits, exclusive educational summits, and annual gala rewards.",
-          "eligibility": "Verified Exness clients globally (excluding FCA/CySEC B2B-only entities where Exness does not onboard new retail clients) meeting lifetime deposit and quarterly volume thresholds.",
-          "minDeposit": "USD 20,000 lifetime deposits (Preferred) / USD 50,000 (Elite) / USD 100,000 (Signature)",
+          "details": "Preferred (USD 20k lifetime deposits + USD 50M quarterly volume), Elite (USD 50k + USD 100M), and Signature (USD 100k + USD 200M) VIP tiers plus free built-in VPS hosting inside the Personal Area.",
+          "eligibility": "Verified Exness International clients (UK FCA and CySEC EU entities do not onboard retail clients); zero deposit-match bonuses offered.",
+          "minDeposit": "USD 20,000 lifetime deposits (Premier)",
           "until": null,
-          "terms": "Exness deliberately offers zero deposit-match bonuses so withdrawals stay automated and instant 24/7. Qualifying for Premier requires BOTH $20,000+ lifetime deposits AND $50M+ quarterly trading volume ($100M/$200M for Elite/Signature).",
+          "terms": "No upfront cash/deposit bonuses; Premier requires BOTH lifetime deposit AND quarterly volume targets; free VPS requires maintaining minimum free margin and active EA trading.",
           "source": "https://www.exness.com/exness-premier/",
           "partial": false
         }
@@ -225,17 +181,17 @@
     {
       "slug": "fp-markets",
       "name": "FP Markets",
-      "rating": 8.4,
+      "rating": 8.1,
       "page": true,
       "promos": [
         {
-          "title": "Sponsored Equinix NY4 Forex VPS (100% Fee Waiver)",
+          "title": "Sponsored Equinix NY4 Forex VPS",
           "type": "loyalty",
-          "details": "Complimentary low-latency VPS hosting co-located near FP Markets' Equinix NY4 MT4/MT5 servers for 24/5 Expert Advisor (EA) and cTrader Automate execution.",
-          "eligibility": "All live FP Markets clients (ASIC, CySEC, FSCA, FSA Seychelles) meeting monthly FX/Metals lot targets or making an initial deposit of USD 1,000+ (first month complimentary).",
-          "minDeposit": "USD 1,000 initial deposit (first month) or 10 Lots Standard / 20 Lots Raw monthly",
+          "details": "Complimentary low-latency Equinix NY4 VPS hosting for MT4/MT5/cTrader Automate upon USD 1,000 initial deposit (month 1) and 10 Standard or 20 Raw FX/Metals lots/month ongoing.",
+          "eligibility": "Live FP Markets clients (ASIC, CySEC, FSCA, FSA Seychelles); deposit bonuses omitted to preserve raw ECN spreads and comply with Tier-1 retail rules.",
+          "minDeposit": "USD 1,000 initial deposit or 10/20 lots/month",
           "until": null,
-          "terms": "Not a cash bonus — FP Markets avoids deposit-credit traps to preserve raw ECN pricing. You must close at least 10 standard FX/Metals lots per month on Standard (or 20 lots on Raw) every month to keep the VPS free.",
+          "terms": "Dropping below 10 Standard / 20 Raw FX+Metals lots in a calendar month triggers monthly VPS billing.",
           "source": "https://www.fpmarkets.com/tools/forex-vps/",
           "partial": false
         }
@@ -244,28 +200,28 @@
     {
       "slug": "xm",
       "name": "XM",
-      "rating": 8.3,
+      "rating": 7.8,
       "page": true,
       "promos": [
         {
-          "title": "Two-Tier Deposit Credit Bonus (50% up to USD 500 + 20% up to USD 10,000)",
+          "title": "End-of-Year 100% Deposit Bonus (up to USD 500)",
           "type": "deposit-bonus",
-          "details": "Instant trading credit added on deposits starting from USD 5: 50% match on the first USD 1,000 deposited (up to USD 500 credit), then 20% match on further deposits up to a USD 10,000 total bonus pool.",
-          "eligibility": "XM Global Limited (FSC Belize 000261/4) Standard and Micro live accounts. Ultra Low, Shares accounts, and CySEC (EU) / ASIC (AU) / DFSA (UAE) clients are excluded.",
+          "details": "Christmas & New Year promotional 100% deposit bonus up to USD 500 for eligible new clients opening their first account between Dec 1, 2026 and Jan 4, 2027, granted BEFORE and in addition to XM's regular two-tier deposit bonus.",
+          "eligibility": "New XM Global Limited (FSC Belize 000261/4) international clients on eligible Standard/Micro accounts. Strictly excluded in EU (CySEC), UK (FCA), Australia (ASIC), and DFSA (UAE).",
           "minDeposit": "USD 5",
-          "until": null,
-          "terms": "Credit can NEVER be withdrawn as cash — only profits above your deposit are withdrawable. Crucially, withdrawing ANY percentage of your cash balance immediately deletes the exact same percentage of your active bonus credit (withdraw 50% of cash = lose 50% of bonus), and Ultra Low tight-spread accounts are ineligible.",
+          "until": "2027-01-04",
+          "terms": "Bonus funds are non-withdrawable trading credit only (profits are withdrawable); any cash withdrawal triggers a proportional removal of bonus credit, and Ultra Low / Shares accounts are excluded.",
           "source": "https://www.xm.com/promotions",
           "partial": false
         },
         {
-          "title": "XM Traders Club Loyalty Programme (XMC Points -> Cash or Credit)",
-          "type": "loyalty",
-          "details": "Earn XM Coins (XMC) on every closed round-turn lot across Executive, Gold, Diamond, and Elite status tiers; redeem points for trading credit or withdrawable cash.",
-          "eligibility": "Verified XM Global live Standard, Micro, and Ultra Low account holders.",
+          "title": "Two-Tier Deposit Credit Bonus (50% up to USD 500 + 20% up to USD 10,000) & XM Traders Club",
+          "type": "deposit-bonus",
+          "details": "Standing 50% credit on the first USD 1,000 deposited + 20% on subsequent deposits up to USD 10,000 cumulative credit, paired with XM Coins loyalty points convertible to cash or credit.",
+          "eligibility": "XM Global Limited (FSC Belize) Standard and Micro accounts (excl. Ultra Low for deposit bonus); EU, UK, AU, and UAE excluded.",
           "minDeposit": "USD 5",
           "until": null,
-          "terms": "Positions closed in under 10 minutes earn ZERO loyalty points (anti-scalping rule), and converting XMC into real withdrawable cash gives a much lower dollar rate than converting to non-withdrawable credit.",
+          "terms": "Proportional bonus deduction on any withdrawal; trades closed under 10 minutes earn zero XM Traders Club points.",
           "source": "https://www.xm.com/loyalty-program",
           "partial": false
         }
@@ -278,25 +234,14 @@
       "page": true,
       "promos": [
         {
-          "title": "Uninvested Cash Interest on xStation 5 (up to 4.25%–4.50% p.a. First 90 Days)",
+          "title": "Boosted Uninvested Cash Interest (First 90 Days) + Free Fractional Share Welcome",
           "type": "loyalty",
-          "details": "Promotional boosted interest rate for the first 90 days from account opening on uninvested USD, GBP, and EUR free funds held inside xStation 5, paid out monthly with no lock-up.",
-          "eligibility": "New and existing verified clients of XTB Limited (FCA UK), XTB S.A. (EU/KNF), and XTB International (rates vary by currency and branch).",
-          "minDeposit": "No minimum deposit ($1+ earns interest)",
+          "details": "Automatic variable interest on uninvested GBP, EUR, and USD free funds (boosted 90-day promotional rate for new clients in participating UK/EU branches) plus free fractional blue-chip share on first deposit in eligible campaigns.",
+          "eligibility": "Verified clients of XTB Limited (FCA UK), XTB S.A. (EU/KNF), and XTB International (rates and share gifts vary by country/branch).",
+          "minDeposit": "GBP/EUR/USD 1+",
           "until": null,
-          "terms": "Promotional rate drops to XTB's lower standard rate (typically ~2.0%–2.5% p.a.) automatically on day 91, and interest payments may have withholding tax deducted depending on your tax residency.",
+          "terms": "90-day boosted interest drops automatically to XTB's lower standard rate on day 91; promotional share gift terms must be accepted within 7-21 days of registration.",
           "source": "https://www.xtb.com/en/interest-rates",
-          "partial": false
-        },
-        {
-          "title": "Free Fractional Share Welcome Gift (New Clients)",
-          "type": "other",
-          "details": "New verified clients making a first deposit of any amount receive a free blue-chip share or ETF unit (e.g., Rolls-Royce RR.UK or Vanguard All-Cap ETF depending on regional campaign).",
-          "eligibility": "New retail clients of XTB Limited (FCA FRN 522157) and participating EU branches signing up during active welcome windows.",
-          "minDeposit": "Any first deposit amount (GBP/EUR 1+)",
-          "until": null,
-          "terms": "Reward is credited as a real share (not cash); selling it converts proceeds to account cash, and you must accept Promotional Terms within 7–21 days of registration.",
-          "source": "https://www.xtb.com/en/promotions",
           "partial": false
         }
       ]
@@ -308,25 +253,14 @@
       "page": true,
       "promos": [
         {
-          "title": "eToro Club Interest on Balance (up to 4.3%–5.0% p.a. by Balance Tier)",
-          "type": "loyalty",
-          "details": "Earn monthly USD interest on uninvested available cash balances once opted in via the eToro Club dashboard: tiered rates step up at USD 10,000+ and USD 50,000+ qualifying balance.",
-          "eligibility": "Verified eToro (UK) Ltd, eToro (Europe) Ltd, and eligible international accounts meeting USD 10,000+ total Qualifying Balance.",
-          "minDeposit": "USD 10,000 Qualifying Balance (cash + non-leveraged equity)",
-          "until": null,
-          "terms": "You MUST manually toggle 'Active' in the Club dashboard or you earn 0%. Leveraged CFD positions are excluded when calculating your Qualifying Balance, and non-USD deposits face eToro's FX conversion fee plus a $5 USD withdrawal fee (waived for higher Club tiers).",
+          "title": "eToro Money Card Stock-Back Promo (through Dec 2026) + eToro Club Balance Interest",
+          "type": "cashback",
+          "details": "Eligible eToro Club members earn fractional stock-back rewards on eToro Money Card spending through Dec 2026, alongside 4.3%-5.0% p.a. USD interest on uninvested cash (USD 10,000+ Qualifying Balance) and regional UK/EU affiliate welcome stock offers.",
+          "eligibility": "eToro (UK) Ltd, eToro (Europe) Ltd & eligible international Club members (regional card/referral exclusions apply in select EU countries and UK retail CFD incentives).",
+          "minDeposit": "USD 10,000 Qualifying Balance (Club interest)",
+          "until": "2026-12-31",
+          "terms": "Must manually opt in to eToro Club interest; leveraged CFD equity is excluded from Qualifying Balance; non-USD funding incurs FX conversion fees.",
           "source": "https://www.etoro.com/about/club/interest-on-balance/",
-          "partial": false
-        },
-        {
-          "title": "Refer a Friend Cash Reward (USD 50 to USD 250 per Referral)",
-          "type": "refer",
-          "details": "Referrer reward scales with your own eToro Qualifying Balance ($50 up to $5k balance; $100 for $5k–$9.9k; $150 for $10k–$49.9k; $250 for $50k+) when your friend deposits USD 100+ and trades USD 100+ within 90 days.",
-          "eligibility": "Eligible eToro (Europe) Ltd (CySEC) and international jurisdictions; UK FCA residents and select EU countries are excluded.",
-          "minDeposit": "USD 100 first-time deposit + USD 100+ trade volume (friend)",
-          "until": null,
-          "terms": "Referral cash is locked from withdrawal for 90 days after crediting, capped at 10 lifetime referrals (50 for Diamond/Platinum+), and both accounts must belong to the same eligible regulatory branch.",
-          "source": "https://www.etoro.com/en-us/customer-service/help/1407587842/invite-friends-promotion/",
           "partial": false
         }
       ]
@@ -338,36 +272,14 @@
       "page": true,
       "promos": [
         {
-          "title": "Free TradingView Essential, Plus or Premium Subscription",
-          "type": "loyalty",
-          "details": "Monthly reimbursement of your TradingView plan directly into your BlackBull trading account: 1 lot/month unlocks Essential, 5 lots/month unlocks Plus, and 10 lots/month unlocks Premium.",
-          "eligibility": "Live BlackBull Markets clients (FMA NZ FSP403326 & FSA Seychelles SD045) trading FX or Metals on a connected live account.",
-          "minDeposit": "Standard live funding + 1 / 5 / 10 FX or Metals lots per month",
-          "until": null,
-          "terms": "You pay TradingView first and submit/verify your active BlackBull account — reimbursement is credited to your trading balance only in months where you hit the closed FX/Metals lot count (Indices/Shares don't count).",
-          "source": "https://blackbull.com/en/platforms/tradingview/",
-          "partial": false
-        },
-        {
-          "title": "Refer a Friend Bonus (USD 100 or USD 250 Each)",
+          "title": "Refer a Friend Cash Bonus (up to USD 250 Each) + Free TradingView & Equinix VPS",
           "type": "refer",
-          "details": "Both referrer and friend earn USD 100 when the friend deposits USD 500 and trades 5 FX/Metals lots, or USD 250 each when depositing USD 2,000 and trading 20 lots within 30 days.",
-          "eligibility": "BBG Limited (FSA Seychelles SD045) international clients signing up via Client Portal referral link.",
-          "minDeposit": "USD 500 ($100 tier) / USD 2,000 ($250 tier)",
-          "until": null,
-          "terms": "Every qualifying trade must stay open at least 10 minutes (scalps under 10 minutes are disqualified), all volume must finish within 30 days of funding, and rewards cap at 3 referrals per year.",
+          "details": "Refer-a-Friend valid through Dec 31, 2026 pays USD 100 each ($500 deposit + 5 lots) or USD 250 each ($2,000 + 20 lots within 30 days), alongside monthly TradingView plan reimbursement (1/5/10 FX/Metals lots) and free Equinix VPS (USD 2,000 + 20 lots/month).",
+          "eligibility": "BBG Limited (FSA Seychelles SD045) for referral cash; FMA NZ & FSA Seychelles live accounts for TradingView/VPS.",
+          "minDeposit": "USD 500 (Referral) / USD 2,000 (VPS)",
+          "until": "2026-12-31",
+          "terms": "Referral trades must stay open 10+ minutes and finish within 30 days (capped at 3 referrals/year); Indices and Shares CFDs do not count toward TradingView/VPS lot quotas.",
           "source": "https://blackbull.com/en/refer-a-friend/",
-          "partial": false
-        },
-        {
-          "title": "Sponsored Equinix VPS Hosting",
-          "type": "other",
-          "details": "Free BeeksFX / NYC Servers low-latency VPS hosting near Equinix NY4/LD4/TY3 servers.",
-          "eligibility": "Live BlackBull Prime or Standard clients depositing USD 2,000+ and trading 20 FX/Metals lots per calendar month.",
-          "minDeposit": "USD 2,000 + 20 FX/Metals lots/month",
-          "until": null,
-          "terms": "Falling short of 20 closed FX/Metals lots in any calendar month triggers a monthly VPS fee deduction.",
-          "source": "https://blackbull.com/en/platforms/trading-tools/vps-trading/",
           "partial": false
         }
       ]
@@ -394,29 +306,40 @@
     {
       "slug": "vantage",
       "name": "Vantage",
-      "rating": 8.1,
+      "rating": 7.6,
       "page": true,
       "promos": [
         {
-          "title": "50% First Deposit + 20% Ongoing Credit Bonus (up to USD 20,000)",
-          "type": "deposit-bonus",
-          "details": "Opt-in via the Client Portal for a 50% credit bonus on your first deposit (up to USD 500 credit) plus a 20% credit bonus on subsequent deposits up to a USD 20,000 total cap.",
-          "eligibility": "Vantage Global Limited (VFSC Vanuatu 700271) Standard STP and Raw ECN live accounts. Excluded in UK (FCA), Australia (ASIC), and EU.",
-          "minDeposit": "USD 50",
-          "until": null,
-          "terms": "CRITICAL STOP-OUT CATCH: Vantage credit bonuses cannot be lost — if your account equity drops down to touch your bonus credit amount, the bonus is automatically wiped out, causing an immediate margin stop-out! Withdrawing cash also removes bonus credit proportionally.",
-          "source": "https://www.vantagemarkets.com/promotions/deposit-bonus/",
+          "title": "Festival of Rewards 2026 (USD 2 per 4 Lots Cashback + Milestone Tech/Gold Prizes)",
+          "type": "cashback",
+          "details": "Active Nov 1 to Dec 31, 2026 (extra rewards opt-in deadline Dec 15, 2026): earn USD 2 daily cashback for every 4 closed lots on Gold (XAUUSD), Silver, Oil, and BTCUSD CFDs (up to USD 2,000) plus milestone prizes including MacBook Pro and gold coins up to USD 6,000.",
+          "eligibility": "Eligible Vantage International (VFSC Vanuatu / CIMA / FSCA) clients who opt in via the Vantage Client Portal/App. Strictly excluded in UK (FCA), EU (CySEC), and Australia (ASIC).",
+          "minDeposit": "Standard live funding + portal opt-in",
+          "until": "2026-12-31",
+          "terms": "Only closed trades on XAUUSD, Silver, Oil, and BTCUSD held open for at least 3 minutes qualify; FX pairs are excluded from this campaign, and Extra Rewards require opt-in by Dec 15, 2026.",
+          "source": "https://www.vantagemarkets.com/promotions/",
           "partial": false
         },
         {
-          "title": "13% p.a. Funds Growth / Daily Cashback Promo",
-          "type": "cashback",
-          "details": "Opt-in via the Vantage portal to earn up to 13% annualised daily reward (~0.05% per weekday) on eligible net account equity when meeting weekly closed trading volume.",
-          "eligibility": "Eligible Vantage International Standard/Raw accounts holding USD 5,000+ net equity and meeting weekly notional volume requirements.",
-          "minDeposit": "USD 5,000 qualifying equity",
-          "until": null,
-          "terms": "Not passive bank interest — you MUST close minimum weekly notional volume (typically 0.5 lots per $1,000 of equity, held 5+ minutes per trade) every single week to receive that week's payout.",
+          "title": "December SWAP Cashback Promotion (20% to 50% Net Swap Refund up to USD 1,000)",
+          "type": "rebate",
+          "details": "Active Dec 1 to Dec 31, 2026: receive 20% ($500 deposit + $1M volume, max $100), 30% ($1k + $5M, max $200), 40% ($5k + $10M, max $500), or 50% ($10k + $20M, max $1,000) of net swap fees back.",
+          "eligibility": "Eligible Vantage International live accounts opting in via Client Portal; UK, EU, and Australia retail excluded.",
+          "minDeposit": "USD 500 to USD 10,000 net deposit + USD 1M-20M volume",
+          "until": "2026-12-31",
+          "terms": "Closed positions must be held for at least 10 minutes to count toward notional volume, and swap cashback is capped by tier.",
           "source": "https://www.vantagemarkets.com/promotions/",
+          "partial": false
+        },
+        {
+          "title": "150% First Deposit + 25% Reload Bonus (up to USD 50,000 Credit)",
+          "type": "deposit-bonus",
+          "details": "Through Dec 31, 2026: opt in for a 150% credit bonus on your first deposit (up to USD 1,500 on USD 1,000 deposited) plus 25% on subsequent deposits up to USD 50,000 cumulative credit on STP, ECN, and Swap-Free accounts.",
+          "eligibility": "Vantage Global Limited (VFSC Vanuatu) international clients completing KYC/facial verification; UK, EU, and Australia excluded.",
+          "minDeposit": "USD 50",
+          "until": "2026-12-31",
+          "terms": "Credit is non-withdrawable trading margin (only profits are withdrawable); Neteller and Skrill deposits are excluded; credit cannot absorb losses below equity stop-out and withdraws proportionally on cash withdrawals.",
+          "source": "https://www.vantagemarkets.com/promotions/deposit-bonus/",
           "partial": false
         }
       ]
@@ -484,7 +407,7 @@
     {
       "slug": "admirals",
       "name": "Admirals",
-      "rating": 8.0,
+      "rating": 8,
       "page": true,
       "promos": [
         {
@@ -518,36 +441,14 @@
       "page": true,
       "promos": [
         {
-          "title": "USD 30 No-Deposit Welcome Account",
+          "title": "USD 30 No-Deposit Welcome Account + Free TradingView & Trader of the Month (USD 1,000)",
           "type": "no-deposit",
-          "details": "New international traders receive a standalone USD 30 MT4 Raw-spread live welcome account valid for 60 trading days to test live execution risk-free.",
-          "eligibility": "Tickmill Ltd (FSA Seychelles SD008) new clients only; one per person/IP. UK (FCA), EU (CySEC), DFSA, South Africa, and US residents are excluded.",
-          "minDeposit": "USD 0 to open; USD 100 live Wallet deposit required to claim profits",
+          "details": "USD 30 60-day live Raw welcome account (USD 30-100 profit transferable after USD 100 deposit), monthly TradingView plan sponsorship (3/5/12 lots), and USD 1,000 monthly cash contest.",
+          "eligibility": "Tickmill Ltd (FSA Seychelles SD008) international clients only. UK (FCA), EU (CySEC), DFSA, South Africa, and US excluded from USD 30 Welcome Account.",
+          "minDeposit": "USD 0 (USD 100 deposit to claim welcome profits)",
           "until": null,
-          "terms": "The USD 30 seed credit is never withdrawable, EAs/bots are banned on the Welcome Account, profits are capped between USD 30 min and USD 100 max, AND you must complete full KYC + deposit USD 100 of your own cash into a separate live wallet within 14 days of the 60-day window ending to transfer your profit.",
+          "terms": "EAs/bots banned on Welcome Account, profits capped at USD 100, and USD 100 KYC wallet deposit required within 14 days of expiry; Indices count at 0.25 lot for TradingView.",
           "source": "https://www.tickmill.com/promotions/welcome-account",
-          "partial": false
-        },
-        {
-          "title": "Free TradingView Essential, Plus or Premium Plan",
-          "type": "loyalty",
-          "details": "Monthly TradingView plan sponsored by Tickmill based on calendar-month volume: 3 lots = Essential, 5 lots = Plus, 12 lots = Premium.",
-          "eligibility": "Live Tickmill clients without an existing paid annual TradingView subscription.",
-          "minDeposit": "USD 100 + 3 / 5 / 12 monthly qualifying lots",
-          "until": null,
-          "terms": "FX, Metals, and BTC count 1:1 per lot, whereas Indices (US30, USTEC, DE40) only count at 0.25 lot per contract. Volume resets on the 1st of every month with zero carry-over.",
-          "source": "https://www.tickmill.com/promotions/tradingview-free-subscriptions",
-          "partial": false
-        },
-        {
-          "title": "Trader of the Month Contest (USD 1,000 Withdrawable Cash)",
-          "type": "contest",
-          "details": "Monthly live-account award paying USD 1,000 unrestricted cash to the trader demonstrating the strongest risk-adjusted return and drawdown control.",
-          "eligibility": "Live clients of Tickmill Ltd (FSA Seychelles).",
-          "minDeposit": "USD 100 live account balance",
-          "until": null,
-          "terms": "Selected by Tickmill's panel (not purely highest % gain — gambling leverage is penalised), and winners must consent to a public interview and full trade-history publication.",
-          "source": "https://www.tickmill.com/promotions/trader-of-the-month",
           "partial": false
         }
       ]
@@ -555,29 +456,18 @@
     {
       "slug": "hfm",
       "name": "HFM",
-      "rating": 7.9,
+      "rating": 8,
       "page": true,
       "promos": [
         {
-          "title": "20% Top-Up Bonus (up to USD 5,000 Credit) + Trader Rewards Loyalty",
+          "title": "20% Top-Up Bonus (up to USD 5,000) + Return on Free Margin (2%-3% p.a.)",
           "type": "deposit-bonus",
-          "details": "20% trading credit applied to every eligible transfer into a Top-Up Bonus account up to USD 5,000 total, alongside HFM Bars loyalty rewards redeemable for cash or services.",
-          "eligibility": "HF Markets (SV) Ltd / HF Markets (Seychelles) Ltd SD015 international accounts only. Excluded under FCA (UK), CySEC (EU), and DFSA (UAE).",
-          "minDeposit": "USD 50",
+          "details": "20% losable trading credit on Top-Up Bonus accounts up to USD 5,000 + HFM Bars loyalty rewards + 2%-3% p.a. monthly cash Return on Free Margin (ROFM).",
+          "eligibility": "HF Markets (SV) Ltd / HF Markets (Seychelles) Ltd SD015 international accounts only. Strictly excluded under FCA (UK), CySEC (EU), ASIC (AU), and DFSA (UAE).",
+          "minDeposit": "USD 50 (Top-Up) / USD 1,000 free margin (ROFM)",
           "until": null,
-          "terms": "Bonus credit can be lost (acts as real drawdown cushion on Top-Up accounts, unlike 'credit stop-out' brokers), BUT the bonus itself is never withdrawable, and any cash withdrawal removes bonus credit on a 1:1 dollar basis.",
+          "terms": "Top-Up bonus credit is non-withdrawable and removes 1:1 on cash withdrawals; ROFM requires 5+ closed lots per month and active trading days (accruals under USD 5 forfeited).",
           "source": "https://www.hfm.com/int/en/promotions",
-          "partial": false
-        },
-        {
-          "title": "Return on Free Margin (ROFM — up to 3% p.a. Monthly Cash)",
-          "type": "cashback",
-          "details": "Earn daily-accrued, monthly-paid cash returns of 2% to 3% p.a. on unused free margin when meeting monthly closed-lot tiers.",
-          "eligibility": "Verified HFM International live accounts opting into ROFM inside myHF.",
-          "minDeposit": "USD 1,000 free margin minimum",
-          "until": null,
-          "terms": "Requires at least USD 1,000 daily free margin AND minimum monthly closed round-turn lot volume (5+ lots/month); accrued earnings under USD 5 in a month are forfeited.",
-          "source": "https://www.hfm.com/int/en/promotions/return-on-free-margin",
           "partial": false
         }
       ]
@@ -585,29 +475,18 @@
     {
       "slug": "pu-prime",
       "name": "PU Prime",
-      "rating": 7.6,
+      "rating": 6.8,
       "page": true,
       "promos": [
         {
-          "title": "50% First Deposit + 20% Reload Credit Bonus (up to USD 10,000)",
+          "title": "100% / 50% Deposit Credit Bonus (up to USD 10,000) + Birthday & Weekly Profit Boosters",
           "type": "deposit-bonus",
-          "details": "Activate voucher inside the PU Prime App/Portal before depositing to claim 50% credit on your first deposit (up to USD 500) and 20% on subsequent deposits up to USD 10,000.",
-          "eligibility": "PU Prime Ltd (FSA Seychelles SD050 / FSC Mauritius GB23202672) Standard and Prime accounts. ASIC Australia clients excluded.",
+          "details": "Up to 100% / 50% first-deposit + 20% reload credit bonus up to USD 10,000 (activated in Client Portal/App prior to deposit), plus USD 50 Birthday Profit Booster (ten USD 5 vouchers doubling winning manual trade profits) and 100% Cashback Rebate (USD 1.50/lot).",
+          "eligibility": "PU Prime Ltd (FSA Seychelles SD050 / FSC Mauritius GB23202672) international Standard/Prime accounts. ASIC Australia retail clients excluded.",
           "minDeposit": "USD 50",
           "until": null,
-          "terms": "Credit cannot cover losses once equity drops down to the credit balance (credit stop-out rule — your real cash absorbs 100% of losses first), and withdrawing cash strips out active bonus credit proportionally.",
+          "terms": "Deposit credit cannot cover losses below the bonus level (credit stop-out rule) and strips proportionally on withdrawal; 100% Cashback excludes trades held under 5 minutes.",
           "source": "https://www.puprime.com/promotions/deposit-bonus/",
-          "partial": false
-        },
-        {
-          "title": "100% Cashback Rebate Promotion (USD 1.50 per Standard Lot)",
-          "type": "cashback",
-          "details": "Opt-in before funding up to USD 10,000 to unlock a cashback pool that converts into real withdrawable cash at USD 1.50 per closed standard FX, Gold, Silver, or Crude Oil lot.",
-          "eligibility": "New and existing PU Prime offshore Standard/Islamic account holders opting in via Client Portal.",
-          "minDeposit": "USD 100",
-          "until": null,
-          "terms": "Unlocking a $500 cashback voucher requires closing ~334 standard FX/Gold lots within the campaign validity window, and trades held under 5 minutes are excluded.",
-          "source": "https://www.puprime.com/promotions/100-cashback-bonus/",
           "partial": false
         }
       ]
@@ -678,22 +557,22 @@
         {
           "title": "Double Welcome Bonus 2026 (up to USD 888 Deposit + USD 888 Skill Bonus)",
           "type": "deposit-bonus",
-          "details": "Tier 1: deposit USD 100+ and trade USD 1M notional = USD 88 bonus + USD 88 skill bonus if net profit hits USD 88 at day 60. Tier 2: deposit USD 10,000+ and trade USD 10M = USD 888 + USD 888.",
-          "eligibility": "OANDA Global Markets Ltd (FSC BVI SIBA/L/20/1130) emerging-markets clients only. Excluded in US (NFA), UK (FCA), EU (KNF), Australia (ASIC), Singapore (MAS), and Japan (JFSA).",
+          "details": "Tier 1: USD 100+ deposit + USD 1M volume = USD 88 + USD 88 skill bonus; Tier 2: USD 10,000+ deposit + USD 10M volume = USD 888 + USD 888 skill bonus.",
+          "eligibility": "OANDA Global Markets Ltd (FSC BVI SIBA/L/20/1130) emerging-markets clients only. Strictly excluded in US (NFA), UK (FCA), EU (KNF), Australia (ASIC), Singapore (MAS), and Japan (JFSA).",
           "minDeposit": "USD 100 (Tier 1) / USD 10,000 (Tier 2)",
           "until": "2026-12-31",
-          "terms": "Delayed payout + profit gate: payouts wait 45 and 60 days, and the second 'Skill Bonus' half is forfeited completely unless your closed realised net profit exceeds USD 88 (or USD 888) on day 60.",
+          "terms": "Delayed 45/60-day payout plus strict profit gate: the second 'Skill Bonus' half is forfeited completely unless closed realised net profit exceeds USD 88 (or USD 888) on day 60.",
           "source": "https://join.oanda.com/bvi-en/two-bonuses/",
           "partial": false
         },
         {
-          "title": "Free 12-Month TradingView Essential Plan (USD 10M Volume)",
+          "title": "Free 12-Month TradingView Essential Plan",
           "type": "other",
-          "details": "Complimentary 12-month TradingView subscription voucher upon trading USD 10M notional (~100 standard FX lots) on a connected OANDA account.",
-          "eligibility": "Eligible OANDA US (NFA) Elite and OANDA Global Markets (BVI) accounts.",
-          "minDeposit": "Standard live funding + USD 10M notional volume",
+          "details": "12-month TradingView voucher upon trading USD 10M notional (~100 FX lots) within 90 days on a connected OANDA account.",
+          "eligibility": "Eligible OANDA US Elite and OANDA Global Markets (BVI) accounts.",
+          "minDeposit": "Standard funding + USD 10M notional",
           "until": "2027-03-31",
-          "terms": "Requires USD 10M closed notional volume within 90 days of enrollment — high bar for small accounts given OANDA's wider standard spread-only pricing.",
+          "terms": "High USD 10M volume bar within 90 days on spread-only accounts.",
           "source": "https://www.oanda.com/bvi-en/offers/",
           "partial": false
         }
@@ -765,11 +644,11 @@
         {
           "title": "2026 FXCM Triple Rewards Cashback (up to USD 1,200)",
           "type": "cashback",
-          "details": "Combined net-deposit welcome reward (up to USD 1,000 at 4%–5% tier rate) plus monthly FX/Gold lot cashback (up to USD 150 for 5–30 lots) on registered international accounts.",
-          "eligibility": "FXCM Markets Limited (Bermuda) international/APAC clients only; strictly unavailable in UK (FCA), EU (CySEC), Australia (ASIC), US, and Canada.",
-          "minDeposit": "USD 500 for full tier access",
+          "details": "Net-deposit welcome reward (up to USD 1,000 at 4%-5% tier rate) plus monthly FX/Gold lot cashback (up to USD 150 for 5-30 lots) and app integration perks through Dec 31, 2026.",
+          "eligibility": "FXCM Markets Limited (Bermuda) international/APAC clients only. Strictly excluded in UK (FCA), EU (CySEC), Australia (ASIC), US, and Canada.",
+          "minDeposit": "USD 500",
           "until": "2026-12-31",
-          "terms": "Must submit separate online opt-in form with account number within 7 days of funding; single-stock CFDs, JPN225, and XAG/USD are excluded from volume counts, and net withdrawals during the holding window disqualify the bonus.",
+          "terms": "Must submit online opt-in within 7 days of funding; single-stock CFDs, JPN225, and XAG/USD excluded; net withdrawals during the holding window disqualify the bonus.",
           "source": "https://www.fxcm-markets.com/offer-2026/",
           "partial": false
         }
@@ -801,25 +680,25 @@
       "page": true,
       "promos": [
         {
-          "title": "Tiered Deposit & Lot Cashback (USD 10 to USD 500)",
+          "title": "Your First Crypto Trade Cashback (up to USD 35) & Q4 Tech Rewards Campaign",
           "type": "cashback",
-          "details": "Withdrawable cash rewards unlocked by net deposit + closed FX/Metals lots: Bronze USD 10 ($100 + 2 lots), Silver USD 150 ($2,500 + 35 lots), Gold USD 500 ($8,000 + 170 lots).",
-          "eligibility": "Trademax Global Limited (VFSC Vanuatu 40356 / FSC Mauritius) international clients (ASIC Australia and FMA NZ retail excluded).",
-          "minDeposit": "USD 100 (Bronze) / USD 2,500 (Silver) / USD 8,000 (Gold)",
-          "until": null,
-          "terms": "Requires maintaining the net deposit threshold AND closing the full standard lot target (positions held 2+ minutes) within the 60-day qualification window.",
-          "source": "https://lnd.tmgm.com/en/payback",
+          "details": "Running Nov 20 to Dec 31, 2026: new/first-time depositors earn up to USD 35 cashback on USD 500+ net deposit + BTCUSD/crypto CFD volume, alongside 'More Trading, More Opportunities' (Oct 1-Dec 31, 2026) redeeming volume for Apple Watch to MacBook Pro prizes.",
+          "eligibility": "Trademax Global Limited (VFSC Vanuatu 40356 / FSC Mauritius) international clients only. ASIC Australia and FMA NZ retail accounts excluded.",
+          "minDeposit": "USD 500 (Crypto Trade promo)",
+          "until": "2026-12-31",
+          "terms": "Requires portal registration and meeting both net deposit and closed lot thresholds before Dec 31, 2026; AU/NZ retail clients ineligible.",
+          "source": "https://www.tmgm.com",
           "partial": false
         },
         {
-          "title": "Refer-a-Friend Cash Bonus (USD 25 Each)",
-          "type": "refer",
-          "details": "Both referrer and friend receive USD 25 withdrawable cash once the friend deposits USD 100+ and closes 5+ standard FX/Gold lots within 90 days.",
-          "eligibility": "TMGM International non-IB live clients.",
-          "minDeposit": "USD 100 (friend's first deposit)",
+          "title": "Tiered Deposit & Lot Cashback (USD 10-500) + Refer-a-Friend (USD 25 Each)",
+          "type": "cashback",
+          "details": "Standing Bronze ($10), Silver ($150), and Gold ($500) cashback tiers plus USD 25 each when a referred friend deposits USD 100+ and closes 5+ FX/Gold lots within 90 days.",
+          "eligibility": "TMGM International non-IB clients (ASIC Australia & FMA NZ retail excluded).",
+          "minDeposit": "USD 100",
           "until": null,
-          "terms": "IB-tagged accounts cannot participate, and your friend must close 5 full standard lots within 90 days before either side receives USD 25.",
-          "source": "https://lnd.tmgm.com/en/refer-a-friend",
+          "terms": "Positions must remain open 2+ minutes; IB-tagged accounts excluded from Refer-a-Friend.",
+          "source": "https://lnd.tmgm.com/en/payback",
           "partial": false
         }
       ]
@@ -869,25 +748,120 @@
       "page": true,
       "promos": [
         {
-          "title": "USD 30 Welcome Bonus (Bank-Card Verified New Clients)",
-          "type": "deposit-bonus",
-          "details": "Receive USD 30 extra trading funds on MT4/MT5 Pro or ProCent accounts after passing full KYC and making a USD 10 bank-card verification deposit.",
-          "eligibility": "RoboForex Ltd (FSC Belize 000138/7) international clients only (strictly unavailable in EU/EEA, UK, US, Australia, Canada, Japan).",
-          "minDeposit": "USD 10 via Visa/Mastercard/UnionPay (crypto, e-wallets, and virtual cards excluded)",
-          "until": null,
-          "terms": "Marketed like a 'Welcome' bonus, but requires a USD 10 physical bank-card deposit first; withdrawing the USD 30 bonus itself requires closing 30 standard micro/pro lots.",
-          "source": "https://roboforex.com/clients/promotions/welcome-program/",
+          "title": "Festive Spin & Win Promotion (Silver, Gold & Diamond Prize Wheels)",
+          "type": "other",
+          "details": "Running Nov 16, 2026 to Jan 31, 2027: qualifying single deposits ($100-$5,000+) plus cumulative FX/Metals volume unlock guaranteed-prize wheel spins awarding cash gifts, trading bonuses, free VPS, enhanced rebates, and Grand Draw coupons.",
+          "eligibility": "RoboForex Ltd (FSC Belize 000138/7) verified international clients only. Strictly unavailable in EU/EEA, UK, US, Australia, Canada, and Japan.",
+          "minDeposit": "USD 100+ single deposit + FX/Metals lot targets",
+          "until": "2027-01-31",
+          "terms": "Wheel tier depends on single deposit size and closed FX/Metals volume; trading bonuses awarded on the wheel remain subject to standard credit/turnover rules.",
+          "source": "https://roboforex.com/clients/promotions/",
           "partial": false
         },
         {
-          "title": "Monthly Volume Rebates (up to 10% of Commission)",
-          "type": "rebate",
-          "details": "Monthly rebates paying 5% (10–1,000 lots), 7% (1,000–3,000 lots), or 10% (3,000+ lots) of ECN commission or per-lot Pro payouts.",
-          "eligibility": "Verified RoboForex Ltd (Belize) live accounts trading 10+ FX/Metals lots per calendar month.",
-          "minDeposit": "USD 10 + 10 FX/Metals lots/month",
+          "title": "USD 30 Welcome Bonus & Up to 10% Monthly Volume Rebates",
+          "type": "deposit-bonus",
+          "details": "USD 30 trading funds on MT4/MT5 Pro/ProCent after USD 10 bank-card deposit, plus 5%-10% monthly rebates on 10 to 3,000+ FX/Metals lots.",
+          "eligibility": "RoboForex Ltd (FSC Belize) international clients; EU/EEA, UK, US, Australia, Canada, and Japan excluded.",
+          "minDeposit": "USD 10 via Visa/Mastercard/UnionPay",
           "until": null,
-          "terms": "Indices, Oil, Crypto, and Stock CFDs earn 0% rebate (FX and Metals only), and the advertised 10% headline rate demands 3,000+ lots/month.",
-          "source": "https://roboforex.com/clients/services/rebate/",
+          "terms": "Crypto/e-wallets excluded for the USD 30 card-verification deposit; withdrawing the USD 30 bonus requires closing 30 standard lots; rebates exclude Indices/Oil/Crypto/Shares.",
+          "source": "https://roboforex.com/clients/promotions/welcome-program/",
+          "partial": false
+        }
+      ]
+    },
+    {
+      "slug": "fxgt",
+      "name": "FXGT",
+      "rating": 7,
+      "page": true,
+      "promos": [
+        {
+          "title": "25% Loyalty Deposit Bonus (up to USD 10,000) & Milestone Credits",
+          "type": "deposit-bonus",
+          "details": "Ongoing 25% trading credit bonus on qualifying deposits up to USD 10,000 on Mini and Standard+ accounts plus seasonal 30% milestone boosts.",
+          "eligibility": "FXGT (FSA Seychelles / VFSC Vanuatu) international Mini & Standard+ accounts. EU (CySEC) and Pro/ECN raw accounts excluded.",
+          "minDeposit": "Standard account funding",
+          "until": null,
+          "terms": "Credit is non-withdrawable margin (profits are withdrawable); Pro and ECN raw-spread accounts are excluded; cash withdrawals reduce credit.",
+          "source": "https://www.fxgt.com/promotions",
+          "partial": false
+        }
+      ]
+    },
+    {
+      "slug": "fxpro",
+      "name": "FxPro",
+      "rating": 7.9,
+      "page": true,
+      "promos": [
+        {
+          "title": "FxPro Membership Cash Rebates (up to 15%) + Free VPS & Invite-a-Friend (USD 50)",
+          "type": "rebate",
+          "details": "Tiered Silver/Gold/Platinum membership paying up to 15% monthly cash rebates on high volume, free VPS (5+ lots/month or VIP), and USD 50 referral rewards on international entities.",
+          "eligibility": "FxPro Global Markets (SCB Bahamas / FSA Seychelles) for referrals; FCA UK & CySEC EU retail clients excluded from deposit bonuses and retail inducements.",
+          "minDeposit": "5+ monthly lots (VPS) / VIP volume tiers",
+          "until": null,
+          "terms": "FxPro offers zero traditional deposit bonuses; UK/EU retail clients cannot claim referral bonuses.",
+          "source": "https://www.fxpro.com",
+          "partial": false
+        }
+      ]
+    },
+    {
+      "slug": "thinkmarkets",
+      "name": "ThinkMarkets",
+      "rating": 8,
+      "page": true,
+      "promos": [
+        {
+          "title": "ThinkRewards Loyalty Cashback Programme",
+          "type": "loyalty",
+          "details": "Earn automatic ThinkRewards points on ThinkTrader FX, Metals, and Indices trades (1 point = USD 0.10 cash/credit) across Silver and Gold multiplier tiers.",
+          "eligibility": "Eligible ThinkMarkets international live accounts (FCA UK, CySEC EU, and ASIC AU retail restrictions apply to cash inducements).",
+          "minDeposit": "Standard live funding",
+          "until": null,
+          "terms": "Points require hitting minimum redemption thresholds and apply primarily to ThinkTrader platform activity.",
+          "source": "https://www.thinkmarkets.com",
+          "partial": false
+        }
+      ]
+    },
+    {
+      "slug": "ebc-group",
+      "name": "EBC Financial Group",
+      "rating": 8,
+      "page": true,
+      "promos": [
+        {
+          "title": "Festive Year-End Giveaway & Monthly Trading Reward Plans",
+          "type": "contest",
+          "details": "Late-2026 festive ticket-draw campaign awarding Apple tech prizes (iPhones, AirPods) and cash incentives based on December deposit and lot milestones.",
+          "eligibility": "EBC Financial Group SVG / offshore international live accounts (FCA UK and CIMA/ASIC retail inducement restrictions apply).",
+          "minDeposit": "Qualifying deposit + lot tickets",
+          "until": "2026-12-31",
+          "terms": "Ticket eligibility requires meeting both net deposit and closed round-turn lot milestones during the campaign window.",
+          "source": "https://www.ebc.com",
+          "partial": false
+        }
+      ]
+    },
+    {
+      "slug": "libertex",
+      "name": "Libertex",
+      "rating": 7,
+      "page": true,
+      "promos": [
+        {
+          "title": "100% Welcome Deposit Bonus (Code: WELCOME)",
+          "type": "deposit-bonus",
+          "details": "100% welcome bonus on first deposit of USD 100+ using promo code WELCOME, converting incrementally into withdrawable cash as commission volume accrues.",
+          "eligibility": "Libertex International (SVG / Mauritius) new verified clients only. Strictly unavailable under CySEC (EU) and FCA (UK).",
+          "minDeposit": "USD 100",
+          "until": null,
+          "terms": "Bonus converts to real cash strictly in proportion to closed trading commissions generated; un-converted bonus cannot be withdrawn.",
+          "source": "https://libertex.org",
           "partial": false
         }
       ]
@@ -897,13 +871,13 @@
     {
       "slug": "ftmo",
       "name": "FTMO",
-      "rating": 9.1,
+      "rating": 7.5,
       "codes": [],
       "sales": [
         {
-          "title": "20% Off $100K 1-Step & Selected Challenge Tiers (Auto-Applied Checkout Deal)",
-          "details": "Automatic checkout price cut on eligible $100K Challenge tiers + 100% fee refund paid with your first Performance Reward. Catch: FTMO Standard Funded accounts prohibit opening/closing targeted instruments 2 minutes before/after high-impact macro news unless you choose FTMO Swing (1:30 max leverage); 1-Step uses 3% daily / 10% trailing max loss.",
-          "until": "2026-11-30",
+          "title": "100% Challenge Fee Refund on First Reward + 10% Referral Voucher",
+          "details": "Standard pricing resumed in December 2026 after BF/CM ended on 2026-11-30. Standing perks include a 100% Challenge fee refund on your first Performance Reward withdrawal and a 10% dashboard referral voucher for future retries once a referred trader buys a Challenge. Catch: Standard FTMO accounts prohibit opening/closing targeted instruments 2 minutes before/after high-impact news unless using FTMO Swing (1:30 max leverage); 1-Step uses 3% daily / 10% trailing max loss.",
+          "until": null,
           "source": "https://ftmo.com/en"
         }
       ],
@@ -912,28 +886,50 @@
     {
       "slug": "topstep",
       "name": "Topstep",
-      "rating": 8.6,
+      "rating": 7.5,
       "codes": [
         {
           "code": "TOPSTEP15",
           "discount": "15% off first month",
-          "appliesTo": "50K ($49 list), 100K ($99 list) & 150K ($149 list) Trading Combines on TopstepX. Catch: Monthly recurring subscription until passed + one-time $149 Express Funded activation fee + requires 5 winning days of $200+ net profit to unlock each 50% payout.",
+          "appliesTo": "50K, 100K & 150K Trading Combines on TopstepX. Catch: Monthly recurring subscription until passed + one-time $149 Express Funded activation fee + requires 5 winning days of $200+ net profit per 50% payout.",
           "until": null,
           "source": "https://www.topstep.com"
         }
       ],
-      "sales": [],
+      "sales": [
+        {
+          "title": "Trader Referral Code Discounts (15% to 50% off First Combine)",
+          "details": "New users entering an existing trader's Topstep profile handle as a referral code unlock 15% off (up to 50% off during active referral multiplier windows) on their first Trading Combine.",
+          "until": null,
+          "source": "https://www.topstep.com"
+        }
+      ],
       "confidence": "high"
     },
     {
       "slug": "the5ers",
       "name": "The5ers",
-      "rating": 8.6,
-      "codes": [],
+      "rating": 7.5,
+      "codes": [
+        {
+          "code": "BRIDGE",
+          "discount": "10% off CFD / up to 20% off Futures",
+          "appliesTo": "All standard CFD evaluations (High Stakes, Hyper Growth, Bootcamp) and The5ers Futures challenges. Catch: Bootcamp ($95 entry for $100K) is split-fee ($205 due after passing all 3 phases) and enforces a strict 2% max stop-loss risk per position.",
+          "until": null,
+          "source": "https://the5ers.com"
+        },
+        {
+          "code": "PROPINDER",
+          "discount": "10% off",
+          "appliesTo": "High Stakes, Hyper Growth, Pro Growth & Bootcamp evaluations.",
+          "until": null,
+          "source": "https://the5ers.com"
+        }
+      ],
       "sales": [
         {
           "title": "High Stakes $5K Entry ($39) & $100K Value Plan ($495) + Hub Reward Credits",
-          "details": "Sitewide High Stakes 2-Step value pricing ($39 for $5K, $495 for $100K) plus Hub credits after passing Steps 1 & 2. Catch: Bootcamp ($95 entry for $100K) is a split-fee model — you must pay the remaining $205 activation fee upon passing all 3 demo phases, and Bootcamp enforces a strict 2% max stop-loss risk rule per position.",
+          "details": "Sitewide High Stakes 2-Step value pricing plus Hub credits after passing Steps 1 & 2.",
           "until": null,
           "source": "https://the5ers.com"
         }
@@ -943,19 +939,19 @@
     {
       "slug": "fundednext",
       "name": "FundedNext",
-      "rating": 8.4,
+      "rating": 7.8,
       "codes": [
         {
-          "code": "INSTANT30",
-          "discount": "30% off",
-          "appliesTo": "Stellar Instant Funding accounts. Catch: Stellar Instant uses a 6% trailing maximum loss, starts at 70%–80% profit split without evaluation fee refund, and enforces strict single-device/IP anti-account-sharing compliance.",
+          "code": "DINS",
+          "discount": "40% off",
+          "appliesTo": "December Starter Offer on Stellar Instant plans (2K $35.99, 5K $89.99, 10K $179.99, 20K $359.99; global incl. USA, max 5 redemptions/user). Catch: Stellar Instant uses a 6% trailing max loss, starts at 70%-80% split without evaluation fee refund, and enforces strict single-device/IP compliance.",
           "until": null,
           "source": "https://fundednext.com"
         },
         {
           "code": "FN10",
           "discount": "10% off + 15% Challenge Phase Profit Share",
-          "appliesTo": "Stellar 1-Step, Stellar 2-Step & Stellar Lite challenges. Catch: The 15% challenge profit bonus is only paid out AFTER you get funded and achieve at least 5% net profit on your FundedNext Account.",
+          "appliesTo": "Stellar 1-Step, Stellar 2-Step & Stellar Lite challenges. Catch: The 15% challenge profit bonus is paid only AFTER getting funded and reaching at least 5% net profit on the FundedNext Account.",
           "until": null,
           "source": "https://fundednext.com"
         }
@@ -969,10 +965,17 @@
       "rating": 8.3,
       "codes": [
         {
-          "code": "FP15",
-          "discount": "15% off November Promo",
-          "appliesTo": "1-Step, 2-Step & 2-Step Pro Evaluations. Catch: Fast 'Tuesday Payday' weekly payouts pay a 60% profit split (bi-weekly pays 80%, monthly on-demand pays up to 100%), and Zero (Instant) accounts enforce a strict 1% floating loss limit & 15% consistency score.",
-          "until": "2026-11-30",
+          "code": "580AC8E7",
+          "discount": "Up to 22% off Original/Lite (5% off 1-Step Labs)",
+          "appliesTo": "Original 2-Step, Lite & 1-Step Labs evaluations. Catch: Weekly 'Tuesday Payday' payouts pay 60% profit split (bi-weekly 80%, monthly on-demand up to 100%); Zero Instant accounts enforce a 1% floating loss limit and 15% consistency score.",
+          "until": null,
+          "source": "https://www.fundingpips.com"
+        },
+        {
+          "code": "BRIDGE",
+          "discount": "20% off",
+          "appliesTo": "Most FundingPips evaluation account sizes.",
+          "until": null,
           "source": "https://www.fundingpips.com"
         }
       ],
@@ -982,13 +985,20 @@
     {
       "slug": "funded-trading-plus",
       "name": "Funded Trading Plus",
-      "rating": 8.3,
+      "rating": 7,
       "codes": [
         {
-          "code": "MATCH30",
-          "discount": "30% off",
-          "appliesTo": "Experienced (1-Step) & Advanced/Prestige (2-Step) evaluations. Catch: Experienced 1-Step and Master Instant plans use a relative trailing drawdown that locks at starting balance — withdrawing 100% of profits once locked leaves $0 buffer and closes the account!",
-          "until": "2026-11-30",
+          "code": "SIZE30",
+          "discount": "Up to 30% off",
+          "appliesTo": "Tiered discount on Experienced (1-Step) & Advanced/Prestige (2-Step) accounts by size (also SIZE25 / SIZE20 for smaller tiers). Catch: Experienced 1-Step and Master Instant plans use a relative trailing drawdown that locks at starting balance — withdrawing 100% of profits once locked leaves $0 buffer and closes the account.",
+          "until": null,
+          "source": "https://www.fundedtradingplus.com"
+        },
+        {
+          "code": "MATCH50",
+          "discount": "Up to 50% off select plans",
+          "appliesTo": "Promotional partner allocation across eligible Funded Trading Plus programs.",
+          "until": null,
           "source": "https://www.fundedtradingplus.com"
         }
       ],
@@ -1001,10 +1011,24 @@
       "rating": 8.3,
       "codes": [
         {
-          "code": "BOTH50",
-          "discount": "50% off",
-          "appliesTo": "Trader Career Path & Gauntlet Mini CME Futures evaluations and resets. Catch: Monthly recurring subscription until passed + mandatory progression ladder (max contract limits scale with realized equity) + CME live-data fees apply once funded.",
-          "until": "2026-11-30",
+          "code": "PROPINDER",
+          "discount": "Up to 50% off",
+          "appliesTo": "Trader Career Path & Gauntlet Mini CME Futures evaluations. Catch: Monthly recurring subscription until passed + mandatory progression ladder + CME live-data fees apply once funded.",
+          "until": null,
+          "source": "https://www.earn2trade.com"
+        },
+        {
+          "code": "E2TRADEVIP",
+          "discount": "Up to 60% off select plans",
+          "appliesTo": "Eligible Earn2Trade Futures evaluation accounts.",
+          "until": null,
+          "source": "https://www.earn2trade.com"
+        },
+        {
+          "code": "MATCH",
+          "discount": "40%-50% off",
+          "appliesTo": "Trader Career Path & Gauntlet Mini plans.",
+          "until": null,
           "source": "https://www.earn2trade.com"
         }
       ],
@@ -1014,13 +1038,27 @@
     {
       "slug": "e8-markets",
       "name": "E8 Markets",
-      "rating": 8.2,
+      "rating": 8,
       "codes": [
         {
-          "code": "E8SAVE",
-          "discount": "15% off",
+          "code": "LAB",
+          "discount": "Up to 35% off",
           "appliesTo": "E8 One (1-Step), E8 Classic (2-Step) & E8 Track (3-Step) FX/Futures accounts. Catch: E8 One uses an EOD trailing drawdown and a 40% best-day profit consistency rule to request payouts; high-impact news fills within 5 minutes are restricted on funded stages.",
-          "until": "2026-11-30",
+          "until": null,
+          "source": "https://e8markets.com"
+        },
+        {
+          "code": "PFT1",
+          "discount": "Up to 30% off",
+          "appliesTo": "Standard E8 Markets trading challenges.",
+          "until": null,
+          "source": "https://e8markets.com"
+        },
+        {
+          "code": "E8PATH",
+          "discount": "20% off",
+          "appliesTo": "Forex and standard evaluation paths.",
+          "until": null,
           "source": "https://e8markets.com"
         }
       ],
@@ -1030,13 +1068,20 @@
     {
       "slug": "alpha-capital",
       "name": "Alpha Capital Group",
-      "rating": 8.2,
+      "rating": 7,
       "codes": [
         {
-          "code": "ACG20",
-          "discount": "20% off",
-          "appliesTo": "Alpha Pro 1-Step, 2-Step & Alpha Swing evaluations (Zero-Commission or Raw). Catch: Trades closed in under 2 minutes can be flagged as prohibited tick-scalping, and Standard Alpha Pro restricts opening/closing within 2 minutes of high-impact news on funded accounts.",
-          "until": "2026-11-30",
+          "code": "TRUSTED",
+          "discount": "15%-30% off",
+          "appliesTo": "Alpha Pro 1-Step, 2-Step & Alpha Swing evaluations (Zero-Commission or Raw). Catch: Trades closed under 2 minutes can be flagged as prohibited tick-scalping, and Standard Alpha Pro restricts opening/closing within 2 minutes of high-impact news on funded accounts.",
+          "until": null,
+          "source": "https://alphacapitalgroup.uk"
+        },
+        {
+          "code": "PROPFT",
+          "discount": "Up to 50% off select plans",
+          "appliesTo": "Eligible Alpha Capital Group evaluation challenges during active promo windows.",
+          "until": null,
           "source": "https://alphacapitalgroup.uk"
         }
       ],
@@ -1046,13 +1091,20 @@
     {
       "slug": "breakout",
       "name": "Breakout",
-      "rating": 8.2,
+      "rating": 8.5,
       "codes": [
         {
-          "code": "KRAKEN10",
-          "discount": "10% off",
-          "appliesTo": "1-Step & 2-Step Crypto Prop Evaluations (Kraken-backed liquidity, 24/7 USDC payouts). Catch: Crypto pairs only (no FX/Indices/Gold); 1-Step uses a 3% daily / 6% trailing max drawdown (2-Step is 4% daily / 8% static) with 5x max BTC/ETH leverage.",
-          "until": "2026-11-30",
+          "code": "BRIDGE",
+          "discount": "25% off",
+          "appliesTo": "1-Step Classic, Pro & Turbo Crypto Prop Evaluations (Kraken-backed liquidity, 24/7 USDC payouts). Catch: Crypto pairs only (no FX/Indices/Gold); 1-Step uses 3% daily / 6% trailing max drawdown (2-Step is 4% daily / 8% static) with 5x max BTC/ETH leverage.",
+          "until": null,
+          "source": "https://www.breakoutprop.com"
+        },
+        {
+          "code": "TRUSTED",
+          "discount": "25% off",
+          "appliesTo": "New users on standard Breakout Prop crypto evaluations.",
+          "until": null,
           "source": "https://www.breakoutprop.com"
         }
       ],
@@ -1062,13 +1114,20 @@
     {
       "slug": "apex-trader-funding",
       "name": "Apex Trader Funding",
-      "rating": 8.1,
+      "rating": 8.2,
       "codes": [
         {
           "code": "SAVENOW",
-          "discount": "80% off + discounted PA activation",
-          "appliesTo": "All Rithmic, Tradovate & WealthCharts CME Futures evaluations (up to 20 funded PA accounts). Catch: INTRADAY LIVE TRAILING THRESHOLD — drawdown trails your highest unrealized open profit tick-by-tick (letting a big unrealized winner pull back breaches you!), plus 30% windfall consistency rule and 8 trading days per PA payout.",
-          "until": "2026-11-30",
+          "discount": "Up to 80%-90% off",
+          "appliesTo": "Official standing/default sitewide code on Rithmic, Tradovate & WealthCharts CME Futures evaluations (new signups only; excludes resets and PA activation fees). Catch: INTRADAY LIVE TRAILING THRESHOLD tracks highest unrealized open profit tick-by-tick + 30% windfall consistency rule + 8 trading days per PA payout.",
+          "until": null,
+          "source": "https://apextraderfunding.com"
+        },
+        {
+          "code": "PROPSECRETS",
+          "discount": "Up to 90% off",
+          "appliesTo": "Tradovate and Intraday CME Futures evaluation plans.",
+          "until": null,
           "source": "https://apextraderfunding.com"
         }
       ],
@@ -1078,13 +1137,20 @@
     {
       "slug": "city-traders-imperium",
       "name": "City Traders Imperium",
-      "rating": 8.1,
+      "rating": 7,
       "codes": [
         {
-          "code": "CTI20",
-          "discount": "20% off",
-          "appliesTo": "1-Step & 2-Step Challenge plans (balance-based drawdown, no time limit). Catch: Instant Funding plans start at a 50%–70% profit split before scaling, and mandatory stop-loss / anti-gambling risk-per-trade reviews apply on funded payouts.",
-          "until": "2026-11-30",
+          "code": "CIRCLE",
+          "discount": "15% off",
+          "appliesTo": "1-Step, 2-Step & Direct Instant Funding accounts (balance-based drawdown, no time limit). Catch: Instant Funding plans start at 50%-70% profit split before scaling, and mandatory stop-loss / anti-gambling risk reviews apply on payouts.",
+          "until": null,
+          "source": "https://www.citytradersimperium.com"
+        },
+        {
+          "code": "THEGODFUNDED",
+          "discount": "15% off",
+          "appliesTo": "1-Step and 2-Step evaluation challenges (excludes direct funding).",
+          "until": null,
           "source": "https://www.citytradersimperium.com"
         }
       ],
@@ -1097,14 +1163,21 @@
       "rating": 7.8,
       "codes": [
         {
-          "code": "PROP15",
-          "discount": "15% off + Trade2Earn loyalty tokens",
-          "appliesTo": "2-Step Evaluation Challenges ($5K to $200K). Catch: Trade2Earn tokens cannot be cashed out directly (redeemable only for free challenges or rule add-ons), and funded accounts enforce 5% daily equity / 10% max loss plus rollover spread widening (23:00–00:00 CET).",
-          "until": "2026-11-30",
+          "code": "PFT",
+          "discount": "Up to 20% off",
+          "appliesTo": "2-Step Evaluation Challenges ($5K to $200K) + Trade2Earn loyalty tokens. Catch: Trade2Earn tokens are not directly cashable (redeemable only for free challenges or rule add-ons), and funded accounts enforce 5% daily equity / 10% max loss plus rollover spread widening (23:00-00:00 CET).",
+          "until": null,
           "source": "https://brightfunded.com"
         }
       ],
-      "sales": [],
+      "sales": [
+        {
+          "title": "Free $1K Challenge Entry Option",
+          "details": "BrightFunded features a Free $1K Challenge option on its platform for qualifying new signups to enter a simulated challenge with zero upfront fee.",
+          "until": null,
+          "source": "https://brightfunded.com"
+        }
+      ],
       "confidence": "high"
     },
     {
@@ -1113,16 +1186,23 @@
       "rating": 7.5,
       "codes": [
         {
-          "code": "NOVEMBER30",
-          "discount": "30% off November Early Black Friday",
-          "appliesTo": "All 1-Step, 2-Step & Instant Starter CFD/Futures challenges. Catch: Mandatory 'Guardian Shield' automatically force-closes all open trades if floating P&L hits -1% to -2% in a day — hitting the shield twice on a funded account forfeits payouts or breaches the account!",
-          "until": "2026-11-30",
+          "code": "DECEMBER",
+          "discount": "30% off",
+          "appliesTo": "Official December 2026 sitewide code covering all CFD & Futures accounts (Instant, 1-Step, 2-Step, Elite, Zero, Reserve, Direct). Catch: Mandatory 'Guardian Shield' force-closes open trades at -1% to -2% floating daily P&L; hitting the shield twice on a funded account forfeits payouts or breaches the account.",
+          "until": "2026-12-31",
+          "source": "https://www.blueguardian.com"
+        },
+        {
+          "code": "PROPSECRETS",
+          "discount": "30% off",
+          "appliesTo": "All CFD and Futures challenge accounts.",
+          "until": null,
           "source": "https://www.blueguardian.com"
         },
         {
           "code": "BG15",
-          "discount": "15% off (standing code)",
-          "appliesTo": "Standard & Unlimited 2-Step evaluations. Catch: 4% daily / 8% max drawdown (tighter than standard 5%/10% industry peers), and large payouts may require a recorded live risk-team strategy interview.",
+          "discount": "15% off (standing)",
+          "appliesTo": "Standard & Unlimited 2-Step evaluations.",
           "until": null,
           "source": "https://www.blueguardian.com"
         }
@@ -1130,7 +1210,7 @@
       "sales": [
         {
           "title": "Multi-Account Bundle Discount (Standing)",
-          "details": "40% off a 2nd account, 45% off a 3rd, and 50% off a 4th when bundled at checkout. Catch: Maximum merged funded allocation cap ($400K) and Guardian Shield limits still apply across accounts.",
+          "details": "40% off a 2nd account, 45% off a 3rd, and 50% off a 4th when bundled at checkout (max $400K merged allocation cap applies).",
           "until": null,
           "source": "https://www.blueguardian.com"
         }
@@ -1140,13 +1220,20 @@
     {
       "slug": "dna-funded",
       "name": "DNA Funded",
-      "rating": 7.5,
+      "rating": 7,
       "codes": [
         {
-          "code": "DNA25",
-          "discount": "25% off",
-          "appliesTo": "Single Helix (1-Step), Double Helix (2-Step) & Rapid Challenge (backed by DNA Markets ASIC liquidity). Catch: 10-day Rapid Challenge carries a tight 4% daily / 5% max drawdown and 40% daily profit consistency cap at payout.",
-          "until": "2026-11-30",
+          "code": "DNAFUNDED15",
+          "discount": "15% off",
+          "appliesTo": "Official sitewide code across Single Helix (1-Step), Double Helix (2-Step) & Rapid Challenges. Catch: 10-day Rapid Challenge carries 4% daily / 5% max drawdown and 40% daily profit consistency cap.",
+          "until": null,
+          "source": "https://dnafunded.com"
+        },
+        {
+          "code": "TOPPROP",
+          "discount": "Up to 25% off",
+          "appliesTo": "Partner discount on DNA Funded evaluation challenges.",
+          "until": null,
           "source": "https://dnafunded.com"
         }
       ],
@@ -1171,19 +1258,33 @@
     {
       "slug": "fxify",
       "name": "FXIFY",
-      "rating": 7.2,
+      "rating": 7,
       "codes": [
         {
           "code": "ONESTEP35",
           "discount": "35% off",
-          "appliesTo": "One-Phase Evaluation (new traders, broker-backed FXPIG raw feed). Catch: One-Phase uses a TRAILING maximum drawdown (trails peak balance until locked at +6%), whereas Two-Phase uses static drawdown.",
+          "appliesTo": "One-Phase Evaluation (broker-backed FXPIG raw feed). Catch: One-Phase uses a TRAILING maximum drawdown (trails peak balance until locked at +6%), whereas Two-Phase uses static drawdown.",
           "until": "2026-12-31",
+          "source": "https://fxify.com"
+        },
+        {
+          "code": "BLACK35",
+          "discount": "35% off",
+          "appliesTo": "One Phase and eligible FXIFY evaluation programs.",
+          "until": "2026-12-31",
+          "source": "https://fxify.com"
+        },
+        {
+          "code": "NEW40",
+          "discount": "Up to 40% off",
+          "appliesTo": "New users on One Phase and select evaluations.",
+          "until": null,
           "source": "https://fxify.com"
         },
         {
           "code": "PFT15",
           "discount": "15% off",
-          "appliesTo": "Two-Phase, Three-Phase & Lightning evaluations. Catch: Raw feed adds $6/lot commission unless you select the slightly wider commission-free All-In feed at checkout; on-demand first payout requires at least 1 profitable trade closed.",
+          "appliesTo": "Two-Phase, Three-Phase & Lightning evaluations.",
           "until": null,
           "source": "https://fxify.com"
         }
@@ -1194,12 +1295,19 @@
     {
       "slug": "tradeday",
       "name": "TradeDay",
-      "rating": 7.2,
+      "rating": 7,
       "codes": [
         {
-          "code": "TDNEW",
-          "discount": "Up to 50% off",
-          "appliesTo": "End-of-Day (EOD) & Intraday CME Futures Evaluations (from ~$49/mo, $0 activation fee option). Catch: Monthly subscription renews every 30 days until you hit both the profit target AND minimum 7 trading days + 30% consistency target.",
+          "code": "PROPTRADERZ",
+          "discount": "Up to 60% off",
+          "appliesTo": "End-of-Day (EOD) & Intraday CME Futures evaluations. Catch: Monthly recurring subscription renews every 30 days until you hit profit target + min 7 trading days + 30% consistency target.",
+          "until": null,
+          "source": "https://www.tradeday.com"
+        },
+        {
+          "code": "MKT91",
+          "discount": "Up to 55% off",
+          "appliesTo": "TradeDay Futures evaluation plans.",
           "until": null,
           "source": "https://www.tradeday.com"
         }
@@ -1210,13 +1318,20 @@
     {
       "slug": "tradeify",
       "name": "Tradeify",
-      "rating": 7.2,
+      "rating": 7,
       "codes": [
         {
-          "code": "PFT",
+          "code": "PIP",
           "discount": "30% off",
-          "appliesTo": "Straight to Sim Funded, Growth & Advanced CME Futures accounts. Catch: Straight-to-Sim Funded skips the evaluation but enforces a strict 20% daily profit consistency rule + minimum 10 active trading days + mandatory buffer zone before payouts.",
-          "until": "2026-11-30",
+          "appliesTo": "Straight to Sim Funded, Growth & Advanced CME Futures accounts. Catch: Straight-to-Sim Funded enforces a 20% daily profit consistency rule + min 10 active trading days + mandatory buffer zone before payouts.",
+          "until": null,
+          "source": "https://tradeify.co"
+        },
+        {
+          "code": "PFT",
+          "discount": "Up to 40% off",
+          "appliesTo": "Select Growth and evaluation plans.",
+          "until": null,
           "source": "https://tradeify.co"
         }
       ],
@@ -1226,7 +1341,7 @@
     {
       "slug": "finotive-funding",
       "name": "Finotive Funding",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [
         {
           "code": "FIRST25",
@@ -1256,13 +1371,20 @@
     {
       "slug": "the-trading-pit",
       "name": "The Trading Pit",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [
         {
-          "code": "TTP30",
-          "discount": "30% off November Offer",
-          "appliesTo": "CFD Prime 2-Step & Futures Prime Challenges. Catch: Funded CFD accounts restrict opening/closing within 2 minutes of high-impact macro news, and daily drawdown recalculates at server midnight off the HIGHER of balance or equity.",
-          "until": "2026-11-30",
+          "code": "PROPINDER",
+          "discount": "Up to 40% off",
+          "appliesTo": "CFD Prime 2-Step & Futures Prime Challenges. Catch: Funded CFD accounts restrict opening/closing within 2 minutes of high-impact news, and daily drawdown recalculates at server midnight off the higher of balance or equity.",
+          "until": null,
+          "source": "https://www.thetradingpit.com"
+        },
+        {
+          "code": "MATCH",
+          "discount": "20% off",
+          "appliesTo": "Select CFD and Futures Prime evaluation plans.",
+          "until": null,
           "source": "https://www.thetradingpit.com"
         }
       ],
@@ -1272,7 +1394,7 @@
     {
       "slug": "lark-funding",
       "name": "Lark Funding",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [
         {
           "code": "TRUSTED",
@@ -1288,13 +1410,20 @@
     {
       "slug": "aquafunded",
       "name": "AquaFunded",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [
         {
           "code": "BESTPROMO",
-          "discount": "25% off + 100% fee refund with payout",
-          "appliesTo": "1-Step, 2-Step & Instant Funding plans (tiered up to 40% off on 4th account). Catch: Instant Funding enforces a 40% best-day consistency cap + 3% daily / 6% trailing drawdown, and fee refunds only trigger WITH an approved funded payout.",
-          "until": "2026-11-30",
+          "discount": "Up to 35%-40% off",
+          "appliesTo": "1-Step, 2-Step & Instant Funding plans. Catch: Instant Funding enforces a 40% best-day consistency cap + 3% daily / 6% trailing drawdown.",
+          "until": null,
+          "source": "https://www.aquafunded.com"
+        },
+        {
+          "code": "TRUSTED",
+          "discount": "25%-27% off",
+          "appliesTo": "1-Step, 2-Step & Flex challenges.",
+          "until": null,
           "source": "https://www.aquafunded.com"
         }
       ],
@@ -1304,19 +1433,19 @@
     {
       "slug": "goat-funded-trader",
       "name": "Goat Funded Trader",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [
         {
           "code": "FIRSTGFT",
           "discount": "50% off first account",
-          "appliesTo": "New customers' first 2-Step Goat or Instant Goat evaluation. Catch: Funded stages cap single-trade open risk at 2% (risking >2% on one trade idea can void payouts!) and Instant plans apply a 40% daily consistency rule.",
+          "appliesTo": "New customers' first 2-Step Goat or Instant Goat evaluation. Catch: Funded stages cap single-trade open risk at 2% and Instant plans apply a 40% daily consistency rule.",
           "until": null,
           "source": "https://www.goatfundedtrader.com"
         },
         {
-          "code": "GFT45",
-          "discount": "45% off",
-          "appliesTo": "Repeat purchases across 1-Step, 2-Step & 3-Step plans. Catch: News trading profits inside a 2-minute window on funded accounts are excluded unless the News Add-on is purchased at checkout.",
+          "code": "THEGODFUNDED60",
+          "discount": "Up to 50%-60% off",
+          "appliesTo": "Eligible 1-Step, 2-Step & 3-Step Goat Funded Trader plans.",
           "until": null,
           "source": "https://www.goatfundedtrader.com"
         }
@@ -1327,7 +1456,7 @@
     {
       "slug": "funding-traders",
       "name": "Funding Traders",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [
         {
           "code": "TRYFT",
@@ -1343,7 +1472,7 @@
     {
       "slug": "lux-trading-firm",
       "name": "Lux Trading Firm",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [],
       "sales": [
         {
@@ -1358,12 +1487,19 @@
     {
       "slug": "phidias",
       "name": "Phidias PropFirm",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [
         {
-          "code": "PHIDIAS80",
-          "discount": "Up to 80% off",
-          "appliesTo": "25K–150K Futures Fundamental & Swing Evaluations ($55 vs $277 on 25K Express). Catch: Separate Funded activation fee applies after passing (unless all-in plan chosen), plus 30% daily profit consistency rule prior to payout.",
+          "code": "WINTERARC80",
+          "discount": "Up to 80% off OTP / 60% off monthly evaluations",
+          "appliesTo": "Seasonal Winter/Dec 2026 promo across One-Time Payment (OTP) and monthly Futures evaluations. Catch: Separate Funded activation fee applies unless all-in OTP plan is chosen, plus 30% daily profit consistency rule.",
+          "until": null,
+          "source": "https://phidiaspropfirm.com"
+        },
+        {
+          "code": "PROPSCOPE",
+          "discount": "Up to 80% off OTP / 60% off evaluations",
+          "appliesTo": "Permanent code on Fundamental, Swing & Static Futures plans.",
           "until": null,
           "source": "https://phidiaspropfirm.com"
         }
@@ -1406,20 +1542,27 @@
     {
       "slug": "blueberryfunded",
       "name": "Blueberry Funded",
-      "rating": 6.8,
+      "rating": 4.8,
       "codes": [
         {
-          "code": "PRIME30",
+          "code": "PFT30",
           "discount": "30% off",
-          "appliesTo": "Prime 2-Step & 1-Step Evaluations (backed by Blueberry Markets liquidity). Catch: 1-Step uses 4% daily / 6% static drawdown; Instant Elite enforces a 25% consistency score and trailing max drawdown.",
-          "until": "2026-11-30",
+          "appliesTo": "All Blueberry Funded evaluation challenges (1-Step, 2-Step Prime, Instant). Catch: 1-Step uses 4% daily / 6% static drawdown; Instant Elite enforces 25% consistency score and trailing max drawdown.",
+          "until": null,
           "source": "https://blueberryfunded.com"
         },
         {
-          "code": "INSTANT30",
+          "code": "BBIT",
           "discount": "30% off",
-          "appliesTo": "Instant Lite & Instant Elite Funding plans. Catch: Trailing max loss locks at initial balance, and news trading within 2 minutes of red-folder events is restricted on funded stages.",
-          "until": "2026-11-30",
+          "appliesTo": "All Blueberry Funded evaluation challenges.",
+          "until": null,
+          "source": "https://blueberryfunded.com"
+        },
+        {
+          "code": "BERRY15",
+          "discount": "15% off",
+          "appliesTo": "Official standing code across Blueberry Funded plans.",
+          "until": null,
           "source": "https://blueberryfunded.com"
         }
       ],
@@ -1429,7 +1572,7 @@
     {
       "slug": "daytraders",
       "name": "DayTraders.com",
-      "rating": 7.0,
+      "rating": 7,
       "codes": [],
       "sales": [
         {
@@ -1455,6 +1598,65 @@
         }
       ],
       "confidence": "medium"
+    },
+    {
+      "slug": "myfundedfutures",
+      "name": "MyFundedFutures",
+      "rating": null,
+      "codes": [
+        {
+          "code": "MKT91",
+          "discount": "50% off + $0 activation fee",
+          "appliesTo": "Rapid, Rapid EOD, Builder & Pro CME Futures evaluation plans. Catch: Sim-funded rules include end-of-day/intraday trailing drawdown depending on plan and consistency targets before payouts.",
+          "until": null,
+          "source": "https://myfundedfutures.com"
+        },
+        {
+          "code": "FIFTYOFF",
+          "discount": "50% off",
+          "appliesTo": "Eligible MFFU Futures evaluation plans.",
+          "until": null,
+          "source": "https://myfundedfutures.com"
+        }
+      ],
+      "sales": []
+    },
+    {
+      "slug": "takeprofittrader",
+      "name": "TakeProfitTrader",
+      "rating": null,
+      "codes": [
+        {
+          "code": "MKT91",
+          "discount": "40% off + waived activation fee",
+          "appliesTo": "$25K-$150K Futures test account monthly subscriptions + waived lifetime PRO activation fee on select promos. Catch: PRO funded accounts convert to intraday trailing drawdown once funded and enforce strict daily loss limits.",
+          "until": null,
+          "source": "https://takeprofittrader.com"
+        },
+        {
+          "code": "NOFEE40",
+          "discount": "40% off + $0 activation fee",
+          "appliesTo": "Futures test evaluations ($25K to $150K).",
+          "until": null,
+          "source": "https://takeprofittrader.com"
+        }
+      ],
+      "sales": []
+    },
+    {
+      "slug": "bulenox",
+      "name": "Bulenox",
+      "rating": 6.8,
+      "codes": [
+        {
+          "code": "FASTWIN",
+          "discount": "Up to 85%-89% off",
+          "appliesTo": "Qualification Option 1 CME Futures accounts ($25K to $150K). Catch: Option 1 uses trailing unrealized drawdown and requires a mandatory Master Account activation fee + safety reserve buffer before withdrawals.",
+          "until": "2026-12-31",
+          "source": "https://bulenox.com"
+        }
+      ],
+      "sales": []
     }
   ]
 }

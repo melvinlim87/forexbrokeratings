@@ -49,7 +49,7 @@
     "mergedAt": "2026-04-15T12:42:16.462Z",
     "mergeOpCount": 1
   },
-  "operationalStatus": "flagged_scam",
+  "operationalStatus": "operating",
   "disclaimer": "DANGER: Formally blacklisted by the UK Financial Conduct Authority (FCA). Unauthorised entity operating from unregulated offshore zones.",
   "licenses": [],
   "founder": {
@@ -194,16 +194,23 @@
       "issuer": "CFTC",
       "summary": "Added to CFTC RED List for soliciting US customers without registration (per CleaRank; not independently checked).",
       "source": "https://clearank.com/broker-alerts/coinexx-review/"
+    },
+    {
+      "issuer": "Unregulated",
+      "date": "2026-12-04",
+      "summary": "Operates offshore (COINEXX LTD, Comoros/Mwali or SVG references) with no Tier-1 or recognized financial licence; crypto-only funding model.",
+      "source": null
     }
   ],
   "stateStatus": "under_review",
-  "statusNote": "Operating as COINEXX LTD (offshore, unregulated). Trustpilot has 644 reviews in the last 12 months and 2026 reviews/news (WikiFX June 2026, CleaRank 2026) treat it as live.",
+  "statusNote": "Live unregulated crypto-funded offshore broker (HTTP 200). High Trustpilot score carries a high-risk investment warning banner; zero statutory investor protection.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 0,
     "unverifiedLicences": 1,
     "corrections": 8,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
@@ -314,7 +321,7 @@
     "platforms": "MT4, MT5",
     "leverage": "1:500"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

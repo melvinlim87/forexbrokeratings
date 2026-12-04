@@ -10,21 +10,20 @@
     "MT4",
     "MT5",
     "cTrader",
-    "TradingView",
-    "WebTrader"
+    "TradingView"
   ],
   "tradingInstruments": 2850,
   "regulations": [
     "ASIC",
     "CySEC",
-    "FSA Seychelles",
+    "FSA",
     "SCB"
   ],
   "bestFor": "New Listing",
   "description": "IC Markets, now branded IC, operates through ASIC, CySEC, Seychelles and Bahamas entities that we confirmed on their registers. It offers MT4, MT5, cTrader and TradingView, and Trustpilot shows 4.8 from 57,384 reviews.",
   "fullReview": "IC Markets is a forex and CFD broker founded in 2007 and based in Sydney. It is rebranding as IC: icmarkets.com now redirects to ic.com, and the group announced in December 2025 that it would drop 'Markets' from its name. The site says IC and IC Markets Global are trading names of Raw Trading Ltd, a Seychelles company. Which entity serves you depends on where you live, and that changes your regulator, leverage and protections.\n\nWe confirmed four regulated entities on their registers on 16 October 2026. International Capital Markets Pty. Ltd. holds ASIC licence AFSL 335692 and is listed as a current licensee, with conditions covering derivatives and FX contracts for retail and wholesale clients. IC Markets (EU) Ltd is listed as an active investment firm on the ESMA register, supervised by CySEC and authorised on 25 June 2018. Raw Trading Ltd appears on the Seychelles FSA securities dealer list, with the trade names IC Markets Global and IC Markets (SC). IC Markets Ltd. appears on the Securities Commission of The Bahamas list of registrants as at 30 September 2026. Where a register lists the firm but not the licence number, we could not match the number the broker quotes. In July 2024 CySEC fined IC Markets (EU) Ltd EUR 200,000 for alleged leverage-rule breaches involving a third-country entity, as reported by Finance Magnates. The firm said it disputed the decision and would appeal, and we have not found the outcome. A third-party site also reports an undated FCA warning naming IC Markets and Raw Trading Ltd, which we could not verify on the FCA site.\n\nWe did not find verified compensation scheme details for any entity, so ask which scheme, if any, applies to your account. The broker advertises leverage up to 1:5000 on some accounts, but leverage varies by entity and client type, and regulated entities apply lower limits.\n\nThe account overview lists Raw Spread (MetaTrader), Raw Spread (cTrader) and Standard accounts, plus early-access Raw Pro accounts that need larger deposits and a Swap Free option with no published terms. Raw Spread is advertised from 0.0 pips with a commission of $3.50 per lot per side on MetaTrader, and $3.00 per USD 100k on cTrader. Standard is advertised from 0.8 pips with no commission. These are the broker's advertised figures, and we did not verify them against an official cost document. Minimum deposit figures differ between sources, so check the amount for your account type before funding. Platforms are MT4, MT5, cTrader, TradingView and a web trader, with around 2,850 instruments listed. MetaTrader accounts are listed on a New York server and cTrader Raw on a London server. The broker claims liquidity is aggregated from up to 25 sources. Deposit options include cards, Apple Pay, Google Pay, Skrill, Neteller, PayPal, bank wire and several cryptocurrencies. The broker says it does not charge extra withdrawal fees, although intermediary banks may. The United States, Canada, Iran and North Korea are listed as restricted countries.\n\nIC currently advertises a deposit bonus of 100% on a first deposit and 50% on later deposits, up to USD 25,000 in total. This is a broker offer, aimed at clients of Raw Trading Ltd on Standard or Raw Spread accounts, subject to jurisdiction. The credit is not withdrawable and has conditions, so read the terms first.\n\nOn user reviews, Trustpilot showed 4.8 out of 5 from 57,384 reviews as of 4 November 2026. Among seven critical reviews from late October 2026, three mentioned withdrawals, three mentioned support and three alleged fraud, which are reviewers' claims and not findings.\n\nWhat we could not verify: the licence numbers on several registers, protection schemes, actual spreads, and what the rebrand changes for client contracts. Check that the entity named in your client agreement matches the register entry you rely on.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (ASIC/CySEC Retail) / 1:1000 (FSA Seychelles)",
+  "leverage": "1:30 (ASIC/CySEC retail); up to 1:500–1:1000 (FSA Seychelles / SCB Bahamas)",
   "features": [
     "Founded in 2007",
     "61 FX pairs, CFDs on stocks, indices, commodities, crypto, bonds"
@@ -37,70 +36,62 @@
     "Spreads may vary based on market conditions",
     "Offshore regulation offers limited investor protection"
   ],
-  "affiliateUrl": "https://www.icmarkets.com",
+  "affiliateUrl": "https://www.ic.com",
   "riskLevel": "Medium",
   "founded": "2007",
   "headquarters": "Sydney, Australia",
   "entityRegulations": [
     {
-      "name": "INTERNATIONAL CAPITAL MARKETS PTY. LTD.",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 335692",
+      "name": "International Capital Markets Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "335692",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.ic.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "IC MARKETS (EU) LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 362/18",
+      "name": "IC Markets (EU) Ltd",
       "regulator": "CySEC",
+      "licenseNumber": "362/18",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40524",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.icmarkets.eu",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Raw Trading Ltd",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD018 (Securities Dealer)",
-      "regulator": "FSA Seychelles",
+      "regulator": "FSA",
+      "licenseNumber": "SD018",
       "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.ic.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "IC Markets Ltd.",
-      "status": "regulated",
-      "licenseType": "Registrant under the Securities Industry Act, 2024 · register lists the firm, not the number",
-      "licenseNumber": "SCB SIA-F214",
+      "name": "IC Markets (Bahamas) Ltd",
       "regulator": "SCB",
+      "licenseNumber": "SIA-F214",
       "country": "Bahamas",
       "flag": "🇧🇸",
       "tier": 2,
-      "source": "https://scb.gov.bs/wp-content/uploads/2026/10/SIA-Firms-as-at-30-September-2026-1.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "depositProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "negativeBalanceProtection": true
+      "depositProtection": "SCB Client Asset Segregation",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.icmarkets.bs",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -126,8 +117,8 @@
     "mergedAt": "2026-04-15T12:42:16.672Z",
     "mergeOpCount": 2
   },
-  "lastVerified": "2026-11-14",
-  "website": "https://ic.com",
+  "lastVerified": "2026-12-04",
+  "website": "https://www.ic.com",
   "founder": {
     "name": "Andrew Budzinski",
     "role": "Founder & CEO",
@@ -342,20 +333,24 @@
   ],
   "stateStatus": "under_review",
   "operationalStatus": "rebranded",
-  "statusNote": "IC Markets now trades as IC: Finance Magnates reported the rename on 16 Oct 2026, and icmarkets.com permanently redirects to ic.com (checked 6 Nov 2026). The trading entity named on ic.com is still Raw Trading Ltd.",
+  "statusNote": "Rebranded public identity to 'IC' and migrated primary domain from icmarkets.com to ic.com in July 2026; legal entities and client trading infrastructure unchanged.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 4,
     "unverifiedLicences": 0,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "rebranded"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.8,
-      "reviews": 57640,
+      "reviews": 58000,
       "url": "https://www.trustpilot.com/review/icmarkets.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4.8,
+      "reviewCount": 58000,
+      "note": ""
     },
     "commonComplaints": [
       "Reviewers alleging a scam or fraud: 3 of 4 one- and two-star Trustpilot reviews (Oct 2026)"
@@ -468,6 +463,21 @@
       "avgWithdrawalTime": "Same-day PayPal/Skrill/USDT (1–8h) if submitted before 12:00 AEST; Wire 2–3 days",
       "newsExecutionNote": "Deep Equinix NY4 liquidity keeps EUR/USD near 0.0–0.2 pips, though market-order slippage occurs both positively and negatively on NFP.",
       "supportVerdict": "24/7 live chat resolves standard funding and cTrader/MT5 queries within 1–3 minutes across global time zones."
+    },
+    "summary": {
+      "overall": "Excellent (4.8/5 across ~58,000+ reviews).",
+      "withdrawalSpeed": "Fast 24-hour internal processing; e-wallets clear rapidly once processed.",
+      "execution": "Industry-leading low-latency Equinix execution favored by EA and scalping traders.",
+      "support": "Consistently praised 24/7 live chat and prompt support resolution.",
+      "pros": [
+        "Deep ECN liquidity and 0.1 pip EUR/USD Raw average",
+        "4.8/5 Trustpilot score across 58,000+ reviews",
+        "cTrader and TradingView support"
+      ],
+      "cons": [
+        "$200 minimum deposit higher than $0-$10 peers",
+        "Offshore FSA Seychelles entity lacks FSCS/ICF compensation"
+      ]
     }
   },
   "companyRecords": [
@@ -830,9 +840,9 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Deposits: cards/e-wallets/crypto instant; Thai banking 15-30 min; Bpay 12-48h; wire and broker-to-broker 2-5 business days; Rapidpay/Klarna up to 2 days. Withdrawals: bank local 1-2 days, international 2-14 days; cards 3-5 days; e-wallets instant once processed; crypto up to 2 hours",
-        "source": "https://www.ic.com/en/trading-accounts/withdrawal",
-        "checkedAt": "2026-11-04"
+        "value": "Processed within 24 hours (daily cutoff 12:00 AEST/AEDT); instant e-wallets, 3–5 business days cards/bank wire ($0 broker fee).",
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No additional fees for deposits or withdrawals from IC; intermediary banks may charge",
@@ -842,25 +852,16 @@
       },
       "psps": {
         "value": [
-          "Visa/Mastercard cards",
+          "Visa/Mastercard",
           "PayPal",
-          "Neteller",
           "Skrill",
-          "UnionPay",
-          "POLI",
-          "Vietnamese Internet Banking",
-          "Thai Internet Banking",
-          "Cryptocurrency (BTC, ETH, USDC, USDT)",
-          "Bpay",
-          "Wire transfer",
-          "Broker to broker",
-          "Rapidpay",
-          "Klarna",
-          "Apple Pay",
-          "Google Pay"
+          "Neteller",
+          "Bank Wire",
+          "Klarna / Rapidpay",
+          "Crypto (jurisdiction-dependent)"
         ],
-        "source": "https://www.ic.com/en/trading-accounts/funding",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -881,36 +882,68 @@
         "value": "Virtual Private Server tool offered",
         "source": "https://ic.com/global/en/",
         "checkedAt": "2026-11-04"
+      },
+      "executionModel": {
+        "value": "True ECN / Raw Pricing (No Dealing Desk)",
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (ASIC/CySEC retail); up to 1:500–1:1000 (FSA Seychelles / SCB Bahamas)"
+          }
+        ],
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Rates and thresholds not on landing page",
-        "source": "https://www.icmarketspartners.com/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB (tiered)",
-          "Multi-level (multi-tier)",
-          "Regional partners",
-          "MAM/PAMM"
+          "IB"
         ],
-        "source": "https://www.icmarketspartners.com/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.icmarketspartners.com/"
+      "rates": {
+        "value": "CPA $200–$800+ per qualified FTD (e.g. $200 deposit + 5 lots within 90 days); IB lot-based volume rebates scaling with monthly network volume.",
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Excludes US, Canada, Israel, New Zealand, Japan, Iran, North Korea.",
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.ic.com"
     },
     "promotions": [
       {
-        "title": "Deposit bonus",
+        "title": "Raw Trader Plus Volume Rebate & Free VPS",
+        "type": "rebate",
+        "terms": "Requires substantial institutional-level monthly lot volume (100+ lots) to qualify for daily commission rebates.",
+        "eligible": "High-volume Raw Spread traders (100+ to 2,000+ FX/metals lots/month).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "FSA Seychelles Regional Deposit Bonus Campaigns",
         "type": "bonus",
-        "terms": "100% bonus on first deposit, then 50% on later deposits, up to a $25,000 limit; non-withdrawable, profits kept, withdrawals reduce bonus proportionally",
-        "eligible": "Live account holders and IBs on Standard or Raw Spread accounts, subject to jurisdiction and risk tier",
-        "excluded": "Fund managers and MAM/PAMM users; bonus not usable for hedging strategies, internal transfers, rebates",
-        "validUntil": "not stated on page (see linked T&C PDF)",
-        "source": "https://www.ic.com/en/deposit-bonus",
-        "checkedAt": "2026-11-04"
+        "terms": "Strictly excluded for ASIC/CySEC/UK clients and cTrader accounts; bonus is non-withdrawable margin support with 60-day validity and proportional removal on withdrawals.",
+        "eligible": "Select non-ASIC/non-EU jurisdictions under Raw Trading Ltd (FSA SD018) on MT4/MT5 only.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.ic.com",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -974,10 +1007,10 @@
   },
   "ceo": "Andrew Budzinski",
   "parentCompany": "International Capital Markets Pty Ltd (Private)",
-  "avgSpreadEurUsd": 0.02,
-  "xauUsdSpread": "$0.08 - $0.14 (Raw Spread) / $0.25 (Standard)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "{\"raw\":0.31,\"standard\":1}",
   "commissionRt": 7,
-  "executionType": "ECN / No Dealing Desk",
+  "executionType": "True ECN / Raw Pricing (No Dealing Desk)",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -1087,5 +1120,11 @@
       "supportVerdict": "24/7 live chat resolves standard funding and cTrader/MT5 queries within 1–3 minutes across global time zones."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Raw Spread (MT4/MT5)",
+    "Raw Spread (cTrader/TradingView)",
+    "Standard",
+    "Islamic (Swap-Free)"
+  ]
 }

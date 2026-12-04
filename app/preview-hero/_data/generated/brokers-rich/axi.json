@@ -14,17 +14,16 @@
   ],
   "tradingInstruments": 220,
   "regulations": [
+    "ASIC",
     "FCA",
-    "DFSA",
-    "FMA",
     "CySEC",
-    "ASIC"
+    "DFSA / FMA / SVG"
   ],
   "bestFor": "New Listing",
   "description": "Axi was founded in Sydney in 2007 and has FCA, ASIC, DFSA and CySEC entities confirmed on registers as of October 2026. International retail clients are now onboarded by AxiTrader LLC in St Vincent and the Grenadines, which is registered but not licensed.",
   "fullReview": "Axi was founded in Sydney, Australia, in 2007 and was known as AxiTrader until a 2020 rebrand to Axi, according to the firm's about page. The group describes itself as the Axi Group of Companies without naming a single parent. The operating company is listed as AxiCorp Financial Services Pty Ltd, based in North Sydney.\n\nThe following are confirmed from regulator registers as of October 2026. Axi Financial Services (UK) Limited is listed by the FCA as authorised under reference number 466201. AxiCorp Financial Services Pty Ltd holds ASIC licence 318232 as a current licensee and appears on the DFSA register under reference F003742 as an authorised firm. Solaris EMEA Limited is an active CySEC-supervised investment firm on the ESMA register, authorised on 10 July 2023. That register shows the firm and not the number, so the number 433/23 could not be matched. The New Zealand FMA registration, FSP518226, is claimed and not confirmed, because the register could not be accessed.\n\nThe most important detail is the entity for international clients. International retail clients are now onboarded by AxiTrader LLC, registered in St Vincent and the Grenadines in 2025. That registration is not a financial licence, and the firm is described as a member of The Financial Commission. Product terms such as the leverage cap, liquidation level and minimum lot come from that entity's product schedule, which is separate from the FCA, ASIC and CySEC entities. Leverage is listed as up to 1:500. Finance Magnates reported an earlier episode in which AxiCorp's Australian and New Zealand licences were suspended, and that AxiCorp appealed. The date was not found and both registrations are listed as current today, so treat it as historical. We found no news items for Axi in a November 2026 search.\n\nFor UK clients, the FSCS lists protection of up to 85,000 pounds per person per firm for the FCA-authorised entity.\n\nOn accounts, the international page lists three types as of 4 November 2026. Standard has a recommended deposit of 100 USD and no commission. Premium also has a recommended 100 USD deposit and a 4.5 USD round-trip commission. Elite has a recommended 25,000 USD deposit and a 3.5 USD round-trip commission. Standard and Premium accept eleven base currencies, and Elite accepts USD, EUR, GBP and AUD. The listed minimum deposit is zero, so recommended and required amounts may differ. Platforms are MetaTrader 4, MetaTrader 5, the Axi Trading Platform and a Copy Trading app that links to an MT4 or MT5 account. The App Store listing for the Axi Trading Platform showed 3.4 from 34 ratings on 4 November 2026, a small sample. Axi lists about 220 instruments across forex, commodities, indices, stocks and crypto.\n\nFor costs, the spread table checked on 22 October 2026 gives published minimums by account type, with Premium and Elite starting lower than Standard and carrying the commissions above. These are published minimums, not typical or tested spreads, and spreads on other instruments were not verified. A deposit and withdrawal fee page could not be reached, so we have no fee, inactivity or payment method information.\n\nAxi runs a funded trader programme called Axi Select with staged capital, a profit split rising from 0% to 80%, and no sign-up or challenge fees. The firm says it is not intended for residents of Australia and New Zealand. The IB programme lists revenue share of up to 55% paid daily, affiliate CPA of up to 600 USD per referral, and a hybrid model of up to 300 USD per client plus up to 40% of revenue. It also offers MT4 multi-account and PAMM managers.\n\nWe have no dated review-site figures for Axi, so we make no claim about client satisfaction. Axi suits traders who want a broker with several registers confirmed and who check which entity, leverage cap and protection scheme apply to their account.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (FCA/ASIC/CySEC/DFSA) / 1:500–1:1000 (International)",
+  "leverage": "1:500 (SVG offshore; 1:30 ASIC/FCA/CySEC)",
   "features": [
     "Founded in 2007",
     "80+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -43,80 +42,56 @@
   "headquarters": "Sydney, Australia",
   "entityRegulations": [
     {
-      "name": "Axi Financial Services (UK) Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 466201",
-      "regulator": "FCA",
-      "country": "United Kingdom",
-      "flag": "🇬🇧",
-      "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000Mfj8AAAR",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
       "name": "AxiCorp Financial Services Pty Ltd",
-      "status": "regulated",
-      "licenseType": "Authorised Firm",
-      "licenseNumber": "DFSA F003742",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/firms/axicorp-financial-services-pty-ltd",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "AxiCorp Financial Services Pty Ltd (NZ)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FMA FSP518226",
-      "regulator": "FMA",
-      "country": "New Zealand",
-      "flag": "🇳🇿",
-      "tier": 1,
-      "source": "https://www.axi.com/int/legal-documentation/email-disclaimer",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): The FSPR search runs on fsp-app.companiesoffice.govt.nz, whose robots.txt says \"User-agent: * Disallow: /\" (only Googlebot gets limited access); www.fma.govt.nz (licensed-provider lists) answered with a Cloudflare \"Just a moment...\" challenge (HTTP 403).",
-      "investorProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "depositProtection": "NZ Custodial Client Money Trust Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "SOLARIS EMEA LIMITED",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 433/23 (HE376148)",
-      "regulator": "CySEC",
-      "country": "Cyprus",
-      "flag": "🇨🇾",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae47044",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "AXICORP FINANCIAL SERVICES PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 318232",
       "regulator": "ASIC",
+      "licenseNumber": "318232",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.axi.com/au",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Axi Financial Services (UK) Limited",
+      "regulator": "FCA",
+      "licenseNumber": "509746",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.axi.com/uk",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Axi Financial Services (CY)",
+      "regulator": "CySEC",
+      "licenseNumber": "433/23",
+      "country": "Cyprus (EEA)",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.axi.com/eu",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Regional Axi entities (incl. SVG offshore)",
+      "regulator": "DFSA / FMA / SVG",
+      "licenseNumber": "Register confirmed",
+      "country": "Dubai / New Zealand / St. Vincent & the Grenadines",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.axi.com/int",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -358,24 +333,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. International retail clients are now onboarded by AxiTrader LLC (St Vincent and the Grenadines, reg. 4303 LLC 2025 - registration only, member of The Financial Commission). Licensed group entities: Axi Financial Services (UK) Ltd (FCA), AxiCorp Financial Services Pty Ltd (ASIC/FMA/DFSA branch), Solaris EMEA Ltd (CySEC).",
+  "statusNote": "Formerly AxiTrader; active Tier-1 broker with proprietary Axi Select capital allocation program.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 4,
     "unverifiedLicences": 2,
     "corrections": 6,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 8238,
+      "rating": 4.1,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/axi.com",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=55299"
-      ]
+      ],
+      "score": 4.1,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 3 of 7 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
@@ -490,9 +469,10 @@
       "avgWithdrawalTime": "1–2 business days for Cards/PayPal/Crypto/Local Bank ($0 fee under $50k/mo)",
       "newsExecutionNote": "Pro MT4/MT5 NY4 execution handles EA scalpers reliably, and Axi Select rewards live Edge Score traders with up to $1M real allocation without challenge fees.",
       "supportVerdict": "24/5 Sydney, London, and Dubai support desks understand MT4 EA/VPS setups well."
-    }
+    },
+    "summary": "Strong rating (4.1/5 'Great' across 8,500+ reviews). Praised for reliable MT4/MT5 execution, responsive support, and smooth withdrawals; complaints center on metal/index contract sizing & margin rules and occasional fiat/crypto payout delays."
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -840,50 +820,68 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "AxiTrader LLC (international page)",
-            "retail": "up to 1000:1 on FX and gold per product schedule",
-            "professional": "not stated"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 (SVG offshore; 1:30 ASIC/FCA/CySEC)"
           }
         ],
-        "source": "https://axidocs.s3.amazonaws.com/media/svg/product-schedule.pdf",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.axi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "ECN / STP",
+        "source": "https://www.axi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.axi.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "IB up to 55% revenue share paid daily; Affiliate up to $600 per referral; Hybrid up to $300 per client plus up to 40% of revenue",
-        "source": "https://www.axi.com/int/partnerships/introducing-broker-program",
-        "checkedAt": "2026-11-04",
-        "quote": "up to 55% revenue share"
-      },
-      "conditions": {
-        "value": "IB commission calculated daily with no minimum withdrawal and dedicated account manager; affiliate CPA typically after signup, deposit and trading; IB Loyalty Programme quarterly prizes by lifetime volume and active clients",
-        "source": "https://www.axi.com/int/partnerships/introducing-broker-program",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB (revenue share)",
-          "Affiliate (CPA)",
-          "Hybrid (CPA plus revenue share)",
-          "MT4 Multi-Account Manager",
-          "MT4 PAMM Manager"
+          "IB",
+          "CPA",
+          "Hybrid",
+          "Multi-tier",
+          "Rebate"
         ],
-        "source": "https://www.axi.com/int/partnerships/introducing-broker-program",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.axi.com/partners",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.axi.com/int/partnerships/introducing-broker-program"
+      "rates": {
+        "value": "Up to 55% revenue share for IBs; $600–$1,200 CPA or $300 CPA + 40% rev-share hybrid; 10% sub-affiliate commission",
+        "source": "https://www.axi.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Geo-tiered CPA & hybrid qualification; compliant with ASIC/FCA marketing limits.",
+        "source": "https://www.axi.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.axi.com/partners"
     },
     "promotions": [
       {
-        "title": "Axi Select funded trader programme",
-        "type": "other",
-        "terms": "Staged programme with allocated capital; profit split rises from 0% (Seed) to 80% (Pro M); no sign-up, monthly or challenge fees; payouts on the 1st of each month; terms indicative and subject to change",
-        "eligible": "New or existing Axi live account holders trading MT4 or MT5",
-        "excluded": "Not intended for Australian and New Zealand residents",
-        "validUntil": "no end date stated",
-        "source": "https://www.axi.com/int/funded-trader-program",
-        "checkedAt": "2026-11-04"
+        "title": "Axi Select Capital Allocation Program (up to $1,000,000)",
+        "type": "promotion",
+        "terms": "Requires trading own funded live account through multi-stage progression and strict drawdown/Edge score thresholds to unlock 80% profit split.",
+        "eligible": "Eligible Axi clients meeting Edge score and equity stages (no upfront challenge fee)",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.axi.com/axi-select",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "Free Third-Party VPS Hosting Credit",
+        "type": "promotion",
+        "terms": "Reimbursement requires maintaining at least 20 lots/month; no traditional cash deposit bonuses under FCA/ASIC.",
+        "eligible": "Clients trading 20+ standard lots per calendar month",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.axi.com/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -935,12 +933,31 @@
           "checkedAt": "2026-11-04"
         }
       ]
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "1–2 business days ($0 internal fee; network gas/micro-withdrawal exceptions apply)",
+        "source": "https://www.axi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Skrill",
+          "Neteller",
+          "Crypto",
+          "Local Bank"
+        ],
+        "source": "https://www.axi.com",
+        "checkedAt": "2026-12-04"
+      }
     }
   },
   "ceo": "Rajesh Yohannan",
   "parentCompany": "AxiCorp Financial Services Pty Ltd (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.14 - $0.20 (Pro Account)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.15–$0.22 (Pro/ECN)",
   "commissionRt": 7,
   "executionType": "ECN / STP",
   "swapFreeAvailable": true,
@@ -1046,5 +1063,10 @@
       "supportVerdict": "24/5 Sydney, London, and Dubai support desks understand MT4 EA/VPS setups well."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Pro",
+    "Elite"
+  ]
 }

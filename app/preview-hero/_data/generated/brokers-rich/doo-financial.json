@@ -1,0 +1,198 @@
+{
+  "name": "Doo Financial",
+  "slug": "doo-financial",
+  "type": "broker",
+  "logo": "/logos/doo-financial.png",
+  "rating": 7.6,
+  "reviews": "Mixed external tracker scores",
+  "minDeposit": 10,
+  "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView",
+    "Doo Prime InTrade",
+    "FIX API"
+  ],
+  "accountTypes": [
+    "Cent",
+    "STP / Standard",
+    "ECN / Raw"
+  ],
+  "regulations": [
+    "MAS",
+    "CySEC"
+  ],
+  "entityRegulations": [
+    {
+      "name": "Doo Capital Market SG Pte. Ltd.",
+      "regulator": "MAS",
+      "licenseNumber": "CMS101428",
+      "country": "Singapore",
+      "flag": "🇸🇬",
+      "tier": 1,
+      "status": "regulated",
+      "depositProtection": "Segregated Client Accounts",
+      "negativeBalanceProtection": false,
+      "source": "https://www.doofinancial.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Capital Markets Services (CMS) License"
+    },
+    {
+      "name": "Doo Financial Cyprus Limited",
+      "regulator": "CySEC",
+      "licenseNumber": "448/24",
+      "country": "Cyprus",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "status": "regulated",
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "source": "https://www.doofinancial.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "CIF (MiFID II)"
+    }
+  ],
+  "bestFor": "Traders evaluating newly MAS licensed 2024 entrant with MT4 / MT5 / TradingView / Doo Prime InTrade / FIX API",
+  "description": "Doo Financial is a 2024 newly licensed retail FX/CFD broker (MAS, CySEC) operating on https://www.doofinancial.com.",
+  "spreads": "From 0.0 pips (ECN/Raw) / ~1.0 pips (STP)",
+  "leverage": "1:30 retail (CySEC EU); up to 1:500–1:1000 under offshore group affiliates",
+  "avgSpreadEurUsd": 0,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://www.doofinancial.com",
+  "affiliateUrl": "https://www.doofinancial.com",
+  "founded": "2014",
+  "newLicenceYear": "2024",
+  "headquarters": "Singapore",
+  "operationalStatus": "operating",
+  "statusNote": "Licensed in 2024 under MAS, CySEC.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 2
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2024 Licence (MAS)",
+    "MT4",
+    "MT5",
+    "Min. Deposit $10"
+  ],
+  "pros": [
+    "Newly licensed in 2024 (MAS, CySEC)",
+    "Supports MT4, MT5, TradingView, Doo Prime InTrade, FIX API",
+    "Accessible $10 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT4",
+          "MT5",
+          "TradingView",
+          "Doo Prime InTrade",
+          "FIX API"
+        ],
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "Cent",
+          "STP / Standard",
+          "ECN / Raw"
+        ],
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$10",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Cards"
+        ],
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "0 pips",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "$0 (STP); per-lot commission on ECN/Raw",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (CySEC EU); up to 1:500–1:1000 under offshore group affiliates"
+          }
+        ],
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Multi-tier IB & Affiliate per-lot rebate structures with real-time dashboard and sub-IB tracking",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.doofinancial.com"
+    },
+    "background": {
+      "founded": {
+        "value": "2014",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "Singapore",
+        "source": "https://www.doofinancial.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": null,
+      "reviews": null,
+      "notes": "Newly licensed MAS and CySEC institutional/retail arms of Doo Group (sister to Doo Prime / D Prime)",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

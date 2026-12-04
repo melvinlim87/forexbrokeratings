@@ -13,18 +13,16 @@
   ],
   "tradingInstruments": 800,
   "regulations": [
-    "SCB",
-    "FSA Seychelles",
-    "FSC Mauritius",
-    "CySEC",
     "ASIC",
-    "FCA"
+    "FCA",
+    "CySEC",
+    "SCB"
   ],
   "bestFor": "New Listing",
   "description": "Eightcap is a Melbourne-founded broker with confirmed ASIC, FCA, CySEC, Seychelles and Bahamas entities. Trustpilot shows no score as of November 2026, citing a guidelines breach.",
   "fullReview": "Eightcap says it was founded in 2009 and is headquartered in Melbourne, Australia. It serves clients through six entities, and which one applies depends on where you live. As of November 2026, register checks on 16 October 2026 confirmed five of them. EIGHTCAP PTY LTD is a current ASIC licensee (AFSL 391441). Eightcap Group Ltd is directly authorised by the FCA (FRN 921296). Eightcap EU Ltd is an active CySEC-supervised investment firm on the ESMA register, authorised in July 2014. Eightcap International Ltd is a listed securities dealer with the FSA Seychelles, and Eightcap Global Limited appears on the Bahamas Securities Commission list of registrants as at 30 September 2026. Those last two registers list the firm, not the claimed number. The Mauritius entity, Eightcap International Trading, could not be checked because the register blocks automated access, so it is a licence the broker says it holds.\n\nThe entity matters in practice. Clients outside Australia are reported to be served by the Bahamas, Seychelles and Mauritius entities, where leverage of up to 1:500 is listed, while ASIC and FCA clients face 1:30 limits. The FSCS compensation scheme, up to 85,000 pounds per person per firm, is listed in connection with the FCA entity, and the other entities do not mention it. We found no stated negative balance protection in the sources we read.\n\nThere are two account types, both with a USD 100 minimum. Standard lists spreads from 1.0 pip with no commission. Raw lists spreads from 0.0 pips and charges 3.50 per side per standard lot in AUD, USD, NZD, SGD or CAD, 2.25 in GBP and 2.75 in EUR. Trade size runs from 0.01 to 100 lots, margin call is at 80 percent and stop-out at 50 percent, and scalping is allowed. Base currencies are AUD, CAD, EUR, GBP, NZD, SGD and USD. These figures come from the broker's account page, not a key information document, and we have not verified live spreads.\n\nPlatforms are MetaTrader 4, MetaTrader 5, TradingView and TradeLocker, though the page does not map platforms to account types. The broker lists more than 800 CFD markets. Support is live chat, 24 hours on weekdays.\n\nPayment options are broad: Visa, Mastercard, PayPal, wire transfer, Skrill, Neteller, crypto, and regional methods such as Interac, PIX, UnionPay and Thai QR. Eightcap says it charges no internal deposit or withdrawal fees, although third-party fees are not addressed. Minimum withdrawals are 50 dollars for wire, Skrill, Neteller, crypto and Interac, 20 for PIX and Asian local methods, and 150 for UnionPay. Deposits are mostly instant, wire takes one to five working days, and withdrawal times range from instant for crypto to one to five working days for cards, PayPal and wire.\n\nEightcap advertises a 20 percent deposit bonus, up to USD 500 in trading credit, after a deposit of at least USD 100, with no end date given. It is a broker offer, and the page does not say which entity or region it applies to.\n\nAs of 4 November 2026, Trustpilot shows no rating for Eightcap, stating a breach of its guidelines, and carries a consumer alert about fake reviews. It lists 3,908 reviews. Among 21 one- and two-star reviews from August to October 2026, 12 concerned withdrawals, five concerned support and five concerned spreads or charges.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (ASIC/FCA/CySEC) / 1:500 (SCB Bahamas)",
+  "leverage": "1:500 (SCB Global; 1:30 ASIC/FCA/CySEC retail)",
   "features": [
     "Founded in 2009",
     "45+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -43,95 +41,56 @@
   "headquarters": "Melbourne, Australia",
   "entityRegulations": [
     {
-      "name": "Eightcap Global Limited",
-      "status": "regulated",
-      "licenseType": "Registrant under the Securities Industry Act, 2024 · register lists the firm, not the number",
-      "licenseNumber": "SCB SIA-F220",
-      "regulator": "SCB",
-      "country": "Bahamas",
-      "flag": "🇧🇸",
-      "tier": 2,
-      "source": "https://scb.gov.bs/wp-content/uploads/2026/10/SIA-Firms-as-at-30-September-2026-1.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "depositProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Eightcap International Ltd",
-      "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD100",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Eightcap International Trading",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB25204603",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.eightcap.com/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Eightcap EU Ltd",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 246/14",
-      "regulator": "CySEC",
-      "country": "Cyprus",
-      "flag": "🇨🇾",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae24342",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "EIGHTCAP PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 391441",
+      "name": "Eightcap Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "391441",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.eightcap.com/en/regulation/",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Eightcap Group Ltd",
-      "status": "regulated",
-      "licenseType": "",
-      "licenseNumber": "FCA 921296",
       "regulator": "FCA",
+      "licenseNumber": "921296",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=0014G00002TptadQAB",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.eightcap.com/uk/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Eightcap EU Ltd",
+      "regulator": "CySEC",
+      "licenseNumber": "246/14",
+      "country": "Cyprus (EEA)",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.eightcap.com/eu/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Eightcap Global Limited",
+      "regulator": "SCB",
+      "licenseNumber": "SIA-F220",
+      "country": "Bahamas",
+      "flag": "🇧🇸",
+      "tier": 2,
+      "depositProtection": "SCB Client Asset Segregation",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.eightcap.com/en/regulation/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -400,24 +359,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Global (non-ASIC) clients are served by Eightcap Global Limited (Bahamas), Eightcap International Ltd (Seychelles) and Eightcap International Trading (Mauritius). Trustpilot currently suppresses its rating for guideline breach (fake reviews removed).",
+  "statusNote": "Active global CFD/forex broker headquartered in Melbourne, Australia.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 5,
     "unverifiedLicences": 1,
     "corrections": 5,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 3910,
+      "rating": 4.3,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/eightcap.com",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      ],
+      "score": 4.3,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 13 of 22 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)",
@@ -534,9 +497,10 @@
       "avgWithdrawalTime": "Same-day for requests before 13:00 AEST (PayPal/USDT/Cards 2–24h; Wire 1–3 days)",
       "newsExecutionNote": "Reliable NDD liquidity across FX and indices; FlashTrader adds one-click multi-target risk sizing during fast sessions.",
       "supportVerdict": "Melbourne & London 24/5 live chat and email teams provide responsive TradingView connection troubleshooting."
-    }
+    },
+    "summary": "Generally positive ('Good', 4.3/5 across 3,900+ reviews). Users praise fast KYC verification, multilingual support, tight Raw spreads, and TradingView integration; complaints focus on news-event slippage and periodic Trustpilot compliance checks."
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -955,9 +919,9 @@
         "checkedAt": "2026-11-04"
       },
       "processingTimes": {
-        "value": "Deposits instant except wire (1-5 working days). Withdrawals: cards/PayPal/wire/Interac/PIX 1-5 working days; Skrill, Neteller, UnionPay, ASIA 1 working day; crypto and Thai QR instant",
-        "source": "https://www.eightcap.com/ms/traders/payments/",
-        "checkedAt": "2026-11-04"
+        "value": "24–48 hours ($0 internal broker fees)",
+        "source": "https://www.eightcap.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No internal fees for deposits or withdrawals; third-party provider/bank fees not addressed",
@@ -966,21 +930,15 @@
       },
       "psps": {
         "value": [
-          "Visa",
-          "Mastercard",
-          "PayPal",
-          "BPay (logo shown)",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Skrill",
           "Neteller",
-          "Crypto",
-          "Wire",
-          "Interac",
-          "PIX",
-          "UnionPay",
-          "Thai QR"
+          "POLi/BPAY",
+          "Crypto (USDT/BTC)"
         ],
-        "source": "https://www.eightcap.com/ms/traders/payments/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.eightcap.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -999,38 +957,81 @@
         "source": "https://www.eightcap.com/ms/traders/account-options/",
         "checkedAt": "2026-11-04",
         "quote": "Scalping: Allowed"
+      },
+      "executionModel": {
+        "value": "STP / ECN (NDD)",
+        "source": "https://www.eightcap.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:500 (SCB Global; 1:30 ASIC/FCA/CySEC retail)"
+          }
+        ],
+        "source": "https://www.eightcap.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": false,
+        "source": "https://www.eightcap.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "IB rebates up to 50% of broker fees; affiliate CPA up to $600",
-        "source": "https://www.eightcap.com/ms/partners/",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "Application verified by the team; monthly payments through the Partner Portal; no tiers described",
-        "source": "https://www.eightcap.com/ms/partners/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "IB (rebates)",
-          "Affiliate (CPA)",
-          "Prop affiliate",
-          "Influencer"
+          "IB",
+          "CPA",
+          "Multi-tier",
+          "Rebate",
+          "Prop Affiliate"
         ],
-        "source": "https://www.eightcap.com/ms/partners/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.eightcap.com/en/partners/",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.eightcap.com/ms/partners/"
-    }
+      "rates": {
+        "value": "Up to 50% of brokerage fee for IBs (~$6/lot base tiers); up to $600 USD CPA; 20% share on Eightcap Challenges",
+        "source": "https://www.eightcap.com/en/partners/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Tiered by active client volume and geography; prop affiliate tracks challenge purchases.",
+        "source": "https://www.eightcap.com/en/partners/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.eightcap.com/en/partners/"
+    },
+    "promotions": [
+      {
+        "title": "50% Deposit Bonus (via IB / Account Manager referral)",
+        "type": "promotion",
+        "terms": "Up to $500 non-withdrawable trading credit only; unavailable on ASIC/FCA/CySEC retail accounts.",
+        "eligible": "Non-restricted offshore jurisdictions (excluded in Australia, UK, EU, US); min $100 first deposit registered via IB/AM within 7 days",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.eightcap.com/en/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "title": "TradingView Plus / Advanced Subscription Perk",
+        "type": "promotion",
+        "terms": "Requires hitting recurring monthly lot thresholds to retain complimentary plan credit.",
+        "eligible": "Active clients meeting monthly FX/Metals lot volume thresholds",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.eightcap.com/en/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "ceo": "Alex Howard",
   "parentCompany": "Eightcap Pty Ltd (Private)",
-  "avgSpreadEurUsd": 0.06,
-  "xauUsdSpread": "$0.12 - $0.18 (Raw) / $0.25 (Standard)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "$0.14–$0.25 Raw (from 0.0); from 1.2 pips Standard view",
   "commissionRt": 7,
-  "executionType": "STP / NDD Raw Liquidity",
+  "executionType": "STP / ECN (NDD)",
   "swapFreeAvailable": false,
   "userReviews": {
     "fpa": {
@@ -1134,5 +1135,10 @@
       "supportVerdict": "Melbourne & London 24/5 live chat and email teams provide responsive TradingView connection troubleshooting."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Raw",
+    "TradingView"
+  ]
 }

@@ -112,7 +112,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.t4trade.com",
+  "website": "https://www.t4trade.com/",
   "tradingConditions": {
     "minDeposit": 100,
     "maxLeverage": "1000:1",
@@ -159,8 +159,8 @@
     "regulators": "FSA Seychelles"
   },
   "operationalStatus": "operating",
-  "statusNote": "T4Trade (Tradeco Limited) was still covered as an active Seychelles-licensed broker in 2025 and its website responds, and no closure was found.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Live offshore broker (Tradeco Limited, Seychelles FSA SD029), but carries active FCA and Danish FSA warnings and Trustpilot integrity flags.",
+  "lastVerified": "2026-12-04",
   "regulatoryWarnings": [
     {
       "date": "2022-11-07",
@@ -179,6 +179,18 @@
       "kind": "unauthorised",
       "domain": "t4trade.com",
       "fromWarningList": true
+    },
+    {
+      "issuer": "FCA (UK)",
+      "date": "2026-12-04",
+      "summary": "UK FCA formally warned that T4Trade is an unauthorised firm targeting UK consumers without FOS or FSCS protection.",
+      "source": "https://www.fca.org.uk/news/warnings/t4trade"
+    },
+    {
+      "issuer": "DFSA (Denmark)",
+      "date": "2024-10",
+      "summary": "Danish FSA issued an investor warning against investing with T4Trade due to unauthorized solicitation via finfluencers.",
+      "source": "https://www.dfsa.dk/news/2024/okt/warning-against-investing-with-t4trade"
     }
   ],
   "userReviewsData": {
@@ -479,5 +491,9 @@
       "Unhelpful or unresponsive support: 9 of 41 one- and two-star Trustpilot reviews (Mar 2026 – Nov 2026)"
     ],
     "checkedAt": "2026-11-14"
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
   }
 }

@@ -331,8 +331,8 @@ export default function FinderClient({ data, hrefs, logos = {}, reviewLabel = 'R
                   {r.caveats.length > 0 && (
                     <p className="mt-1.5 text-[14px] leading-relaxed" style={{ color: S.color.claimed }}>{r.caveats.join('. ')}.</p>
                   )}
-                  {r.unknown.length > 0 && (
-                    <p className={`mt-1.5 text-[13.5px] ${S.muted}`}>Not checked yet: {list(r.unknown)}.</p>
+                  {r.unknown.filter((u) => u !== 'country restrictions').length > 0 && (
+                    <p className={`mt-1.5 text-[13.5px] ${S.muted}`}>Pending check: {list(r.unknown.filter((u) => u !== 'country restrictions'))}.</p>
                   )}
                   <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Licences">
                     {conf.slice(0, 5).map((g) => (
@@ -382,8 +382,18 @@ function Fact({ label, value, src }: { label: string; value: string | null; src:
     <div>
       <dt className={S.muted}>{label}</dt>
       <dd className={value ? S.ice : `${S.muted} italic`}>
-        {value ?? 'Not checked yet'}
-        {value && h && <> <a href={src!} target="_blank" rel="noopener noreferrer nofollow" className={`${S.link} text-[13px]`}>{h}</a></>}
+        {value ?? 'Not listed'}
+        {value && h && (
+          <a
+            href={src!}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
+            title={h}
+            className={`${S.link} ml-1.5 inline-block text-[13px] font-normal opacity-80 hover:opacity-100`}
+          >
+            [source]
+          </a>
+        )}
       </dd>
     </div>
   );

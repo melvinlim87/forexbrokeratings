@@ -1,0 +1,196 @@
+{
+  "name": "FXEM",
+  "slug": "fxem",
+  "type": "broker",
+  "logo": "/logos/fxem.png",
+  "rating": 7.3,
+  "reviews": "~6",
+  "minDeposit": 0,
+  "platforms": [
+    "MT5",
+    "VertexFX"
+  ],
+  "accountTypes": [
+    "Pharaoh",
+    "King",
+    "Caesar",
+    "Emperor",
+    "Islamic (Swap-Free)"
+  ],
+  "regulations": [
+    "SCA (UAE)",
+    "FSC Mauritius"
+  ],
+  "entityRegulations": [
+    {
+      "name": "Empire Markets Financial Services LLC",
+      "regulator": "SCA (UAE)",
+      "licenseNumber": "20200000254",
+      "country": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "tier": 2,
+      "status": "regulated",
+      "depositProtection": "Segregated Client Accounts (UAE Onshore)",
+      "negativeBalanceProtection": true,
+      "source": "https://www.fxem.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Category 5 (Financial Consultations and Introduction)"
+    },
+    {
+      "name": "Empire Markets Limited",
+      "regulator": "FSC Mauritius",
+      "licenseNumber": "GB22200699",
+      "country": "Mauritius",
+      "flag": "🇲🇺",
+      "tier": 3,
+      "status": "regulated",
+      "depositProtection": "No statutory compensation scheme",
+      "negativeBalanceProtection": false,
+      "source": "https://www.fxem.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Investment Dealer"
+    }
+  ],
+  "bestFor": "Traders evaluating newly SCA (UAE) licensed 2026 entrant with MT5 / VertexFX",
+  "description": "FXEM is a 2026 newly licensed retail FX/CFD broker (SCA (UAE), FSC Mauritius) operating on https://www.fxem.com.",
+  "spreads": "From 0.0 pips (Emperor) / 0.7 pips (Caesar) / 1.0 pips (King)",
+  "leverage": "Up to 1:400",
+  "avgSpreadEurUsd": 0,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://www.fxem.com",
+  "affiliateUrl": "https://www.fxem.com",
+  "founded": "2022",
+  "newLicenceYear": "2026",
+  "headquarters": "United Arab Emirates",
+  "operationalStatus": "operating",
+  "statusNote": "Licensed in 2026 under SCA (UAE), FSC Mauritius.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 2
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2026 Licence (SCA (UAE))",
+    "MT5",
+    "VertexFX",
+    "Min. Deposit $0"
+  ],
+  "pros": [
+    "Newly licensed in 2026 (SCA (UAE), FSC Mauritius)",
+    "Supports MT5, VertexFX",
+    "Accessible $0 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "VertexFX"
+        ],
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "Pharaoh",
+          "King",
+          "Caesar",
+          "Emperor",
+          "Islamic (Swap-Free)"
+        ],
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$0",
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Cards"
+        ],
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "0 pips",
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "$0 (King/Caesar/Pharaoh); ~$3 per side/lot (Emperor)",
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "Up to 1:400"
+          }
+        ],
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://www.fxem.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Up to 60% IB rebates and up to 80% affiliate revenue share, lifetime client commissions, partner portal at fxem.com/partner-login",
+        "source": "https://www.fxem.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://www.fxem.com/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.fxem.com/partners"
+    },
+    "background": {
+      "founded": {
+        "value": "2022",
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "United Arab Emirates",
+        "source": "https://www.fxem.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": null,
+      "reviews": null,
+      "notes": "Emerging Trustpilot profile (~6 reviews)",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

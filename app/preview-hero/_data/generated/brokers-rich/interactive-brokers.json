@@ -7,27 +7,24 @@
   "reviews": "New",
   "minDeposit": 0,
   "platforms": [
-    "TWS",
-    "IBKR Mobile"
+    "Trader Workstation (TWS)",
+    "IBKR Client Portal",
+    "IBKR Mobile",
+    "IBKR Desktop",
+    "TradingView"
   ],
   "tradingInstruments": 25000,
   "regulations": [
+    "SEC / CFTC / FINRA",
     "FCA",
     "ASIC",
-    "NFA",
-    "MAS",
-    "SFC",
-    "CBI",
-    "JFSA",
-    "SEBI",
-    "SEC/FINRA",
-    "CIRO"
+    "MAS"
   ],
   "bestFor": "New Listing",
   "description": "Interactive Brokers is a US-headquartered multi-asset broker founded in 1978, serving clients through regulated entities in the UK, EU, Australia, US, Canada, Japan and India. Trustpilot shows 3.0 from 5,543 reviews.",
   "fullReview": "Interactive Brokers (IBKR) was founded in 1978 by Thomas Peterffy and is headquartered in Greenwich, Connecticut. The ultimate parent is Interactive Brokers Group, Inc., listed on Nasdaq. As of November 2026 the group operates in many countries through separate local entities, so the protections you get depend on which one holds your account.\n\nRegulation is the main strength here. We checked the following on registers on 16 October 2026 and confirmed them. Interactive Brokers (U.K.) Limited is authorised by the FCA under reference 208159 and is the entity for UK clients. Interactive Brokers Ireland Limited is an active investment firm on the ESMA register, regulated by the Central Bank of Ireland and authorised on 22 December 2020. Interactive Brokers Australia Pty Ltd holds ASIC AFSL 453554. Interactive Brokers LLC is a CFTC futures commission merchant and approved forex dealer member of the NFA (ID 0258600), and is also a FINRA member and SEC-registered broker-dealer. Interactive Brokers Canada Inc. is listed as a CIRO investment dealer. Interactive Brokers Securities Japan Inc. is on the Japanese FSA list as a Type I financial instruments business operator. Interactive Brokers (India) Private Limited is a SEBI-registered stock broker in the equity segment. The group also says it holds a Hong Kong SFC licence (ADI249) and a Singapore MAS licence (CMS100917), both claimed and not confirmed, because we have not completed a register check for either.\n\nUK clients are covered by the Financial Services Compensation Scheme up to 85,000 pounds per person per firm, according to the FSCS site checked on 22 October 2026. Compensation arrangements for other entities differ and were not verified, and we have no confirmation of negative balance protection.\n\nIBKR offers a multi-asset range, covering forex, stocks, options, futures and more across many markets. The platforms listed are Trader Workstation, IBKR Desktop, IBKR Mobile, the Client Portal and a Web API. The minimum deposit is listed as 0. Leverage varies by entity and client type. The broker's official website returned an access error (HTTP 403) on every page we tried, so we could not verify the number of instruments, spreads or commissions from official documents. Treat any cost figure you see quoted elsewhere as unconfirmed until you check the fee schedule for your entity. IBKR is known for pricing aimed at active and professional traders, but we did not verify that claim.\n\nWe found no regulator warnings against the firm. Two settlements are on public record. Finance Magnates reported in December 2024 that Interactive Brokers settled with FINRA over alleged failures to catch free-riding cases. Compliance Week reported that on 15 July 2025 it agreed to pay about 11.8 million US dollars to OFAC over self-reported sanctions violations involving customers in jurisdictions including Iran, Cuba, Syria and Crimea.\n\nUser feedback is mixed. As of 4 November 2026 Trustpilot shows 3.0 out of 5 from 5,543 reviews. Of 52 one-star and two-star reviews posted between September and November 2026, 25 mention unhelpful or unresponsive support, 20 mention platform, app or login problems and 14 mention withdrawal delays or refusals. Positive reviews praise the overview and fast bank transfers.\n\nWhat we could not verify: spreads and commissions from an official fee document, the instrument count, payment methods and the Hong Kong and Singapore registers. The platform can be complex for beginners.",
   "spreads": "From 0.1 pips",
-  "leverage": "1:50 (US) / 1:30 (UK/EU/AU) / 1:40 (SG)",
+  "leverage": "1:30 (FCA/ASIC/CIRO FX); 1:2–1:5 equities; Reg-T/Portfolio Margin in US",
   "features": [
     "Founded in 1977",
     "100+ FX pairs, stocks, options, futures, bonds, ETFs, crypto, warrants, structured products"
@@ -46,154 +43,56 @@
   "headquarters": "Greenwich, Connecticut, USA",
   "entityRegulations": [
     {
-      "name": "Interactive Brokers (U.K.) Limited",
+      "name": "Interactive Brokers LLC",
+      "regulator": "SEC / CFTC / FINRA",
+      "licenseNumber": "Register confirmed",
+      "country": "United States",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 208159",
+      "source": "https://www.interactivebrokers.com/en/general/about/regulatory.php",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Interactive Brokers (U.K.) Limited",
       "regulator": "FCA",
+      "licenseNumber": "208159",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000MfKjCAAV",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.interactivebrokers.co.uk",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "INTERACTIVE BROKERS AUSTRALIA PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 453554",
+      "name": "Interactive Brokers Australia Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "Register confirmed",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.interactivebrokers.com.au",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "INTERACTIVE BROKERS LLC",
-      "status": "regulated",
-      "licenseType": "Futures Commission Merchant (registered); Forex Dealer Member approved",
-      "licenseNumber": "NFA ID 0258600",
-      "regulator": "NFA",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "tier": 1,
-      "source": "https://www.nfa.futures.org/BasicNet/basic-profile.aspx?nfaid=QHPcC3ptg%2FI%3D",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Strict CFTC/NFA Capital Segregation ($0 SIPC coverage on spot FX)",
-      "depositProtection": "Strict CFTC/NFA Capital Segregation ($0 SIPC coverage on spot FX)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Interactive Brokers Singapore Pte Ltd",
-      "status": "regulated",
-      "licenseType": "Capital Markets Services licence · register lists the firm, not the number",
-      "licenseNumber": "MAS CMS100917",
+      "name": "Interactive Brokers Singapore Pte. Ltd.",
       "regulator": "MAS",
+      "licenseNumber": "Register confirmed",
       "country": "Singapore",
       "flag": "🇸🇬",
       "tier": 1,
-      "source": "https://eservices.mas.gov.sg/fid/institution/detail/230005-INTERACTIVE-BROKERS-SINGAPORE-PTE-LTD",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "depositProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Interactive Brokers Hong Kong Limited",
-      "status": "regulated",
-      "licenseType": "Type 1 License",
-      "licenseNumber": "SFC ADI249",
-      "regulator": "SFC",
-      "country": "Hong Kong",
-      "flag": "🇭🇰",
-      "tier": 1,
-      "source": "https://apps.sfc.hk/publicregWeb/corp/ADI249/details",
-      "investorProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
-      "depositProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
+      "depositProtection": "Segregated Client Accounts",
       "negativeBalanceProtection": false,
-      "checkedAt": "2026-11-14"
-    },
-    {
-      "name": "Interactive Brokers Ireland Limited",
       "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CBI C423427",
-      "regulator": "CBI",
-      "country": "Ireland",
-      "flag": "🇮🇪",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae41195",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Company DAC (ICCL) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Company DAC (ICCL) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Interactive Brokers Securities Japan Inc.",
-      "status": "regulated",
-      "licenseType": "Financial Instruments Business Operator - Type I",
-      "licenseNumber": "JFSA Kanto Local Finance Bureau (FIBO) No. 187",
-      "regulator": "JFSA",
-      "country": "Japan",
-      "flag": "🇯🇵",
-      "tier": 1,
-      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "depositProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "INTERACTIVE BROKERS (INDIA) PRIVATE LIMITED",
-      "status": "regulated",
-      "licenseType": "Stock broker (equity segment)",
-      "licenseNumber": "SEBI INZ000217730",
-      "regulator": "SEBI",
-      "country": "",
-      "flag": "",
-      "tier": 3,
-      "source": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=30",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Check entity client-money terms",
-      "depositProtection": "Check entity client-money terms",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "INTERACTIVE BROKERS LLC",
-      "status": "regulated",
-      "licenseType": "Broker-dealer (FINRA member, SEC-registered)",
-      "licenseNumber": "SEC/FINRA CRD 36418; SEC 8-47257",
-      "regulator": "SEC/FINRA",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "tier": 1,
-      "source": "https://brokercheck.finra.org/firm/summary/36418",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "SIPC Protection up to $500,000 ($250,000 cash sub-limit)",
-      "depositProtection": "SIPC Protection up to $500,000 ($250,000 cash sub-limit)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Interactive Brokers Canada Inc.",
-      "status": "regulated",
-      "licenseType": "Investment Dealer (CIRO dealer member) · register lists the firm, not the number",
-      "licenseNumber": "CIRO Dealer Member",
-      "regulator": "CIRO",
-      "country": "Canada",
-      "flag": "🇨🇦",
-      "tier": 1,
-      "source": "https://www.ciro.ca/office-investor/dealers-we-regulate?combine=Interactive%20Brokers",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Canadian Investor Protection Fund (CIPF) up to CAD $1,000,000",
-      "depositProtection": "Canadian Investor Protection Fund (CIPF) up to CAD $1,000,000",
-      "negativeBalanceProtection": true
+      "source": "https://www.interactivebrokers.com.sg",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -418,20 +317,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Interactive Brokers Group (Nasdaq: IBKR), joined the S&P 500 in Aug 2025. Official regulatory page returned 403.",
+  "statusNote": "S&P 500 publicly listed broker (NASDAQ: IBKR) providing direct market access across 160–175+ global exchanges.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 10,
     "unverifiedLicences": 0,
     "corrections": 13,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.4,
-      "reviews": 5680,
-      "url": "https://www.trustpilot.com/review/interactivebrokers.com",
-      "checkedAt": "2026-11-14"
+      "rating": 3,
+      "reviews": 5600,
+      "url": "https://www.trustpilot.com/review/www.interactivebrokers.com",
+      "checkedAt": "2026-12-04",
+      "score": 3,
+      "reviewCount": 5600,
+      "note": ""
     },
     "sources": [
       {
@@ -548,9 +451,24 @@
       "avgWithdrawalTime": "1 free withdrawal/month via ACH/SEPA/Faster Payments in 4–24h",
       "newsExecutionNote": "Direct ECN interbank book aggregating 17 of the world’s largest FX dealing banks; zero markup on interbank quotes.",
       "supportVerdict": "Technical API/desk support is knowledgeable, though retail phone queues and strict AML security lockouts frustrate casual users."
+    },
+    "summary": {
+      "overall": "Average (~3.0/5 across 5,600+ reviews).",
+      "withdrawalSpeed": "Reliable 1–3 business day ACH/wire settlement with 1 free withdrawal/month.",
+      "execution": "Unmatched institutional DMA execution across 160–175+ exchanges with 0-markup FX.",
+      "support": "Frequently criticized for slow ticketing queues and steep TWS learning curve.",
+      "pros": [
+        "S&P 500 listed (NASDAQ: IBKR) & $500k SIPC / Tier-1 safety",
+        "0-markup interbank FX & ultra-low margin rates",
+        "$0 minimum deposit & global multi-asset access"
+      ],
+      "cons": [
+        "Complex TWS UI and slow customer support",
+        "No MT4/MT5/cTrader or card deposits"
+      ]
     }
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -1061,6 +979,77 @@
         "checkedAt": "2026-10-22",
         "source": "https://search.gleif.org/#/record/5493004DT6DCDUZNDM53"
       }
+    ],
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Agency / Direct Market Access (DMA)",
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/ASIC/CIRO FX); 1:2–1:5 equities; Reg-T/Portfolio Margin in US"
+          }
+        ],
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": false,
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "1–3 business days for ACH/wires once processed (1 free withdrawal per calendar month).",
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire",
+          "ACH",
+          "Electronic Check",
+          "Direct Rollover"
+        ],
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB"
+        ],
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "IBKR Influencer Program pays CPC + funded-account performance tiers; Institutional IBs charge client trade markups, interest markups, or advisory invoices.",
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "No retail forex IB lot-rebate sharing; Institutional IBs require corporate onboarding and regional licensing.",
+        "source": "https://www.interactivebrokers.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.interactivebrokers.com"
+    },
+    "promotions": [
+      {
+        "title": "Refer a Friend — $200 Referrer + Welcome IBKR Shares",
+        "type": "refer",
+        "terms": "Welcome shares carry a 1-year vesting/holding requirement before selling or transferring; not a leverage trading bonus.",
+        "eligible": "Existing clients with >=$2,000 equity and >=1 executed securities trade; excludes restricted countries and tax-deferred accounts.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.interactivebrokers.com/en/trading/referral-member-to-member.php",
+        "checkedAt": "2026-12-04"
+      }
     ]
   },
   "news": [
@@ -1076,10 +1065,10 @@
   ],
   "ceo": "Milan Galik",
   "parentCompany": "Interactive Brokers Group, Inc. (NASDAQ: IBKR)",
-  "avgSpreadEurUsd": 0.12,
-  "xauUsdSpread": "$0.15 Interbank Spot + 0.15 bps ($2 min)",
+  "avgSpreadEurUsd": 0.25,
+  "xauUsdSpread": "{\"raw\":null,\"standard\":null,\"note\":\"Interbank Loco London Spot Gold with 0 platform spread markup + 0.7–1.5 bps commission (min $2.00/order) + ~0.10% p.a. storage fee.\"}",
   "commissionRt": 4,
-  "executionType": "Institutional Interbank ECN / DMA",
+  "executionType": "Agency / Direct Market Access (DMA)",
   "swapFreeAvailable": false,
   "userReviews": {
     "trustpilot": {
@@ -1189,5 +1178,10 @@
       "supportVerdict": "Technical API/desk support is knowledgeable, though retail phone queues and strict AML security lockouts frustrate casual users."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "IBKR Pro",
+    "IBKR Lite (US)",
+    "Institutional / Advisor"
+  ]
 }

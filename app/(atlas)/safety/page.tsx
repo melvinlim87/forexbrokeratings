@@ -80,9 +80,9 @@ export default function SafetyPage() {
       <div className="relative z-10 mx-auto max-w-[1100px] px-4 pb-24 pt-8 md:px-8">
         {/* The heading gets the full width so the fallback font (wider than Barlow Condensed) also fits on one line:
             otherwise it wraps until the web font loads and the page jumps (QA measured 0.176 CLS). */}
-        <header>
+        <header className="min-h-[136px]">
           <p className="text-[14px] text-atl-steel">Safety, checked {longDate(data.checkedAt)}</p>
-          <h1 className="mt-2 font-display text-[clamp(2.4rem,6vw,4rem)] font-semibold leading-[1.02] text-atl-ice">Why some brokers rate low</h1>
+          <h1 className="mt-2 font-display text-[clamp(2.2rem,5.2vw,3.8rem)] font-semibold leading-[1.04] text-atl-ice">Why some brokers rate low</h1>
           <p className="mt-4 max-w-3xl text-[17px] leading-relaxed text-[#B3C3D6]">
             We investigated {c.total} brokers with weak ratings or weak user reviews. Each verdict links to the regulator notice, register entry
             or review pattern behind it, so you can check our reasoning before you deposit anywhere.

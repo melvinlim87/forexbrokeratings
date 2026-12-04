@@ -112,7 +112,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.mexexchange.com",
+  "website": "https://mexexchange.com",
   "tradingConditions": {
     "minDeposit": 200,
     "maxLeverage": "400:1",
@@ -159,8 +159,8 @@
     "regulators": "ASIC"
   },
   "operationalStatus": "operating",
-  "statusNote": "MEX Exchange is the institutional ECN arm of MultiBank Group and was still issuing company announcements in August and September 2026.",
-  "lastVerified": "2026-11-14",
+  "statusNote": "Active institutional ECN / MultiBank Group division backed by ASIC AFSL 416279, though low Trustpilot score on the MEX Exchange profile and offshore routing practices warrant caution.",
+  "lastVerified": "2026-12-04",
   "userReviewsData": {
     "trustpilot": {
       "rating": 1.5,
@@ -458,5 +458,17 @@
       "Spreads, fees or hidden charges: 3 of 7 one- and two-star Trustpilot reviews (Feb 2022 – Apr 2025)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04"
+  },
+  "regulatoryWarnings": [
+    {
+      "issuer": "ASIC (Australia)",
+      "date": "2026-12-04",
+      "summary": "Institutional/Australian division of MultiBank Group; MEX Australia Pty Ltd holds active ASIC AFSL 416279 (ACN 155 084 058). International/high-leverage accounts may be routed to offshore MultiBank entities.",
+      "source": null
+    }
+  ]
 }

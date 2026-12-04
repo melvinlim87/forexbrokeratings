@@ -1,0 +1,65 @@
+{
+  "name": "Quotex",
+  "slug": "quotex",
+  "type": "broker",
+  "logo": "/logos/quotex.png",
+  "rating": 1,
+  "reviews": "Flagged Warning",
+  "minDeposit": null,
+  "platforms": [
+    "WebTrader"
+  ],
+  "accountTypes": [],
+  "regulations": [],
+  "entityRegulations": [],
+  "bestFor": "Avoid — active regulator warning",
+  "description": "qxbroker.com redirects 301 to quotex.com (HTTP 403 to bot GET); unregulated binary options broker subject to CONSOB blackout and multiple warnings.",
+  "spreads": "Unverified",
+  "leverage": "Unverified",
+  "website": "https://quotex.com",
+  "affiliateUrl": "https://quotex.com",
+  "operationalStatus": "flagged_scam",
+  "statusNote": "qxbroker.com redirects 301 to quotex.com (HTTP 403 to bot GET); unregulated binary options broker subject to CONSOB blackout and multiple warnings.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "flagged_scam",
+    "checkedAt": "2026-12-04"
+  },
+  "riskFlags": [
+    "CONSOB (Italy) / CNMV (Spain) / CMVM (Portugal) / SECP (Pakistan) warning"
+  ],
+  "regulatoryWarnings": [
+    {
+      "issuer": "CONSOB (Italy) / CNMV (Spain) / CMVM (Portugal) / SECP (Pakistan)",
+      "date": "2026-12-04",
+      "summary": "Unregulated offshore binary options platform (Awesomo Ltd / On Spot Group LLC). Blocked by CONSOB and formally warned by CNMV, CMVM, and SECP for offering unauthorized binary/digital options.",
+      "source": ""
+    }
+  ],
+  "pros": [],
+  "cons": [
+    "Unregulated offshore binary options platform (Awesomo Ltd / On Spot Group LLC). Blocked by CONSOB and formally warned by CNMV, CMVM, and SECP for offering unauthorized binary/digital options.",
+    "No verified investor compensation or segregated client money protection"
+  ],
+  "enrichment": {
+    "background": {
+      "founded": {
+        "value": "Unverified",
+        "source": "https://quotex.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "Unverified / Offshore",
+        "source": "https://quotex.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": null,
+      "notes": "Trustpilot flagged profile for removing fake reviews; heavy 1-star complaints cite pending withdrawals, frozen principal, and endless KYC loops.",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

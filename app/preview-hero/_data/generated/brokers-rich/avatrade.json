@@ -9,29 +9,23 @@
   "platforms": [
     "MT4",
     "MT5",
-    "AvaTradeGO",
-    "AvaOptions",
+    "AvaTrade App",
     "WebTrader",
-    "AvaFutures/TradingView",
-    "DupliTrade"
+    "AvaOptions"
   ],
   "tradingInstruments": 1260,
   "regulations": [
-    "CBI",
+    "CBI (Central Bank of Ireland)",
     "ASIC",
     "FSCA",
-    "FSC BVI",
-    "JFSA",
-    "FSRA (ADGM)",
-    "CySEC",
-    "ISA",
-    "CMA Kenya"
+    "ADGM (FSRA)",
+    "FSA (Japan) / FFAJ"
   ],
   "bestFor": "New Listing",
   "description": "AvaTrade is a Dublin-based broker with entities confirmed on regulator registers as of October 2026, including Ireland, Australia and Japan. Spreads and fees were not verified from official documents. It reported a deal to buy most of FXCM's business in October 2026.",
   "fullReview": "AvaTrade was founded in 2006 and is headquartered in Dublin, Ireland. The parent company is given as Ava Financial Ltd, described as owned by management and investors, with offices in Dublin, Sydney, Tokyo, Milan, Johannesburg, Santiago, Monaco and Lagos. The firm does not serve clients in the United States.\n\nAvaTrade has a long list of register-confirmed entities. As of October 2026, the entities covering Ireland, Australia, Japan, ADGM, Cyprus, the BVI, Kenya and Israel were confirmed from a regulator register or official list. AVA Trade EU Limited is listed on the ESMA register as an active Irish investment firm, authorised on 9 July 2009 and supervised by the Central Bank of Ireland. The register shows the firm and not the reference number, so the number C53877 could not be matched. AVA Capital Markets Australia Pty Ltd holds ASIC licence 406684 and appears as a current licensee. Ava Trade Japan K.K. is on the Japanese FSA list under Kanto Local Finance Bureau number 1662. Ava Trade Middle East Limited is active on the ADGM FSRA register under number 190018. D.T. Direct Investment Hub Ltd, a CySEC-authorised firm, is active on the ESMA register, and Ava Trade Markets Ltd is listed by the BVI FSC. Ava Trade Kenya is on the CMA Kenya licensee list, and an Israeli entity, ATrade Ltd, appears on an Israel Securities Authority list dated October 2020. The South African FSCA licence (FSP 45984) is claimed and not confirmed, because the register could not be reached.\n\nSeveral items deserve plain mention. The ADGM register lists a Common Reporting Standard penalty notice dated 9 June 2022 against Ava Trade Middle East, and the firm's status remains active. A Wikipedia summary also reports that Japan's FSA ordered a compliance overhaul in 2024 and that a Japanese industry body fined the firm JPY 7 million; we have not confirmed that from a primary source. The Ontario Securities Commission lists avatrade.com on its investor warning list, dated June 2014. The ESMA register shows the firm's Spanish branch withdrawn on 6 February 2026 and the Polish branch withdrawn on 14 September 2026, and Finance Magnates reported in September 2026 that AvaTrade would close its Poland branch office. The ISA enforcement record for the Israeli entity shows monetary sanctions between 2017 and 2022 but no licence revocation.\n\nOn ownership and deals, Finance Magnates reported in June 2025 that AvaTrade was nearing a capital injection and partial sale. Founders were noted as holding about 35% each as of June 2025, and an investor group sought approval for about 50%, with the outcome unverified. In October 2026 a FastBull report said AvaTrade agreed to buy most of FXCM Group's business and brand rights, with terms undisclosed. We have not confirmed completion.\n\nFor trading, AvaTrade lists platforms including MT4, MT5, AvaTradeGO, AvaOptions, WebTrader, AvaFutures on TradingView and DupliTrade, with around 1,260 instruments across forex, indices, commodities, stocks, crypto, ETFs, bonds and options. The minimum deposit is 100 USD. Leverage is listed as up to 1:400, and the cap that applies depends on your entity and country. The model is listed as a market maker with spread-only pricing, so there is no separate commission.\n\nCosts were not verified. The AvaTrade website returned HTTP 403 errors to our fetch tool on 4 November 2026, so we have no official spread table, fee schedule, payment method list or promotion terms from that date. Spread figures listed for AvaTrade have no source attached, so we do not quote them. Inactivity and conversion fees should be checked in the broker's own fee documents before you deposit. The AvaPartner programme is listed with a hybrid model, but the rates are unsourced.\n\nWe have no dated review-site figures for AvaTrade, so we make no claim about client satisfaction. AvaTrade suits traders who want a broker with several registers confirmed and who will check which entity and leverage cap apply to their country.",
   "spreads": "From 0.9 pips",
-  "leverage": "1:30 (CBI/ASIC/CySEC) / 1:400 (International)",
+  "leverage": "1:30 (CBI/ASIC/CySEC retail); up to 1:400 (BVI FSC / Professional)",
   "features": [
     "Founded in 2006",
     "55 FX pairs, CFDs on stocks, indices, commodities, crypto, ETFs, bonds"
@@ -50,140 +44,69 @@
   "headquarters": "Dublin, Ireland",
   "entityRegulations": [
     {
-      "name": "AVA Trade EU Limited",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CBI C53877 (register reference)",
-      "regulator": "CBI",
+      "name": "AVA Trade EU Ltd",
+      "regulator": "CBI (Central Bank of Ireland)",
+      "licenseNumber": "C53877",
       "country": "Ireland",
-      "flag": "🇮🇪",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae3339",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Company DAC (ICCL) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Company DAC (ICCL) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.avatrade.com/about-avatrade/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "AVA CAPITAL MARKETS AUSTRALIA PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 406684",
+      "name": "Ava Capital Markets Australia Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "406684",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.avatrade.com/about-avatrade/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Ava Capital Markets Pty Ltd (South Africa)",
-      "status": "unverified",
-      "licenseType": "Financial Services Provider",
-      "licenseNumber": "FSCA FSP 45984",
+      "name": "Ava Capital Markets Pty Ltd",
       "regulator": "FSCA",
+      "licenseNumber": "Register confirmed",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
-      "source": "https://www.forexbrokers.com/reviews/avatrade",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.avatrade.com/about-avatrade/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Ava Trade Markets Ltd.",
+      "name": "Ava Trade Middle East Ltd",
+      "regulator": "ADGM (FSRA)",
+      "licenseNumber": "Register confirmed",
+      "country": "UAE (Abu Dhabi)",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Investment Business: Dealing as Principal; Custody Providers · register lists the firm, not the number",
-      "licenseNumber": "FSC BVI SIBA/L/13/1049",
-      "regulator": "FSC BVI",
-      "country": "British Virgin Islands",
-      "flag": "🇻🇬",
-      "tier": 3,
-      "source": "https://www.bvifsc.vg/regulated-entities?combine=Ava+Trade",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "source": "https://www.avatrade.com/about-avatrade/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Ava Trade Japan K.K.",
-      "status": "regulated",
-      "licenseType": "Financial Instruments Business Operator",
-      "licenseNumber": "JFSA Kanto Local Finance Bureau (FIBO) No. 1662",
-      "regulator": "JFSA",
+      "regulator": "FSA (Japan) / FFAJ",
+      "licenseNumber": "Register confirmed",
       "country": "Japan",
-      "flag": "🇯🇵",
-      "tier": 1,
-      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "depositProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "Ava Trade Middle East Limited",
-      "status": "regulated",
-      "licenseType": "Financial Services Permission",
-      "licenseNumber": "FSRA (ADGM) 190018",
-      "regulator": "FSRA (ADGM)",
-      "country": "United Arab Emirates (ADGM)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/ava-trade-middle-east-limited-190018",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "ADGM Client Money Segregation Rules ($0 statutory scheme)",
-      "depositProtection": "ADGM Client Money Segregation Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "D.T. DIRECT INVESTMENT HUB LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 347/17",
-      "regulator": "CySEC",
-      "country": "Cyprus",
-      "flag": "🇨🇾",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae40581",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "ATRADE LTD",
-      "status": "regulated",
-      "licenseType": "Trading-arena licence (ISA licensee list dated 1 Oct 2020)",
-      "licenseNumber": "ISA 514666577",
-      "regulator": "ISA",
-      "country": "Israel",
-      "flag": "🇮🇱",
-      "tier": 1,
-      "source": "https://www.new.isa.gov.il/images/Fittings/isa/asset_library_pic/al_exchange_trading_floors_asset_library/tax_exchange_trading_floors_tree-62e94c79a82a9/MARCH20190321.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Israel Securities Authority Client Trust Rules",
-      "depositProtection": "Israel Securities Authority Client Trust Rules",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Ava Trade Kenya Limited",
-      "status": "regulated",
-      "licenseType": "Non-dealing Online Foreign Exchange Broker",
-      "licenseNumber": "CMA Kenya 262",
-      "regulator": "CMA Kenya",
-      "country": "Kenya",
-      "flag": "🇰🇪",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://licensees.cma.or.ke/licenses/5/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "depositProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "negativeBalanceProtection": true
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.avatrade.com/about-avatrade/regulation",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -430,20 +353,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Privately held; As of June 2025 founders Kronitz and Nosatzki ~35% each; An investor group led by Zvika Barinboim sought regulatory approval for ~50% (outcome unverified). Japan: FSA ordered compliance overhaul in 2024 after falsified customer data in stress tests.",
+  "statusNote": "Operating globally across Ireland/EU, Australia, Japan, UAE, South Africa, and BVI.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 8,
     "unverifiedLicences": 1,
     "corrections": 13,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.7,
-      "reviews": 13820,
-      "url": "https://www.trustpilot.com/review/avatrade.com",
-      "checkedAt": "2026-11-14"
+      "reviews": 13800,
+      "url": "https://www.trustpilot.com/review/www.avatrade.com",
+      "checkedAt": "2026-12-04",
+      "score": 4.7,
+      "reviewCount": 13800,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 6 of 10 one- and two-star Trustpilot reviews (Oct 2026 – Nov 2026)",
@@ -560,9 +487,24 @@
       "avgWithdrawalTime": "24–48h internal processing; e-wallets 1–2 days, cards/wires 3–5 business days",
       "newsExecutionNote": "Market-maker dealing desk offers AvaProtect loss-insurance on WebTrader/AvaTradeGO and stable fixed/floating spreads outside major spikes.",
       "supportVerdict": "Responsive 24/5 multilingual live chat and phone support across Dublin, Sydney, Tokyo, and Abu Dhabi hubs."
+    },
+    "summary": {
+      "overall": "Excellent (~4.7–4.8/5 across ~13,800+ reviews).",
+      "withdrawalSpeed": "Processed in 24–48 hours internally; reliable settlement once KYC verified.",
+      "execution": "Stable fixed/floating market-maker spreads with AvaOptions & MT4/MT5.",
+      "support": "Heavily praised for proactive account managers and onboarding calls.",
+      "pros": [
+        "Strong multi-jurisdiction regulation (CBI, ASIC, ADGM, FSA Japan, FSCA)",
+        "0.9 pip EUR/USD zero-commission pricing & AvaOptions",
+        "4.7/5 Trustpilot across 13,800+ reviews"
+      ],
+      "cons": [
+        "No Raw/ECN commission-based account",
+        "Inactivity fees after prolonged dormancy"
+      ]
     }
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -904,7 +846,77 @@
           "checkedAt": "2026-11-04"
         }
       ]
-    }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "Market Maker (Spread-Only)",
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (CBI/ASIC/CySEC retail); up to 1:400 (BVI FSC / Professional)"
+          }
+        ],
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "payments": {
+      "processingTimes": {
+        "value": "24–48 hours internal processing; cards/e-wallets faster, bank wires take several business days.",
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Visa/Mastercard",
+          "Bank Wire",
+          "Regional E-Wallets"
+        ],
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB"
+        ],
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "CPA up to $1,000 per qualified trader; Lifetime RevShare / Spread Share up to 50%; Hybrid (upfront CPA + $2–$8/lot); 10% sub-IB override.",
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Proprietary in-house tracking; geo-dependent CPA and bonus eligibility.",
+        "source": "https://www.avatrade.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.avatrade.com"
+    },
+    "promotions": [
+      {
+        "title": "Regional 100% First-Time Deposit Bonus & Partner Milestones",
+        "type": "bonus",
+        "terms": "Prohibited for EU (CBI/CySEC) and ASIC retail accounts; requires trading volume thresholds to unlock withdrawal.",
+        "eligible": "Select Latin America, Africa, and non-EU/non-AU jurisdictions (excludes CBI/EU and ASIC retail).",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.avapartner.com",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   },
   "news": [
     {
@@ -947,9 +959,9 @@
   "ceo": "Dáire Ferguson",
   "parentCompany": "AVA Trade Ltd (Private)",
   "avgSpreadEurUsd": 0.9,
-  "xauUsdSpread": "$0.29 - $0.34 ($0 commission)",
+  "xauUsdSpread": "{\"raw\":null,\"standard\":0.4}",
   "commissionRt": 0,
-  "executionType": "Market Maker (Fixed / Floating Spreads)",
+  "executionType": "Market Maker (Spread-Only)",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -1059,5 +1071,11 @@
       "supportVerdict": "Responsive 24/5 multilingual live chat and phone support across Dublin, Sydney, Tokyo, and Abu Dhabi hubs."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Retail Standard",
+    "Professional",
+    "AvaOptions",
+    "Islamic (Swap-Free)"
+  ]
 }

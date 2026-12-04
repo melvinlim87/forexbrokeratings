@@ -409,7 +409,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
-  "website": "https://www.tradersway.com",
+  "website": "https://www.tradersway.com/",
   "tradingConditions": {
     "minDeposit": 10,
     "maxLeverage": "Up to 1:1000",
@@ -442,22 +442,29 @@
       "kind": "unauthorised",
       "domain": "tradersway.com",
       "fromWarningList": true
+    },
+    {
+      "issuer": "Unregulated",
+      "date": "2026-12-04",
+      "summary": "Operated by TW Corp LLC (Anguilla), formerly linked to Dominica; holds no recognized financial licence.",
+      "source": null
     }
   ],
-  "statusNote": "Operating but UNREGULATED. Official site names TW Corp LLC (Anguilla company reg. A000001731), operating address in Valjevo, Serbia; No regulator named.",
+  "statusNote": "Live unregulated offshore broker (tradersway.com) with no regulatory oversight or investor compensation scheme.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 0,
     "unverifiedLicences": 1,
     "corrections": 4,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "quickStats": {
     "minDeposit": "$10",
     "platforms": "MT4 ECN, MT5 ECN, cTrader, MT4/MT5 Web, Mac, mobile",
     "leverage": "1:1000"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",

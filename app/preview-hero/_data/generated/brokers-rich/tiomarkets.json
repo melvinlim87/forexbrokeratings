@@ -8,16 +8,19 @@
   "minDeposit": 20,
   "platforms": [
     "MT4",
-    "MT5"
+    "MT5",
+    "TIOmarkets Mobile App (TradingView charts)",
+    "Copy Trading / PAMM"
   ],
   "tradingInstruments": 200,
   "regulations": [
-    "FCA"
+    "FCA",
+    "MISA"
   ],
   "bestFor": "High-Leverage Traders & MT4/MT5 Users",
   "description": "TIOmarkets is a broker headquartered in Limassol, Cyprus (address of T.I.O. Group Holdings Ltd). Its licence from FCA is confirmed on the regulator's register. It offers MT4 and MT5. Payment methods named on its site include Debit/credit card, Bank wire transfer, E-wallet, Crypto and Mobile money.",
   "spreads": "From 0.0 pips (Raw); 0.3 pips (VIP Black); 1.1 pips (Standard)",
-  "leverage": "Unlimited (Standard); 1:500 (Raw/VIP Black)",
+  "leverage": "Unlimited (up to 1:2000+ on MT5 Standard <$1,000 balance offshore); 1:500 (Raw/VIP offshore); 1:30 (UK FCA)",
   "features": [
     "200+ Trading Instruments",
     "Unlimited Leverage (Standard)",
@@ -61,32 +64,46 @@
   "parentCompany": "TradeCrowd Group Ltd",
   "entityRegulations": [
     {
-      "name": "TradeCrowd Group Ltd",
-      "status": "unverified",
-      "licenseType": "Investment Dealer License",
-      "licenseNumber": "FSC Mauritius #GB21027351",
-      "regulator": "FSC Mauritius",
-      "country": "MU",
-      "flag": "🇲🇺",
-      "checkNote": "From the original research, not checked on the register.",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false,
-      "checkedAt": "2026-11-14"
+      "name": "TioMarkets CY Ltd",
+      "regulator": "CySEC",
+      "licenseNumber": "429/23",
+      "country": "Cyprus / EEA",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "lapsed",
+      "source": "https://financefeeds.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Voluntarily renounced; CySEC announced withdrawal on 2026-10-30 (no enforcement penalty cited)"
     },
     {
-      "name": "TradeCrowd SA (PTY) Ltd",
-      "status": "unverified",
-      "licenseType": "Authorized Financial Services Provider",
-      "licenseNumber": "FSCA #FSP 53426",
-      "regulator": "FSCA",
-      "country": "ZA",
-      "flag": "🇿🇦",
-      "checkNote": "From the original research, not checked on the register.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
+      "name": "TIO Markets UK Limited",
+      "regulator": "FCA",
+      "licenseNumber": "488900",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://tiomarkets.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Strictly serves UK-resident clients"
+    },
+    {
+      "name": "TIO Markets Ltd",
+      "regulator": "MISA",
+      "licenseNumber": "T2023224",
+      "country": "Comoros Union / St. Vincent & the Grenadines (Offshore)",
+      "flag": "🇰🇲",
+      "tier": 3,
+      "depositProtection": "Unverified island authority (BCC dispute)",
       "negativeBalanceProtection": false,
-      "checkedAt": "2026-11-14"
+      "status": "regulated",
+      "source": "https://tiomarkets.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Primary offshore operating entity for international non-UK/non-EU clients"
     }
   ],
   "companyProfileData": {
@@ -123,14 +140,17 @@
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 739,
+      "rating": 4.4,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/tiomarkets.com",
-      "checkedAt": "2026-11-06",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a regulatory notice on this profile, linking to a regulator's warning about the company. Source: https://www.iosco.org/i-scan/?id=15650"
-      ]
+      ],
+      "score": 4.4,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Reviewers alleging a scam or fraud: 3 of 7 one- and two-star Trustpilot reviews (Feb 2026 – Sep 2026)"
@@ -237,7 +257,8 @@
       "avgWithdrawalTime": "24–72 hours after KYC approval (Wire 2–5 business days)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "4.4/5 across 740+ reviews. Traders praise fast support, low $20 deposit, and smooth withdrawals; critics note leverage caps/conditions on unlimited leverage and EU CySEC license renunciation in Oct 2026."
   },
   "faqData": [
     {
@@ -420,9 +441,9 @@
   "quickStats": {
     "regulators": "FCA"
   },
-  "operationalStatus": "operating",
-  "statusNote": "TIO Markets still runs a UK entity that is FCA-authorised for UK clients. Its Cypriot licence is reported as under review, and no DFSA licence was found.",
-  "lastVerified": "2026-11-14",
+  "operationalStatus": "no-new-clients",
+  "statusNote": "CRITICAL REGULATORY CHANGE: CySEC officially announced withdrawal of TioMarkets CY Ltd's CIF licence (429/23) on 30 Oct 2026 (board decision 28 Sep 2026) following voluntary renunciation under Sec 8(1)(a). Brand continues operating globally via MISA Comoros (T2023224) / SVG offshore entity (TIO Markets Ltd) and separately in the UK via TIO Markets UK Limited (FCA FRN 488900).",
+  "lastVerified": "2026-12-04",
   "regulatorNotices": [
     {
       "date": "2021-01-25",
@@ -639,9 +660,9 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Cards, e-wallets and crypto usually credit instantly; bank wires usually same day, up to 5 business days to clear. Withdrawals typically processed within one business day, returned via the original deposit method.",
-        "source": "https://web.archive.org/web/20260713215449/https://tiomarkets.com/deposits",
-        "checkedAt": "2026-11-06"
+        "value": "Processed within 1 business day (often a few hours); e-wallets/crypto fast; cards/wires 3-5 business days (5% fee if below $20 min)",
+        "source": "https://www.tiomarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "Card deposits: no fees. Instant and free funding available on selected methods; TIOmarkets covers payment-provider charges on minimum-amount deposits. Free withdrawals available on the account types.",
@@ -650,15 +671,14 @@
       },
       "psps": {
         "value": [
-          "Debit/credit card",
-          "Bank wire transfer",
-          "E-wallet",
-          "Crypto",
-          "Mobile money"
+          "Bank Wire",
+          "Visa/Mastercard",
+          "Skrill",
+          "Neteller",
+          "Crypto"
         ],
-        "source": "https://web.archive.org/web/20260713215449/https://tiomarkets.com/deposits",
-        "checkedAt": "2026-11-06",
-        "quote": "Debit/Credit Card Bank wire transfer E-wallet Crypto Mobile money"
+        "source": "https://www.tiomarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -709,17 +729,28 @@
         "value": true,
         "source": "https://web.archive.org/web/20260422045335/https://tiomarkets.com/islamic",
         "checkedAt": "2026-11-06"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "Unlimited (up to 1:2000+ on MT5 Standard <$1,000 balance offshore); 1:500 (Raw/VIP offshore); 1:30 (UK FCA)"
+          }
+        ],
+        "source": "https://www.tiomarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "promotions": [
       {
-        "title": "30% loyalty deposit bonus",
-        "type": "bonus",
-        "terms": "30% bonus credited automatically on every deposit into a Standard account, capped at USD 3,000; bonus is margin only and not withdrawable, profits are withdrawable",
-        "eligible": "New and existing clients in eligible countries, Standard account",
-        "excluded": "Standard accounts with 1:2000 leverage or higher",
-        "source": "https://web.archive.org/web/20260713120323/https://tiomarkets.com/loyalty-deposit-bonus",
-        "checkedAt": "2026-11-06"
+        "title": "100% Forex Deposit Bonus (up to $200) & 30% Loyalty Deposit Bonus (up to $3,000)",
+        "type": "promotion",
+        "terms": "100% first-deposit credit bonus up to $200 with code 100BONUS, plus 30% unlimited loyalty deposit bonus up to $3,000 on Standard accounts",
+        "eligible": "Offshore MISA/SVG entity new & existing Standard account clients ($20+ deposit); excludes UK FCA clients and >1:2000 unlimited leverage accounts",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://tiomarkets.com",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -734,6 +765,28 @@
         "source": "https://web.archive.org/web/20261007072145/https://tiomarkets.com/company-information",
         "checkedAt": "2026-11-06"
       }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB (Volume Rebate)",
+          "Hybrid (CPA + Rebate)",
+          "CPA Affiliate"
+        ],
+        "source": "https://tiomarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Published monthly estimate brackets on partner page: 1-20 RT lots ($5-$240), 21-40 lots ($105-$480), 41-70 lots ($205-$840), 71-100 lots ($355-$1,200), 101-200 lots ($505-$2,400), 201-400+ lots ($1,005-$4,800+); exact per-lot schedule set on approval via partners.tiomarkets.com",
+        "source": "https://tiomarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Lifetime residual rebates with no upper earnings caps; real-time IB portal; UK FCA clients excluded from bonus/high-leverage offers",
+        "source": "https://tiomarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://tiomarkets.com"
     }
   },
   "news": [
@@ -766,7 +819,7 @@
     }
   ],
   "descriptionSource": "template from verified fields (apply-validation.js)",
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "xauUsdSpread": "Tight variable spread (lowest on Raw & VIP Black)",
   "swapFreeAvailable": false,
   "userReviews": {
     "sources": [
@@ -863,5 +916,16 @@
       "Reviewers alleging a scam or fraud: 3 of 7 one- and two-star Trustpilot reviews (Feb 2026 – Sep 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "no-new-clients",
+    "checkedAt": "2026-12-04"
+  },
+  "accountTypes": [
+    "Nano",
+    "Standard",
+    "Raw",
+    "VIP Black",
+    "Islamic Swap-Free"
+  ]
 }

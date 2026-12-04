@@ -11,6 +11,7 @@
  */
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowUp, X } from 'lucide-react';
 import { useBrokerAuth } from '@/lib/auth-context';
@@ -71,15 +72,35 @@ function Rich({ text }: { text: string }) {
 function hours(s?: number) { if (!s) return ''; const h = Math.floor(s / 3600); const m = Math.round((s % 3600) / 60); return h ? `${h}h ${m}m` : `${m}m`; }
 
 export default function AtlasChat() {
+  const pathname = usePathname();
   const { isAuthenticated, openAuthModal, authHeaders, user } = useBrokerAuth();
   const [open, setOpen] = useState(false);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [q, setQ] = useState('');
   const [busy, setBusy] = useState(false);
   const [quota, setQuota] = useState<Quota | null>(null);
+  const [heroClear, setHeroClear] = useState(true);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
   const engine = useRef<{ idx: Awaited<ReturnType<typeof loadAtlasIndex>>; aliases: ReturnType<typeof buildAliases> } | null>(null);
+
+  // On mobile (<640px), defer the floating orb until scrolled past the top fold so it never overlaps hero controls or card scores.
+  useEffect(() => {
+    const sync = () => {
+      if (window.innerWidth >= 640) {
+        setHeroClear(true);
+      } else {
+        setHeroClear(window.scrollY > (pathname === '/' ? 320 : 220));
+      }
+    };
+    sync();
+    window.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', sync);
+      window.removeEventListener('resize', sync);
+    };
+  }, [pathname]);
 
   useEffect(() => { try { const s = sessionStorage.getItem(STORE); if (s) setMsgs(JSON.parse(s)); } catch { /* ignore */ } }, []);
   useEffect(() => { try { sessionStorage.setItem(STORE, JSON.stringify(msgs.slice(-20))); } catch { /* ignore */ } }, [msgs]);
@@ -173,8 +194,8 @@ export default function AtlasChat() {
 
   return (
     <>
-      {!open && (
-        <button type="button" onClick={() => setOpen(true)} className="fixed bottom-4 right-4 z-[150] flex h-12 items-center justify-center gap-2 rounded-full border border-atl-arc/50 bg-[#050B14]/95 w-12 sm:w-auto sm:justify-start sm:pl-2 sm:pr-4 font-atlas text-[14.5px] font-semibold text-atl-ice shadow-[0_18px_50px_-20px_rgba(100,200,255,0.6)] backdrop-blur transition-colors hover:border-atl-arc md:bottom-6 md:right-6" aria-label="Open Atlas AI">
+      {!open && heroClear && (
+        <button type="button" onClick={() => setOpen(true)} className="fixed bottom-4 right-4 z-[150] flex h-12 items-center justify-center gap-2 rounded-full border border-atl-arc/50 bg-[#050B14]/95 w-12 sm:w-auto sm:justify-start sm:pl-2 sm:pr-4 font-atlas text-[14.5px] font-semibold text-atl-ice shadow-[0_18px_50px_-20px_rgba(100,200,255,0.6)] backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:border-atl-arc md:bottom-6 md:right-6" aria-label="Open Atlas AI">
           <svg viewBox="0 0 32 32" className="h-8 w-8" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#64C8FF" strokeOpacity=".45" /><circle cx="16" cy="16" r="8.5" fill="none" stroke="#64C8FF" strokeDasharray="3 2.4" /><circle cx="16" cy="16" r="3.2" fill="#EAF4FF" /></svg>
           <span className="hidden sm:inline">Ask Atlas AI</span>
         </button>

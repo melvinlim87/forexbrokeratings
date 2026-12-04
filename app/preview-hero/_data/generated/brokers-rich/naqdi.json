@@ -1,0 +1,189 @@
+{
+  "name": "Naqdi",
+  "slug": "naqdi",
+  "type": "broker",
+  "logo": "/logos/naqdi.png",
+  "rating": 7.3,
+  "reviews": "30+",
+  "minDeposit": 0,
+  "platforms": [
+    "MT5"
+  ],
+  "accountTypes": [
+    "Standard",
+    "Premier",
+    "Elite"
+  ],
+  "regulations": [
+    "SCA (UAE)",
+    "FSCA"
+  ],
+  "entityRegulations": [
+    {
+      "name": "Naqdi Securities and Currencies Brokers LLC",
+      "regulator": "SCA (UAE)",
+      "licenseNumber": "20200000150",
+      "country": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "tier": 2,
+      "status": "regulated",
+      "depositProtection": "Segregated Client Accounts (UAE Onshore)",
+      "negativeBalanceProtection": true,
+      "source": "https://naqdi.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "Category 5 (Arrangement and Advice)"
+    },
+    {
+      "name": "Naqdi Group (PTY) LTD",
+      "regulator": "FSCA",
+      "licenseNumber": "51598",
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "status": "regulated",
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "source": "https://naqdi.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "FSP"
+    }
+  ],
+  "bestFor": "Traders evaluating newly SCA (UAE) licensed 2024 entrant with MT5",
+  "description": "Naqdi is a 2024 newly licensed retail FX/CFD broker (SCA (UAE), FSCA) operating on https://naqdi.com.",
+  "spreads": "From 0.0 pips (Elite) / 0.8–0.9 pips (Premier) / 1.4 pips (Standard)",
+  "leverage": "Up to 1:500",
+  "avgSpreadEurUsd": 0,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://naqdi.com",
+  "affiliateUrl": "https://naqdi.com",
+  "founded": "2020",
+  "newLicenceYear": "2024",
+  "headquarters": "United Arab Emirates",
+  "operationalStatus": "operating",
+  "statusNote": "Licensed in 2024 under SCA (UAE), FSCA.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 2
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2024 Licence (SCA (UAE))",
+    "MT5",
+    "Min. Deposit $0"
+  ],
+  "pros": [
+    "Newly licensed in 2024 (SCA (UAE), FSCA)",
+    "Supports MT5",
+    "Accessible $0 minimum entry"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5"
+        ],
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "Standard",
+          "Premier",
+          "Elite"
+        ],
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "minDeposit": {
+        "value": "$0",
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Cards"
+        ],
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "0 pips",
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "$0 (Standard/Premier); $2.5–$5.00 per side per lot (Elite)",
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "Up to 1:500"
+          }
+        ],
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://naqdi.com/partnership/introducing-broker",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "IB program offering up to 55%–60% revenue share/rebates (terms at naqdi.com/legal/ib-terms-and-conditions)",
+        "source": "https://naqdi.com/partnership/introducing-broker",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://naqdi.com/partnership/introducing-broker",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://naqdi.com/partnership/introducing-broker"
+    },
+    "background": {
+      "founded": {
+        "value": "2020",
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "United Arab Emirates",
+        "source": "https://naqdi.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 2,
+      "reviews": null,
+      "notes": "Low Trustpilot score (~2.0/5) with user complaints citing withdrawal delays and deposit credit issues",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

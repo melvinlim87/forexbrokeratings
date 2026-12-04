@@ -101,7 +101,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "unverified_2026_10",
-  "website": "https://www.superforex.com",
+  "website": "https://www.superfin.global/",
   "tradingConditions": {
     "minDeposit": 1,
     "maxLeverage": "2000:1",
@@ -145,9 +145,9 @@
     "customerService": 4.3
   },
   "quickStats": {},
-  "operationalStatus": "unknown",
-  "statusNote": "Superforex.com is reported offline and its Belize licence has reportedly been revoked, but no closure notice from the company or the regulator was found.",
-  "lastVerified": "2026-11-14",
+  "operationalStatus": "rebranded",
+  "statusNote": "Legacy domain superforex.com is NXDOMAIN; superforex.global redirects to superfin.global (SuperFin Corp). Effectively unregulated offshore with poor withdrawal track record.",
+  "lastVerified": "2026-12-04",
   "regulatoryWarnings": [
     {
       "date": "2024-06-05",
@@ -157,6 +157,12 @@
       "kind": "unauthorised",
       "domain": "superforex.com",
       "fromWarningList": true
+    },
+    {
+      "issuer": "FSC Belize / Financial Commission",
+      "date": "2026-12-04",
+      "summary": "Operated by SuperFin Corp; historical Belize IFSC/FSC licence is widely reported as revoked or inactive, and The Financial Commission previously issued an advisory warning regarding SuperForex practices.",
+      "source": null
     }
   ],
   "userReviewsData": {
@@ -287,7 +293,29 @@
         "source": "https://www.cnmv.es/Portal/ResultadoBusqueda.aspx?tipo=1&nombre=superforex.com/es",
         "checkedAt": "2026-10-16"
       }
-    ]
+    ],
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Revenue share",
+          "Rebate"
+        ],
+        "source": "https://www.superforex.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Up to 75% of spread (approx. up to USD 25 per standard lot on major pairs depending on account type)",
+        "source": "https://www.superforex.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Commission credited on referred active traders' closed trades; rates depend on account type and traded instrument.",
+        "source": "https://www.superforex.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.superforex.com"
+    }
   },
   "cautions": [
     {
@@ -413,5 +441,9 @@
       "Unhelpful or unresponsive support: 22 of 47 one- and two-star Trustpilot reviews (Mar 2024 – Jun 2025)"
     ],
     "checkedAt": "2026-11-14"
+  },
+  "verification": {
+    "status": "rebranded",
+    "checkedAt": "2026-12-04"
   }
 }

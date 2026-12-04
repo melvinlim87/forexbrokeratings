@@ -123,7 +123,7 @@
   },
   "lastAudited": "2026-11-14T00:00:00.000Z",
   "auditStatus": "verified_2026_10",
-  "website": "https://www.trive.com",
+  "website": "https://www.trive.com/",
   "tradingConditions": {
     "minDeposit": 100,
     "maxLeverage": "30:1",
@@ -168,9 +168,9 @@
   "quickStats": {
     "regulators": "MFSA, FSC Mauritius"
   },
-  "operationalStatus": "operating",
-  "statusNote": "Trive is a live multi-asset CFD and investing platform whose main licensed entity is Trive Financial Services Europe Ltd (MFSA), with a Mauritius group entity also named.",
-  "lastVerified": "2026-11-14",
+  "operationalStatus": "suspended",
+  "statusNote": "Global site trive.com remains online, but EU entity Trive Financial Services Europe Ltd is under severe MFSA intervention: client transactions frozen since 24 Sep 2026 and Grant Thornton appointed Competent Person on 7 Oct 2026 following mass executive resignations.",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -454,5 +454,17 @@
     },
     "commonComplaints": [],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "verification": {
+    "status": "suspended",
+    "checkedAt": "2026-12-04"
+  },
+  "regulatoryWarnings": [
+    {
+      "issuer": "MFSA (Malta)",
+      "date": "2026-10-07",
+      "summary": "MFSA imposed directives on Trive Financial Services Europe Ltd effective 1 Sep 2026 (halting new client onboarding), froze all incoming and outgoing client account transactions on 24 Sep 2026 due to asset-safeguarding concerns, appointed Grant Thornton as Competent Person on 7 Oct 2026 for 1 year to take control of assets/operations, and banned controlling shareholder Kasim Garipoglu for 10 years (following a UK FCA ban).",
+      "source": "https://www.mfsa.mt/publication/regulatory-action-against-trive-financial-services-europe-limited-the-company/"
+    }
+  ]
 }

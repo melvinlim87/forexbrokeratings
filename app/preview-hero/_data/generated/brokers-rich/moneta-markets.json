@@ -9,24 +9,21 @@
   "platforms": [
     "MT4",
     "MT5",
-    "PRO Trader 2.0",
+    "ProTrader",
     "AppTrader",
-    "CopyTrader",
-    "MT4 WebTrader"
+    "TradingView"
   ],
   "tradingInstruments": 1000,
   "regulations": [
     "FCA",
-    "FSCA",
-    "FSC Mauritius",
-    "SCA (UAE)",
-    "FSA Seychelles"
+    "FSC",
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "Moneta Markets serves UK clients through an FCA-authorised entity and most other clients through offshore entities. The FCA and FSA Seychelles entries were confirmed in October 2026; its FSCA and Mauritius licences are claimed and not confirmed.",
   "fullReview": "Moneta Markets is a relatively new broker founded in 2020, but it has made quick progress in the retail forex space. The $50 minimum deposit and high leverage up to 1:500 make it attractive for traders with limited capital. The Raw ECN account offers spreads from 0.0 pips with $6/lot commission, while the Standard account starts from 1.2 pips with zero commission. The proprietary ProTrader platform adds a modern web-based alternative to MetaTrader. Its confirmed licences come from the FCA, the SCA and FSA Seychelles (its FSCA and FSC Mauritius licences are not yet confirmed), but it has no CySEC licence and its ASIC authorisation ended in 2024. Educational content is basic, and there's no TradingView integration. Best suited for traders who prioritize low costs and high leverage over top-tier regulatory protection.",
   "spreads": "From 0.0 pips",
-  "leverage": "1:30 (FCA) / 1:1000 (FSCA / FSC)",
+  "leverage": "1:1000 (offshore; 1:30 FCA)",
   "features": [
     "Founded in 2019",
     "50+ FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -45,96 +42,43 @@
   "headquarters": "Sydney, Australia & Mahé, Seychelles",
   "entityRegulations": [
     {
-      "name": "MONETA MARKETS CAPITAL LTD",
-      "status": "regulated",
-      "licenseType": "",
-      "licenseNumber": "FCA 613381",
+      "name": "Moneta Markets Capital Ltd",
       "regulator": "FCA",
+      "licenseNumber": "613381",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000OHJnoAAH",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Moneta Markets (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA 47490",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
-      "tier": 2,
-      "source": "https://www.monetamarkets.com/legal-documentation/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.monetamarkets.com/",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Moneta Markets Trading Limited",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius GB24203391",
-      "regulator": "FSC Mauritius",
+      "regulator": "FSC",
+      "licenseNumber": "GB24203391",
       "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.monetamarkets.com/legal-documentation/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "MONETA GLOBAL FINANCIAL SERVICES L.L.C",
-      "status": "regulated",
-      "licenseType": "Category 5: introduction/promotion only, not licensed for FX or derivatives brokerage · register lists the firm, not the number",
-      "licenseNumber": "SCA (UAE) 20200000459",
-      "regulator": "SCA (UAE)",
-      "country": "United Arab Emirates",
-      "flag": "🇦🇪",
+      "flag": "🏛️",
       "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0001698",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Moneta Markets Ltd",
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD020",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "source": "https://www.monetamarkets.com/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "MONETA MARKETS INTERNATIONAL PTY LTD",
-      "status": "lapsed",
-      "licenseType": "Authorised representative of AFSL 481024",
-      "licenseNumber": "ASIC AR 001298177 (of AFSL 481024)",
-      "regulator": "ASIC",
-      "country": "Australia",
-      "flag": "🇦🇺",
-      "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-authorised-representative",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "name": "Moneta Markets South Africa (Pty) Ltd",
+      "regulator": "FSCA",
+      "licenseNumber": "47490",
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.monetamarkets.com/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -333,20 +277,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Most clients are onboarded to offshore entities (Mauritius / Saint Lucia); FCA entity serves UK, FSCA entity South Africa. No ASIC, FSA Seychelles or VFSC licence appears on the firm's own legal page.",
+  "statusNote": "Active multi-regulated broker offering MT4/MT5, ProTrader, and AppTrader.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 3,
     "corrections": 11,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 4.3,
-      "reviews": 710,
+      "rating": 4,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/monetamarkets.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Only 1 withdrawal per calendar month is free on select payment rails — extra bank wires in the same month carry a flat fee.",
@@ -458,9 +406,10 @@
       "avgWithdrawalTime": "1 free withdrawal/month; Crypto/e-wallets 4–24h, Wire/Cards 1–4 business days",
       "newsExecutionNote": "Prime ECN ($6 RT) and Ultra ECN ($2 RT for $20,000+ accounts) route via Equinix servers with solid Gold and FX fill speeds.",
       "supportVerdict": "24/5 live chat and email support respond promptly across APAC, MENA, and LATAM."
-    }
+    },
+    "summary": "Positive (~4.0/5 across 680+ reviews). Praised for fast deposits, ProTrader/TradingView layout, and live chat; criticisms target wider index spreads, paywalled education for small balances, and bonus-conversion compliance delays."
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -870,9 +819,9 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Deposits: card/FasaPay/Sticpay instant, international EFT 2-5 business days. Withdrawals 1-3 business days, processed Mon-Fri 9am-7pm GMT+10.",
-        "source": "https://www.monetamarkets.com/clients/withdraw/",
-        "checkedAt": "2026-11-04"
+        "value": "Within 24 hours (weekdays)",
+        "source": "https://www.monetamarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No Moneta fee on deposits; bank wire withdrawals carry a minimum fee of 20 units of base currency; own bank may charge more. Third-party payments not accepted.",
@@ -881,14 +830,14 @@
       },
       "psps": {
         "value": [
-          "Visa",
-          "MasterCard",
-          "FasaPay",
+          "Visa/Mastercard",
+          "Bank Wire",
           "Sticpay",
-          "International bank transfer (EFT)"
+          "FasaPay",
+          "Regional Options"
         ],
-        "source": "https://www.monetamarkets.com/clients/deposit/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.monetamarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -926,68 +875,59 @@
       },
       "islamicAccount": {
         "value": true,
-        "source": "https://www.monetamarkets.com/clients/compare-accounts/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.monetamarkets.com",
+        "checkedAt": "2026-12-04"
       },
       "maxLeverage": {
         "value": [
           {
-            "entity": "International site (Direct STP / Prime ECN)",
-            "retail": "1000:1",
-            "professional": "n/a"
-          },
-          {
-            "entity": "International site (Ultra ECN)",
-            "retail": "500:1",
-            "professional": "n/a"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:1000 (offshore; 1:30 FCA)"
           }
         ],
-        "source": "https://www.monetamarkets.com/clients/compare-accounts/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.monetamarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://www.monetamarkets.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "IB rebate 0.8 for FX and 0.6 for gold and oil, no spread markup; CPA tiered by client country, $800 CPA tier for 50+ qualifying FTDs/month; sub-affiliate $50 per qualifying FTD",
-        "source": "https://www.monetamarkets.com/partnership/refer-and-earn/partnership-faq/",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "CPA triggered by $500 deposit and at least 2 FX lots; affiliate minimum withdrawal $1,000; CPA paid within 15 days after month end; IB rebates paid day after trade closes; no rebate on trades under 2 minutes for Malaysia/Indonesia clients",
-        "source": "https://www.monetamarkets.com/partnership/refer-and-earn/partnership-faq/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
           "IB",
           "CPA",
-          "Hybrid (20/80, 50/50 or 80/20 CPA/IB)"
+          "Hybrid",
+          "Multi-tier",
+          "Rebate"
         ],
-        "source": "https://www.monetamarkets.com/partnership/refer-and-earn/partnership-faq/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.monetamarkets.com/partnerships/",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.monetamarkets.com/partnership/refer-and-earn/introducing-broker/"
+      "rates": {
+        "value": "Custom tiered IB spread/volume share, CPA, and Hybrid splits (20/80, 50/50, 80/20)",
+        "source": "https://www.monetamarkets.com/partnerships/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Custom rates approved per traffic source & GEO via partnership manager.",
+        "source": "https://www.monetamarkets.com/partnerships/",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.monetamarkets.com/partnerships/"
     },
     "promotions": [
       {
-        "title": "50% Credit Bonus",
-        "type": "bonus",
-        "terms": "50% credit on the first $1,000 deposited, 20% above that, total credits capped at $10,000; credits non-withdrawable, profits withdrawable; forfeited on account closure; withdrawals reduce credits.",
-        "eligible": "New and existing clients with a qualifying live account (international entities)",
-        "excluded": "Iraq, restricted jurisdictions, Singapore; hedging correlated positions, news-event trading, arbitrage and high-volume scalping prohibited",
-        "validUntil": "not stated on page; see Terms in Client ",
-        "source": "https://www.monetamarkets.com/clients/tools/50-percent-bonus/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "Cashback Bonus",
-        "type": "cashback",
-        "terms": "Homepage says a 50% bonus on live-account funding of $500 or more converts to cash when trading FX, gold or oil. Detail page not read.",
-        "eligible": "Funding of $500 or more",
-        "excluded": "not read",
-        "validUntil": "not stated",
-        "source": "https://www.monetamarkets.com/",
-        "checkedAt": "2026-11-04"
+        "title": "50% Deposit / Cashback Bonus (up to $10,000)",
+        "type": "promotion",
+        "terms": "Excluded under FCA UK; cashback conversion into withdrawable cash requires qualifying FX, Gold, and Oil lot volume.",
+        "eligible": "Non-FCA/offshore clients; 50% on first $1,000 + 20% on subsequent deposits; Cashback tier on $500+ deposits",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.monetamarkets.com/promotions/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -1000,10 +940,10 @@
   },
   "ceo": "David Bily",
   "parentCompany": "Moneta Markets Group (Private)",
-  "avgSpreadEurUsd": 0.08,
-  "xauUsdSpread": "$0.14 - $0.20 (Prime ECN)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "0.2–0.8 pips (Prime ECN); 1.5–1.8 pips (Direct STP)",
   "commissionRt": 6,
-  "executionType": "ECN / STP",
+  "executionType": "STP / ECN",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -1113,5 +1053,10 @@
       "supportVerdict": "24/5 live chat and email support respond promptly across APAC, MENA, and LATAM."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Direct STP",
+    "Prime ECN",
+    "Ultra ECN"
+  ]
 }

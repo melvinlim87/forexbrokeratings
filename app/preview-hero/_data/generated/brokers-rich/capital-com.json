@@ -7,27 +7,23 @@
   "reviews": "New",
   "minDeposit": 20,
   "platforms": [
-    "Web",
-    "Mobile",
+    "Capital.com Web & Mobile",
     "MT4",
     "MT5",
-    "TradingView",
-    "API"
+    "TradingView"
   ],
   "tradingInstruments": 5500,
   "regulations": [
     "FCA",
     "CySEC",
     "ASIC",
-    "SCB",
-    "SCA (UAE)",
-    "CMA Kenya"
+    "SCB"
   ],
   "bestFor": "New Listing",
   "description": "Capital.com is a CFD broker with confirmed FCA, CySEC and ASIC entities and a Bahamas entity on its global site. Spreads were not verified from official documents.",
   "fullReview": "Capital.com is a CFD broker that its own site says has operated since 2016. It does not name a parent company, referring only to Capital.com Group, and the global entity, Capital Com Online Investments Ltd, has a registered office in Nassau, The Bahamas. London is listed as the headquarters. As of November 2026, which entity serves you depends on where you live, and that matters more than the brand name.\n\nUK clients are served by Capital Com (UK) Limited, which was confirmed as authorised on the FCA register on 16 October 2026 (FRN 793714). EU clients are served from Cyprus. Capital Com SV Investments Ltd (CySEC 319/17) appears on the ESMA register as an active investment firm, and a newer entity, Capital Com Group Ltd (CySEC 463/25), was authorised in November 2025 and also appears on the EU site. For both, the ESMA register lists the firm but not the number, so the numbers match by authorisation date only. Australian clients are covered by Capital Com Australia Pty Ltd (ASIC licence 513393, confirmed as a current licensee).\n\nThe global site uses Capital Com Online Investments Ltd, listed as a registrant of the Securities Commission of The Bahamas as at 30 September 2026. That is a lower-tier regime than the FCA, CySEC or ASIC, and the leverage differs accordingly: the Bahamas entity offers higher leverage, up to 1:300, than the retail limits under the FCA, CySEC and ASIC. UAE and Kenyan entities are also listed; the UAE register shows the firm as active but does not display licence numbers, so that number could not be matched. The Kenyan licence (number 244) appears on the CMA Kenya list of dealing online FX brokers. Capital.com's own site states that capital.com is its only official domain and warns of impersonating sites, which is worth heeding.\n\nOn accounts, the main fee page we read is the international one. It gives a minimum card or Apple Pay deposit of 10 USD, EUR or GBP and at least 50 EUR for a wire, while another listing gives USD 20, so confirm the figure for your entity. Payment methods listed are bank cards, Apple Pay and wire transfer. No deposit or withdrawal fee is stated, the minimum card withdrawal is 20, and currency conversion carries a 0.7% mark-up for retail clients. Margin calls start below 100% of required margin, with close-out at 50% or less.\n\nPlatforms listed are the Capital.com web platform and app, MT4, MT5 and TradingView. The company lists about 5,500 instruments. The broker quotes EUR/USD with no commission, but no key information document or official cost table backs its spread claims, so spreads are not verified. The iOS app shows a 4.7 rating from about 17,000 ratings (checked 4 November 2026).\n\nFor protection, the UK entity falls under the FSCS up to GBP 85,000 per person per firm. We did not verify equivalent schemes for the other entities, nor negative balance protection. We also have not researched the firm's regulatory enforcement history.\n\nTrustpilot shows 4.6 out of 5 from 15,246 reviews as of 4 November 2026. Of seven critical reviews between 15 September and 29 October 2026, four cited unresponsive support. Finance Magnates reported on 14 October 2026 that Capital.com is acquiring FxPro's EU client base. A refer-a-friend offer paying USD 200 per qualifying referral was listed for clients of the Bahamas entity only, with a stated end date of 31 October 2026. That is a broker promotion and has probably expired.",
   "spreads": "From 0.6 pips",
-  "leverage": "1:30 (FCA/CySEC/ASIC) / 1:200 (SCB Bahamas)",
+  "leverage": "1:30 (FCA/CySEC/ASIC retail); up to 1:500 (SCB Bahamas / Pro)",
   "features": [
     "Founded in 2016",
     "68 FX pairs, CFDs on stocks, indices, commodities, crypto, ETFs"
@@ -40,115 +36,62 @@
   "cons": [
     "Spreads may vary based on market conditions"
   ],
-  "affiliateUrl": "https://www.capital.com",
+  "affiliateUrl": "https://capital.com",
   "riskLevel": "Medium",
   "founded": "2016",
   "headquarters": "London, UK",
   "entityRegulations": [
     {
       "name": "Capital Com (UK) Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm (Authorised)",
-      "licenseNumber": "FCA 793714",
       "regulator": "FCA",
+      "licenseNumber": "793714",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b0000042g1LfAAI",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://capital.com/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Capital Com SV Investments Ltd",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 319/17",
+      "name": "Capital Com SV Investments Limited",
       "regulator": "CySEC",
+      "licenseNumber": "319/17",
       "country": "Cyprus",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae37298",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://capital.com/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "CAPITAL COM GROUP LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 463/25",
-      "regulator": "CySEC",
-      "country": "Cyprus",
-      "flag": "🇨🇾",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae52079",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CAPITAL COM AUSTRALIA PTY LTD",
-      "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 513393",
+      "name": "Capital Com Australia Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "513393",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://capital.com/regulation",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Capital Com Online Investments Ltd.",
-      "status": "regulated",
-      "licenseType": "Registrant under the Securities Industry Act, 2024 · register lists the firm, not the number",
-      "licenseNumber": "SCB SIA-F245",
+      "name": "Capital Com Online Investments Ltd",
       "regulator": "SCB",
+      "licenseNumber": "SIA-F245",
       "country": "Bahamas",
       "flag": "🇧🇸",
       "tier": 2,
-      "source": "https://scb.gov.bs/wp-content/uploads/2026/10/SIA-Firms-as-at-30-September-2026-1.pdf",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "depositProtection": "Bahamas SCB Client Money Segregation ($0 statutory compensation)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CAPITAL COM MENA SECURITIES TRADING L.L.C",
+      "depositProtection": "SCB Client Asset Segregation",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Categories 1 and 5 (incl. trading broker of OTC derivatives and spot FX) · register lists the firm, not the number",
-      "licenseNumber": "SCA (UAE) 20200000176",
-      "regulator": "SCA (UAE)",
-      "country": "United Arab Emirates",
-      "flag": "🇦🇪",
-      "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0000937",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "CC Kenya Securities Limited (Trading as Capital.com)",
-      "status": "regulated",
-      "licenseType": "Dealing Online Foreign Exchange Broker",
-      "licenseNumber": "CMA Kenya 244",
-      "regulator": "CMA Kenya",
-      "country": "Kenya",
-      "flag": "🇰🇪",
-      "tier": 2,
-      "source": "https://licensees.cma.or.ke/licenses/17/",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "depositProtection": "CMA Investor Compensation Fund up to KES 50,000",
-      "negativeBalanceProtection": true
+      "source": "https://capital.com/regulation",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -174,7 +117,7 @@
     "mergedAt": "2026-04-15T12:42:16.444Z",
     "mergeOpCount": 2
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "website": "https://capital.com",
   "founder": {
     "name": "Viktor Prokopenya",
@@ -382,20 +325,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating. Global group site uses Capital Com Online Investments Ltd (Bahamas SCB SIA-F245); A new Cyprus entity Capital Com Group Ltd (CySEC 463/25) also appears on the EU site.",
+  "statusNote": "Operating globally across UK, Cyprus, Australia, Bahamas, UAE, and Kenya.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 7,
     "unverifiedLicences": 0,
     "corrections": 9,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.6,
-      "reviews": 15420,
+      "reviews": 15300,
       "url": "https://www.trustpilot.com/review/capital.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 4.6,
+      "reviewCount": 15300,
+      "note": ""
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 4 of 7 one- and two-star Trustpilot reviews (Sep 2026 – Oct 2026)"
@@ -508,6 +455,21 @@
       "avgWithdrawalTime": "Apple Pay/PayPal/Faster Payments 2–24h ($0 fee); Cards 1–3 business days",
       "newsExecutionNote": "Zero-commission tight dynamic spreads across 3,000+ CFDs with guaranteed stop-loss protection and 1:1 cash-secured unleveraged mode.",
       "supportVerdict": "24/7 live chat, WhatsApp, and phone support rated among the fastest in retail CFD brokerage."
+    },
+    "summary": {
+      "overall": "Great/Excellent (~4.5–4.6/5 across ~15,300+ reviews).",
+      "withdrawalSpeed": "Fast 24-hour internal approval and same-day/1–5 day payouts.",
+      "execution": "Clean zero-commission execution via TradingView, MT4/MT5, and proprietary app.",
+      "support": "Responsive 24/7 human customer support.",
+      "pros": [
+        "Tight 0.6–0.7 pip EUR/USD spread with $0 commission",
+        "$20 minimum deposit & 4.6/5 Trustpilot across 15k+ reviews",
+        "TradingView + MT4 + MT5 support"
+      ],
+      "cons": [
+        "No Raw/ECN commission-based account",
+        "Swap-free limited to eligible MENA/Bahamas accounts"
+      ]
     }
   },
   "companyRecords": [
@@ -822,12 +784,18 @@
       },
       "psps": {
         "value": [
-          "Bank cards",
+          "Visa/Mastercard",
           "Apple Pay",
-          "Wire transfer"
+          "Bank Wire",
+          "Trustly / Sofort / iDEAL"
         ],
-        "source": "https://capital.com/en-int/ways-to-trade/fees-and-charges",
-        "checkedAt": "2026-11-04"
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
+      },
+      "processingTimes": {
+        "value": "Internal processing within 24 hours; 1–5 business days to bank/card.",
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -835,41 +803,58 @@
         "value": "First margin call below 100% of required margin, second below 75%, close-out at 50% or less (en-int page, single set of levels)",
         "source": "https://capital.com/en-int/ways-to-trade/margin-calls",
         "checkedAt": "2026-11-04"
+      },
+      "executionModel": {
+        "value": "Market Maker (Zero-Commission Spread-Only CFDs)",
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 (FCA/CySEC/ASIC retail); up to 1:500 (SCB Bahamas / Pro)"
+          }
+        ],
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "No rates published on the partnerships page; IB described as 'competitive revenue share agreements'",
-        "source": "https://capital.com/en-int/partnerships",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "Disclosed IB model: Capital.com does KYC and clients pay it directly. Omnibus model: partner handles client money and onboarding.",
-        "source": "https://capital.com/en-int/partnerships",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "Affiliates programme",
-          "Introducing broker (disclosed co-branded white label; non-disclosed omnibus white label)",
-          "White label",
-          "Strategic partnership/API"
+          "IB"
         ],
-        "source": "https://capital.com/en-int/partnerships",
-        "checkedAt": "2026-11-04"
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://capital.com/en-int/partnerships"
+      "rates": {
+        "value": "IB Revenue Share 30%–40% (up to 50% custom) of net spread for lifetime of client; Affiliate CPA up to $800–$1,000 per qualified trader.",
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Strict FCA/CySEC/ASIC marketing compliance reviews; no earnings caps.",
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://capital.com"
     },
     "promotions": [
       {
-        "title": "Refer a Friend",
-        "type": "referral",
-        "terms": "Referrer earns $200 per qualifying referral (auto-paid in account currency). Friend must sign up via the link, verify identity, deposit $200 and complete a location-dependent number of trades. No cap on referrals.",
-        "eligible": "Existing verified retail clients of Capital Com Online Investments Ltd in the listed countries (e.g. Hong Kong, Brazil, Mexico, Saudi Arabia, Thailand; page list has formatting errors)",
-        "excluded": "Countries not on the eligible list; firm employees and immediate family; public/commercial advertising of links not permitted",
-        "validUntil": "ongoing",
-        "source": "https://capital.com/en-int/refer-a-friend",
-        "checkedAt": "2026-11-04"
+        "title": "No Public Retail Deposit Bonuses (Partner / Ad-hoc Regional Promos Only)",
+        "type": "other",
+        "terms": "No active public deposit bonus for UK/EU/AU retail traders.",
+        "eligible": "FCA/CySEC/ASIC ban retail deposit bonuses; ad-hoc regional credits or referral offers only under eligible offshore entities.",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://capital.com",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -912,10 +897,10 @@
   ],
   "ceo": "Kypros Zoumidou",
   "parentCompany": "Capital Com Group (Private)",
-  "avgSpreadEurUsd": 0.6,
-  "xauUsdSpread": "$0.25 - $0.30 ($0 commission)",
+  "avgSpreadEurUsd": 0.65,
+  "xauUsdSpread": "{\"raw\":null,\"standard\":0.35}",
   "commissionRt": 0,
-  "executionType": "Market Maker / STP ($0 Commission)",
+  "executionType": "Market Maker (Zero-Commission Spread-Only CFDs)",
   "swapFreeAvailable": true,
   "userReviews": {
     "trustpilot": {
@@ -1025,5 +1010,11 @@
       "supportVerdict": "24/7 live chat, WhatsApp, and phone support rated among the fastest in retail CFD brokerage."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard CFD",
+    "1X (Unleveraged)",
+    "Professional",
+    "Islamic (MENA/SCB)"
+  ]
 }

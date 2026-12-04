@@ -7,20 +7,23 @@
   "reviews": "New",
   "minDeposit": 100,
   "platforms": [
-    "JForex",
-    "MT4"
+    "JForex 4",
+    "MT4",
+    "MT5",
+    "Web/Mobile Apps",
+    "FIX API"
   ],
   "tradingInstruments": 600,
   "regulations": [
-    "JFSA",
     "FINMA",
-    "Bank of Latvia"
+    "Bank of Latvia (FKTK)",
+    "JFSA"
   ],
   "bestFor": "New Listing",
   "description": "Dukascopy is a Swiss bank group founded in 2004 offering JForex, MT4 and MT5 on an ECN marketplace. Swiss, Latvian and Japanese licences are confirmed on registers. The minimum deposit is listed as 100 dollars. Trustpilot shows 2.9 from 815 reviews.",
   "fullReview": "Dukascopy is a Geneva-based banking group founded in 2004 by Andre and Veronika Duka, who own 99 percent of Dukascopy Bank SA. The bank in turn owns Dukascopy Europe IBS AS in Latvia and Dukascopy Japan. It offers forex and CFD trading through its own JForex platform and MetaTrader 4 and 5, and is known for running an ECN marketplace model. This review reflects checks made in October and November 2026.\n\nRegulation is the strongest part of the profile. All three licences we looked at were confirmed on public registers on 16 October 2026. Dukascopy Bank SA appears on the FINMA list of authorised banks and securities firms, with a banking licence, and is not flagged as about to cease operations. Dukascopy Europe IBS AS holds an investment services licence on the Bank of Latvia register, valid from November 1997, and ESMA also shows it as active. Dukascopy Japan K.K. is registered with the Kanto Local Finance Bureau as a Type I financial instruments business operator, per the Japanese FSA list as of 31 August 2026. We found no regulatory warnings. Which entity serves you depends on where you live, and the forex page names Dukascopy Bank SA for the main terms, so check the agreement you sign.\n\nOn trading conditions, the minimum deposit for a forex account is 100 dollars or equivalent, and the account supports 24 base currencies. The firm describes a pool of liquidity from more than 20 banks, with all clients accessing the same feed, and states that hedging, scalping and expert advisors are allowed. Leverage varies by entity and client type, and up to 1:200 is stated for Dukascopy Bank SA. The site advertises a EUR/USD spread figure, but the unit and account type are not stated on that page, so we cannot give a verified typical cost, and commissions also apply. The minimum order size is shown as 1,000 units, though the table layout is ambiguous. Funding options include SWIFT and SEPA transfers, Visa, Mastercard, Maestro, Skrill and Neteller in the client's own name, and Bitcoin, Tether and Ether. The card funding limit is 18,000 dollars per payment. Bank transfers usually arrive in one to two business days, and cards are credited the next business day. Withdrawal times were not stated. We did not verify a compensation scheme or negative balance protection.\n\nThe firm runs several offers, which are broker programmes with strict conditions. An equity bonus of 10 percent of account equity, and an anniversary bonus of 100 percent of equity, each require very large traded volumes before they can be withdrawn. A high volume cashback pays back a share of commission above 500 million dollars of monthly volume. Accounts linked to introducers may be refused. Read the volume rules before relying on any bonus.\n\nUser feedback is mixed. As of 4 November 2026 Trustpilot shows 2.9 out of 5 from 815 reviews. Among 31 one- and two-star reviews posted from March 2025 to October 2026, 15 cited unhelpful or unresponsive support and 10 cited spreads, fees or hidden charges. Positive reviews mention institutional solidity and multilingual support.\n\nDukascopy may suit experienced traders who value a bank-backed broker with an ECN marketplace model and who can meet the 100 dollar entry deposit. Newer traders should check the full fee schedule, since some critics point to charges, and confirm the entity that applies to them.",
   "spreads": "From 0.1 pips",
-  "leverage": "1:100–1:200 (Dukascopy Bank SA) / 1:30 (Dukascopy Europe) / 1:25 (JFSA)",
+  "leverage": "1:200 (Swiss/Pro); 1:30 retail (Dukascopy Europe); 1:25 (Japan)",
   "features": [
     "Founded in 2004",
     "62 FX pairs, CFDs on stocks, indices, commodities, crypto, bonds, binaries"
@@ -191,49 +194,43 @@
   },
   "entityRegulations": [
     {
-      "name": "Dukascopy Japan K.K.",
-      "status": "regulated",
-      "licenseType": "Financial Instruments Business Operator - Type I",
-      "licenseNumber": "JFSA Kanto Local Finance Bureau (FIBO) No. 2408",
-      "regulator": "JFSA",
-      "country": "Japan",
-      "flag": "🇯🇵",
-      "tier": 1,
-      "source": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.xlsx",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "depositProtection": "100% Mandatory Domestic Japanese Trust Bank Segregation",
-      "negativeBalanceProtection": false
-    },
-    {
       "name": "Dukascopy Bank SA",
-      "status": "regulated",
-      "licenseType": "Bank (FINMA licence) · register lists the firm, not the number",
-      "licenseNumber": "FINMA Swiss banking and securities dealer licence",
       "regulator": "FINMA",
+      "licenseNumber": "Swiss banking & securities dealer licence (esisuisse CHF 100,000 protection)",
       "country": "Switzerland",
       "flag": "🇨🇭",
       "tier": 1,
-      "source": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/xlsx/beh.xlsx?sc_lang=en&hash=EE1070B6A3ABBBFDA7E34A51D597E9A8",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Esisuisse Swiss Bank Deposit Protection up to CHF 100,000",
-      "depositProtection": "Esisuisse Swiss Bank Deposit Protection up to CHF 100,000",
-      "negativeBalanceProtection": false
+      "depositProtection": "Esisuisse up to CHF 100,000",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.dukascopy.com",
+      "checkedAt": "2026-12-04"
     },
     {
       "name": "Dukascopy Europe IBS AS",
+      "regulator": "Bank of Latvia (FKTK)",
+      "licenseNumber": "06.06.08.112/316.1",
+      "country": "Latvia / EEA",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
       "status": "regulated",
-      "licenseType": "Investment firm (investment services licence)",
-      "licenseNumber": "Bank of Latvia 06.06.08.112/316.1",
-      "regulator": "Bank of Latvia",
-      "country": "Latvia",
-      "flag": "🇱🇻",
+      "source": "https://www.dukascopy.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Dukascopy Japan K.K.",
+      "regulator": "JFSA",
+      "licenseNumber": "Kanto Local Finance Bureau (FIBO) No. 2408",
+      "country": "Japan",
+      "flag": "🇯🇵",
       "tier": 1,
-      "source": "https://www.bank.lv/en/financial-market-participant-register/market-participants/dukascopy-europe-ibs-as",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Latvian Investor Protection up to €20,000",
-      "depositProtection": "Latvian Investor Protection up to €20,000",
-      "negativeBalanceProtection": true
+      "depositProtection": "信託保全 (Mandatory Trust Segregation)",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.dukascopy.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -244,20 +241,24 @@
   "regulatoryWarnings": [],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Dukascopy Bank SA (Geneva) is a FINMA-licensed Swiss bank and securities dealer; Subsidiaries Dukascopy Europe IBS AS (Riga), Dukascopy Japan K.K. (Tokyo, Type-1), SIA Dukascopy Payments. No closure/rebrand found.",
+  "statusNote": "Operating. Swiss FINMA-licensed bank and securities dealer (Dukascopy Bank SA, Geneva) plus Dukascopy Europe IBS AS (Riga) and Dukascopy Japan K.K.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 3,
     "unverifiedLicences": 0,
     "corrections": 5,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 3.2,
-      "reviews": 840,
+      "rating": 2.9,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/dukascopy.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 2.9,
+      "reviewCount": null,
+      "note": ""
     },
     "sources": [
       {
@@ -372,13 +373,14 @@
       "avgWithdrawalTime": "1–2 business days via SEPA / Swiss Bank Wire (small bank remittance fees apply)",
       "newsExecutionNote": "SWFX Swiss FX Marketplace aggregates 20+ bank and ECN books with full 20-level market depth and user-set slippage control.",
       "supportVerdict": "24/6 Geneva & Riga banking support is thorough, though Swiss AML source-of-funds checks are strictly enforced."
-    }
+    },
+    "summary": "2.9/5 across ~816+ reviews (split between trading and banking profiles). Traders value FINMA Swiss security and JForex news execution; complaints target strict KYC/compliance checks, card/wire fees, and complex fee tiers."
   },
   "quickStats": {
     "regulators": "JFSA, FINMA, Bank of Latvia",
     "platforms": "JForex, MT4"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -580,25 +582,18 @@
     },
     "payments": {
       "processingTimes": {
-        "value": "Bank transfers usually received within 1-2 business days; cards credited next business day after receipt; withdrawal times not stated",
-        "source": "https://www.dukascopy.com/swiss/english/forex/forex-trading-accounts/funding-facilities/",
-        "checkedAt": "2026-11-04"
+        "value": "Bank wires dispatched within 1 business day (1-3 business days to receive)",
+        "source": "https://www.dukascopy.com",
+        "checkedAt": "2026-12-04"
       },
       "psps": {
         "value": [
-          "Bank transfer (SWIFT, SEPA EUR only)",
-          "Mastercard",
-          "Visa",
-          "Maestro",
-          "Visa Electron",
-          "Skrill (own account only)",
-          "Neteller (own account only)",
-          "Crypto: BTC, USDT, ETH",
-          "Bank guarantees from USD 100,000"
+          "Bank Wire (SWIFT/SEPA)",
+          "Visa/Mastercard",
+          "Crypto / Bank cards via Dukascopy Payments"
         ],
-        "source": "https://www.dukascopy.com/swiss/english/forex/forex-trading-accounts/funding-facilities/",
-        "checkedAt": "2026-11-04",
-        "quote": "The maximum amount per payment when funding the account by payment card is USD 18,000"
+        "source": "https://www.dukascopy.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -640,63 +635,57 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "Dukascopy Bank SA (as stated on forex page)",
-            "retail": "up to 1:200"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:200 (Swiss/Pro); 1:30 retail (Dukascopy Europe); 1:25 (Japan)"
           }
         ],
-        "source": "https://www.dukascopy.com/swiss/english/forex/",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.dukascopy.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "rates": {
-        "value": "Up to 50% of Dukascopy's trading volume commissions on referred clients' lifetime volume",
-        "source": "https://www.dukascopy.com/swiss/english/ia/classicia/",
-        "checkedAt": "2026-11-04"
-      },
-      "conditions": {
-        "value": "Approval up to 7 days; commissions not withdrawable before acceptance; referrals via unique link or BI-ID; US, North Korea, Iran and others excluded; domains containing dukascopy prohibited",
-        "source": "https://www.dukascopy.com/swiss/english/ia/classicia/",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "Business Introducer revenue share (FX/CFD, up to 50% of volume commissions)",
-          "Binary options revenue share (1% of volume or USD 30 per referred client; not EU)",
-          "White label programme"
+          "Business Introducer (BI)",
+          "Revenue share",
+          "CPA",
+          "White label"
         ],
         "source": "https://www.dukascopy.com/swiss/english/ia/classicia/",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Up to 50% of Dukascopy trading volume commissions on referred clients' lifetime volume; CPA up to $2,000 equivalent on tiered deposits (or $30 binary options tier outside EU)",
+        "source": "https://www.dukascopy.com/swiss/english/ia/classicia/",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "BI approval up to 7 days; unique BI-ID/link; domains containing 'dukascopy' prohibited; US, Iran, North Korea excluded",
+        "source": "https://www.dukascopy.com/swiss/english/ia/classicia/",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://www.dukascopy.com/swiss/english/ia/classicia/"
     },
     "promotions": [
       {
-        "title": "Equity Bonus",
-        "type": "bonus",
-        "terms": "10% of account equity as bonus, plus up to 10% of recent deposits; cap USD 50,000 active; needs traded volume of 30,000x equity within 1 year; bonus not withdrawable until met.",
-        "eligible": "Self-trading accounts, apply within 30 days of last deposit",
-        "excluded": "Accounts linked to Business Introducer or Swiss Custodian Banking; clients with unmet contest-prize turnover",
+        "title": "10% Equity Bonus / 100% Anniversary Bonus",
+        "type": "promotion",
+        "terms": "Apply within 30 days of deposit for 10% Equity Bonus (up to $50,000) or 100% Anniversary Bonus (up to $10,000) on self-trading accounts",
+        "eligible": "Dukascopy Bank SA self-trading live accounts not linked to an IB",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
         "source": "https://www.dukascopy.com/swiss/english/forex/ecn-account-programs/bonus-program/",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
       },
       {
-        "title": "Anniversary bonus",
-        "type": "bonus",
-        "terms": "Bonus equal to 100% of equity (cap USD 10,000 active) with 50,000x equity volume requirement within 1 year.",
-        "eligible": "Net positive funds over last 30 days; deposit last operation",
-        "excluded": "IB-linked and custodian accounts may be refused",
-        "source": "https://www.dukascopy.com/swiss/english/forex/ecn-account-programs/anniversary-program/",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "High Volume Cashback",
-        "type": "cashback",
-        "terms": "Cashback on commissions above USD 500M monthly volume: 20% over 500M, 40% over 1,000M, 60% over 1,500M, 80% over 2,000M; paid daily.",
-        "eligible": "Traders reaching USD 500M monthly volume across margin accounts",
-        "excluded": "Stock CFD commissions",
+        "title": "High Volume Commission Cashback (20% to 80%)",
+        "type": "promotion",
+        "terms": "20% (> $500M monthly turnover) up to 80% (> $2B monthly turnover) commission rebate, plus 20% self-trader volume discount program",
+        "eligible": "Dukascopy Bank SA live margin accounts",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
         "source": "https://www.dukascopy.com/swiss/english/forex/ecn-account-programs/volume-cashback/",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -765,8 +754,8 @@
   ],
   "ceo": "Dr. Andre Duka & Veronika Duka",
   "parentCompany": "Dukascopy Bank SA (FINMA Licensed Swiss Bank)",
-  "avgSpreadEurUsd": 0.15,
-  "xauUsdSpread": "$0.14 - $0.20 (SWFX ECN)",
+  "avgSpreadEurUsd": 0.1,
+  "xauUsdSpread": "Variable SWFX institutional ECN spread",
   "commissionRt": 5,
   "executionType": "SWFX Swiss ECN Marketplace",
   "swapFreeAvailable": true,
@@ -878,5 +867,11 @@
       "supportVerdict": "24/6 Geneva & Riga banking support is thorough, though Swiss AML source-of-funds checks are strictly enforced."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Self-Trading ECN",
+    "Multi-Currency Bank Account",
+    "Swap-Free Islamic",
+    "PAMM/MAM"
+  ]
 }

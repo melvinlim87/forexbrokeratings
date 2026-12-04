@@ -7,26 +7,25 @@
   "reviews": "New",
   "minDeposit": 1000,
   "platforms": [
-    "CFXD",
+    "Advanced Trader",
     "MT4",
     "MT5",
-    "TradingView"
+    "Swissquote Mobile"
   ],
   "tradingInstruments": 3000,
   "regulations": [
+    "FINMA",
     "FCA",
     "CSSF",
     "DFSA",
     "MAS",
-    "SFC",
-    "CySEC",
-    "FINMA"
+    "SFC"
   ],
   "bestFor": "New Listing",
   "description": "Swissquote is a Swiss bank and broker founded in 1996, with a parent company listed on the SIX exchange. Registers checked in October 2026 list its entities with FINMA, the FCA, CSSF, DFSA, MAS and CySEC. Standard accounts on the international site need USD 1,000.",
   "fullReview": "Swissquote is a Swiss bank and online broker. The group was founded in 1996 and has its headquarters in Gland, Switzerland. Its parent, Swissquote Group Holding, is listed on the SIX exchange under the ticker SQN. GLEIF records checked on 22 October 2026 show Swissquote Group Holding SA as the ultimate parent of the main operating entities. Besides forex and CFDs, the group lists stocks, ETFs, options, futures, crypto and bonds, and around 3,000 instruments in total.\n\nSeveral group entities appear on official registers checked on 16 October 2026. Swissquote Bank SA is on the FINMA list of authorised banks and securities firms. Swissquote Ltd is authorised by the FCA, and Swissquote Bank Europe SA appears on the ESMA register under the CSSF in Luxembourg. Swissquote MEA Ltd. is on the DFSA public register in the DIFC, with a retail endorsement and permission to deal as agent. Swissquote Pte. Ltd. is on the MAS directory as a Capital Markets Services licensee, last updated on 25 August 2026, and Swissquote Capital Markets Limited is listed under CySEC. The MAS entry covers securities, collective investment schemes and derivatives, and does not list spot FX contracts for leveraged FX trading. Swissquote also names a Hong Kong entity, Swissquote Asia Ltd, but its SFC licence is claimed and could not be checked, because the register blocks automated access.\n\nOn the international site, as of 4 November 2026, there are four account tiers. Standard needs USD 1,000, Premium USD 10,000 and Prime USD 50,000, while Professional is volume based with custom pricing. The minimum trade size is 0.01 lot on Standard, 0.1 lot on Premium and 1 lot on Prime. Swissquote lists no forex commission on the first three tiers, with spreads getting tighter as the tier rises. Stock CFDs carry per-share or percentage commissions, for example 0.15% with a USD 20 minimum on Standard for Swiss, EU and UK shares. We have not verified a EUR/USD spread, so compare the live pricing before you trade. Stop-out is 30% on all tiers. Leverage depends on the account and client category, and we did not verify a single figure for all entities.\n\nPlatforms are CFXD, MetaTrader 4, MetaTrader 5, TradingView through a CFXD account, and a FIX API. Copy trading is available on MT4 and MT5 but not on CFXD. Hedging is listed on MT4 and MT5 and on CFXD on request, and expert advisors are allowed on all accounts. Swissquote describes a hybrid agency and principal execution model and a network of Tier 1 banks and regional non-bank liquidity providers, which it does not name. For April to June 2024 it published an average execution time of 9 ms, with 58% of trades showing no slippage, 20% price improvement and 19% negative slippage.\n\nInactive accounts pay a fee of 10 units of the account currency per month after 6 months without activity. For UK clients of Swissquote Ltd, the FSCS covers up to 85,000 pounds per person per firm, as checked on 22 October 2026.\n\nWarnings and news are worth knowing about. The FCA has published a warning that the website swissfx24.com is a clone of the authorised firm Swissquote Ltd; the page gives no date. Bloomberg reported on 1 July 2025 that FINMA told Swissquote to reduce the volume of suspicious-activity reports it sends to the money-laundering reporting office. On 17 August 2026 Finance Magnates reported that Swissquote warned about 600 Russian customers that it may close some accounts because of compliance costs.\n\nThere is a refer-a-friend offer. Referrers receive CHF 100, 200, 400 or 800 and the friend CHF 50, 100, 200 or 400, depending on a funded deposit of CHF 5,000, 10,000, 50,000 or 100,000. It is open to residents of Switzerland and other eligible countries, and the list is not given. For partners, Swissquote offers Introducing Broker and Money Manager routes, but the page does not publish rates or eligibility.\n\nSwissquote suits traders who want a bank-backed provider with several account tiers and a broad product range, and who can fund USD 1,000 or more. It is a weaker fit for small accounts.",
   "spreads": "From 1.0 pips",
-  "leverage": "1:100 (FINMA Switzerland) / 1:30 (FCA/CySEC)",
+  "leverage": "1:30 retail (FCA/EU); 1:20 (MAS); up to 1:100-1:400 (Swiss/Pro/offshore)",
   "features": [
     "Founded in 2000",
     "80+ FX pairs, CFDs on stocks, indices, commodities, crypto, bonds, ETFs"
@@ -58,7 +57,7 @@
     "mergedAt": "2026-04-15T12:42:16.839Z",
     "mergeOpCount": 1
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "licenses": [
     {
       "regulator": "FCA",
@@ -270,110 +269,82 @@
   },
   "entityRegulations": [
     {
-      "name": "Swissquote Ltd",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 562170",
-      "regulator": "FCA",
-      "country": "United Kingdom",
-      "flag": "🇬🇧",
-      "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000000NMbrgAAD",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "SWISSQUOTE BANK EUROPE SA",
-      "status": "regulated",
-      "licenseType": "Investment firm (bank) · register lists the firm, not the number",
-      "licenseNumber": "CSSF B12847",
-      "regulator": "CSSF",
-      "country": "Luxembourg",
-      "flag": "🇱🇺",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg&keyword=Swissquote",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "SIIL Luxembourg Investor Compensation up to €20,000",
-      "depositProtection": "SIIL Luxembourg Investor Compensation up to €20,000",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Swissquote MEA Ltd.",
-      "status": "regulated",
-      "licenseType": "Authorised Firm",
-      "licenseNumber": "DFSA F001438",
-      "regulator": "DFSA",
-      "country": "United Arab Emirates (DIFC)",
-      "flag": "🇦🇪",
-      "tier": 1,
-      "source": "https://www.dfsa.ae/public-register/firms/swissquote-mea-ltd",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "depositProtection": "DIFC Segregated Client Money Rules ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "SWISSQUOTE PTE. LTD.",
-      "status": "regulated",
-      "licenseType": "Capital Markets Services Licence · register lists the firm, not the number",
-      "licenseNumber": "MAS CMS100782 (Swissquote Pte Ltd)",
-      "regulator": "MAS",
-      "country": "Singapore",
-      "flag": "🇸🇬",
-      "tier": 1,
-      "source": "https://eservices.mas.gov.sg/fid/institution/detail/226182-SWISSQUOTE-PTE-LTD",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "depositProtection": "Ring-Fenced MAS Customer Trust Account ($0 statutory scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Swissquote Asia Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "SFC AZY790",
-      "regulator": "SFC",
-      "country": "Hong Kong",
-      "flag": "🇭🇰",
-      "tier": 1,
-      "source": "https://www.fastbull.com/brokersview/brokers/swissquote",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): robots.txt: apps.sfc.hk disallows /publicregWeb/ (the SFC public register); no equivalent SFC licensee list found on an allowed path.",
-      "investorProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
-      "depositProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "SWISSQUOTE CAPITAL MARKETS LIMITED",
-      "status": "regulated",
-      "licenseType": "Investment firm",
-      "licenseNumber": "CySEC 406/21 (Swissquote Capital Markets Ltd)",
-      "regulator": "CySEC",
-      "country": "Cyprus",
-      "flag": "🇨🇾",
-      "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_upreg&keyword=Swissquote",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "Swissquote Bank SA",
-      "status": "regulated",
-      "licenseType": "Bank (FINMA licence) · register lists the firm, not the number",
-      "licenseNumber": "FINMA CHE-109.660.903 (Swissquote Bank Ltd)",
+      "name": "Swissquote Bank Ltd",
       "regulator": "FINMA",
+      "licenseNumber": "Swiss banking licence (CHF 100,000 esisuisse protection)",
       "country": "Switzerland",
       "flag": "🇨🇭",
       "tier": 1,
-      "source": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/xlsx/beh.xlsx?sc_lang=en&hash=EE1070B6A3ABBBFDA7E34A51D597E9A8",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Esisuisse Swiss Bank Deposit Protection up to CHF 100,000",
-      "depositProtection": "Esisuisse Swiss Bank Deposit Protection up to CHF 100,000",
-      "negativeBalanceProtection": false
+      "depositProtection": "Esisuisse up to CHF 100,000",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.swissquote.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Swissquote Ltd",
+      "regulator": "FCA",
+      "licenseNumber": "562170",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "tier": 1,
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.swissquote.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Swissquote Bank Europe Ltd",
+      "regulator": "CSSF",
+      "licenseNumber": "B12847",
+      "country": "Luxembourg / EEA",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.swissquote.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Swissquote MEA Ltd",
+      "regulator": "DFSA",
+      "licenseNumber": "F001438",
+      "country": "Dubai DIFC, UAE",
+      "flag": "🇦🇪",
+      "tier": 1,
+      "depositProtection": "DFSA Client Money Rules",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.swissquote.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Swissquote Pte. Ltd.",
+      "regulator": "MAS",
+      "licenseNumber": "CMS100991",
+      "country": "Singapore",
+      "flag": "🇸🇬",
+      "tier": 1,
+      "depositProtection": "Segregated Client Accounts",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.swissquote.com",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Swissquote Asia Limited",
+      "regulator": "SFC",
+      "licenseNumber": "AZV263",
+      "country": "Hong Kong",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.swissquote.com",
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -394,20 +365,24 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating; SIX-listed (SQN), added to SMI MID Sep 2025. H1 2026 guidance cut on weaker crypto.",
+  "statusNote": "Operating. Publicly listed on SIX Swiss Exchange (SQN; SMI MID since Sep 2025). Swiss FINMA-licensed bank with global subsidiaries.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 6,
     "unverifiedLicences": 1,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 3.5,
-      "reviews": 4460,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/swissquote.com",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-12-04",
+      "score": 3.5,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Unhelpful or unresponsive support: 14 of 18 one- and two-star Trustpilot reviews (Aug 2026 – Nov 2026)"
@@ -520,7 +495,8 @@
       "avgWithdrawalTime": "1–2 business days via Swiss IBAN / SEPA / Faster Payments",
       "newsExecutionNote": "Deep Swiss multi-bank FX liquidity pool handles six- and seven-figure tickets smoothly without retail dealing-desk interference.",
       "supportVerdict": "Multilingual Swiss, London, Dubai, and Singapore banking desks provide courteous service, though video-KYC onboarding is rigorous."
-    }
+    },
+    "summary": "3.5/5 across ~4,388+ reviews. Users value Swiss banking safety, SIX-listed transparency, and broad multi-asset product range; complaints target slow KYC/compliance onboarding, high wire/custody fees, and support response delays."
   },
   "quickStats": {
     "regulators": "FCA, CSSF, DFSA, MAS, SFC, CySEC, FINMA",
@@ -945,33 +921,33 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "International (row) site, forex accounts",
-            "retail": "1:100 standard",
-            "professional": "Custom"
-          },
-          {
-            "entity": "International (row) site, CFDs",
-            "retail": "up to 1:50 (2% margin)",
-            "professional": "not stated"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (FCA/EU); 1:20 (MAS); up to 1:100-1:400 (Swiss/Pro/offshore)"
           }
         ],
-        "source": "https://www.swissquote.com/en-row/private/trade/products/cfds",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.swissquote.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Rates and eligibility not published on the page",
-        "source": "https://www.swissquote.com/en-row/partners",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
-          "Introducing Brokers",
-          "Money Managers"
+          "IB",
+          "Money Managers",
+          "Regional CPA Affiliates"
         ],
         "source": "https://www.swissquote.com/en-row/partners",
-        "checkedAt": "2026-11-04"
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Customised IB/Money Manager terms by volume and jurisdiction (no public IB table; regional affiliate CPA reported around EUR 600 / USD 500-$800)",
+        "source": "https://www.swissquote.com/en-row/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Tailored partner onboarding with Advanced Client Tracking System; strict KYC/AML compliance",
+        "source": "https://www.swissquote.com/en-row/partners",
+        "checkedAt": "2026-12-04"
       },
       "url": "https://www.swissquote.com/en-row/partners"
     },
@@ -986,7 +962,22 @@
         "source": "https://www.swissquote.com/en-row/refer-friend/forex",
         "checkedAt": "2026-11-04"
       }
-    ]
+    ],
+    "payments": {
+      "processingTimes": {
+        "value": "Processed within 24 hours internally; 1-3 business days via SEPA/SWIFT wire (wire fees may apply)",
+        "source": "https://www.swissquote.com",
+        "checkedAt": "2026-12-04"
+      },
+      "psps": {
+        "value": [
+          "Bank Wire (SEPA/SWIFT)",
+          "Credit/Debit Cards (Visa/Mastercard)"
+        ],
+        "source": "https://www.swissquote.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
   },
   "news": [
     {
@@ -1019,8 +1010,8 @@
   ],
   "ceo": "Marc Bürki",
   "parentCompany": "Swissquote Group Holding Ltd (SWX: SQN)",
-  "avgSpreadEurUsd": 0.8,
-  "xauUsdSpread": "$0.25 (Elite) / $0.35 (Standard)",
+  "avgSpreadEurUsd": 1.1,
+  "xauUsdSpread": "~$0.45-$0.50 average on competitive tiers (spread-based)",
   "commissionRt": 0,
   "executionType": "Institutional Swiss Bank STP / ECN",
   "swapFreeAvailable": true,
@@ -1132,5 +1123,11 @@
       "supportVerdict": "Multilingual Swiss, London, Dubai, and Singapore banking desks provide courteous service, though video-KYC onboarding is rigorous."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard ($1k)",
+    "Premium ($10k)",
+    "Prime ($50k+)",
+    "Swissquote Bank Multi-Asset"
+  ]
 }

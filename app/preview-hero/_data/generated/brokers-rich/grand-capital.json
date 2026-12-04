@@ -218,16 +218,29 @@
       "kind": "unauthorised",
       "domain": "grandcapital.net",
       "fromWarningList": true
+    },
+    {
+      "issuer": "FSA Seychelles",
+      "date": "2026-12-04",
+      "summary": "Official scam alert states Grand Capital Limited is not, and has never been, authorised or licensed by the FSA despite claiming a Seychelles office.",
+      "source": "https://fsaseychelles.sc/media-corner/regulatory-updates/scam-alert-grand-capital-ltd-fraudulent-company-the-fraudulent-company-and-unauthorized-use-of-website-the-unlawful-websites"
+    },
+    {
+      "issuer": "ASIC Moneysmart / Financial Commission",
+      "date": "2026-12-04",
+      "summary": "Also warned by ASIC Moneysmart (Grand Capital Inc); Financial Commission membership was withdrawn.",
+      "source": null
     }
   ],
   "stateStatus": "under_review",
-  "statusNote": "Appears to still trade (Trustpilot shows 18 reviews in the last 12 months) but is unlicensed and carries regulator warnings. The Seychelles FSA states Grand Capital Limited has never been authorised. High-risk.",
+  "statusNote": "Live on grandcapital.net (HTTP 200) while remaining unlicensed and flagged by Seychelles FSA scam alert and ASIC Moneysmart.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 0,
     "unverifiedLicences": 3,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "flagged_scam"
   },
   "userReviewsData": {
     "trustpilot": {
@@ -344,7 +357,7 @@
     }
   },
   "quickStats": {},
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "parent-company",

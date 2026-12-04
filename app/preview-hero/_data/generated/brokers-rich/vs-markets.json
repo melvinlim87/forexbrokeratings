@@ -1,0 +1,170 @@
+{
+  "name": "VS Markets",
+  "slug": "vs-markets",
+  "type": "broker",
+  "logo": "/logos/vs-markets.png",
+  "rating": 7.6,
+  "reviews": "Handful of reviews",
+  "minDeposit": null,
+  "platforms": [
+    "MT5",
+    "Trader Evolution"
+  ],
+  "accountTypes": [
+    "CFD Trading",
+    "VS Invest (Physical Shares)"
+  ],
+  "regulations": [
+    "CySEC"
+  ],
+  "entityRegulations": [
+    {
+      "name": "VSMarkets Ltd (formerly Klips CY Ltd)",
+      "regulator": "CySEC",
+      "licenseNumber": "434/23",
+      "country": "Cyprus",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "status": "regulated",
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "source": "https://www.vsmarkets.com",
+      "checkedAt": "2026-12-04",
+      "checkNote": "CIF 434/23 originally granted 2023; rebranded to VS Markets and granted expanded CySEC MiCA CASP authorization in November 2026"
+    }
+  ],
+  "bestFor": "Traders evaluating newly CySEC licensed 2026 entrant with MT5 / Trader Evolution",
+  "description": "VS Markets is a 2026 newly licensed retail FX/CFD broker (CySEC) operating on https://www.vsmarkets.com.",
+  "spreads": "Variable",
+  "leverage": "1:30 retail (ESMA/CySEC)",
+  "avgSpreadEurUsd": null,
+  "commissionRt": 0,
+  "executionType": "STP / ECN",
+  "website": "https://www.vsmarkets.com",
+  "affiliateUrl": "https://www.vsmarkets.com",
+  "founded": "2023",
+  "newLicenceYear": "2026",
+  "headquarters": "Cyprus",
+  "operationalStatus": "operating",
+  "statusNote": "Licensed in 2026 under CySEC.",
+  "lastVerified": "2026-12-04",
+  "verification": {
+    "status": "operating",
+    "checkedAt": "2026-12-04",
+    "confirmedLicences": 1
+  },
+  "riskFlags": [],
+  "regulatoryWarnings": [],
+  "features": [
+    "New 2026 Licence (CySEC)",
+    "MT5",
+    "Trader Evolution",
+    "Multi-Account Tiers"
+  ],
+  "pros": [
+    "Newly licensed in 2026 (CySEC)",
+    "Supports MT5, Trader Evolution",
+    "Multiple account structures offered"
+  ],
+  "cons": [
+    "Short multi-year retail track record as a 2024–2026 newly licensed entrant"
+  ],
+  "enrichment": {
+    "account": {
+      "platforms": {
+        "value": [
+          "MT5",
+          "Trader Evolution"
+        ],
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "accountTypes": {
+        "value": [
+          "CFD Trading",
+          "VS Invest (Physical Shares)"
+        ],
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "depositMethods": {
+        "value": [
+          "Bank Wire",
+          "Cards"
+        ],
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "costs": {
+      "eurUsdAvgSpread": {
+        "value": "See broker specs",
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "commission": {
+        "value": "Disclosed in CySEC Costs & Charges Policy inside client portal",
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "tradingEnvironment": {
+      "executionModel": {
+        "value": "STP / ECN",
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (ESMA/CySEC)"
+          }
+        ],
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate"
+        ],
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "B2B liquidity management and IB/affiliate partner arrangements",
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Apply directly via partner desk or affiliate portal.",
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.vsmarkets.com"
+    },
+    "background": {
+      "founded": {
+        "value": "2023",
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      },
+      "headquarters": {
+        "value": "Cyprus",
+        "source": "https://www.vsmarkets.com",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  },
+  "userReviewsData": {
+    "trustpilot": {
+      "rating": 4,
+      "reviews": null,
+      "notes": "Sparse early Trustpilot footprint (~4.0/5) following rebrand from Klips CY Ltd",
+      "checkedAt": "2026-12-04"
+    }
+  }
+}

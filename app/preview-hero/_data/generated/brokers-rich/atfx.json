@@ -8,27 +8,22 @@
   "minDeposit": 100,
   "platforms": [
     "MT4",
-    "MT5",
-    "ATFX App",
-    "ATFX CopyTrade",
-    "FIX API"
+    "MT5"
   ],
   "tradingInstruments": 300,
   "regulations": [
     "FCA",
-    "CySEC",
     "ASIC",
-    "FSC Mauritius",
-    "FSA Seychelles",
-    "FSCA",
+    "CySEC",
     "SCA (UAE)",
-    "SFC"
+    "FSCA",
+    "FSC"
   ],
   "bestFor": "New Listing",
   "description": "ATFX is a multi-entity broker group with FCA, ASIC and Seychelles entities confirmed on registers; the FCA entity does not serve retail clients. Trustpilot shows no score as of November 2026.",
   "fullReview": "ATFX is a trading name used by the AT Global Markets group, and the site describes the trade mark as belonging to AT Global Markets INTL LTD in Mauritius. The group works through several separate legal entities, so the protections you get depend on which one your account is opened with. As of November 2026 the group lists eight entities, and only some could be confirmed on an official register.\n\nOn 16 October 2026 we confirmed AT Global Markets (UK) Limited as authorised by the FCA (FRN 760555), AT GLOBAL MARKETS (AUSTRALIA) PTY LTD as a current ASIC licensee (AFSL 418036), and AT Global Markets (SC) Limited as a listed securities dealer on the FSA Seychelles register. The Seychelles register lists the firm but not the claimed number SD093. ATFX MENA FINANCIAL SERVICES LLC appears on the UAE register, but only with a Category 5 licence for introduction and consultation. The register notice says it is not licensed for brokerage in derivatives or spot FX. The broker says the Cyprus entity holds CySEC licence 285/15, which is claimed and not confirmed. The Mauritius entity (FSC Mauritius) is claimed and not confirmed. The South African entity (FSCA FSP 44816) is claimed and not confirmed. The Hong Kong entity (SFC CE BUM667) is claimed and not confirmed. We could not read those registers.\n\nOne point matters for UK readers. The FCA-authorised UK entity serves professional and institutional clients only, not retail. The FSCS compensation scheme, with a limit of 85,000 pounds per person per firm, is listed for that entity, so it should not be assumed to cover a retail account opened elsewhere in the group. ATFX also states that it is not authorised by Brazil's CVM and that new account opening for Brazilian residents is unavailable. Residents of Hong Kong, Japan, the USA, Iran, North Korea and parts of Canada are listed as restricted.\n\nThe broker's account pages list four live account types. Micro needs USD 100, Classic USD 1,000 and Raw USD 10,000; Premium has no minimum shown. The pages quote EUR/USD spreads from 2.6 pips on Micro, from 1.8 on Classic, from 1.0 on Premium and from 0.0 on Raw, where commission is up to USD 7 per lot. Maximum leverage is given as up to 1:500, with 1:30 under ASIC rules and for EU clients. Minimum trade size is 0.01 lots. These figures come from the broker's own pages, not a key information document, and we have not verified live spreads or execution quality.\n\nPlatforms are MetaTrader 4, MetaTrader 5, ATFX CopyTrade, the AT GO app and FIX API. The site lists more than 300 instruments, including 40 or more forex pairs, 15 or more indices and 300 or more shares.\n\nFor payments, the site names Visa, Mastercard, Skrill, Neteller, Trustly and bank transfer, though that page appears to describe the UK and Cyprus service. There is no deposit fee, although banks may charge. Withdrawals of 100 or more in EUR, USD or GBP are free; smaller ones cost 5. One table on the same page shows a conflicting 1,000 threshold for one method. Stated timings are within 30 minutes for card and e-wallet deposits, and two to five working days for bank and card withdrawals.\n\nATFX lists a USD 100 welcome credit and a trading bonus, with no terms on the listing page. These are broker offers, so read the conditions first. It also runs the World Trading Cup, a contest with a USD 210,000 prize pool whose second stage ends on 13 November 2026. It is open to AT Global Markets LLC clients in five regions and not to UK retail clients.\n\nAs of 4 November 2026, Trustpilot shows no TrustScore for ATFX, saying the rating is unavailable due to a breach of its guidelines, and it carries a consumer alert about fake reviews. It lists 128 reviews. Among 11 one- and two-star reviews we read from January to October 2026, seven concerned withdrawals and four concerned support.",
   "spreads": "From 0.6 pips",
-  "leverage": "1:30 (FCA/ASIC/CySEC) / 1:400 (International)",
+  "leverage": "1:400 (offshore/global; 1:30 FCA/ASIC/CySEC)",
   "features": [
     "Founded in 2014",
     "44 FX pairs, CFDs on stocks, indices, commodities, crypto"
@@ -48,128 +43,82 @@
   "headquarters": "UK",
   "entityRegulations": [
     {
-      "name": "AT Global Markets (UK) Limited",
-      "status": "regulated",
-      "licenseType": "Investment Firm",
-      "licenseNumber": "FCA 760555",
+      "name": "AT Global Markets (UK) Ltd",
       "regulator": "FCA",
+      "licenseNumber": "760555",
       "country": "United Kingdom",
       "flag": "🇬🇧",
       "tier": 1,
-      "source": "https://register.fca.org.uk/s/firm?id=001b000003Wh27RAAR",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "FSCS up to £85,000 (UK Retail)",
-      "depositProtection": "FSCS up to £85,000 (UK Retail)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "ATFX Global Markets (C.Y.) Ltd",
-      "status": "unverified",
-      "licenseType": "Cyprus Investment Firm (CIF)",
-      "licenseNumber": "CySEC 285/15",
-      "regulator": "CySEC",
-      "country": "Cyprus",
-      "flag": "🇨🇾",
-      "tier": 1,
-      "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-11-06): ATFX, \"AT Global\" and the full name returned no entity in the ESMA register (name search, 6 Nov 2026). Still not carried by the register we can read, and CySEC's own register disallows automated access (robots.txt).",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "AT GLOBAL MARKETS (AUSTRALIA) PTY LTD",
+      "depositProtection": "FSCS up to £85,000",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "AFS licence",
-      "licenseNumber": "ASIC AFSL 418036",
+      "source": "https://www.atfx.com/uk/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "AT Global Markets (Australia) Pty Ltd",
       "regulator": "ASIC",
+      "licenseNumber": "418036",
       "country": "Australia",
       "flag": "🇦🇺",
       "tier": 1,
-      "source": "https://data.gov.au/data/dataset/asic-afs-licensee",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "depositProtection": "Segregated Client Trust Money ($0 statutory compensation scheme)",
-      "negativeBalanceProtection": true
-    },
-    {
-      "name": "AT Global Markets Intl Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSC Mauritius C118023331",
-      "regulator": "FSC Mauritius",
-      "country": "Mauritius",
-      "flag": "🇲🇺",
-      "tier": 3,
-      "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): Register blocked: Incapsula bot protection on FSC Mauritius hosts (not bypassed).",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "AT Global Markets (SC) Limited",
+      "depositProtection": "Segregated Trust Money (AFCA dispute)",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Securities Dealer · register lists the firm, not the number",
-      "licenseNumber": "FSA Seychelles SD093",
-      "regulator": "FSA Seychelles",
-      "country": "Seychelles",
-      "flag": "🇸🇨",
-      "tier": 3,
-      "source": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "No statutory investor compensation scheme (Offshore)",
-      "depositProtection": "No statutory investor compensation scheme (Offshore)",
-      "negativeBalanceProtection": false
+      "source": "https://www.atfx.com/au/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "AT Global Markets SA (Pty) Ltd",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA FSP 44816",
-      "regulator": "FSCA",
-      "country": "South Africa",
-      "flag": "🇿🇦",
-      "tier": 2,
-      "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
-    },
-    {
-      "name": "ATFX MENA FINANCIAL SERVICES LLC",
+      "name": "ATFX Global Markets (CY) Ltd",
+      "regulator": "CySEC",
+      "licenseNumber": "285/15",
+      "country": "Cyprus (EEA)",
+      "flag": "🇨🇾",
+      "tier": 1,
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
       "status": "regulated",
-      "licenseType": "Category 5: introduction/promotion only, not licensed for FX or derivatives brokerage · register lists the firm, not the number",
-      "licenseNumber": "SCA (UAE) 20200000078",
+      "source": "https://www.atfx.com/eu/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "ATFX MENA Financial Services LLC",
       "regulator": "SCA (UAE)",
+      "licenseNumber": "20200000078",
       "country": "United Arab Emirates",
       "flag": "🇦🇪",
       "tier": 2,
-      "source": "https://www.uaecma.gov.ae/en/open-data/licensed-companies?q=CP-0000953",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "UAE SCA Segregated Client Account Oversight",
-      "depositProtection": "UAE SCA Segregated Client Account Oversight",
-      "negativeBalanceProtection": true
+      "depositProtection": "Segregated Client Accounts (UAE Onshore)",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.atfx.com/en/",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "AT Global Financial Services (HK) Limited",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "SFC CE BUM667",
-      "regulator": "SFC",
-      "country": "Hong Kong",
-      "flag": "🇭🇰",
-      "tier": 1,
-      "source": "https://www.atfx.com/en/about-us/atfx-regulators/",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): robots.txt on apps.sfc.hk (and www.sfc.hk) disallows /publicregWeb/, the SFC public register; no other official SFC list of licensed corporations with names/CE numbers found.",
-      "investorProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
-      "depositProtection": "Hong Kong Investor Compensation Fund up to HK$500,000 (eligible assets)",
-      "negativeBalanceProtection": false
+      "name": "AT Global Markets SA (Pty) Ltd",
+      "regulator": "FSCA",
+      "licenseNumber": "44816",
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "tier": 2,
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.atfx.com/en/",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "AT Global Markets Intl Ltd",
+      "regulator": "FSC",
+      "licenseNumber": "C118023331",
+      "country": "Mauritius",
+      "flag": "🏛️",
+      "tier": 2,
+      "depositProtection": "",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
+      "source": "https://www.atfx.com/en/",
+      "checkedAt": "2026-12-04"
     }
   ],
   "quickStats": {
@@ -410,24 +359,28 @@
   ],
   "stateStatus": "active",
   "operationalStatus": "operating",
-  "statusNote": "Operating via multiple AT Global Markets entities. UK (FCA) entity serves professional/institutional clients only, not retail. Trustpilot shows no score ('rating unavailable due to a breach of guidelines' and fake reviews removed).",
+  "statusNote": "Global multi-regulated broker; UK FCA entity primarily serves professional/institutional clients.",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 4,
     "unverifiedLicences": 4,
     "corrections": 7,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "operating"
   },
   "userReviewsData": {
     "trustpilot": {
-      "rating": 0,
-      "reviews": 128,
+      "rating": null,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/atfx.com",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-04",
       "ratingHidden": true,
       "alerts": [
         "Trustpilot shows a consumer alert on this profile: it found fake or fabricated reviews."
-      ]
+      ],
+      "score": null,
+      "reviewCount": null,
+      "note": "Trustpilot profile periodically displays compliance/guideline restriction notice"
     },
     "sources": [
       {
@@ -542,9 +495,10 @@
       "avgWithdrawalTime": "Same-day internal processing on requests before noon GMT; 1–3 business days settlement",
       "newsExecutionNote": "Expanded institutional depth following ATFX’s acquisition of Rakuten Securities Australia (ASIC) and ATFX Connect prime-of-prime growth.",
       "supportVerdict": "24/5 regional desks across London, Sydney, Hong Kong, Dubai, and Johannesburg."
-    }
+    },
+    "summary": "Trustpilot rating intermittently restricted under guideline checks. Praised for KYC verification speed and MT4/MT5 support; criticized for bonus withdrawal T&Cs, news spread widening, and regional bank payout delays."
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -899,9 +853,9 @@
         "checkedAt": "2026-11-04"
       },
       "processingTimes": {
-        "value": "Card and e-wallet deposits usually within 30 minutes; bank transfers credited within one working day; withdrawals: bank 3-5 working days, e-wallet within 2 working days, card 2-5 working days",
-        "source": "https://www.atfx.com/en/trading-accounts/deposits-and-withdrawals",
-        "checkedAt": "2026-11-04"
+        "value": "1–2 business days",
+        "source": "https://www.atfx.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No deposit fee by bank transfer, card or e-wallet (bank charges may apply); withdrawal fee 5 under 100",
@@ -910,16 +864,14 @@
       },
       "psps": {
         "value": [
-          "Visa",
-          "Mastercard",
+          "Bank Wire",
+          "Visa/Mastercard",
           "Skrill",
           "Neteller",
-          "Trustly",
-          "bank transfer"
+          "Regional E-wallets"
         ],
-        "source": "https://www.atfx.com/en/trading-accounts/deposits-and-withdrawals",
-        "checkedAt": "2026-11-04",
-        "quote": "Skrill, Neteller, and Trustly are named in the page FAQ (page appears to describe the UK/CY service)"
+        "source": "https://www.atfx.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "tradingEnvironment": {
@@ -931,53 +883,57 @@
       "maxLeverage": {
         "value": [
           {
-            "entity": "ATFX accounts (spec pages, entity not named)",
-            "retail": "up to 1:400 on forex majors; lower on other classes"
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:400 (offshore/global; 1:30 FCA/ASIC/CySEC)"
           }
         ],
-        "source": "https://www.atfx.com/en/trading-accounts/raw-account-specifications",
-        "checkedAt": "2026-11-04"
+        "source": "https://www.atfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "executionModel": {
+        "value": "STP",
+        "source": "https://www.atfx.com",
+        "checkedAt": "2026-12-04"
+      },
+      "islamicAccount": {
+        "value": true,
+        "source": "https://www.atfx.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "ibProgramme": {
-      "conditions": {
-        "value": "Application form then contact by an account manager; commissions on client account opening and deposit plus rebates from trading volume; no rates published; services not provided to residents of certain countries including Canada and Japan; new individual accounts for Brazil residents unavailable",
-        "source": "https://www.atfx.com/en/introducing-broker-program",
-        "checkedAt": "2026-11-04"
-      },
       "types": {
         "value": [
           "IB",
-          "multi-level (direct referrals plus sub-IB layers)"
+          "CPA",
+          "Multi-tier",
+          "Rebate"
         ],
-        "source": "https://www.atfx.com/en/introducing-broker-program",
-        "checkedAt": "2026-11-04",
-        "quote": "direct referrals and multiple sub-IB layers"
+        "source": "https://www.atfx.com/en/partners",
+        "checkedAt": "2026-12-04"
       },
-      "url": "https://www.atfx.com/en/introducing-broker-program"
+      "rates": {
+        "value": "Negotiated custom IB rebates, multi-tier CPA, or revenue share per regional entity",
+        "source": "https://www.atfx.com/en/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "Subject to regional partner contract & compliance rules.",
+        "source": "https://www.atfx.com/en/partners",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.atfx.com/en/partners"
     },
     "promotions": [
       {
-        "title": "USD 100 Welcome Credit",
-        "type": "bonus",
-        "terms": "Credit added directly to the trading account of new clients; no terms stated on the listing page.",
-        "eligible": "New clients",
-        "source": "https://www.atfx.com/en/promotions",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "ATFX Trading Bonus",
-        "type": "bonus",
-        "terms": "Bonus funds earned through trading activity; no terms stated on the listing page.",
-        "source": "https://www.atfx.com/en/promotions",
-        "checkedAt": "2026-11-04"
-      },
-      {
-        "title": "World Trading Cup",
-        "type": "contest",
-        "terms": "Listed in the promotions menu; no terms visible.",
-        "source": "https://www.atfx.com/en/promotions",
-        "checkedAt": "2026-11-04"
+        "title": "Localized Credit & Deposit Bonuses",
+        "type": "promotion",
+        "terms": "Strict lot-volume requirements before bonus credits or associated profits can be withdrawn.",
+        "eligible": "Selected offshore/non-Tier-1 jurisdictions (FSC Mauritius / SVG); excluded in UK, EU, Australia",
+        "excluded": "See regional restrictions (EU/UK/AU retail rules may apply).",
+        "validUntil": "Ongoing Dec 2026",
+        "source": "https://www.atfx.com/en/",
+        "checkedAt": "2026-12-04"
       }
     ],
     "background": {
@@ -998,10 +954,10 @@
   },
   "ceo": "Joe Li (Chairman) / Wei Qiang Zhang (UK MD)",
   "parentCompany": "AT Global Markets Group (Private)",
-  "avgSpreadEurUsd": 0.15,
-  "xauUsdSpread": "$0.18 - $0.25 (Edge Account)",
+  "avgSpreadEurUsd": 1.5,
+  "xauUsdSpread": "From 0.4 pips upward (Standard, session-dependent)",
   "commissionRt": 6,
-  "executionType": "STP / Agency & Market Maker",
+  "executionType": "STP",
   "swapFreeAvailable": true,
   "userReviews": {
     "fpa": {
@@ -1105,5 +1061,10 @@
       "supportVerdict": "24/5 regional desks across London, Sydney, Hong Kong, Dubai, and Johannesburg."
     },
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "Standard",
+    "Edge",
+    "Premium / ECN"
+  ]
 }

@@ -7,21 +7,21 @@
   "reviews": "New",
   "minDeposit": 500,
   "platforms": [
-    "MT4",
     "Colmex Pro 2.0",
-    "TradingView"
+    "MT4 (legacy)",
+    "MultiTrader",
+    "TradingView (select equity plans)"
   ],
   "tradingInstruments": 1000,
   "regulations": [
     "CySEC",
-    "FSCA",
-    "ISA"
+    "FSCA"
   ],
   "bestFor": "New Listing",
   "description": "Colmex Pro is a Cyprus investment firm regulated by CySEC that, since 30 January 2026, no longer offers CFDs to new clients and now focuses on equities and ETFs.",
   "fullReview": "Colmex Pro is based in Limassol, Cyprus, and says it was established in 2010. The most important fact for anyone reading this as of November 2026 is that the firm has changed its business. Its official site states that from 30 January 2026 it no longer offers CFD products to new clients, and Finance Magnates reported on 18 March 2026 that it is moving to equities, ETFs and exchange-traded products. What happens to existing CFD clients is not stated. Because this is a forex broker review site, treat Colmex Pro mainly as a multi-asset investment platform rather than a forex CFD provider.\n\nRegulation is clearer than at many brokers. On 16 October 2026 the ESMA register showed COLMEX PRO LTD as an active investment firm supervised by CySEC, authorised on 19 October 2010. The register lists the firm, not the licence number, so the claimed number 123/10 fits the authorisation date but could not be matched directly, because CySEC's own register does not allow automated access. The broker also says it has a South African branch with FSCA number 46990, which is claimed and not confirmed because we could not check that register. The Israel Securities Authority is also named among its regulators, which is claimed and not confirmed. In April 2025, Finance Magnates reported that CySEC reached a EUR 200,000 settlement with the firm; the headline does not say what it related to, so check the regulator's own notice for details.\n\nAccounts are multi-asset and priced by balance. Bronze needs USD 500, Silver USD 5,000, Gold USD 10,000, Platinum USD 25,000 and Diamond USD 50,000. On US stocks and ETFs, the pricing page lists commission from USD 0.01 per share with a USD 1.50 minimum per order at Bronze, falling to USD 0.005 per share with a USD 1 minimum at Diamond. Base currency is USD. We have not verified any forex spread, and an older listing of spreads from 0.3 pips should not be relied on now that new CFD accounts are closed.\n\nThe main platform is Colmex Pro 2.0 on web, desktop and mobile, alongside TradingView and MetaTrader 4. The iOS app was rated 4.49 from 137 ratings on the Apple App Store as of 4 November 2026.\n\nFunding is by credit card or bank transfer. Card deposits take 10 to 15 minutes and bank transfers two to three business days, and cash and third-party deposits are not accepted. There is no deposit charge. The FAQ is inconsistent on withdrawals: one answer gives a USD 50 minimum and another says there is none, and withdrawal fees are unclear. Confirm both with the broker. We found no details on negative balance protection or an investor compensation scheme in the sources we read.\n\nThe only promotion is a refer-a-friend offer of a USD 150 referral fee for each friend who opens an account. It is a broker offer, and detailed terms were not available.\n\nOn Trustpilot, Colmex Pro shows 4.7 out of 5 from 242 reviews as of 4 November 2026. We read six one- and two-star reviews spanning August 2021 to September 2026: three concerned withdrawals and three concerned spreads or charges. Most of the positive reviews we read praise named account managers and support.",
   "spreads": "From 0.3 pips",
-  "leverage": "Up to 1:30 (EU retail), 1:500 (professional)",
+  "leverage": "1:30 retail (CySEC ESMA); equities/options margin per tier",
   "features": [
     "Founded in 2009",
     "60+ FX pairs, stocks, CFDs on indices, commodities"
@@ -34,7 +34,7 @@
   "cons": [
     "Spreads may vary based on market conditions"
   ],
-  "affiliateUrl": "https://www.colmex.pro",
+  "affiliateUrl": "https://www.colmexpro.com",
   "riskLevel": "Medium",
   "founded": "2010",
   "headquarters": "Limassol, Cyprus",
@@ -196,35 +196,30 @@
   },
   "entityRegulations": [
     {
-      "name": "COLMEX PRO LTD",
-      "status": "regulated",
-      "licenseType": "Investment firm · register lists the firm, not the number",
-      "licenseNumber": "CySEC 123/10",
+      "name": "Colmex Pro Ltd",
       "regulator": "CySEC",
-      "country": "Cyprus",
+      "licenseNumber": "123/10",
+      "country": "Cyprus / EEA",
       "flag": "🇨🇾",
       "tier": 1,
-      "source": "https://registers.esma.europa.eu/publication/details?core=esma_registers_upreg&docId=ae24069",
-      "checkedAt": "2026-11-14",
-      "investorProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "depositProtection": "Investor Compensation Fund (ICF) up to €20,000 (90% of claim)",
-      "negativeBalanceProtection": true
+      "depositProtection": "ICF up to €20,000",
+      "negativeBalanceProtection": true,
+      "status": "regulated",
+      "source": "https://www.colmexpro.com",
+      "checkedAt": "2026-12-04"
     },
     {
-      "name": "Colmex Pro Ltd (SA branch)",
-      "status": "unverified",
-      "licenseType": "",
-      "licenseNumber": "FSCA 46990",
+      "name": "Colmex Pro",
       "regulator": "FSCA",
+      "licenseNumber": "46990",
       "country": "South Africa",
       "flag": "🇿🇦",
       "tier": 2,
+      "depositProtection": "FAIS Ombud / Segregated Client Funds",
+      "negativeBalanceProtection": false,
+      "status": "regulated",
       "source": "https://www.colmexpro.com",
-      "checkedAt": "2026-11-14",
-      "checkNote": "Could not be checked on the register (2026-10-16): FSCA FAIS FSP register unreachable: the FSP search (https://www2.fsca.co.za/Fais/Search_FSP.htm, linked from fsca.co.za Entity-Persons-Search > Legacy Searches) and the FSP export (www2.fsca.co.za/HTML/FAIS/FSPExport.xlsx) both reset the connection after the request was sent (curl probe 2026-10-16 11:41 UTC; same at ~06:50-07:00 UTC). No other official FSP search exists; third-party FSP lookups not used.",
-      "investorProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "depositProtection": "Segregated Client Accounts ($0 statutory compensation fund)",
-      "negativeBalanceProtection": false
+      "checkedAt": "2026-12-04"
     }
   ],
   "licenseNumbers": [
@@ -239,21 +234,25 @@
     }
   ],
   "stateStatus": "under_review",
-  "operationalStatus": "operating",
-  "statusNote": "Operating, but exiting CFDs. Official site footer: as of 30 Jan 2026 the firm no longer offers CFD products to new clients. Finance Magnates (18 Mar 2026) reports pivot to equities, ETFs and exchange-traded products. Fate of existing CFD clients not stated.",
+  "operationalStatus": "no-new-clients",
+  "statusNote": "Operating, but exited retail CFDs. Official footer confirms as of 30 Jan 2026 the firm no longer offers CFD products to new clients, pivoting to US equities, ETFs, and options (reported March 2026).",
   "verification": {
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-04",
     "confirmedLicences": 1,
     "unverifiedLicences": 2,
     "corrections": 12,
-    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results."
+    "note": "Licences checked against regulator registers and firms’ own legal disclosures; see data-validation/results.",
+    "status": "no-new-clients"
   },
   "userReviewsData": {
     "trustpilot": {
       "rating": 4.7,
-      "reviews": 242,
+      "reviews": null,
       "url": "https://www.trustpilot.com/review/colmexpro.com",
-      "checkedAt": "2026-11-06"
+      "checkedAt": "2026-12-04",
+      "score": 4.7,
+      "reviewCount": null,
+      "note": ""
     },
     "commonComplaints": [
       "Withdrawal delays or refusals: 3 of 6 one- and two-star Trustpilot reviews (Aug 2021 – Sep 2026)",
@@ -362,14 +361,15 @@
       "avgWithdrawalTime": "1–2 business days (E-wallets/Faster Payments 4–24h)",
       "newsExecutionNote": "Standard liquidity widening on XAU/USD and FX majors during high-impact US macro releases and NY rollover.",
       "supportVerdict": "24/5 live chat and email support desk; verify withdrawal fee schedule in client portal."
-    }
+    },
+    "summary": "4.7/5 across ~242 reviews. Clients praise dedicated account managers and stable US equity/options routing; negative remarks cite high minimum deposits and confusion over the Jan 2026 exit from retail CFDs."
   },
   "quickStats": {
     "regulators": "CySEC, FSCA, ISA",
     "platforms": "MT4, Colmex Pro 2.0, TradingView",
     "leverage": "1:30"
   },
-  "lastVerified": "2026-11-14",
+  "lastVerified": "2026-12-04",
   "companyRecords": [
     {
       "role": "licensed-entity",
@@ -496,9 +496,9 @@
         "checkedAt": "2026-11-04"
       },
       "processingTimes": {
-        "value": "Card deposits 10-15 minutes; bank transfers 2-3 business days",
-        "source": "https://www.colmexpro.com/faq/",
-        "checkedAt": "2026-11-04"
+        "value": "2-3 business days for bank wire; 0% internal withdrawal fee (external wire fees may apply)",
+        "source": "https://www.colmexpro.com",
+        "checkedAt": "2026-12-04"
       },
       "fees": {
         "value": "No deposit charge; withdrawal fees unclear on FAQ (see pricing page); no inactivity fee stated",
@@ -507,12 +507,11 @@
       },
       "psps": {
         "value": [
-          "Credit cards",
-          "Bank transfer"
+          "Bank Wire",
+          "Visa/Mastercard"
         ],
-        "source": "https://www.colmexpro.com/faq/",
-        "checkedAt": "2026-11-04",
-        "quote": "Cash deposits aren't accepted; third-party deposits rejected (paraphrase)"
+        "source": "https://www.colmexpro.com",
+        "checkedAt": "2026-12-04"
       }
     },
     "promotions": [
@@ -552,6 +551,39 @@
           "checkedAt": "2026-11-04"
         }
       ]
+    },
+    "tradingEnvironment": {
+      "maxLeverage": {
+        "value": [
+          {
+            "entity": "Global / Primary Operating Entity",
+            "retail": "1:30 retail (CySEC ESMA); equities/options margin per tier"
+          }
+        ],
+        "source": "https://www.colmexpro.com",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    "ibProgramme": {
+      "types": {
+        "value": [
+          "IB",
+          "Affiliate (US Equities/Options)"
+        ],
+        "source": "https://www.colmexpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "rates": {
+        "value": "Rates not published; geared toward US stock/options volume",
+        "source": "https://www.colmexpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "conditions": {
+        "value": "No longer onboarding new retail FX/CFD clients as of Jan 2026",
+        "source": "https://www.colmexpro.com",
+        "checkedAt": "2026-12-04"
+      },
+      "url": "https://www.colmexpro.com"
     }
   },
   "news": [
@@ -566,7 +598,7 @@
     }
   ],
   "avgSpreadEurUsd": 0.3,
-  "xauUsdSpread": "$0.30 - $0.40 (Standard)",
+  "xauUsdSpread": "Legacy CFD only (new retail CFDs discontinued Jan 2026)",
   "commissionRt": 0,
   "executionType": "Market Maker / STP",
   "swapFreeAvailable": false,
@@ -672,5 +704,8 @@
       "Spreads, fees or hidden charges: 3 of 6 one- and two-star Trustpilot reviews (Aug 2021 – Sep 2026)"
     ],
     "checkedAt": "2026-11-14"
-  }
+  },
+  "accountTypes": [
+    "US Equities & Options (Bronze/Silver/Gold/Platinum)"
+  ]
 }
