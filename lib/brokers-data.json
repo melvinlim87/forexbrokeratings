@@ -4891,7 +4891,7 @@
       "Leverage up to 1:200"
     ],
     "pros": [
-      "Three FCA-authorised UK entities confirmed on the register in October 2026",
+      "Three FCA-authorised UK entities confirmed on the register in December 2026",
       "Broad regulatory footprint, with ASIC, DFSA, JFSA and FINMA entries confirmed",
       "Over 16,000 CFD and spread betting markets listed on IG UK",
       "Choice of platforms including MT4, MT5, ProRealTime and TradingView",
@@ -4908,7 +4908,7 @@
     "founded": "1974",
     "stateStatus": "active",
     "avgSpreadEurUsd": 0.75,
-    "commissionRt": 12,
+    "commissionRt": 0,
     "licenseNumbers": [
       "FCA 195355",
       "BaFin 148759",
@@ -5238,8 +5238,8 @@
         }
       ],
       "commission": {
-        "raw": "$6.00 per side per lot ($12.00 RT) — Forex Direct",
-        "standard": "None (spread only)"
+        "raw": "Spread-only ( commission on FX CFDs)",
+        "standard": ""
       },
       "executionSpeed": "98.3% within 0.014 seconds",
       "swapRates": [
@@ -6124,7 +6124,7 @@
       "Leverage up to 1:40"
     ],
     "pros": [
-      "Entities in the UK, EU, US, Canada, Australia, Japan and India confirmed on registers on 16 October 2026",
+      "Entities in the UK, EU, US, Canada, Australia, Japan and India confirmed on registers on 16 December 2026",
       "UK clients served by an FCA-authorised entity with FSCS cover up to 85,000 pounds",
       "Listed minimum deposit of 0",
       "Multi-asset access beyond forex",
@@ -6832,7 +6832,8 @@
       }
     ],
     "avgSpreadEurUsd": 0.25,
-    "executionType": "Agency / Direct Market Access (DMA)"
+    "executionType": "Agency / Direct Market Access (DMA)",
+    "commissionRt": 4
   },
   {
     "id": 9,

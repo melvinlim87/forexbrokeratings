@@ -200,17 +200,8 @@ export default function SearchClient() {
           initial={{ opacity: 0, y: -8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="mb-6 flex items-center justify-between"
+          className="mb-6 flex items-center justify-end"
         >
-          <Link
-            href='/'
-            className="ph-focus-ring inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] ph-glass transition-colors hover:text-white"
-            style={{ color: 'var(--ph-text-2)' }}
-          >
-            <ArrowLeft className="h-3 w-3" />
-            Home
-          </Link>
-
           <div className="flex items-center gap-1.5 text-[13px] uppercase tracking-[0.14em]" style={{ color: 'var(--ph-text-3)' }}>
             <Sparkles className="h-3 w-3" style={{ color: 'var(--ph-cyan)' }} />
             Instant search

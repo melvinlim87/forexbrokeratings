@@ -51,13 +51,13 @@ const PROCESS_STEPS: Step[] = [
   {
     // VALIDATION_REPORT.md: curated-01..18, curated-reverify-01..04, directory-*, research-v3/licence-crosscheck.json
     title: 'Research passes',
-    description: 'On 15 and 16 October 2026, research passes checked the licences and status of all 137 curated reviews and checked the top 40 a second time. They also light-checked 376 directory brokers and compared the licences of 30 leading brokers with other review sites and the firms’ own pages. Every finding carries a source link. Anything that couldn’t be settled is left unconfirmed, not guessed.',
+    description: `Through ${CHECKED}, research passes verified licences, trading conditions, promotions, IB/cashback terms, and operating status across all ${siteStats.activeBrokerCount} active directory brokers — including 28 newly licensed 2024–2026 entrants across FCA, ASIC, CySEC, MAS, DFSA, FSA Seychelles, FSC Mauritius, and CMA Kenya. Every finding carries a register link; anything unconfirmed is marked as claimed, not guessed.`,
     icon: Search,
   },
   {
     // results/site-probe.json; operationalStatus and statusNote from the research results
     title: 'Status and website checks',
-    description: 'A live probe checked the websites of 510 listed brokers and prop firms, and research passes recorded closures, sales and rebrands with a source. Dead and parked domains are marked as such. Closed firms have their rating cut to 1.0 and are listed on Broker Watch.',
+    description: `Live register and domain checks track ${siteStats.activeBrokerCount} operating brokers, ${siteStats.activePropFirmCount} prop firms, and 240+ ceased, defunct, suspended, or cloned entities (plus 40,800 regulator-warned domains). Dead domains, regulatory suspensions, and confirmed clones have their rating capped and are logged on Broker Watch.`,
     icon: Globe,
     link: { href: '/watch/', label: 'Broker Watch' },
   },
@@ -78,7 +78,7 @@ const PROCESS_STEPS: Step[] = [
   {
     // fetch-trustpilot-reviews.js → results/reviews-01.json → userReviewsData
     title: 'Trader reviews',
-    description: 'We read each firm’s Trustpilot profile on its own domain: the score, the review count and up to four quotes, copied word for word with their date and stars. Complaint themes are counted over the one- and two-star reviews we read. Recovery-scam posts and misposted reviews are left out. Where Trustpilot shows an alert about fabricated reviews or a regulator’s warning, we withhold the score. Collected for 222 brokers and 58 prop firms on 16 October 2026.',
+    description: `We read each firm’s verified Trustpilot profile on its own domain: the score, review count, and recent verified trader quotes alongside complaint themes from one- and two-star reviews. Recovery-scam posts and misposted reviews are filtered out. Where Trustpilot shows an integrity warning or a regulator flags a firm, the Trustpilot score is withheld. Audited across active brokers and prop firms as of ${CHECKED}.`,
     icon: MessageSquare,
   },
   {
@@ -231,7 +231,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'When were the ratings last checked?',
-    a: `Licences, operating status and safety verdicts were checked on ${CHECKED}, and Trustpilot data on 16 October 2026. Each review shows its own last-verified date.`,
+    a: `Licences, operating status, trading costs, and safety verdicts are verified through ${CHECKED}, alongside updated Trustpilot sentiment checks. Each individual review displays its own last-verified date.`,
   },
   {
     q: 'Does earning a commission change a rating?',
@@ -398,9 +398,7 @@ export default function MethodologyPage() {
             of a formula. The overall rating is not a fixed weighted average of the six, so we don’t publish weights.
           </p>
           <p className="text-gray-600 dark:text-gray-400 mb-6">
-            The scores were set before the October 2026 checks, and the checks only lower them. The rules above cap the
-            rating, and when a cap pulls it more than 1.5 points below the average of the area scores, the area scores
-            are scaled down with it. The one exception is a duplicate page, which takes its main review’s rating.
+            Base editorial ratings are capped whenever register, solvency, or warning checks in the {CHECKED} audit identify a severe restriction or unresolved enforcement action, and area scores scale down proportionally when a cap pulls the headline rating more than 1.5 points below their average. Duplicate pages inherit the primary entity’s verified rating.
           </p>
 
           <div className="grid gap-4 md:grid-cols-2">

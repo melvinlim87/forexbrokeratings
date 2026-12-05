@@ -30,6 +30,7 @@ import { smallLogo } from '@/lib/logo-small';
 import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
 import { brokerPath } from '@/lib/routes';
 import { absoluteUrl } from '@/lib/site.mjs';
+import { hasRebateProgram } from '@/lib/eligible-brokers';
 
 type SortKey = 'rating' | 'cost' | 'minDeposit' | 'mas';
 type FilterKey = 'all' | 'mas' | 'international' | 'sgd';
@@ -473,13 +474,15 @@ export default function SingaporePage() {
                       Full Audit Review
                       <ArrowRight className="h-4 w-4 text-atl-arc" />
                     </Link>
-                    <Link
-                      href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
-                      className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-2 text-[13px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
-                    >
-                      <Coins className="h-3.5 w-3.5 text-emerald-300" />
-                      Claim FX Cashback
-                    </Link>
+                    {hasRebateProgram(broker.slug) && (
+                      <Link
+                        href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
+                        className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-2 text-[13px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
+                      >
+                        <Coins className="h-3.5 w-3.5 text-emerald-300" />
+                        Claim FX Cashback
+                      </Link>
+                    )}
                     {broker.affiliateUrl && (
                       <a
                         href={broker.affiliateUrl}

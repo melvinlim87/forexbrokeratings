@@ -39,10 +39,23 @@ const CONFIRMED: Record<string, string[]> = Object.fromEntries(
     .filter(([, r]) => (r as string[]).length > 0),
 );
 
+const COSTS: Record<string, { spread: number | null; commission: number | null; execution: string | null }> = Object.fromEntries(
+  (brokersData as unknown as { slug: string; avgSpreadEurUsd?: number | null; commissionRt?: number | null; executionType?: string | null }[])
+    .filter((b) => typeof b.avgSpreadEurUsd === 'number' || typeof b.commissionRt === 'number' || Boolean(b.executionType))
+    .map((b) => [
+      b.slug,
+      {
+        spread: typeof b.avgSpreadEurUsd === 'number' ? b.avgSpreadEurUsd : null,
+        commission: typeof b.commissionRt === 'number' ? b.commissionRt : null,
+        execution: b.executionType ?? null,
+      },
+    ]),
+);
+
 export default function ComparePage() {
   return (
     <>
-      <CompareClient confirmed={CONFIRMED} />
+      <CompareClient confirmed={CONFIRMED} costs={COSTS} />
       <div className="atlas-root font-atlas" style={{ minHeight: 0 }}>
         <div className="relative z-10 mx-auto max-w-[1100px] space-y-14 px-4 pb-24 md:px-8">
           <section aria-labelledby="pairs-title">

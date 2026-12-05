@@ -29,7 +29,25 @@ const pc = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
 const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const day = (d: string | null | undefined) => (d && /^\d{4}-\d{2}-\d{2}/.test(d) ? `${Number(d.slice(8, 10))} ${MON[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}` : 'not dated');
 const span = (r: Range) => (!r ? 'not dated' : r.from === r.to ? day(r.from) : `${day(r.from)} to ${day(r.to)}`);
-const STATUS: Record<string, string> = { operating: 'Operating', ceased: 'Closed', 'not-found': 'Site not found', unknown: 'Not yet determined', rebranded: 'Rebranded', acquired: 'Acquired', flagged_scam: 'Flagged by a regulator or court', duplicate: 'Duplicate listing', suspended: 'Suspended' };
+const STATUS: Record<string, string> = {
+  operating: 'Operating',
+  ceased: 'Closed',
+  defunct: 'Defunct / closed',
+  'not-found': 'Site not found',
+  'no-new-clients': 'Not onboarding',
+  unknown: 'Not yet determined',
+  'unverified-status': 'Status unverified',
+  unregulated: 'Unregulated',
+  rebranded: 'Rebranded',
+  acquired: 'Acquired',
+  flagged_scam: 'Flagged by a regulator or court',
+  duplicate: 'Duplicate listing',
+  suspended: 'Suspended',
+  stock: 'Non-FX / stock broker',
+  'active-with-jurisdiction-note': 'Operating (regional note)',
+  'entity-mismatch-caution': 'Entity mismatch caution',
+  'offshore-caution': 'Offshore caution',
+};
 const money = (n: number | null) => (n === null ? 'not known' : n === 0 ? '$0' : `$${fmt(n)}`);
 
 function Section({ id, n, title, lede, children }: { id: string; n: number; title: string; lede: React.ReactNode; children: React.ReactNode }) {
@@ -56,7 +74,7 @@ export default function ReportBody({ r, links }: { r: Report; links: ReportLinks
   const names = (a: { regulator: string }[]) => (a.length <= 2 ? a.map((x) => x.regulator).join(' and ') : `${a.slice(0, -1).map((x) => x.regulator).join(', ')} and ${a[a.length - 1].regulator}`);
   const topReg = lic[0];
   const statusRows = Object.entries(t.status).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ label: STATUS[k] ?? k, value: v }));
-  const gone = (t.status.ceased ?? 0) + (t.status['not-found'] ?? 0) + (t.status.acquired ?? 0) + (t.status.rebranded ?? 0) + (t.status.suspended ?? 0);
+  const gone = (t.status.ceased ?? 0) + (t.status.defunct ?? 0) + (t.status['not-found'] ?? 0) + (t.status['no-new-clients'] ?? 0) + (t.status.acquired ?? 0) + (t.status.rebranded ?? 0) + (t.status.suspended ?? 0);
   const w = r.warnings;
   const wTop = w.rows[0];
   const last12 = w.rows.reduce((a, x) => a + x.last12, 0);

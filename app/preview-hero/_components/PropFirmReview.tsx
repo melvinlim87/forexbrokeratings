@@ -366,15 +366,7 @@ function PropFirmReviewInner({ summary, rich }: { summary: Summary; rich: Rich |
           className="mb-5 flex items-center gap-3 text-[13px]"
           style={{ color: 'var(--ph-text-3)' }}
         >
-          <Link
-            href='/'
-            className="ph-focus-ring inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 ph-glass transition-colors hover:text-white"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            Home
-          </Link>
-          <span className="opacity-50" aria-hidden="true">/</span>
-          <Link href="/prop-firms/" className="hover:text-white">Prop firms</Link>
+          <Link href="/prop-firms/" className="hover:text-white transition-colors">Prop firms</Link>
           <span className="opacity-50" aria-hidden="true">/</span>
           <span style={{ color: 'var(--ph-text-1)' }}>{summary.name}</span>
         </motion.div>

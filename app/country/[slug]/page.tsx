@@ -27,6 +27,7 @@ import { smallLogo } from '@/lib/logo-small';
 import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
 import { absoluteUrl } from '@/lib/site.mjs';
 import { brokerPath } from '@/lib/routes';
+import { hasRebateProgram } from '@/lib/eligible-brokers';
 
 interface PageProps {
   params: { slug: string };
@@ -68,7 +69,7 @@ export default function CountryPage({ params }: PageProps) {
     name: `Best Forex Brokers in ${country.name}`,
     description: country.metaDescription,
     url: absoluteUrl(`/country/${country.slug}/`),
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-04',
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: topBrokers.map((b, i) => ({
@@ -269,13 +270,15 @@ export default function CountryPage({ params }: PageProps) {
                           Full Review
                           <ArrowRight className="h-3.5 w-3.5 text-atl-arc" />
                         </Link>
-                        <Link
-                          href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
-                          className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-2 text-[13.5px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
-                        >
-                          <Coins className="h-3.5 w-3.5 text-emerald-300" />
-                          Claim Rebate
-                        </Link>
+                        {hasRebateProgram(broker.slug) && (
+                          <Link
+                            href={`/rebates/?broker=${encodeURIComponent(broker.slug)}`}
+                            className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-2 text-[13.5px] font-semibold text-emerald-200 transition-colors hover:bg-emerald-500/25"
+                          >
+                            <Coins className="h-3.5 w-3.5 text-emerald-300" />
+                            Claim Rebate
+                          </Link>
+                        )}
                         {broker.affiliateUrl && (
                           <a
                             href={broker.affiliateUrl}

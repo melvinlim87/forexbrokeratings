@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { brokerPath, comparePath, PATHS } from '@/lib/routes';
 import { smallLogo } from '@/lib/logo-small';
 import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
+import { hasRebateProgram } from '@/lib/eligible-brokers';
 
 export type LandingLicence = {
   entity: string | null;
@@ -117,7 +118,7 @@ export default function LandingPage({
 
         <header className="mb-10 max-w-3xl">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-[13px] font-medium text-emerald-300">
-            <span>Register-Confirmed Directory · Checked November 2026</span>
+            <span>Register-Confirmed Directory · Checked December 2026</span>
           </div>
           <h1 className="text-[clamp(1.9rem,4.5vw,3rem)] font-bold leading-[1.1] tracking-[-0.02em] text-white">
             {h1}
@@ -270,12 +271,21 @@ export default function LandingPage({
                               Full review
                             </Link>
                           )}
-                          <Link
-                            href={`/rebates/?broker=${encodeURIComponent(b.slug)}`}
-                            className="inline-flex items-center rounded-lg border border-emerald-500/35 bg-emerald-500/15 px-3 py-1.5 text-[13px] font-semibold text-emerald-300 transition hover:bg-emerald-500/25"
-                          >
-                            + Cashback
-                          </Link>
+                          {hasRebateProgram(b.slug) ? (
+                            <Link
+                              href={`/rebates/?broker=${encodeURIComponent(b.slug)}`}
+                              className="inline-flex items-center rounded-lg border border-emerald-500/35 bg-emerald-500/15 px-3 py-1.5 text-[13px] font-semibold text-emerald-300 transition hover:bg-emerald-500/25"
+                            >
+                              + Cashback
+                            </Link>
+                          ) : (
+                            <Link
+                              href={comparePath(b.slug, b.slug === 'pepperstone' ? 'ic-markets' : 'pepperstone')}
+                              className="inline-flex items-center rounded-lg border border-white/15 bg-white/[0.04] px-3 py-1.5 text-[13px] font-semibold text-slate-200 transition hover:border-cyan-400/40 hover:bg-white/[0.08]"
+                            >
+                              Compare
+                            </Link>
+                          )}
                         </div>
                       </td>
                     </tr>

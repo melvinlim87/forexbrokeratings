@@ -19,13 +19,15 @@ type Ent = BrokerEntity | PropFirmEntity;
 type Slot = Ent | null;
 type Group = 'trust' | 'terms' | 'cashback';
 
+type BrokerCost = { spread: number | null; commission: number | null; execution: string | null };
 type Cell = string | { confirmed: string[]; claimed: string[] };
 type FieldRow = {
   label: string;
   group: Group;
-  get: (e: Ent, confirmed: Record<string, string[]>) => Cell | null;
-  /** Numeric value for best-in-row; higher wins. */
-  score?: (e: Ent) => number | null;
+  get: (e: Ent, confirmed: Record<string, string[]>, costs: Record<string, BrokerCost>) => Cell | null;
+  /** Numeric value for best-in-row; higher wins unless lowerBetter is true. */
+  score?: (e: Ent, costs: Record<string, BrokerCost>) => number | null;
+  lowerBetter?: boolean;
 };
 
 const DASH = 'None listed';
@@ -53,6 +55,35 @@ const FIELDS: FieldRow[] = [
       return { confirmed: c, claimed: e.jurisdictions.filter((j) => !c.includes(j)) };
     },
   },
+  { label: 'Execution model', group: 'terms', get: (e, _c, costs) => (e.type === 'broker' ? costs[e.slug]?.execution ?? null : null) },
+  { label: 'EUR/USD spread', group: 'terms', get: (e, _c, costs) => {
+    if (e.type !== 'broker') return null;
+    const sp = costs[e.slug]?.spread;
+    return typeof sp === 'number' ? `${sp} ${sp === 1 ? 'pip' : 'pips'}` : null;
+  } },
+  { label: 'Commission (round-turn)', group: 'terms', get: (e, _c, costs) => {
+    if (e.type !== 'broker') return null;
+    const cm = costs[e.slug]?.commission;
+    return typeof cm === 'number' ? (cm === 0 ? '$0 (spread-only)' : `$${cm} / lot`) : null;
+  } },
+  {
+    label: 'All-in EUR/USD cost',
+    group: 'terms',
+    get: (e, _c, costs) => {
+      if (e.type !== 'broker') return null;
+      const c = costs[e.slug];
+      if (!c || typeof c.spread !== 'number' || typeof c.commission !== 'number') return null;
+      const allIn = Math.round((c.spread * 10 + c.commission) * 100) / 100;
+      return `$${allIn.toFixed(2)} / lot`;
+    },
+    score: (e, costs) => {
+      if (e.type !== 'broker') return null;
+      const c = costs[e.slug];
+      if (!c || typeof c.spread !== 'number' || typeof c.commission !== 'number') return null;
+      return Math.round((c.spread * 10 + c.commission) * 100) / 100;
+    },
+    lowerBetter: true,
+  },
   { label: 'Min. deposit', group: 'terms', get: (e) => {
     if (e.type !== 'broker') return null;
     const d = e.minDeposit as number | null; // null: no deposit in the data, shown as "None listed"
@@ -79,7 +110,13 @@ const DEFAULT = ['pepperstone', 'ic-markets', 'ig'];
 
 const GROUP_LABELS: Record<Group, string> = { trust: 'Trust and identity', terms: 'Terms and conditions', cashback: 'Cashback' };
 
-export default function CompareClient({ confirmed = {} }: { confirmed?: Record<string, string[]> }) {
+export default function CompareClient({
+  confirmed = {},
+  costs = {},
+}: {
+  confirmed?: Record<string, string[]>;
+  costs?: Record<string, BrokerCost>;
+}) {
   // Server-render the default trio so the table doesn't jump when the client fills it in.
   const [slots, setSlots] = useState<Slot[]>(() => {
     const all: Ent[] = [...BROKERS, ...PROP_FIRMS];
@@ -122,17 +159,17 @@ export default function CompareClient({ confirmed = {} }: { confirmed?: Record<s
   const winners = useMemo(() => {
     const w: Record<string, number> = {};
     if (active.length < 2) return w;
-    for (const f of FIELDS) {
-      if (!f.score) continue;
-      const vals = slots.map((s) => (s ? f.score!(s) : null));
-      const nums = vals.filter((v): v is number => v !== null);
-      if (nums.length < 2) continue;
-      const top = Math.max(...nums);
-      // Only a clear winner: a tie marks nothing.
-      if (nums.filter((v) => v === top).length === 1) w[f.label] = vals.indexOf(top);
-    }
-    return w;
-  }, [slots, active.length]);
+      for (const f of FIELDS) {
+        if (!f.score) continue;
+        const vals = slots.map((s) => (s ? f.score!(s, costs) : null));
+        const nums = vals.filter((v): v is number => v !== null);
+        if (nums.length < 2) continue;
+        const top = f.lowerBetter ? Math.min(...nums) : Math.max(...nums);
+        // Only a clear winner: a tie marks nothing.
+        if (nums.filter((v) => v === top).length === 1) w[f.label] = vals.indexOf(top);
+      }
+      return w;
+    }, [slots, active.length, costs]);
 
   const pickerResults = useMemo(() => {
     const all: Ent[] = [...BROKERS, ...PROP_FIRMS];
@@ -143,7 +180,7 @@ export default function CompareClient({ confirmed = {} }: { confirmed?: Record<s
       .slice(0, 50);
   }, [query]);
 
-  const rows = FIELDS.filter((f) => active.length === 0 || active.some((s) => f.get(s, confirmed) !== null));
+  const rows = FIELDS.filter((f) => active.length === 0 || active.some((s) => f.get(s, confirmed, costs) !== null));
 
   return (
     <div className="atlas-root font-atlas" style={{ minHeight: 0 }}>
@@ -192,11 +229,11 @@ export default function CompareClient({ confirmed = {} }: { confirmed?: Record<s
                     <tr key={f.label} className="border-t border-atl-line">
                       <th scope="row" className="sticky left-0 z-10 bg-[#070D18] p-3 align-top text-[13.5px] font-normal text-atl-steel md:px-4">{f.label}</th>
                       {slots.map((slot, i) => {
-                        const v = slot ? f.get(slot, confirmed) : null;
+                        const v = slot ? f.get(slot, confirmed, costs) : null;
                         const win = winners[f.label] === i;
-                        // Scored rows get a thin bar, scaled to the best value in the row (rating to 10).
-                        const sc = slot && f.score ? f.score(slot) : null;
-                        const rowMax = f.label === 'Rating' ? 10 : Math.max(0, ...slots.map((x) => (x && f.score ? f.score(x) ?? 0 : 0)));
+                        // Scored rows get a thin bar, scaled to the best value in the row (rating to 10; hidden for lowerBetter).
+                        const sc = slot && f.score && !f.lowerBetter ? f.score(slot, costs) : null;
+                        const rowMax = f.label === 'Rating' ? 10 : Math.max(0, ...slots.map((x) => (x && f.score ? f.score(x, costs) ?? 0 : 0)));
                         return (
                           <td key={i} className={`border-l border-atl-line p-3 align-top md:px-4 ${win ? 'bg-[rgba(100,200,255,0.07)]' : ''}`}>
                             <CellView v={slot ? v : null} empty={!slot} />

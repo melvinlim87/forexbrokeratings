@@ -9,6 +9,7 @@
 import { BROKERS, type Broker } from './brokers';
 import riskReport from './risk-report.json';
 import siteStats from './site-stats.json';
+import generatedBrokersJson from '@/app/preview-hero/_data/generated/brokers.json';
 
 export const TOP_TIER_REGULATORS = ['FCA', 'ASIC', 'CySEC', 'NFA', 'FINMA', 'MAS', 'BaFin', 'JFSA', 'CIRO', 'FMA', 'CBI', 'DFSA'] as const;
 const TOP_TIER = new Set<string>(TOP_TIER_REGULATORS);
@@ -71,7 +72,18 @@ export function describeCost(b: Broker): string {
   if (spread === null) return 'Not recorded';
   const unit = spread === 1 ? 'pip' : 'pips';
   if (commission === null) return `${spread} ${unit}, commission not recorded`;
-  return commission === 0 ? `${spread} ${unit}, no commission` : `${spread} ${unit} + ${commission} commission`;
+  return commission === 0 ? `${spread} ${unit}, no commission` : `${spread} ${unit} + $${commission} commission`;
+}
+
+const REBATE_SLUGS = new Set(
+  ((generatedBrokersJson as { brokers?: Array<{ slug: string; rebateRates?: unknown[]; operationalStatus?: string }> }).brokers ?? [])
+    .filter((b) => Array.isArray(b.rebateRates) && b.rebateRates.length > 0 && b.operationalStatus === 'operating' && !SEVERE.has(b.slug))
+    .map((b) => b.slug),
+);
+
+/** True only when the broker offers verified per-lot cashback rebates (false for CPA-only brokers like IG / IBKR). */
+export function hasRebateProgram(slug: string): boolean {
+  return REBATE_SLUGS.has(slug);
 }
 
 export function formatMoney(n: number): string {

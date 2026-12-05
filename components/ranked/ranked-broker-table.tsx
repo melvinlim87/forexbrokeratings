@@ -2,7 +2,7 @@ import { smallLogo } from '@/lib/logo-small';
 import Link from 'next/link';
 import { Shield, Star } from 'lucide-react';
 import type { Broker } from '@/lib/brokers';
-import { confirmedTopTier, describeCost, eurUsdCost, formatMoney } from '@/lib/eligible-brokers';
+import { confirmedTopTier, describeCost, eurUsdCost, formatMoney, hasRebateProgram } from '@/lib/eligible-brokers';
 import { brokerPath } from '@/lib/routes';
 
 import { logoTileOf, LOGO_TILE_BG } from '@/lib/logo-tile';
@@ -95,12 +95,21 @@ export default function RankedBrokerTable({ brokers, caption }: { brokers: Broke
                   )}
                 </td>
                 <td className="py-3.5 text-right whitespace-nowrap">
-                  <Link
-                    href={`/rebates/?broker=${encodeURIComponent(b.slug)}`}
-                    className="inline-flex items-center rounded-lg border border-emerald-400/40 bg-emerald-500/15 px-3 py-1.5 text-[13px] font-bold text-emerald-200 hover:bg-emerald-500/25"
-                  >
-                    Claim Rebate →
-                  </Link>
+                  {hasRebateProgram(b.slug) ? (
+                    <Link
+                      href={`/rebates/?broker=${encodeURIComponent(b.slug)}`}
+                      className="inline-flex items-center rounded-lg border border-emerald-400/40 bg-emerald-500/15 px-3 py-1.5 text-[13px] font-bold text-emerald-200 hover:bg-emerald-500/25"
+                    >
+                      Claim Rebate →
+                    </Link>
+                  ) : (
+                    <Link
+                      href={brokerPath(b.slug)}
+                      className="inline-flex items-center rounded-lg border border-white/15 bg-white/[0.04] px-3 py-1.5 text-[13px] font-semibold text-slate-200 hover:border-cyan-400/40 hover:bg-white/[0.08]"
+                    >
+                      Read Audit →
+                    </Link>
+                  )}
                 </td>
               </tr>
             );
